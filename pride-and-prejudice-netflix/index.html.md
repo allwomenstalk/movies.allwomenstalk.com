@@ -49,20 +49,49 @@ Hopey Parish
 Kitty Bennet
 Hollie Avery
 
-Mr. Bingley
-Daryl McCormack
-
 Mr. Collins
 Jamie Demetriou
 
-Lady Catherine de Bourgh
-Fiona Shaw
+Mr. Bingley
+Daryl McCormack
 
 Mr. Wickham
 Louis Partridge
 
 Caroline Bingley
 Siena Kelly
+
+Lady Catherine de Bourgh
+Fiona Shaw
+
+Mrs. Gardiner
+Anjana Vasan
+
+Mr. Gardiner
+Sebastian Armesto
+
+Lady Lucas
+Rosie Cavaliero
+
+Mrs. Hurst
+Saffron Coomber
+
+Mr. Hurst
+James Dryden
+
+Sir William Lucas
+Justin Edwards
+
+Colonel Forster
+James Northcote
+
+Harriet Forster
+Eloise Webb
+
+Georgiana Darcy
+Isabella Sermon
+
+Tudum identifies Mary and Kitty as the screen debuts of Hopey Parish and Hollie Avery. Corrin plays Elizabeth and also earns their first executive producer credit on the series.
 
 A useful way to keep the early introductions straight is to watch what each guest means for the household. Bingley attracts attention as an eligible new neighbor. His friend Darcy brings a different sort of attention, which Elizabeth has little interest in flattering. Collins brings the family’s financial predicament right up to the front door. You can follow those stakes even if you don’t remember every relative from an earlier adaptation.
 
