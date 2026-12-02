@@ -10,6 +10,8 @@ last_updated: "2026-12-02"
 
 December 18 is the big night for movie theaters. _Dune: Part Three_ and _Avengers: Doomsday_ open in the US on the same day. If you’d rather spend an evening with a smaller story, Julianne Moore’s _The Debut_ starts its run a week earlier and Pedro Pascal’s _Behemoth!_ opens December 4. Christmas Day brings Robert Eggers’ _Werwulf_ and the new _Jumanji_.
 
+For more on the Christmas Eve premiere, see [our Emily in Paris final season guide](https://movies.allwomenstalk.com/emily-in-paris-season-six/).
+
 Use the [US release calendar](#december-release-calendar) to choose a weekend. If you’re torn between the two December 18 releases, see [what each film is about](#dunesday). There are also [Netflix dates](#netflix-in-december) for an animated detective story and two very different romances. Check local listings for limited releases, especially if you’re planning around a single night.
 
 ## December 2026 film and streaming calendar
