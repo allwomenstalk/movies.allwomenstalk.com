@@ -3,12 +3,14 @@ title: "Netflix’s Pride and Prejudice: Release Date, Cast, and Trailer"
 description: "Netflix’s six-part Pride and Prejudice premieres December 3. See who plays the Bennets, where to watch the trailer, and how it compares with the film."
 url: "https://movies.allwomenstalk.com/pride-and-prejudice-netflix/"
 category: "movies"
-last_updated: "2026-11-30"
+last_updated: "2026-12-02"
 ---
 
 # Netflix’s Pride and Prejudice: Release Date, Cast, and Trailer
 
 Netflix’s **Pride and Prejudice premieres Thursday, December 3, 2026**. The new adaptation of Jane Austen’s novel is a six-part limited series written by Dolly Alderton and directed by Euros Lyn. Emma Corrin plays Elizabeth Bennet, Jack Lowden plays Mr. Darcy, and Olivia Colman is Mrs. Bennet. [Netflix Media Center](https://media.netflix.com/en/only-on-netflix/81737965) confirms both the date and the six-episode format.
+
+For the next Netflix romance on the December calendar, see when [the final season of Emily in Paris arrives](https://movies.allwomenstalk.com/emily-in-paris-season-six/).
 
 A whole series gives the Bennet household more time to be funny, frustrating, and unexpectedly tender. Here’s [who plays the people surrounding Lizzie and Darcy](#cast), [what the trailer actually shows](#trailer), and [where the series fits with the film you may already know](#film-comparison).
 
