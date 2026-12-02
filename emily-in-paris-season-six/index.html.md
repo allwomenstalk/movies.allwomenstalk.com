@@ -69,7 +69,7 @@ Princess Jane
 
 ## Does Emily end up with Gabriel?
 
-Netflix hasn’t revealed her final decision. A reunion tells us they have more to say to each other. The choices she’s facing also involve work and the life she has built in Paris. The official trailer is a better preview of that tension than a theory about which person she’ll choose. If you want to keep the last season’s surprises intact, Tudum has the [official trailer](https://www.netflix.com/tudum/articles/emily-in-paris-season-6-plot-release-date-news) in the same article as its returning-cast list.
+Netflix hasn’t revealed her final decision. A reunion tells us they have more to say to each other. The choices she’s facing also involve work and the life she has built in Paris. The official trailer is a better preview of that tension than a theory about which person she’ll choose. Watch [Netflix’s official trailer](https://www.youtube.com/watch?v=1pYYKv9bjLs) for a look at those choices, or read [Tudum’s trailer breakdown](https://www.netflix.com/tudum/articles/emily-in-paris-trailer-season-6-preview).
 
 There’s an easy December double feature for anyone who wants romance before Christmas Eve. Netflix’s [Pride and Prejudice adaptation](https://movies.allwomenstalk.com/pride-and-prejudice-netflix/) arrives December 3 with a different set of people trying to work out what to do about their feelings. For something you can watch in one evening, start with our [holiday rom-coms](https://allwomenstalk.com/8-perfect-holiday-movies/) or pick a [holiday romance book](https://books.allwomenstalk.com/holiday-romance-books/) while you’re waiting for Emily.
 
