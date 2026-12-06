@@ -1,207 +1,69 @@
 ---
-title: "Who Was Nominated for the 2015 Golden Globes? Full List Here!"
-description: "On Thursday, December 11th, Kate Beckinsale, Peter Krause, Paula Patton and Jeremy Piven announced the nominees for the 72nd Annual Golden Globe Awards! Tina…"
+title: "Golden Globe Nominations 2027: When They’re Announced and How to Watch"
+description: "See when and where the 2027 Golden Globe nominations are announced, who’s presenting and how to watch the January ceremony."
 url: "https://movies.allwomenstalk.com/who-was-nominated-for-the-golden-globes-full-list-here/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-06"
 ---
 
-# Who Was Nominated for the 2015 Golden Globes? Full List Here!
+# Golden Globe Nominations 2027: When They’re Announced and How to Watch
 
-On Thursday, December 11th, Kate Beckinsale, Peter Krause, Paula Patton and Jeremy Piven announced the nominees for the 72nd Annual Golden Globe Awards! Tina Fey and Amy Poehler are set to host the show for the third time on Jan. 11, 2015, live on NBC. Here's the full list of nominees:
+Set the early alarm for Monday, December 7, 2026. Cara Delevingne and Mike Colter will announce the nominations for the 84th Golden Globes, with coverage beginning at **7:55 a.m. Eastern, or 4:55 a.m. Pacific**, on CBSNews.com. If you prefer to read the results over breakfast, the Golden Globes will post the complete list on its website immediately after the announcement.
 
-**Best Motion Picture, Drama:**
-Boyhood
-Foxcatcher
-The Imitation Game
-Selma
-The Theory of Everything
+Monday morning gives us the contenders. The envelopes stay closed until Sunday, January 10, when Nikki Glaser hosts the ceremony. Here’s [where to catch each part of the announcement](#watch), [which categories to look for](#categories) and [when the live ceremony starts](#ceremony). As of Sunday, December 6, the official nominees have yet to be announced.
 
-Best Motion Picture, Musical or Comedy:
-Birdman
-Grand Budapest Hotel
-Into the Woods
-Pride
-St. Vincent
+## Where to watch the nominations on Monday
 
-Best Actor in a Motion Picture, Drama:
-Steve Carell, Foxcatcher
-Benedict Cumberbatch, The Imitation Game
-Jake Gyllenhaal, Nightcrawler
-David Oyelowo, Selma
-Eddie Redmayne, The Theory of Everything
+When on December 7
+Where to tune in
 
-Best Actor in a Motion Picture, Comedy or Musical:
-Ray Fiennes, The Grand Budapest Hotel
-Michael Keaton, Birdman
-Bill Murray, St. Vincent
-Joaquin Phoenix, Inherent Vice
-Christoph Waltz, Big Eyes
+7:55 a.m. ET / 4:55 a.m. PT
+Coverage begins on [CBS News](https://www.cbsnews.com/). The announcement also streams on CBS News’ YouTube and TikTok channels and the Golden Globes’ TikTok channel.
 
-Best Actress in a Motion Picture, Drama:
-Jennifer Aniston, Cake
-Felicity Jones, The Theory of Everything
-Julianne Moore, Still Alice
-Rosamund Pike, Gone Girl
-Reese Witherspoon, Wild
+8:15 a.m. ET / 5:15 a.m. PT
+Tune to _CBS Mornings_ for the exclusive reveal of 11 categories.
 
-Best Actress in a Motion Picture, Musical or Comedy:
-Amy Adams, Big Eyes
-Emily Blunt, Into the Woods
-Helen Mirren, The Hundred-Foot Journey
-Julianne Moore, Maps to the Stars
-Quvenzhané Wallis, Annie
+Immediately afterward
+Find the complete written list across all 28 categories on [the Golden Globes website](https://goldenglobes.com/).
 
-Best Supporting Actor in a Motion Picture:
-Robert Duvall, The Judge
-Ethan Hawke, Boyhood
-Edward Norton, Birdman
-Mark Ruffalo, Foxcatcher
-J.K. Simmons, Whiplash
+If you’re in Central time, those two live slots are 6:55 and 7:15 a.m. Mountain time viewers can tune in at 5:55 and 6:15 a.m. Anyone trying to catch a particular category may find the written list easiest. You can search for a show, a film or a performer without having to guess when its name might come up on television.
 
-Best Supporting Actress in a Motion Picture:
-Patricia Arquette, Boyhood
-Jessica Chastain, A Most Violent Year
-Keira Knightley, The Imitation Game
-Emma Stone, Birdman
-Meryl Streep, Into the Woods
+Delevingne, whose credits include _Club Kid_, and Colter, of CBS’s _Cupertino_, are the nomination presenters. Glaser has a different job as host of the January show. The [Golden Globes’ announcement](https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/) has direct links to the live channels, handy if your feed is already serving up clips from last year’s ceremony.
 
-**Best Director:**
-Wes Anderson, The Grand Budapest Hotel
-Ava DuVernay, Selma
-David Fincher, Gone Girl
-Alejandro González Iñárritu, Birdman
-Richard Linklater, Boyhood
+## Which categories are being announced?
 
-**Best Screenplay, Motion Picture:**
-Wes Anderson, The Grand Budapest Hotel
-Gillian Flynn, Gone Girl
-Armando Bo, Alexander Dinelaris, Jr.Nicolás Giacobone and Alejandro González Iñárritu, Birdman
-Richard Linklater, Boyhood
-Graham Moore, The Imitation Game
+The Globes cover film, television and podcasts. For a quick reading of the movie field, look first for the two main motion picture awards, Drama and Musical or Comedy. A film can also appear elsewhere on the list for an acting performance, a screenplay, direction, score or original song. Animated features and non-English-language films have dedicated categories. Cinematic and Box Office Achievement has eight nominee slots. The other categories have six each.
 
-**Best Foreign-Language Film:**
-Force Majeure, Sweden
-Gett - The Trial of Viviane Amsalem, Israel
-Ida, Poland-Denmark
-Leviathan, Russia
-Tangerines, Estonia
+On the television side, look for separate series contests for Drama and Musical or Comedy, plus the award for a Limited Series, Anthology Series or Motion Picture Made for Television. Stand-up comedy performances on television have their own category, too. And if the name you remember belongs to a show you listen to on your commute, look under Best Podcast.
 
-**Best Animated Feature Film:**
-Big Hero 6
-The Book of Life
-The Boxtrolls
-How to Train Your Dragon 2
-The Lego Movie
+## When to watch the ceremony
 
-Best Original Song, Motion Picture:
-"Big Eyes," Big Eyes (Lana Del Rey)
-"Glory," Selma (John Legend and Common)
-"Mercy Is," Noah (Patti Smith and Lenny K)
-"Opportunity," Annie (Greg Kurstin, Sia Furler and Will Gluck)
-"Yellow Flicker Beat," The Hunger Games: Mockingjay – Part 1 (Lorde)
+The ceremony takes place at the Beverly Hilton on **Sunday, January 10, 2027**. CBS will carry it live from 7:30 to 10:30 p.m. Eastern, or 4:30 to 7:30 p.m. Pacific. U.S. viewers can also stream the live broadcast with Paramount+ Premium. Glaser returns for her third consecutive year hosting. For a little red-carpet history before then, revisit [Golden Globes hairstyles from ceremonies past](https://allwomenstalk.com/golden-globes-best-hair/).
 
-Best Original Score, Motion Picture:
-Alexandre Desplat, The Imitation Game
-Johann Johannsson, The Theory of Everything
-Trent Reznor and Atticus Ross, Gone Girl
-Antonio Sanchez, Birdman
-Hans Zimmer, Interstellar
+Between the nominations and the broadcast there’s another round of voting. According to the [official awards timetable](https://goldenglobes.com/articles/the-84th-annual-golden-globes-timetable-eligibility-rules-and-campaign-guidelines-announced/), final ballots go out December 18 and are due January 2 at 5 p.m. Pacific. KPMG tabulates the votes. That gap gives viewers most of December to catch up with the field before winners are announced.
 
-**Best TV Movie or Miniseries:**
-Fargo, FX
-The Missing, Starz
-The Normal Heart, HBO
-Olive Kitteridge, HBO
-True Detective, HBO
+## Building a watchlist before January
 
-**Best TV Series, Drama:**
-The Affair, Showtime
-Downton Abbey, PBS
-Game of Thrones, HBO
-The Good Wife, CBS
-House of Cards, Netflix
+Start with one category you want to follow all the way through. Six films in one race make a manageable list to share with a friend. For a series, try the premiere before committing to a season. Our [guide to December movies and streaming releases](https://movies.allwomenstalk.com/movies-to-watch-in-december/) can help you plan what to see this month. Check the official nominations list on Monday before marking a title as a contender.
 
-**Best TV Series, Comedy or Musical:**
-Girls, HBO
-Jane the Virgin, The CW
-Orange Is the New Black, Netflix
-Silicon Valley, HBO
-Transparent, Amazon Instant Video
+**Will Netflix carry the live awards show?** The announced U.S. outlets for the ceremony are CBS and Paramount+ Premium. For the much earlier December nominations broadcast, use the CBS News channels above.
 
-**Best Actor in a TV Series, Drama:**
-Clive Owen, The Knick
-Liev Schreiber, Ray Donovan
-Kevin Spacey, House of Cards
-James Spader, The Blacklist
-Dominic West, The Affair
+**Can I see the list if I miss the early broadcast?** Yes. Go directly to the Golden Globes website after the presenters finish and look for the **84th** awards. The announcement happens in December 2026, and the ceremony takes place in January 2027, so the edition number is a useful way to make sure you’re reading the right list.
 
-**Best Actor, TV Series Comedy:**
-Louis C.K., Louis
-Don Cheadle, House of Lies
-Ricky Gervais, Derek
-William H. Macy, Shameless
-Jeffrey Tambor, Transparent
-
-Best Actress in a TV Series, Drama:
-Claire Danes, Homeland
-Viola Davis, How to Get Away With Murder
-Julianna Margulies, The Good Wife
-Ruth Wilson, The Affair
-Robin Wright, House of Cards
-
-Best Actress in a TV Series, Comedy:
-Lena Dunham, Girls
-Edie Falco, Nurse Jackie
-Julia Louis-Dreyfus, Veep
-Gina Rodriguez, Jane the Virgin
-Taylor Schilling, Orange Is the New Black
-
-Best Actor in a Miniseries or TV Movie:
-Martin Freeman, Fargo
-Woody Harrelson, True Detective
-Matthew McConaughey, True Detective
-Mark Ruffalo, The Normal Heart
-Billy Bob Thornton, Fargo
-
-Best Actress in a Miniseries or TV Movie:
-Maggie Gyllenhaal, The Honorable Woman
-Jessica Lange, American Horror Story: Freak Show
-Frances McDormand, Olive Kitteridge
-Frances O'Connor, The Missing
-Allison Tolman, Fargo
-
-Best Supporting Actor in a Series, Mini-Series or TV Movie:
-Matt Bomer, The Normal Heart
-Alan Cumming, The Good Wife
-Colin Hanks, Fargo
-Bill Murray, Olive Kitteridge
-Jon Voight, Ray Donovan
-
-Best Supporting Actress in a Series, Miniseries, or TV Movie:
-Uzo Aduba, Orange Is the New Black
-Kathy Bates, American Horror Story: Freak Show
-Joanne Froggatt, Downton Abbey
-Allison Janney, Mom
-Michelle Monaghan, True Detective
-
-Cecil B. DeMille Award
-George Clooney
-
-Who do you think deserves to win?
+_Cover image is an AI-generated editorial illustration._
 
 ## Related Posts
 
 - [Critics' Choice Nominations Announced for 2015 Awa...](https://movies.allwomenstalk.com/critics-choice-nominations-announced-for-award-show/)
-- [And the Winner is – Best Moments from the Oscars 2...](https://bilbr.com/and-the-winner-is-best-moments-from-the-oscars/)
 - [Here Are the Best Dressed Celebrities at the 2015 ...](https://fashion.allwomenstalk.com/here-are-the-best-dressed-celebrities-at-the-golden-globes/)
-- [The 10 Best-Dressed Celebrities at the 2015 Met Ga...](https://fashion.allwomenstalk.com/the-best-dressed-celebrities-at-the-met-gala/)
 - [The Best-Dressed Men at the 2015 OScars ...](https://fashion.allwomenstalk.com/the-best-dressed-men-at-the-oscars/)
-- [celebrity grammy outfits](https://fashion.allwomenstalk.com/celebrity-grammy-looks-you-can-copy/)
-- [9 Shockingly Awful Looks from the 2015 Grammys ...](https://celebs.allwomenstalk.com/shockingly-awful-looks-from-the-grammys/)
-- [The Absolute Cutest Looks from the Cannes Film Fes...](https://celebs.allwomenstalk.com/the-absolute-cutest-looks-from-the-cannes-film-festival/)
-- [The Best-Dressed Women at the Academy Awards ...](https://fashion.allwomenstalk.com/the-best-dressed-women-at-the-academy-awards/)
 - [7 Best Looks from the 2015 Grammy Awards ...](https://fashion.allwomenstalk.com/best-looks-from-the-grammy-awards/)
+- [And the Winner is – Best Moments from the Oscars 2...](https://bilbr.com/and-the-winner-is-best-moments-from-the-oscars/)
+- [The Best-Dressed Women at the Academy Awards ...](https://fashion.allwomenstalk.com/the-best-dressed-women-at-the-academy-awards/)
+- [9 Shockingly Awful Looks from the 2015 Grammys ...](https://celebs.allwomenstalk.com/shockingly-awful-looks-from-the-grammys/)
+- [celebrity grammy outfits](https://fashion.allwomenstalk.com/celebrity-grammy-looks-you-can-copy/)
+- [The 10 Best-Dressed Celebrities at the 2015 Met Ga...](https://fashion.allwomenstalk.com/the-best-dressed-celebrities-at-the-met-gala/)
+- [The Absolute Cutest Looks from the Cannes Film Fes...](https://celebs.allwomenstalk.com/the-absolute-cutest-looks-from-the-cannes-film-festival/)
 - [Golden Globe 2011 Nominations ...](https://celebs.allwomenstalk.com/golden-globe-nominations/)
 - [The King's Speech Leads the SAG Nominations...](https://celebs.allwomenstalk.com/the-kings-speech-leads-the-sag-nominations/)
 
