@@ -1,56 +1,65 @@
 ---
-title: "Golden Globe Nominations 2027: When They’re Announced and How to Watch"
-description: "See when and where the 2027 Golden Globe nominations are announced, who’s presenting and how to watch the January ceremony."
+title: "Golden Globe Nominations 2027: The Couples Who Both Earned Nods"
+description: "Penélope Cruz and Javier Bardem both made the list, as did Keri Russell and Matthew Rhys. Olivia Wilde and Zendaya each landed two nominations of their own."
 url: "https://movies.allwomenstalk.com/who-was-nominated-for-the-golden-globes-full-list-here/"
 category: "movies"
-last_updated: "2026-12-06"
+last_updated: "2026-12-07"
 ---
 
-# Golden Globe Nominations 2027: When They’re Announced and How to Watch
+# Golden Globe Nominations 2027: The Couples Who Both Earned Nods
 
-Set the early alarm for Monday, December 7, 2026. Cara Delevingne and Mike Colter will announce the nominations for the 84th Golden Globes, with coverage beginning at **7:55 a.m. Eastern, or 4:55 a.m. Pacific**, on CBSNews.com. If you prefer to read the results over breakfast, the Golden Globes will post the complete list on its website immediately after the announcement.
+The 2027 Golden Globe nominations produced two awards-season double dates. Penélope Cruz and Javier Bardem earned nominations for different projects, and Keri Russell and Matthew Rhys did the same. Taylor Swift and Jack Antonoff’s song for _Toy Story 5_ made the original song field. Travis Kelce’s _New Heights_, another predicted contender, was absent from the podcast list. The distinction is in [the full Associated Press nominee list](https://apnews.com/article/f65dfd41eac44c48a0ec0f730eb49b79), released after the December 7 announcement.
 
-Monday morning gives us the contenders. The envelopes stay closed until Sunday, January 10, when Nikki Glaser hosts the ceremony. Here’s [where to catch each part of the announcement](#watch), [which categories to look for](#categories) and [when the live ceremony starts](#ceremony). As of Sunday, December 6, the official nominees have yet to be announced.
+Christopher Nolan’s _The Odyssey_ led in film with **nine nominations**, while _The Invite_ and _La Bola Negra_ each received **seven**, according to [the Los Angeles Times results](https://www.latimes.com/entertainment-arts/awards/story/2026-12-07/golden-globes-nominations-2027-list). In television, the second season of _Beef_ led with **five**, ahead of _The Diplomat_ with **four**, according to AP. But the couples and individual double nominees offer another way to read the ballot. Their categories show just how far the Globes’ reach stretches across film, TV and audio.
 
-## Where to watch the nominations on Monday
+## Which couples both scored nominations?
 
-When on December 7
-Where to tune in
+Couple
+Their nominations
 
-7:55 a.m. ET / 4:55 a.m. PT
-Coverage begins on [CBS News](https://www.cbsnews.com/). The announcement also streams on CBS News’ YouTube and TikTok channels and the Golden Globes’ TikTok channel.
+Penélope Cruz and Javier Bardem
+Cruz for supporting actress in a film for _The Invite_. Bardem for lead actor in a limited series for _Cape Fear_.
 
-8:15 a.m. ET / 5:15 a.m. PT
-Tune to _CBS Mornings_ for the exclusive reveal of 11 categories.
+Keri Russell and Matthew Rhys
+Russell for lead actress in a drama series for _The Diplomat_. Rhys for lead actor in a musical or comedy series for _Widow’s Bay_.
 
-Immediately afterward
-Find the complete written list across all 28 categories on [the Golden Globes website](https://goldenglobes.com/).
+The [film and TV fields on the CBS News nominee list](https://www.cbsnews.com/news/2027-golden-globe-nominees-revealed-see-the-list/) put Cruz and Bardem in different mediums as well as different races. Cruz’s film-acting category draws from any film on the ballot, and two of the other slots went to _The Odyssey_, for Anne Hathaway and Samantha Morton. Bardem is one of two performers nominated from _Cape Fear_, alongside Amy Adams in the limited-series actress field. Cruz appears once, for _The Invite_. Her name does not also appear for _La Bola Negra_, which has its own showing across categories including directing, screenplay and original song.
 
-If you’re in Central time, those two live slots are 6:55 and 7:15 a.m. Mountain time viewers can tune in at 5:55 and 6:15 a.m. Anyone trying to catch a particular category may find the written list easiest. You can search for a show, a film or a performer without having to guess when its name might come up on television.
+Russell and Rhys make for a useful TV comparison. _The Diplomat_ appears in best drama series. Russell is joined by co-star Allison Janney in the supporting actress field and Rufus Sewell in the drama actor race. _Widow’s Bay_ competes for best comedy series and has supporting contender Kate O’Flynn as well as Rhys. Both actors bring viewers to an ensemble, and the accompanying nominations give people who follow them a reason to look up the rest of the cast before January.
 
-Delevingne, whose credits include _Club Kid_, and Colter, of CBS’s _Cupertino_, are the nomination presenters. Glaser has a different job as host of the January show. The [Golden Globes’ announcement](https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/) has direct links to the live channels, handy if your feed is already serving up clips from last year’s ceremony.
+## Olivia Wilde and Zendaya made two different kinds of double
 
-## Which categories are being announced?
+In the [Los Angeles Times’s takeaways](https://www.latimes.com/entertainment-arts/awards/story/2026-12-07/2027-golden-globe-nominations-snubs-surprises-5-takeaways), Wilde’s dinner-party comedy emerges as one of the strongest challengers to _The Odyssey_. Wilde is nominated for directing _The Invite_ and for acting in it. Her directing field is shared with contenders including Nolan and the filmmakers behind _La Bola Negra_, Javier Calvo and Javier Ambrossi. Her acting category is specific to musical or comedy films. The movie’s other nominations include best musical or comedy film, writing for Rashida Jones and Will McCormack, lead actor for Seth Rogen, and supporting performances by Cruz and Edward Norton. It’s worth separating Wilde’s two personal nominations from the film’s seven overall. The wider total reflects awards attention for different parts of the same production.
 
-The Globes cover film, television and podcasts. For a quick reading of the movie field, look first for the two main motion picture awards, Drama and Musical or Comedy. A film can also appear elsewhere on the list for an acting performance, a screenplay, direction, score or original song. Animated features and non-English-language films have dedicated categories. Cinematic and Box Office Achievement has eight nominee slots. The other categories have six each.
+Zendaya’s two are split between projects. She competes with Wilde in film musical or comedy actress for _The Drama_, and she’s in the TV drama actress race for _Euphoria_. If you want to watch both nominated performances, you’re looking for a film and a television series. Wilde’s two nominations give you two ways into one movie. Hannah Einbinder also made one film and one TV acting field, for _Teenage Sex and Death at Camp Miasma_ and _Hacks_.
 
-On the television side, look for separate series contests for Drama and Musical or Comedy, plus the award for a Limited Series, Anthology Series or Motion Picture Made for Television. Stand-up comedy performances on television have their own category, too. And if the name you remember belongs to a show you listen to on your commute, look under Best Podcast.
+## Swift’s song and the podcast vote tell separate stories
 
-## When to watch the ceremony
+Swift and Antonoff are nominated for “I Knew It, I Knew You,” the song [Disney says they wrote and produced for Jessie’s story](https://thewaltdisneycompany.com/news/taylor-swift-toy-story-5/). _Toy Story 5_ also shows up in animated film and cinematic and box office achievement. The song will compete alongside tracks from films including _Wildwood_, _La Bola Negra_ and _The Odyssey_.
 
-The ceremony takes place at the Beverly Hilton on **Sunday, January 10, 2027**. CBS will carry it live from 7:30 to 10:30 p.m. Eastern, or 4:30 to 7:30 p.m. Pacific. U.S. viewers can also stream the live broadcast with Paramount+ Premium. Glaser returns for her third consecutive year hosting. For a little red-carpet history before then, revisit [Golden Globes hairstyles from ceremonies past](https://allwomenstalk.com/golden-globes-best-hair/).
+The [six podcast nominees](https://apnews.com/article/f65dfd41eac44c48a0ec0f730eb49b79) are _Conan O’Brien Needs a Friend_, _Good Hang With Amy Poehler_, _Las Culturistas With Matt Rogers and Bowen Yang_, _The Mel Robbins Podcast_, _SmartLess_ and _This American Life_. The group includes celebrity interviews, comedy, advice and reported audio. The fact that O’Brien and Swift shared a stage at a _Toy Story 5_ Q&A the day before gives the movie and podcast lists a little overlap in personalities, even though the awards recognize different work.
 
-Between the nominations and the broadcast there’s another round of voting. According to the [official awards timetable](https://goldenglobes.com/articles/the-84th-annual-golden-globes-timetable-eligibility-rules-and-campaign-guidelines-announced/), final ballots go out December 18 and are due January 2 at 5 p.m. Pacific. KPMG tabulates the votes. That gap gives viewers most of December to catch up with the field before winners are announced.
+## What to watch before January 10
 
-## Building a watchlist before January
+Start with _The Invite_ if you want one film that touches a lead acting race, a supporting acting race and directing. Pair _The Diplomat_ with _Widow’s Bay_ to see the two series behind the Russell and Rhys nominations. Then pick one category you rarely follow, such as animated feature or original song, and sample a second nominee. You’ll get more out of the ceremony if you’ve seen or heard a contender you would otherwise pass over. Our [December movie guide](https://movies.allwomenstalk.com/movies-to-watch-in-december/) is a starting point for planning around holiday releases.
 
-Start with one category you want to follow all the way through. Six films in one race make a manageable list to share with a friend. For a series, try the premiere before committing to a season. Our [guide to December movies and streaming releases](https://movies.allwomenstalk.com/movies-to-watch-in-december/) can help you plan what to see this month. Check the official nominations list on Monday before marking a title as a contender.
+The [Golden Globes’ December broadcast announcement](https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/) schedules the 84th ceremony for **Sunday, January 10, 2027, at 7:30 p.m. Eastern and 4:30 p.m. Pacific** on CBS and Paramount+ Premium in the U.S. Nikki Glaser returns for her third year as host.
 
-**Will Netflix carry the live awards show?** The announced U.S. outlets for the ceremony are CBS and Paramount+ Premium. For the much earlier December nominations broadcast, use the CBS News channels above.
+_Cover image: AI-generated editorial illustration of cinema tickets._
 
-**Can I see the list if I miss the early broadcast?** Yes. Go directly to the Golden Globes website after the presenters finish and look for the **84th** awards. The announcement happens in December 2026, and the ceremony takes place in January 2027, so the edition number is a useful way to make sure you’re reading the right list.
+## References
 
-_Cover image is an AI-generated editorial illustration._
+- [Full list of 2027 Golden Globe nominees](https://apnews.com/article/f65dfd41eac44c48a0ec0f730eb49b79), Associated Press, December 7, 2026.
+
+- [Golden Globes nominations and leading films](https://www.latimes.com/entertainment-arts/awards/story/2026-12-07/golden-globes-nominations-2027-list), Los Angeles Times, December 7, 2026.
+
+- [Full 2027 Golden Globe nominee list](https://www.cbsnews.com/news/2027-golden-globe-nominees-revealed-see-the-list/), CBS News, December 7, 2026.
+
+- [Nominations takeaways](https://www.latimes.com/entertainment-arts/awards/story/2026-12-07/2027-golden-globe-nominations-snubs-surprises-5-takeaways), Los Angeles Times, December 7, 2026.
+
+- [Taylor Swift’s original song for Toy Story 5](https://thewaltdisneycompany.com/news/taylor-swift-toy-story-5/), The Walt Disney Company, June 1, 2026.
+
+- [84th Golden Globes announcement and broadcast details](https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/), Golden Globes, December 1, 2026.
 
 ## Related Posts
 
