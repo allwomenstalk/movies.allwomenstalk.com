@@ -3,7 +3,7 @@ title: "50 Greatest Female Movie Characters of All Time ..."
 description: "Baby; Holly Golightly; Hermione Granger; Ellen Ripley; Marge Gunderson"
 url: "https://movies.allwomenstalk.com/the-greatest-female-movie-characters/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-14"
 ---
 
 # 50 Greatest Female Movie Characters of All Time ...
@@ -29,6 +29,8 @@ Movie – Breakfast at Tiffany’s (1961) Actress – Audrey Hepburn
 She plays hard and parties harder.
 
 “I'll never get used to anything. Anybody that does, they might as well be dead.”
+
+Her look still works today: try one of these [Chanel-inspired winged eyeliner looks](https://makeup.allwomenstalk.com/tips-for-girls-who-suck-at-winged-eye-liner/).
 
 ## 3. Hermione Granger
 
@@ -199,6 +201,8 @@ Movie – Pulp Fiction (1994) Actress – Uma Thurman
 An eye for fashion, an ear for a tune, and a nose for cocaine.
 
 “I do believe Marsellus Wallace, my husband, your boss, told you to take ME out and do WHATEVER I WANTED. Now I wanna dance, I wanna win. I want that trophy, so dance good.”
+
+Want her red lip? Start with our [best lipsticks](https://allwomenstalk.com/best-lipstick-top-10/).
 
 ## 20. Mrs. Danvers
 
@@ -512,15 +516,15 @@ A complicated and intriguing villainous boss bitch.
 
 ## Related Posts
 
-- [what does nicole riot face tattoo say](https://beauty.allwomenstalk.com/these-feminist-tattoos-will-make-you-proud-to-be-a-woman/)
 - [literary heroines](https://books.allwomenstalk.com/every-woman-should-look-up-to-these-literary-heroines/)
-- [sarah scribbles boyfriend](https://funny.allwomenstalk.com/what-its-like-to-be-a-woman-in-the-modern-world-in-comics/)
 - [best paying jobs for females](https://money.allwomenstalk.com/the-best-paying-jobs-for-women-in/)
-- [gender revals](https://parenting.allwomenstalk.com/awesome-gender-reveals/)
 - [dragon tattoos outline](https://beauty.allwomenstalk.com/drop-dead-gorgeous-dragon-tattoos/)
-- [best female sitcom characters](https://movies.allwomenstalk.com/the-best-female-buddy-sitcoms-that-make-you-appreciate-your-bff/)
-- [site:allwomenstalk.com](https://love.allwomenstalk.com/ridiculous-myths-about-bisexual-women/)
 - [inspirational barbies](https://celebs.allwomenstalk.com/inspirational-dolls-that-beat-barbies/)
+- [best female sitcom characters](https://movies.allwomenstalk.com/the-best-female-buddy-sitcoms-that-make-you-appreciate-your-bff/)
+- [gender revals](https://parenting.allwomenstalk.com/awesome-gender-reveals/)
+- [sarah scribbles boyfriend](https://funny.allwomenstalk.com/what-its-like-to-be-a-woman-in-the-modern-world-in-comics/)
+- [what does nicole riot face tattoo say](https://beauty.allwomenstalk.com/these-feminist-tattoos-will-make-you-proud-to-be-a-woman/)
+- [site:allwomenstalk.com](https://love.allwomenstalk.com/ridiculous-myths-about-bisexual-women/)
 - [disney gifs funny](https://funny.allwomenstalk.com/disney-gifs-that-pretty-much-sum-up-every-womans-life/)
 - [10 Best Chick Flicks of All Time ...](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
 - [8 of My Favourite Movie Characters ...](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
