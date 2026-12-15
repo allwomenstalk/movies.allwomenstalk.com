@@ -1,12 +1,12 @@
 ---
-title: "Christmas Movies the Whole Family ‍‍‍ Will Enjoy 🤗 ..."
+title: "Christmas Movies the Whole Family Will Enjoy ..."
 description: "Elf; Home Alone (part 1); Love Actually; It’s a Wonderful Life; The Polar Express"
 url: "https://movies.allwomenstalk.com/christmas-movies-for-the-whole-family/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# Christmas Movies the Whole Family ‍‍‍ Will Enjoy 🤗 ...
+# Christmas Movies the Whole Family Will Enjoy ...
 
 Who doesn’t love a great Christmas movie during the holidays? Are you looking for **Christmas movies for the whole family**?
 

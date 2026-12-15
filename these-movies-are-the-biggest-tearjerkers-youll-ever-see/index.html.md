@@ -1,12 +1,12 @@
 ---
-title: "Biggest Tear Jerker Movies of All Time ⏳for when You Need a Good Cry ..."
+title: "Biggest Tear Jerker Movies of All Time for when You Need a Good Cry ..."
 description: "Grave of the Fireflies; The Boy in the Striped Pajamas; Boys Don't Cry; Ballad of a Soldier; Amour"
 url: "https://movies.allwomenstalk.com/these-movies-are-the-biggest-tearjerkers-youll-ever-see/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# Biggest Tear Jerker Movies of All Time ⏳for when You Need a Good Cry ...
+# Biggest Tear Jerker Movies of All Time for when You Need a Good Cry ...
 
 Do you love movies that make you cry? You'll need a box of tissues at hand when you watch the tearjerkers I've picked out for you. They're guaranteed to leave you sobbing, with their tragic endings and emotional impact. These movies are the biggest tearjerkers you'll ever see …
 

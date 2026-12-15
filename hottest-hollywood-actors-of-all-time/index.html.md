@@ -1,12 +1,12 @@
 ---
-title: "15 Hottest Hollywood Actors of All Time That Put Today's Hunks to Shame 🤤 ..."
+title: "15 Hottest Hollywood Actors of All Time That Put Today's Hunks to Shame ..."
 description: "Paul Newman; Cary Grant; James Dean; Gregory Peck; Warren Beatty"
 url: "https://movies.allwomenstalk.com/hottest-hollywood-actors-of-all-time/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# 15 Hottest Hollywood Actors of All Time That Put Today's Hunks to Shame 🤤 ...
+# 15 Hottest Hollywood Actors of All Time That Put Today's Hunks to Shame ...
 
 Classic Hollywood is a time of the past, and this list of hottest Hollywood actors is here to prove it. Old Hollywood leading men and today's heartthrobs are two completely different categories.
 

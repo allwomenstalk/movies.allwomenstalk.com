@@ -1,12 +1,12 @@
 ---
-title: "13 Movies That Prove the Underdog Wins when Geeks 🤓 Get Makeovers ..."
+title: "13 Movies That Prove the Underdog Wins when Geeks Get Makeovers ..."
 description: "The Princess Diaries; Grease; My Big Fat Greek Wedding; Dirty Dancing; Strictly Ballroom"
 url: "https://movies.allwomenstalk.com/movies-where-the-geeky-girl-gets-a-makeover/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# 13 Movies That Prove the Underdog Wins when Geeks 🤓 Get Makeovers ...
+# 13 Movies That Prove the Underdog Wins when Geeks Get Makeovers ...
 
 Makeover movies are always fun even if they are predictable. You can always trust Hollywood to churn out movies where a socially awkward and unhappy girl overcomes her own social ineptitude, gains popularity, fortune (monetary and social) and a hunky guy, with an all-empowering makeover.
 

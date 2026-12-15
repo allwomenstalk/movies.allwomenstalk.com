@@ -1,12 +1,12 @@
 ---
-title: "Top 10 Halloween Movies for Kids 🧒 ..."
+title: "Top 10 Halloween Movies for Kids ..."
 description: "The Nightmare before Christmas; Corpse Bride; Casper; The Witches; It’s the Great Pumpkin Charlie Brown"
 url: "https://movies.allwomenstalk.com/top-halloween-movies-for-kids/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# Top 10 Halloween Movies for Kids 🧒 ...
+# Top 10 Halloween Movies for Kids ...
 
 Whether you’re a kid at heart, have a child or children of your own, or you’re babysitting tonight here are the top ten best Halloween movies for kids.
 

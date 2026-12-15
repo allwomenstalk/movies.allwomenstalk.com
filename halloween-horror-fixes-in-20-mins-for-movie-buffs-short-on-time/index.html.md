@@ -1,12 +1,12 @@
 ---
-title: "17 Halloween Horror Fixes in 20 Mins ⏱ ..."
+title: "17 Halloween Horror Fixes in 20 Mins ..."
 description: "Night Night Nancy; He Took His Skin off for Me; 2AM- the Smiling Man; Bedfellows; Vicious"
 url: "https://movies.allwomenstalk.com/halloween-horror-fixes-in-20-mins-for-movie-buffs-short-on-time/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# 17 Halloween Horror Fixes in 20 Mins ⏱ ...
+# 17 Halloween Horror Fixes in 20 Mins ...
 
 There’s nothing like 💙 a good 👍 horror flick to get you in the mood for Halloween, but finding the time 🕡 to sit down ⬇️ and watch 📺 a traditional 👘 scary 👻 movie 🎥 isn’t easy, plus ➕ it’s hard to find anything legitimately scary 👹 anymore. There’s an easy solution for both of those problems, though: turn 🎲 your attention ⚠️ to Youtube, where you can get a horror fix 🔧 in 20 minutes ⏰ or less -- a new 🆕 fix, a fresh 🍓 fix, a fix 🔧 you haven’t seen a million times already. You can watch ⌚ these short horror movies 🎥 on 🔛 the bus 🚌 or train, during lunch, or even at the gym. You might think you can’t possibly be terrified in 20 minutes ⌛ … but you’d be wrong.
 

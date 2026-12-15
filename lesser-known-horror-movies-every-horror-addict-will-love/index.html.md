@@ -1,12 +1,12 @@
 ---
-title: "6 Lesser Known 🤔 Horror Movies Every Horror Addict Will Love ..."
+title: "6 Lesser Known Horror Movies Every Horror Addict Will Love ..."
 description: "Annabelle 2; Conjuring 2; Friend Request; Don’t Breathe; Lights out"
 url: "https://movies.allwomenstalk.com/lesser-known-horror-movies-every-horror-addict-will-love/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# 6 Lesser Known 🤔 Horror Movies Every Horror Addict Will Love ...
+# 6 Lesser Known Horror Movies Every Horror Addict Will Love ...
 
 Are you addicted to horror movies? Well, so am I! Since we're on the same page, I want to share some **lesser known horror movies** that you simply have to see. Before I list my favorite movies, here’s a little sneak peek about the benefits of watching horror movies. These scary films improve health by increasing brain activity, strengthening the immune system, burning calories and releasing stress, which are all beneficial for your health. Sounds awesome, right? Check out the following six **lesser known horror movies** that I highly recommend.
 

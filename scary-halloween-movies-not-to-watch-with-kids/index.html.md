@@ -1,12 +1,12 @@
 ---
-title: "7 Scary Halloween Movies Not to Watch with Kids 🧒 ..."
+title: "7 Scary Halloween Movies Not to Watch with Kids ..."
 description: "Halloween; The Exorcist; The Shining; Alien; Aliens"
 url: "https://movies.allwomenstalk.com/scary-halloween-movies-not-to-watch-with-kids/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# 7 Scary Halloween Movies Not to Watch with Kids 🧒 ...
+# 7 Scary Halloween Movies Not to Watch with Kids ...
 
 Get those old VHS tapes and VCDs out of the treasure trove as we celebrate the spookiest time of the year with **scary Halloween movies**. Dust off every bit of dirt that covers those precious finds and let us all sit down for an evening of screams and chills. Halloween is here and little kids will be out to scare up treats. But before you press that play button, make sure that you’re not playing any of these **scary Halloween movies** in the presence of children. Don’t tell me I didn't warn you:
 

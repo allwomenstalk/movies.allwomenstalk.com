@@ -1,12 +1,12 @@
 ---
-title: "25 Movies to Get You in the Mood 🤗 for Fall ..."
+title: "25 Movies to Get You in the Mood for Fall ..."
 description: "You’ve Got Mail; Practical Magic; The Village; Love Story; Silver Linings Playbook"
 url: "https://movies.allwomenstalk.com/movies-to-get-you-in-the-mood-for-fall/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# 25 Movies to Get You in the Mood 🤗 for Fall ...
+# 25 Movies to Get You in the Mood for Fall ...
 
 The fall is a season that, whilst being beautiful and picturesque, doesn’t always have a lot of media that is immediately associated with it. There are tonnes of movies that instantly evoke summer, and of course, an entire library worth of Christmas themed films, but what about the time in between? Here are 25 **movies that will get you in the mood for fall**!
 

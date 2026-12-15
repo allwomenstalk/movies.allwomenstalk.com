@@ -1,12 +1,12 @@
 ---
-title: "7 Cheesy Holiday Movies to Get You Excited 🤗 for Xmas ..."
+title: "7 Cheesy Holiday Movies to Get You Excited for Xmas ..."
 description: "12 Men of Christmas; Holiday Engagement❄️; Holiday in Handcuffs; Just in Time for Christmas🎄; Matchmaker Santa"
 url: "https://movies.allwomenstalk.com/cheesy-holiday-movies-to-get-you-excited-for-xmas/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# 7 Cheesy Holiday Movies to Get You Excited 🤗 for Xmas ...
+# 7 Cheesy Holiday Movies to Get You Excited for Xmas ...
 
 I don’t know about you, but I’m obsessed with Christmas movies. There’s just something magical about them, even if they end up being super cheesy and corny. I can’t resist sitting down with a cup of hot cocoa and binge watching them. It really helps to put you in the holiday spirit! Made for TV Christmas movies appearing on everything from ABC Family to Lifetime are must for the season. Here are some of our recommendations.🎅
 

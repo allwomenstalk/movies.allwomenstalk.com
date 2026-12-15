@@ -1,12 +1,12 @@
 ---
-title: "Top 5 🤚 Times Michael Scott from \"the Office\" Should Have Gone to Jail ..."
+title: "Top 5 Times Michael Scott from \"the Office\" Should Have Gone to Jail ..."
 description: "Attempted Theft; Misleading Police/Falsely Accusing an Innocent Person; Assault/Attempted Murder; Another Assualt; Sexual Harassment/Assault"
 url: "https://movies.allwomenstalk.com/times-the-offices-michael-scott-should-have-gone-to-jail/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# Top 5 🤚 Times Michael Scott from "the Office" Should Have Gone to Jail ...
+# Top 5 Times Michael Scott from "the Office" Should Have Gone to Jail ...
 
 There are so many **times The Office's Michael Scott should have gone to jail**. The multi-award-winning comedy series The Office is a hilarious “mockumentary” following Dunder-Mifflin paper company’s Scranton branch. Steve Carell’s iconic character of Michael Scott from The Office is infamous for doing things that he probably shouldn’t. It makes for amusing moments on a fictitious television show. However, in real life, some of these actions probably would at least have him charged, fined, and/or fired. Such as ordering several exotic dancers to the workplace, holding a casino night in the warehouse, claiming the ship was sinking on the booze cruise, serving alcohol at office parties, and the like. Yet, some of the Scranton Regional Managers decisions should have landed him behind bars. Here are the top 5 **times The Office's Michael Scott should have gone to jail**. Also, just a fair warning, there will be spoilers ahead!
 

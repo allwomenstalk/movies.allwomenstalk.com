@@ -1,12 +1,12 @@
 ---
-title: "5 Women from \"the Office\" Who Should Totally Be Your Role Models ⭐️ ..."
+title: "5 Women from \"the Office\" Who Should Totally Be Your Role Models ..."
 description: "Pam Beesly Halpert; Holly Flax; Kelly Kapoor; Erin Hannon; Angela Martin Schrute"
 url: "https://movies.allwomenstalk.com/women-from-the-office-who-should-be-your-role-models/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# 5 Women from "the Office" Who Should Totally Be Your Role Models ⭐️ ...
+# 5 Women from "the Office" Who Should Totally Be Your Role Models ...
 
 There are loads of **women from "The Office" who should be your role models**.
 

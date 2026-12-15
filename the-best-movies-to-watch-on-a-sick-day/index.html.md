@@ -1,12 +1,12 @@
 ---
-title: "The Best Movies to Watch when You're Home on a Sick Day 🤒 ..."
+title: "The Best Movies to Watch when You're Home on a Sick Day ..."
 description: "The Princess Bride; Office Space; Ferris Bueller’s Day off; Harold and Maude; The Royal Tenenbaums"
 url: "https://movies.allwomenstalk.com/the-best-movies-to-watch-on-a-sick-day/"
 category: "movies"
 last_updated: "2026-12-15"
 ---
 
-# The Best Movies to Watch when You're Home on a Sick Day 🤒 ...
+# The Best Movies to Watch when You're Home on a Sick Day ...
 
 On a sick day I love to crawl into bed, pull the covers up to my nose and get lost in a movie. Maybe I can cope with one, or maybe it turns into a movie marathon. I usually choose between classic sick day movies, something obscure or something I probably should have watched years ago. Maybe one of these:
 
