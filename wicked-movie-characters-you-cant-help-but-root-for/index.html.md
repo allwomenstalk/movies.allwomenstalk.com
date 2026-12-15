@@ -3,7 +3,7 @@ title: "7 Wicked Movie Characters You Can't Help but Root for ..."
 description: "Shere Khan (Jungle Book); Norman Stansfield (Leon); Bridget Gregory (the Last Seduction); Hedley Lamarr (Blazing Saddles)"
 url: "https://movies.allwomenstalk.com/wicked-movie-characters-you-cant-help-but-root-for/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Wicked Movie Characters You Can't Help but Root for ...
@@ -42,16 +42,16 @@ So if you also love the bad guys in movies, here's some more for you to root for
 
 ## Related Posts
 
+- [jaw dropping movie](https://movies.allwomenstalk.com/movies-with-twists-thatll-make-your-jaw-drop/)
+- [thé imitation game](https://movies.allwomenstalk.com/these-movies-are-the-biggest-tearjerkers-youll-ever-see/)
 - [new tv series worth watching](https://movies.allwomenstalk.com/streaming-tv-shows-worth-watching-this-fall/)
 - [must watch comedy movies on netflix](https://movies.allwomenstalk.com/of-the-best-comedy-movies-on-netflix/)
 - [funny girls night movies](https://movies.allwomenstalk.com/funniest-comedies-for-a-girls-night-in/)
-- [solo movie night](https://movies.allwomenstalk.com/the-best-movies-for-a-night-home-alone/)
-- [movies that feel like autumn](https://movies.allwomenstalk.com/awesome-movies-thatll-get-you-excited-for-autumn/)
 - [movies about dystopias](https://movies.allwomenstalk.com/movie-dystopias-we-wouldnt-want-to-live-in/)
 - [top ten box office movies](https://movies.allwomenstalk.com/the-top-highest-grossing-british-movies/)
+- [movies that feel like autumn](https://movies.allwomenstalk.com/awesome-movies-thatll-get-you-excited-for-autumn/)
+- [solo movie night](https://movies.allwomenstalk.com/the-best-movies-for-a-night-home-alone/)
 - [halloween movies with cats](https://movies.allwomenstalk.com/cinema-for-scaredy-cats-cheesy-charming-halloween-flicks/)
-- [thé imitation game](https://movies.allwomenstalk.com/these-movies-are-the-biggest-tearjerkers-youll-ever-see/)
-- [jaw dropping movie](https://movies.allwomenstalk.com/movies-with-twists-thatll-make-your-jaw-drop/)
 - [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
 - [7 of My Favorite on-Screen Villains ...](https://bilbr.com/7-of-my-favorite-on-screen-villains/)
 

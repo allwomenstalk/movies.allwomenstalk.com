@@ -3,7 +3,7 @@ title: "11 Best Female Biopics & Inspiring Biography Movies to Watch"
 description: "The Audrey Hepburn Story; My Week with Marilyn; Coal Miner's Daughter; What's Love Got to do with It; The Messenger: the Story of Joan of Arc"
 url: "https://movies.allwomenstalk.com/biolographical-movies-about-inspiring-women/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 11 Best Female Biopics & Inspiring Biography Movies to Watch
@@ -83,16 +83,16 @@ Inspiring women throughout history have paved the way for future generations, se
 
 ## Related Posts
 
-- [maritoni fernandez cancer survivor](https://health.allwomenstalk.com/inspiring-breast-cancer-survivors/)
-- [curvy female athletes](https://fitness.allwomenstalk.com/of-the-fittest-women-in-the-world-and-how-they-achieved-this-status/)
-- [why we need feminism](https://lifestyle.allwomenstalk.com/recent-events-that-show-us-why-we-still-need-feminism/)
-- [queens beyond beauty](https://beauty.allwomenstalk.com/women-who-went-beyond-being-beauty-queens/)
-- [fangirl things](https://movies.allwomenstalk.com/different-types-of-fangirls-you-will-encounter/)
-- [thoughts on feminism](https://lifestyle.allwomenstalk.com/thoughts-about-feminism-that-are-perfectly-fine/)
-- [love majewski](https://movies.allwomenstalk.com/outrageous-women-from-vh1s-mob-wives/)
-- [top characters in game of thrones](https://movies.allwomenstalk.com/most-fabulous-female-characters-in-game-of-thrones/)
 - [funniest girl in the world](https://movies.allwomenstalk.com/funniest-women-on-tv-who-never-get-old/)
+- [love majewski](https://movies.allwomenstalk.com/outrageous-women-from-vh1s-mob-wives/)
+- [thoughts on feminism](https://lifestyle.allwomenstalk.com/thoughts-about-feminism-that-are-perfectly-fine/)
+- [queens beyond beauty](https://beauty.allwomenstalk.com/women-who-went-beyond-being-beauty-queens/)
+- [maritoni fernandez cancer survivor](https://health.allwomenstalk.com/inspiring-breast-cancer-survivors/)
+- [fangirl things](https://movies.allwomenstalk.com/different-types-of-fangirls-you-will-encounter/)
+- [why we need feminism](https://lifestyle.allwomenstalk.com/recent-events-that-show-us-why-we-still-need-feminism/)
+- [curvy female athletes](https://fitness.allwomenstalk.com/of-the-fittest-women-in-the-world-and-how-they-achieved-this-status/)
 - [spunk movie](https://movies.allwomenstalk.com/female-movie-characters-with-spunk/)
+- [top characters in game of thrones](https://movies.allwomenstalk.com/most-fabulous-female-characters-in-game-of-thrones/)
 - [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
 - [9 Inspiring LGBT Films ...](https://movies.allwomenstalk.com/inspiring-lgbt-films/)
 

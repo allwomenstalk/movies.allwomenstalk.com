@@ -3,7 +3,7 @@ title: "7 New Movies Worth Checking out ..."
 description: "The Tourist; Harry Potter and the Deathly Hallows Part 1; Little Fockers; Tangled; Burlesque"
 url: "https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 New Movies Worth Checking out ...
@@ -44,16 +44,16 @@ Top Photo Credit: [coxy](https://www.flickr.com/photos/coxy/2682439021/)
 
 ## Related Posts
 
-- [movies for girls nights](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
-- [colin firth film](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
 - [best summer movies](https://movies.allwomenstalk.com/best-summer-movies/)
-- [funny the movie](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
-- [stars of the silent screen](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
-- [gripping movies](https://movies.allwomenstalk.com/gripping-legal-movies/)
-- [best action movies for date night](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
 - [select the correct answer. identify the place show...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
-- [hilarious new movies](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
 - [common movie](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
+- [colin firth film](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
+- [best action movies for date night](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
+- [movies for girls nights](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
+- [funny the movie](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
+- [hilarious new movies](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
+- [gripping movies](https://movies.allwomenstalk.com/gripping-legal-movies/)
+- [stars of the silent screen](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
 - [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 - [7 Must-Have Flicks for Your Collection ...](https://movies.allwomenstalk.com/must-have-flicks-for-your-collection/)
 

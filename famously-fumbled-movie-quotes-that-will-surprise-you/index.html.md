@@ -3,7 +3,7 @@ title: "13 Famously Fumbled Movie Quotes That Will Surprise You ..."
 description: "Dirty Harry - “do You Feel Lucky, Punk?”; Star Wars Episode V: the Empire Strikes Back - “Luke, I Am Your Father.”; Apollo 13 - “Houston, We Have a Problem.”"
 url: "https://movies.allwomenstalk.com/famously-fumbled-movie-quotes-that-will-surprise-you/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 13 Famously Fumbled Movie Quotes That Will Surprise You ...
@@ -80,16 +80,16 @@ All of these movie quotes have always resonated with me whenever I thought about
 
 ## Related Posts
 
-- [dognappers from 101 dalmatians](https://movies.allwomenstalk.com/movies-where-the-dog-is-the-star/)
 - [summer camp the movie](https://movies.allwomenstalk.com/summer-camp-movies/)
 - [movies guys like](https://movies.allwomenstalk.com/movies-guys-secretly-love-watching-with-you/)
-- [people at movies](https://lifestyle.allwomenstalk.com/irritating-types-of-people-youll-see-at-the-movie-theater/)
-- [latest chick flicks](https://movies.allwomenstalk.com/things-that-are-oh-so-wrong-with-chick-flicks/)
-- [comedy musical movies](https://movies.allwomenstalk.com/funny-musical-movies-that-will-keep-you-laughing/)
-- [franco brothers movies](https://celebs.allwomenstalk.com/fantastic-franco-films-that-you-should-watch/)
-- [braveheart father and son](https://movies.allwomenstalk.com/movies-featuring-real-life-father-and-son/)
-- [films should watch before die](https://movies.allwomenstalk.com/movies-you-should-watch-before-you-die/)
 - [animated comedy movies for adults](https://movies.allwomenstalk.com/animated-movies-that-appeal-to-adults/)
+- [latest chick flicks](https://movies.allwomenstalk.com/things-that-are-oh-so-wrong-with-chick-flicks/)
+- [people at movies](https://lifestyle.allwomenstalk.com/irritating-types-of-people-youll-see-at-the-movie-theater/)
+- [films should watch before die](https://movies.allwomenstalk.com/movies-you-should-watch-before-you-die/)
+- [comedy musical movies](https://movies.allwomenstalk.com/funny-musical-movies-that-will-keep-you-laughing/)
+- [braveheart father and son](https://movies.allwomenstalk.com/movies-featuring-real-life-father-and-son/)
+- [dognappers from 101 dalmatians](https://movies.allwomenstalk.com/movies-where-the-dog-is-the-star/)
+- [franco brothers movies](https://celebs.allwomenstalk.com/fantastic-franco-films-that-you-should-watch/)
 - [19 Common Misconceptions from Movies ...](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
 - [10 Famous Movie One Liners ...](https://movies.allwomenstalk.com/10-famous-movie-one-liners/)
 

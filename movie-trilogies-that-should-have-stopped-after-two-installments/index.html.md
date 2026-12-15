@@ -3,7 +3,7 @@ title: "Movies Trilogies That Should've Stopped after Two ..."
 description: "Godfather; V/H/S; Lars Von Tier’s Depression Trilogy; The Hangover"
 url: "https://movies.allwomenstalk.com/movie-trilogies-that-should-have-stopped-after-two-installments/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Movies Trilogies That Should've Stopped after Two ...
@@ -28,14 +28,14 @@ This started out as fun idea. Three close friends wake up from a wild night of p
 
 ## Related Posts
 
-- [6movies](https://movies.allwomenstalk.com/movies-you-should-definitely-watch/)
-- [movies with leadership](https://movies.allwomenstalk.com/movies-that-teach-leadership/)
 - [best girls night movie](https://movies.allwomenstalk.com/best-movies-for-a-girls-night-in/)
-- [romance movies to watch on netflix](https://movies.allwomenstalk.com/best-romance-movies-on-netflix/)
-- [movies to put you in the fall mood](https://movies.allwomenstalk.com/movies-to-get-you-in-the-mood-for-fall/)
+- [movies with leadership](https://movies.allwomenstalk.com/movies-that-teach-leadership/)
+- [6movies](https://movies.allwomenstalk.com/movies-you-should-definitely-watch/)
+- [2018 summer movies](https://movies.allwomenstalk.com/summer-movies/)
 - [Perfect Stay in Date Night Movies ...](https://movies.allwomenstalk.com/perfect-stay-in-date-night-movies/)
 - [firstmet login](https://movies.allwomenstalk.com/review-of-the-movie-when-we-first-met/)
-- [2018 summer movies](https://movies.allwomenstalk.com/summer-movies/)
+- [movies to put you in the fall mood](https://movies.allwomenstalk.com/movies-to-get-you-in-the-mood-for-fall/)
+- [romance movies to watch on netflix](https://movies.allwomenstalk.com/best-romance-movies-on-netflix/)
 - [netflix sitcoms](https://movies.allwomenstalk.com/funniest-sitcoms-to-watch-on-netflix/)
 - [turkish love drama](https://movies.allwomenstalk.com/turkish-tv-shows/)
 - [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)

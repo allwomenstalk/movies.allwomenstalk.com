@@ -3,7 +3,7 @@ title: "Cate Blanchett Returns as Valka in the Live-Action How to Train Your Dra
 description: "Universal’s first look brings Hiccup’s long-lost mother back to Berk’s story. The sequel is scheduled to reach U.S. theaters June 11, 2027."
 url: "https://movies.allwomenstalk.com/how-to-train-your-dragon-live-action-sequel-valka/"
 category: "movies"
-last_updated: "2026-12-10"
+last_updated: "2026-12-15"
 ---
 
 # Cate Blanchett Returns as Valka in the Live\-Action How to Train Your Dragon 2 Trailer

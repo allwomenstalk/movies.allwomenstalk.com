@@ -3,7 +3,7 @@ title: "Is La Bola Negra a True Story? The History Behind Netflix’s Seven-Nomi
 description: "Federico García Lorca left behind an unfinished play. The film imagines a life for that manuscript across three generations."
 url: "https://movies.allwomenstalk.com/la-bola-negra/"
 category: "movies"
-last_updated: "2026-12-08"
+last_updated: "2026-12-15"
 ---
 
 # Is La Bola Negra a True Story? The History Behind Netflix’s Seven\-Nomination Drama

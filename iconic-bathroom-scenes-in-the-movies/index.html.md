@@ -3,7 +3,7 @@ title: "7 Iconic Bathroom Scenes in the Movies ..."
 description: "Psycho; Pretty Woman; Trainspotting; American Beauty; What Lies beneath"
 url: "https://movies.allwomenstalk.com/iconic-bathroom-scenes-in-the-movies/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Iconic Bathroom Scenes in the Movies ...
@@ -56,16 +56,16 @@ Did you know so much goes on in movie bathrooms? Do you have any favorite movie 
 
 ## Related Posts
 
-- [holiday chick](https://movies.allwomenstalk.com/best-holiday-chick-flicks/)
-- [pp2 movie](https://movies.allwomenstalk.com/things-you-need-to-know-about-pitch-perfect-2/)
-- [netflix shall we dance](https://movies.allwomenstalk.com/awesome-movies-that-are-coming-to-leaving-netflix-in-january/)
 - [binge watch free movies](https://movies.allwomenstalk.com/movies-and-tv-show-to-binge-watch-during-your-christmas-break/)
+- [pp2 movie](https://movies.allwomenstalk.com/things-you-need-to-know-about-pitch-perfect-2/)
+- [holiday chick](https://movies.allwomenstalk.com/best-holiday-chick-flicks/)
 - [the santa clause villains](https://movies.allwomenstalk.com/dastardly-christmas-movie-villains/)
-- [great performers: 9 kisses](https://celebs.allwomenstalk.com/kiss-me-you-fool-the-years-best-actors-in-intimate-kisses/)
+- [netflix shall we dance](https://movies.allwomenstalk.com/awesome-movies-that-are-coming-to-leaving-netflix-in-january/)
+- [interstellee](https://movies.allwomenstalk.com/movies-that-rocked/)
 - [movies that motivate you](https://movies.allwomenstalk.com/movies-that-will-boost-your-energy/)
 - [goofy christmas children & family films](https://movies.allwomenstalk.com/hilarious-holiday-movies-to-watch-with-the-family/)
 - [truck chases car movie](https://movies.allwomenstalk.com/thrilling-car-chases-in-the-movies/)
-- [interstellee](https://movies.allwomenstalk.com/movies-that-rocked/)
+- [great performers: 9 kisses](https://celebs.allwomenstalk.com/kiss-me-you-fool-the-years-best-actors-in-intimate-kisses/)
 - [7 Popular Animals in the Movies ...](https://movies.allwomenstalk.com/7-popular-animals-in-the-movies/)
 - [7 Best Movie Kisses ...](https://movies.allwomenstalk.com/best-movie-kisses/)
 

@@ -3,7 +3,7 @@ title: "Netflix’s “The Murder of JonBenét Ramsey” and the Real Story Behi
 description: "The six-episode drama follows a family and an investigation under intense scrutiny. Here is where the series follows the public record, where it invents scenes and what Boulder police say about the case today."
 url: "https://movies.allwomenstalk.com/murder-of-jonbenet-ramsey-netflix-true-story/"
 category: "movies"
-last_updated: "2026-12-13"
+last_updated: "2026-12-15"
 ---
 
 # Netflix’s “The Murder of JonBenét Ramsey” and the Real Story Behind Melissa McCarthy’s Patsy

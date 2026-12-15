@@ -3,7 +3,7 @@ title: "Bridgerton Season 5: When It Returns and What We Know About Francesca an
 description: "Netflix confirms 2027. Adjoa Andoh says spring. The new season puts Francesca and Michaela’s love story at the center."
 url: "https://movies.allwomenstalk.com/bridgerton-season-5/"
 category: "movies"
-last_updated: "2026-12-08"
+last_updated: "2026-12-15"
 ---
 
 # Bridgerton Season 5: When It Returns and What We Know About Francesca and Michaela

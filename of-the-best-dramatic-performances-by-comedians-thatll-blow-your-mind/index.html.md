@@ -3,7 +3,7 @@ title: "7 of the Best Dramatic Performances by Comedians That'll Blow Your Mind 
 description: "Jim Carrey - Eternal Sunshine of the Spotless Mind; Steve Carell - Little Miss Sunshine; Mo’Nique - Precious; Adam Sandler - Reign over Me"
 url: "https://movies.allwomenstalk.com/of-the-best-dramatic-performances-by-comedians-thatll-blow-your-mind/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 of the Best Dramatic Performances by Comedians That'll Blow Your Mind ...
@@ -42,16 +42,16 @@ This sums up my list for the best dramatic performances by comedians. Keep in mi
 
 ## Related Posts
 
-- [english comediennes](https://funny.allwomenstalk.com/british-comediennes-you-might-like-to-get-to-know/)
 - [7 Best Fan Vidders on YouTube ...](https://celebs.allwomenstalk.com/best-fan-vidders-on-youtube/)
-- [lie to me canceled](https://movies.allwomenstalk.com/tv-shows-that-were-canceled-way-before-their-time/)
-- [david attenbourough shows](https://movies.allwomenstalk.com/spectacular-wildlife-shows-by-david-attenborough/)
-- [financial crime tv series](https://movies.allwomenstalk.com/informative-true-crime-television-shows/)
-- [tv shows from the 2000s](https://movies.allwomenstalk.com/staple-american-shows-of-the-2000s/)
 - [best dysfunctional family tv shows](https://movies.allwomenstalk.com/of-the-most-dysfunctional-tv-couples/)
+- [english comediennes](https://funny.allwomenstalk.com/british-comediennes-you-might-like-to-get-to-know/)
+- [tv shows from the 2000s](https://movies.allwomenstalk.com/staple-american-shows-of-the-2000s/)
 - [britain's favourite christmas adverts](https://movies.allwomenstalk.com/of-the-best-british-christmas-adverts/)
-- [miley cyrus lip sync battle](https://music.allwomenstalk.com/of-the-most-memorable-lip-syncing-fails/)
 - [bones nigel murray actor](https://movies.allwomenstalk.com/hot-guys-on-bones-who-take-our-breath-away/)
+- [financial crime tv series](https://movies.allwomenstalk.com/informative-true-crime-television-shows/)
+- [david attenbourough shows](https://movies.allwomenstalk.com/spectacular-wildlife-shows-by-david-attenborough/)
+- [miley cyrus lip sync battle](https://music.allwomenstalk.com/of-the-most-memorable-lip-syncing-fails/)
+- [lie to me canceled](https://movies.allwomenstalk.com/tv-shows-that-were-canceled-way-before-their-time/)
 - [Top 7 Romantic Comedies ...](https://movies.allwomenstalk.com/top-romantic-comedies/)
 - [Top 7 Funny Actors on TV ...](https://7fun.net/top-7-funny-actors-on-tv/)
 

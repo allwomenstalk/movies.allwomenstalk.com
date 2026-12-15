@@ -3,7 +3,7 @@ title: "10 Best Angelina Jolie Movies of All Time"
 description: "Girl, Interrupted; Gia; Lara Croft: Tomb Raider; The Bone Collector; Changeling"
 url: "https://movies.allwomenstalk.com/absolutely-amazing-angelina-jolie-movies/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 10 Best Angelina Jolie Movies of All Time
@@ -67,16 +67,16 @@ If you haven't explored these **best Angelina Jolie movies**, they offer an incr
 
 ## Related Posts
 
-- [love classic movies](https://allwomenstalk.com/10-most-romantic-movies/)
-- [alfred hitchcock movie titles](https://movies.allwomenstalk.com/amazing-alfred-hitchcock-movies/)
 - [famous movies set in paris](https://movies.allwomenstalk.com/movies-that-will-make-you-want-to-visit-paris/)
-- [love movie scene](https://allwomenstalk.com/sexy-you-sexiest-movie-love-scenes/)
 - [the best 60s movies](https://movies.allwomenstalk.com/groovy-60s-films-to-watch/)
-- [top recent romantic movies](https://allwomenstalk.com/top-20-recent-romantic-movies/)
-- [inspired by a true story movies](https://movies.allwomenstalk.com/great-movies-inspired-by-true-stories/)
 - [top most expensive movies](https://movies.allwomenstalk.com/the-most-expensive-movies-ever-made/)
-- [top ten movies for kids](https://movies.allwomenstalk.com/best-movies-for-kids-ever/)
+- [love classic movies](https://allwomenstalk.com/10-most-romantic-movies/)
+- [inspired by a true story movies](https://movies.allwomenstalk.com/great-movies-inspired-by-true-stories/)
+- [top recent romantic movies](https://allwomenstalk.com/top-20-recent-romantic-movies/)
 - [best john waters movies](https://movies.allwomenstalk.com/completely-inappropriate-john-waters-movies/)
+- [alfred hitchcock movie titles](https://movies.allwomenstalk.com/amazing-alfred-hitchcock-movies/)
+- [top ten movies for kids](https://movies.allwomenstalk.com/best-movies-for-kids-ever/)
+- [love movie scene](https://allwomenstalk.com/sexy-you-sexiest-movie-love-scenes/)
 - [10 Best Chick Flicks of All Time ...](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
 - [10 Action Movies I Love (and Why!) ...](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
 

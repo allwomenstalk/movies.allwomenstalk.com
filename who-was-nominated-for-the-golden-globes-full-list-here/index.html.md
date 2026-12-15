@@ -3,7 +3,7 @@ title: "Golden Globe Nominations 2027: The Couples Who Both Earned Nods"
 description: "Penélope Cruz and Javier Bardem both made the list, as did Keri Russell and Matthew Rhys. Olivia Wilde and Zendaya each landed two nominations of their own."
 url: "https://movies.allwomenstalk.com/who-was-nominated-for-the-golden-globes-full-list-here/"
 category: "movies"
-last_updated: "2026-12-07"
+last_updated: "2026-12-15"
 ---
 
 # Golden Globe Nominations 2027: The Couples Who Both Earned Nods
@@ -64,15 +64,15 @@ _Cover image: AI-generated editorial illustration of cinema tickets._
 ## Related Posts
 
 - [Critics' Choice Nominations Announced for 2015 Awa...](https://movies.allwomenstalk.com/critics-choice-nominations-announced-for-award-show/)
-- [Here Are the Best Dressed Celebrities at the 2015 ...](https://fashion.allwomenstalk.com/here-are-the-best-dressed-celebrities-at-the-golden-globes/)
-- [The Best-Dressed Men at the 2015 OScars ...](https://fashion.allwomenstalk.com/the-best-dressed-men-at-the-oscars/)
 - [7 Best Looks from the 2015 Grammy Awards ...](https://fashion.allwomenstalk.com/best-looks-from-the-grammy-awards/)
-- [And the Winner is – Best Moments from the Oscars 2...](https://bilbr.com/and-the-winner-is-best-moments-from-the-oscars/)
-- [The Best-Dressed Women at the Academy Awards ...](https://fashion.allwomenstalk.com/the-best-dressed-women-at-the-academy-awards/)
-- [9 Shockingly Awful Looks from the 2015 Grammys ...](https://celebs.allwomenstalk.com/shockingly-awful-looks-from-the-grammys/)
-- [celebrity grammy outfits](https://fashion.allwomenstalk.com/celebrity-grammy-looks-you-can-copy/)
+- [Here Are the Best Dressed Celebrities at the 2015 ...](https://fashion.allwomenstalk.com/here-are-the-best-dressed-celebrities-at-the-golden-globes/)
 - [The 10 Best-Dressed Celebrities at the 2015 Met Ga...](https://fashion.allwomenstalk.com/the-best-dressed-celebrities-at-the-met-gala/)
+- [The Best-Dressed Men at the 2015 OScars ...](https://fashion.allwomenstalk.com/the-best-dressed-men-at-the-oscars/)
+- [celebrity grammy outfits](https://fashion.allwomenstalk.com/celebrity-grammy-looks-you-can-copy/)
+- [And the Winner is – Best Moments from the Oscars 2...](https://bilbr.com/and-the-winner-is-best-moments-from-the-oscars/)
 - [The Absolute Cutest Looks from the Cannes Film Fes...](https://celebs.allwomenstalk.com/the-absolute-cutest-looks-from-the-cannes-film-festival/)
+- [9 Shockingly Awful Looks from the 2015 Grammys ...](https://celebs.allwomenstalk.com/shockingly-awful-looks-from-the-grammys/)
+- [The Best-Dressed Women at the Academy Awards ...](https://fashion.allwomenstalk.com/the-best-dressed-women-at-the-academy-awards/)
 - [Golden Globe 2011 Nominations ...](https://celebs.allwomenstalk.com/golden-globe-nominations/)
 - [The King's Speech Leads the SAG Nominations...](https://celebs.allwomenstalk.com/the-kings-speech-leads-the-sag-nominations/)
 

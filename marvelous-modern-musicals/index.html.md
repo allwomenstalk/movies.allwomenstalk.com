@@ -3,7 +3,7 @@ title: "8 Marvelous Modern Musicals ..."
 description: "Chicago; RENT; Dreamgirls; The Producers; Across the Universe"
 url: "https://movies.allwomenstalk.com/marvelous-modern-musicals/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 8 Marvelous Modern Musicals ...
@@ -48,16 +48,16 @@ Top Image Source: [weheartit.com](https://weheartit.com/entry/20385680)
 
 ## Related Posts
 
-- [brad pitt film list](https://movies.allwomenstalk.com/awesome-brad-pitt-movies/)
-- [royalty movies romance](https://movies.allwomenstalk.com/amazing-movies-about-royalty/)
-- [best john waters movies](https://movies.allwomenstalk.com/completely-inappropriate-john-waters-movies/)
+- [angelina jolie movies in order](https://movies.allwomenstalk.com/absolutely-amazing-angelina-jolie-movies/)
 - [famous movies set in paris](https://movies.allwomenstalk.com/movies-that-will-make-you-want-to-visit-paris/)
 - [fascinating movies](https://movies.allwomenstalk.com/fascinating-futuristic-films/)
-- [richard curtis young](https://movies.allwomenstalk.com/top-must-see-richard-curtis-movies/)
 - [the best 60s movies](https://movies.allwomenstalk.com/groovy-60s-films-to-watch/)
-- [love classic movies](https://allwomenstalk.com/10-most-romantic-movies/)
-- [angelina jolie movies in order](https://movies.allwomenstalk.com/absolutely-amazing-angelina-jolie-movies/)
 - [movies taking place in ireland](https://movies.allwomenstalk.com/delightful-movies-set-in-ireland/)
+- [brad pitt film list](https://movies.allwomenstalk.com/awesome-brad-pitt-movies/)
+- [royalty movies romance](https://movies.allwomenstalk.com/amazing-movies-about-royalty/)
+- [richard curtis young](https://movies.allwomenstalk.com/top-must-see-richard-curtis-movies/)
+- [best john waters movies](https://movies.allwomenstalk.com/completely-inappropriate-john-waters-movies/)
+- [love classic movies](https://allwomenstalk.com/10-most-romantic-movies/)
 - [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
 - [9 Musicals I Never Tire of ...](https://movies.allwomenstalk.com/musicals-i-never-tire-of/)
 

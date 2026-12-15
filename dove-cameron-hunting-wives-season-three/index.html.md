@@ -3,12 +3,12 @@ title: "Dove Cameron Is Joining The Hunting Wives Season 3"
 description: "Netflix confirmed its newest cast member. The details of her role and the Season 3 release date are still under wraps."
 url: "https://movies.allwomenstalk.com/dove-cameron-hunting-wives-season-three/"
 category: "movies"
-last_updated: "2026-12-02"
+last_updated: "2026-12-15"
 ---
 
 # Dove Cameron Is Joining The Hunting Wives Season 3
 
-Dove Cameron is headed to Maple Brook. Netflix announced her casting in _The Hunting Wives_ Season 3 on Dec. 1, less than a week after Season 2 arrived on Thanksgiving. The streamer called her a new “partner in crime,��� which is a promising description in a town where a quiet conversation can count as witness tampering. For now, it’s also about as far as Netflix is going. The announcement gives Cameron’s name, with no character name or release date. [Netflix Tudum’s Season 3 announcement](https://www.netflix.com/tudum/articles/the-hunting-wives-season-3) · [Netflix’s Instagram announcement](https://www.instagram.com/p/Dga5ThMoeD1/)
+Dove Cameron is headed to Maple Brook. Netflix announced her casting in _The Hunting Wives_ Season 3 on Dec. 1, less than a week after Season 2 arrived on Thanksgiving. The streamer called her a new “partner in crime,” which is a promising description in a town where a quiet conversation can count as witness tampering. For now, it’s also about as far as Netflix is going. The announcement gives Cameron’s name, with no character name or release date. [Netflix Tudum’s Season 3 announcement](https://www.netflix.com/tudum/articles/the-hunting-wives-season-3) · [Netflix’s Instagram announcement](https://www.instagram.com/p/Dga5ThMoeD1/)
 
 ## Who is Dove Cameron playing?
 

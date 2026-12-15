@@ -3,7 +3,7 @@ title: "Netflix’s Pride and Prejudice Gives the Bennets a Bigger Share of the 
 description: "The six-episode adaptation is streaming, and critics disagree about whether Emma Corrin and Jack Lowden have the chemistry to carry it."
 url: "https://movies.allwomenstalk.com/pride-and-prejudice-netflix-bennets-review/"
 category: "movies"
-last_updated: "2026-12-06"
+last_updated: "2026-12-15"
 ---
 
 # Netflix’s Pride and Prejudice Gives the Bennets a Bigger Share of the Spotlight

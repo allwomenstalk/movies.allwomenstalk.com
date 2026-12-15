@@ -3,7 +3,7 @@ title: "10 Incredibly Moving Movie Theme Songs ..."
 description: "“Uninvited,” by Alanis Morissette, for City of Angels; “Streets of Philadelphia,” by Bruce Springsteen, for Philadelphia"
 url: "https://movies.allwomenstalk.com/incredibly-moving-movie-theme-songs/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 10 Incredibly Moving Movie Theme Songs ...
@@ -56,16 +56,16 @@ Top Image Source: [weheartit.com](https://weheartit.com/entry/256255)
 
 ## Related Posts
 
-- [happy songs to start the day](https://lifestyle.allwomenstalk.com/best-songs-to-make-your-day-better/)
-- [romantic slow music](https://lifestyle.allwomenstalk.com/romantic-slow-dancing-songs/)
 - [i like some of the gaga songs](https://celebs.allwomenstalk.com/favourite-lady-gaga-songs/)
-- [best dance songs 2011](https://lifestyle.allwomenstalk.com/the-hottest-dance-songs-of/)
-- [music plants like](https://gardening.allwomenstalk.com/5-songs-your-plants-will-like/)
-- [songs that get stuck in your head](https://lifestyle.allwomenstalk.com/top-songs-that-get-stuck-in-your-head/)
-- [songs to blast](https://lifestyle.allwomenstalk.com/songs-to-blast-while-in-the-car/)
-- [katy perry tracklist](https://lifestyle.allwomenstalk.com/katy-perry-songs-i-love/)
-- [Exercise Music: 9 New Workout Songs to Boost Your ...](https://health.allwomenstalk.com/exercise-music-new-workout-songs-to-boost-your-energy/)
 - [motivational songs for weight loss](https://lifestyle.allwomenstalk.com/motivational-up-lifting-songs/)
+- [romantic slow music](https://lifestyle.allwomenstalk.com/romantic-slow-dancing-songs/)
+- [music plants like](https://gardening.allwomenstalk.com/5-songs-your-plants-will-like/)
+- [best dance songs 2011](https://lifestyle.allwomenstalk.com/the-hottest-dance-songs-of/)
+- [Exercise Music: 9 New Workout Songs to Boost Your ...](https://health.allwomenstalk.com/exercise-music-new-workout-songs-to-boost-your-energy/)
+- [songs to blast](https://lifestyle.allwomenstalk.com/songs-to-blast-while-in-the-car/)
+- [songs that get stuck in your head](https://lifestyle.allwomenstalk.com/top-songs-that-get-stuck-in-your-head/)
+- [katy perry tracklist](https://lifestyle.allwomenstalk.com/katy-perry-songs-i-love/)
+- [happy songs to start the day](https://lifestyle.allwomenstalk.com/best-songs-to-make-your-day-better/)
 - [Top 10 Lines from the Movies ...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
 - [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
 

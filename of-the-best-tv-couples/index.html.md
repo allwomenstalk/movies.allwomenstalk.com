@@ -3,7 +3,7 @@ title: "10 of the Best TV Couples ..."
 description: "Amy and Rory; Jim and Pam; Mulder and Scully; Jim and Melinda; Ross and Rachel"
 url: "https://movies.allwomenstalk.com/of-the-best-tv-couples/"
 category: "movies"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 10 of the Best TV Couples ...
@@ -54,16 +54,16 @@ The best TV couples are the ones that make us laugh, cry, and get angry, happy, 
 
 ## Related Posts
 
-- [girl celeb crushes](https://movies.allwomenstalk.com/celebrity-girl-crushes-on-tv/)
-- [who looks like cillian murphy](https://lifestyle.allwomenstalk.com/famous-introverts/)
 - [engaged celebrities](https://wedding.allwomenstalk.com/recently-engaged-celebrities/)
-- [celebrity overexposure](https://celebs.allwomenstalk.com/overexposed-celebrities-im-sick-of/)
 - [famous tv show families](https://movies.allwomenstalk.com/famous-tv-families/)
+- [girl celeb crushes](https://movies.allwomenstalk.com/celebrity-girl-crushes-on-tv/)
+- [teen role model](https://celebs.allwomenstalk.com/good-celebrity-teen-role-models/)
+- [who looks like cillian murphy](https://lifestyle.allwomenstalk.com/famous-introverts/)
+- [celebrity overexposure](https://celebs.allwomenstalk.com/overexposed-celebrities-im-sick-of/)
 - [hot irish actor](https://celebs.allwomenstalk.com/most-talented-irish-actors/)
+- [when love crossed over](https://movies.allwomenstalk.com/movie-stars-that-crossed-over-to-tv/)
 - [role models for teenagers](https://celebs.allwomenstalk.com/best-tv-teen-role-models/)
 - [worst relationship advice](https://celebs.allwomenstalk.com/celebrities-whod-give-you-the-worst-relationship-advice-ever/)
-- [teen role model](https://celebs.allwomenstalk.com/good-celebrity-teen-role-models/)
-- [when love crossed over](https://movies.allwomenstalk.com/movie-stars-that-crossed-over-to-tv/)
 - [The Top 10 Leading Men of All Time ...](https://movies.allwomenstalk.com/the-top-leading-men-of-all-time/)
 - [Top 10 TV Dramas ...](https://movies.allwomenstalk.com/top-tv-dramas/)
 
