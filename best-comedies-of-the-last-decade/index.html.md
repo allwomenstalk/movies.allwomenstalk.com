@@ -12,7 +12,7 @@ _Updated December 2026._
 
 Comedy ages faster than any other kind of film. A joke that killed in 1985 can fall flat today. The movies below still work, whether you are watching them for the first time or the fifteenth.
 
-We have split the list into three eras, so you can pick a classic, a 2000s favorite or something from the last decade or so.
+The list moves from classics to 1990s and 2000s favorites, then on to more recent releases.
 
 ### Our quick picks
 
@@ -26,83 +26,149 @@ We have split the list into three eras, so you can pick a classic, a 2000s favor
 
 - **Best recent comedy:** Palm Springs (2020)
 
-### The classics
-
 When the American Film Institute ranked the funniest American films in "100 Years...100 Laughs" in 2000, its top five were Some Like It Hot, Tootsie, Dr. Strangelove, Annie Hall and Duck Soup. All five are still worth your time.
 
-- **Some Like It Hot (1959):** two musicians hide from the mob by joining an all-woman band. Marilyn Monroe, Jack Lemmon and one of the best closing lines in film.
+## 1. Some Like It Hot (1959)
 
-- **Tootsie (1982):** Dustin Hoffman plays an out-of-work actor who lands a soap role as a woman.
+Two musicians hide from the mob by joining an all-woman band. Marilyn Monroe, Jack Lemmon and one of the best closing lines in film.
 
-- **Dr. Strangelove (1964):** a nuclear war comedy that is still sharp.
+## 2. Tootsie (1982)
 
-- **Annie Hall (1977):** a messy, funny breakup story.
+Dustin Hoffman plays an out-of-work actor who lands a soap role as a woman.
 
-- **Duck Soup (1933):** the Marx Brothers at full speed.
+## 3. Dr. Strangelove (1964)
 
-- **Monty Python and the Holy Grail (1975):** coconuts, killer rabbits and the Black Knight.
+A nuclear war comedy that is still sharp.
 
-- **Young Frankenstein (1974):** Mel Brooks and Gene Wilder's loving horror spoof.
+## 4. Annie Hall (1977)
 
-- **Airplane! (1980):** a joke every few seconds, and most of them land.
+A messy, funny breakup story.
 
-- **Ferris Bueller's Day Off (1986):** the best sick day ever filmed.
+## 5. Duck Soup (1933)
 
-- **The Princess Bride (1987):** an adventure, a romance and a comedy at once.
+The Marx Brothers at full speed.
 
-- **Coming to America (1988):** Eddie Murphy as a prince looking for a wife in Queens.
+## 6. Monty Python and the Holy Grail (1975)
 
-- **When Harry Met Sally... (1989):** the rom-com every other rom-com is measured against.
+Coconuts, killer rabbits and the Black Knight.
 
-### The 1990s and 2000s
+## 7. Young Frankenstein (1974)
 
-- **Groundhog Day (1993):** Bill Murray lives the same day over and over until he gets it right.
+Mel Brooks and Gene Wilder's loving horror spoof.
 
-- **Clueless (1995):** Jane Austen's Emma moved to a Beverly Hills high school.
+## 8. Airplane! (1980)
 
-- **The Big Lebowski (1998):** a slacker gets caught up in a kidnapping plot.
+A joke every few seconds, and most of them land.
 
-- **Legally Blonde (2001):** Elle Woods takes on Harvard Law.
+## 9. Ferris Bueller's Day Off (1986)
 
-- **Elf (2003):** Will Ferrell as a human raised by elves. A Christmas staple.
+The best sick day ever filmed.
 
-- **Mean Girls (2004):** Tina Fey's script is still quoted daily.
+## 10. The Princess Bride (1987)
 
-- **Anchorman (2004):** a 1970s news team meets its first female anchor.
+An adventure, a romance and a comedy at once.
 
-- **Shaun of the Dead (2004):** a zombie apocalypse seen from the pub.
+## 11. Coming to America (1988)
 
-- **Hot Fuzz (2007):** a big-city cop is sent to a too-quiet village.
+Eddie Murphy as a prince looking for a wife in Queens.
 
-- **Superbad (2007):** two high school friends try to get to one party.
+## 12. When Harry Met Sally... (1989)
 
-### The last decade or so
+The rom-com every other rom-com is measured against.
 
-- **Bridesmaids (2011):** Kristen Wiig as the maid of honor whose life is falling apart.
+## 13. Groundhog Day (1993)
 
-- **21 Jump Street (2012):** two cops go undercover at a high school.
+Bill Murray lives the same day over and over until he gets it right.
 
-- **The Grand Budapest Hotel (2014):** Wes Anderson's caper about a hotel concierge and a stolen painting.
+## 14. Clueless (1995)
 
-- **Spy (2015):** Melissa McCarthy's desk-bound CIA analyst gets sent into the field.
+Jane Austen's Emma moved to a Beverly Hills high school.
 
-- **Game Night (2018):** a couple's game night turns into a real kidnapping.
+## 15. The Big Lebowski (1998)
 
-- **Booksmart (2019):** two straight-A students try to fit four years of partying into one night.
+A slacker gets caught up in a kidnapping plot.
 
-- **Knives Out (2019):** a murder mystery that is also very funny.
+## 16. Legally Blonde (2001)
 
-- **Palm Springs (2020):** a time-loop romance at a desert wedding.
+Elle Woods takes on Harvard Law.
 
-- **Barbie (2023):** Greta Gerwig's pink, sharp take on a toy everyone knows.
+## 17. Elf (2003)
 
-- **Bottoms (2023):** two unpopular girls start a fight club to meet cheerleaders.
+Will Ferrell as a human raised by elves. A Christmas staple.
 
-- **Crazy Rich Asians (2018):** a rom-com about meeting your boyfriend's very rich family.
+## 18. Mean Girls (2004)
 
-- **Girls Trip (2017):** four friends on a wild weekend in New Orleans.
+Tina Fey's script is still quoted daily.
 
-- **Jojo Rabbit (2019):** a boy in Nazi Germany whose imaginary friend is Hitler. Odd, funny and moving.
+## 19. Anchorman (2004)
+
+A 1970s news team meets its first female anchor.
+
+## 20. Shaun of the Dead (2004)
+
+A zombie apocalypse seen from the pub.
+
+## 21. Hot Fuzz (2007)
+
+A big-city cop is sent to a too-quiet village.
+
+## 22. Superbad (2007)
+
+Two high school friends try to get to one party.
+
+## 23. Bridesmaids (2011)
+
+Kristen Wiig as the maid of honor whose life is falling apart.
+
+## 24. 21 Jump Street (2012)
+
+Two cops go undercover at a high school.
+
+## 25. The Grand Budapest Hotel (2014)
+
+Wes Anderson's caper about a hotel concierge and a stolen painting.
+
+## 26. Spy (2015)
+
+Melissa McCarthy's desk-bound CIA analyst gets sent into the field.
+
+## 27. Game Night (2018)
+
+A couple's game night turns into a real kidnapping.
+
+## 28. Booksmart (2019)
+
+Two straight-A students try to fit four years of partying into one night.
+
+## 29. Knives Out (2019)
+
+A murder mystery that is also very funny.
+
+## 30. Palm Springs (2020)
+
+A time-loop romance at a desert wedding.
+
+## 31. Barbie (2023)
+
+Greta Gerwig's pink, sharp take on a toy everyone knows.
+
+## 32. Bottoms (2023)
+
+Two unpopular girls start a fight club to meet cheerleaders.
+
+## 33. Crazy Rich Asians (2018)
+
+A rom-com about meeting your boyfriend's very rich family.
+
+## 34. Girls Trip (2017)
+
+Four friends on a wild weekend in New Orleans.
+
+## 35. Jojo Rabbit (2019)
+
+A boy in Nazi Germany whose imaginary friend is Hitler. Odd, funny and moving.
+
+Poster artwork sourced from [The Movie Database](https://www.themoviedb.org/).
 
 Want more? See our list of [comedies to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/) and [the best comedy movies on Netflix](https://movies.allwomenstalk.com/of-the-best-comedy-movies-on-netflix/).
 
