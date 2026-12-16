@@ -124,16 +124,16 @@ Did you learn any life lessons from your favorite '90s movies?
 
 ## Related Posts
 
-- [mrs doubtfire sweeping gif](https://movies.allwomenstalk.com/if-youre-feeling-sad-these-movies-will-lift-your-spirits/)
-- [watch funny movie](https://movies.allwomenstalk.com/movies-to-watch-when-youre-looking-to-pee-your-pants-from-laughter/)
-- [crimes inspired by movies](https://movies.allwomenstalk.com/movies-that-inspired-real-life-crimes/)
-- [movies about female friendships](https://movies.allwomenstalk.com/these-amazing-films-are-all-about-female-friendships/)
-- [romantic movies on netflix that will make you cry](https://movies.allwomenstalk.com/the-most-tear-jerking-movies-that-will-make-you-cry-on-netflix/)
-- [most common favorite movie](https://movies.allwomenstalk.com/the-most-common-movie-misquotes/)
-- [movies like wanderlust](https://movies.allwomenstalk.com/the-ultimate-list-of-travel-movies-for-girls-with-wanderlust/)
-- [the moth diaries مترجم](https://movies.allwomenstalk.com/thriller-lovers-will-get-lost-in-these-movies/)
-- [spicy movues](https://movies.allwomenstalk.com/movies-that-will-get-you-and-your-partner-all-steamed-up/)
 - [documentaries like the secret](https://movies.allwomenstalk.com/thought-provoking-documentaries-to-check-out-on-netflix/)
+- [movies like wanderlust](https://movies.allwomenstalk.com/the-ultimate-list-of-travel-movies-for-girls-with-wanderlust/)
+- [crimes inspired by movies](https://movies.allwomenstalk.com/movies-that-inspired-real-life-crimes/)
+- [most common favorite movie](https://movies.allwomenstalk.com/the-most-common-movie-misquotes/)
+- [mrs doubtfire sweeping gif](https://movies.allwomenstalk.com/if-youre-feeling-sad-these-movies-will-lift-your-spirits/)
+- [spicy movues](https://movies.allwomenstalk.com/movies-that-will-get-you-and-your-partner-all-steamed-up/)
+- [romantic movies on netflix that will make you cry](https://movies.allwomenstalk.com/the-most-tear-jerking-movies-that-will-make-you-cry-on-netflix/)
+- [watch funny movie](https://movies.allwomenstalk.com/movies-to-watch-when-youre-looking-to-pee-your-pants-from-laughter/)
+- [movies about female friendships](https://movies.allwomenstalk.com/these-amazing-films-are-all-about-female-friendships/)
+- [the moth diaries مترجم](https://movies.allwomenstalk.com/thriller-lovers-will-get-lost-in-these-movies/)
 - [14 Things Adults Can Learn from Children ...](https://allwomenstalk.com/14-things-adults-can-learn-from-children/)
 - [7 Shows That Can Teach You a Lot ...](https://allwomenstalk.com/7-shows-that-can-teach-you-a-lot/)
 

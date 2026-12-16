@@ -58,16 +58,16 @@ If you realized there are some vital characters missing, there are characters no
 
 ## Related Posts
 
+- [what is a pullow princess](https://lifestyle.allwomenstalk.com/lesbian-stereotypes/)
 - [female immigrants](https://inspiration.allwomenstalk.com/female-immigrants-making-america-great/)
-- [support other women](https://inspiration.allwomenstalk.com/ways-to-support-other-women/)
 - [what makes you a strong woman](https://inspiration.allwomenstalk.com/what-makes-a-strong-woman/)
 - [lady power quotes](https://inspiration.allwomenstalk.com/girl-power-quotes/)
-- [barbie sheroes](https://inspiration.allwomenstalk.com/who-are-the-barbie-sheroes/)
-- [site:allwomenstalk.com](https://music.allwomenstalk.com/divas-of-hip-hop/)
-- [what is a pullow princess](https://lifestyle.allwomenstalk.com/lesbian-stereotypes/)
 - [woman superheroes](https://movies.allwomenstalk.com/female-superheroes-who-kick-ass/)
-- [branches of feminism](https://lifestyle.allwomenstalk.com/the-major-types-of-feminism/)
+- [site:allwomenstalk.com](https://music.allwomenstalk.com/divas-of-hip-hop/)
+- [support other women](https://inspiration.allwomenstalk.com/ways-to-support-other-women/)
 - [joram friedman](https://books.allwomenstalk.com/foundational-female-writers-every-woman-should-know/)
+- [branches of feminism](https://lifestyle.allwomenstalk.com/the-major-types-of-feminism/)
+- [barbie sheroes](https://inspiration.allwomenstalk.com/who-are-the-barbie-sheroes/)
 - [Women Who Inspire ...](https://allwomenstalk.com/women-who-inspire/)
 - [A Tale of Two Women](https://allwomenstalk.com/a-tale-of-two-women/)
 

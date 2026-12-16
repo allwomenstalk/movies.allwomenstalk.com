@@ -104,16 +104,16 @@ Even in Scranton, PA.
 
 ## Related Posts
 
-- [single mom who works two jobs](https://teen.allwomenstalk.com/real-world-101-how-to-handle-your-very-first-job/)
-- [do you need to be good at math for coding](https://apps.allwomenstalk.com/coding-is-the-skill-to-learn-in-why-and-how/)
+- [kickstart your business](https://money.allwomenstalk.com/how-to-kickstart-your-business-without-the-kickstarter-site/)
 - [productivity sites](https://lifestyle.allwomenstalk.com/get-more-work-done-with-these-websites/)
+- [can i bring a tote bag to an interview](https://money.allwomenstalk.com/girls-going-to-an-interview-need-to-bring-these-things/)
+- [single mom who works two jobs](https://teen.allwomenstalk.com/real-world-101-how-to-handle-your-very-first-job/)
+- [how to deal with coworkers when you get promoted](https://money.allwomenstalk.com/got-a-promotion-how-to-go-from-colleague-to-boss/)
+- [do you need to be good at math for coding](https://apps.allwomenstalk.com/coding-is-the-skill-to-learn-in-why-and-how/)
+- [why is retail so stressful](https://funny.allwomenstalk.com/gifs-that-describe-the-stressful-life-of-a-retail-worker/)
 - [coffee before interview](https://books.allwomenstalk.com/the-best-books-to-read-before-a-big-job-interview/)
 - [how to appear more professional](https://lifestyle.allwomenstalk.com/this-is-how-to-always-sound-polished-and-professional/)
 - [7 signs you're about to be fired](https://money.allwomenstalk.com/these-frustrating-habits-just-might-get-you-fired/)
-- [kickstart your business](https://money.allwomenstalk.com/how-to-kickstart-your-business-without-the-kickstarter-site/)
-- [why is retail so stressful](https://funny.allwomenstalk.com/gifs-that-describe-the-stressful-life-of-a-retail-worker/)
-- [can i bring a tote bag to an interview](https://money.allwomenstalk.com/girls-going-to-an-interview-need-to-bring-these-things/)
-- [how to deal with coworkers when you get promoted](https://money.allwomenstalk.com/got-a-promotion-how-to-go-from-colleague-to-boss/)
 - [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 - [7 Jobs That Look Cooler in Movies and on TV than T...](https://allwomenstalk.com/7-jobs-that-look-cooler-in-movies-and-on-tv-than-they-actually-are/)
 

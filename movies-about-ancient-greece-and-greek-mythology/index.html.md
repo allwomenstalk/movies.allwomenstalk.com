@@ -56,16 +56,16 @@ Own up! Do you love movies about Ancient Greece as much as I do? Which of your f
 
 ## Related Posts
 
-- [will ferrell vw bus](https://movies.allwomenstalk.com/newish-awesome-comedies-you-need-to-watch-now-if-you-havent/)
-- [chick flicks movies list](https://movies.allwomenstalk.com/chick-flicks-i-never-get-tired-of-watching/)
+- [best egypt mythology movies](https://movies.allwomenstalk.com/movies-about-ancient-egypt-the-empire-and-egyptian-mythology/)
+- [good horror movie marathons](https://movies.allwomenstalk.com/super-scary-movies-for-a-halloween-movie-marathon/)
 - [best 90s horror movie](https://movies.allwomenstalk.com/best-horror-films-of-the-90s-that-will-terrify-you/)
+- [will ferrell vw bus](https://movies.allwomenstalk.com/newish-awesome-comedies-you-need-to-watch-now-if-you-havent/)
+- [pixar easter eggs for next movie](https://movies.allwomenstalk.com/great-pixar-movie-easter-eggs-you-probably-havent-noticed/)
 - [twilight stephenie meyer cameo](https://movies.allwomenstalk.com/cameo-appearances-by-authors-in-movie-adaptations-of-their-books/)
 - [bradley cooper best movies](https://movies.allwomenstalk.com/amazing-films-featuring-bradley-cooper-that-any-fan-will-love/)
-- [pixar easter eggs for next movie](https://movies.allwomenstalk.com/great-pixar-movie-easter-eggs-you-probably-havent-noticed/)
-- [best egypt mythology movies](https://movies.allwomenstalk.com/movies-about-ancient-egypt-the-empire-and-egyptian-mythology/)
+- [chick flicks movies list](https://movies.allwomenstalk.com/chick-flicks-i-never-get-tired-of-watching/)
 - [fairy tales adult movie](https://movies.allwomenstalk.com/movie-fairy-tales-for-adults/)
 - [channing tatum movies romantic](https://movies.allwomenstalk.com/best-channing-tatum-movie-roles-that-are-hard-not-to-love/)
-- [good horror movie marathons](https://movies.allwomenstalk.com/super-scary-movies-for-a-halloween-movie-marathon/)
 - [7 Books That Should Be Movies ...](https://movies.allwomenstalk.com/books-that-should-be-movies/)
 - [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 

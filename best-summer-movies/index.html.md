@@ -70,14 +70,14 @@ I hope your favorite flick made my list of the best summer movies. If it didn’
 
 ## Related Posts
 
-- [random list of movies](https://movies.allwomenstalk.com/random-movie-characters-i-adore/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 - [sexiest movie characters female](https://movies.allwomenstalk.com/sexiest-movie-characters/)
+- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 - [7 Awesome Animal-Based Movies ...](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
-- [colin firth film](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
 - [gripping movies](https://movies.allwomenstalk.com/gripping-legal-movies/)
+- [colin firth film](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
 - [stars of the silent screen](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
 - [hilarious new movies](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
+- [random list of movies](https://movies.allwomenstalk.com/random-movie-characters-i-adore/)
 - [funny the movie](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
 - [best action movies for date night](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
 - [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)

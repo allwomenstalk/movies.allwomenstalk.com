@@ -68,16 +68,16 @@ Well, there you have it. If you ask me, Blair Waldorf was one of the most "quota
 
 ## Related Posts
 
-- [positive life quotes love](https://love.allwomenstalk.com/positive-quotes-for-your-love-life/)
-- [real quotes about love](https://love.allwomenstalk.com/realistic-quotes-about-love/)
-- [body image quotes from celebrities](https://inspiration.allwomenstalk.com/quotes-about-body-confidence-from-your-favorite-celebrities/)
-- [my first crush quotes](https://love.allwomenstalk.com/beautiful-first-love-quotes-that-will-make-you-feel-warm-inside/)
-- [inspirational bad day quotes](https://inspiration.allwomenstalk.com/inspiring-quotes-to-read-after-youve-had-a-bad-day/)
+- [winnie the pooh your stronger](https://inspiration.allwomenstalk.com/quotes-from-winnie-the-pooh-that-resonate-whatever-your-age/)
 - [mysterious girl caption](https://inspiration.allwomenstalk.com/amazing-quotes-from-emma-watson-every-girl-needs-to-read/)
+- [inspirational bad day quotes](https://inspiration.allwomenstalk.com/inspiring-quotes-to-read-after-youve-had-a-bad-day/)
+- [positive life quotes love](https://love.allwomenstalk.com/positive-quotes-for-your-love-life/)
+- [jiminy cricket citation](https://funny.allwomenstalk.com/silly-quotes-from-disney-films-that-give-good-life-advice/)
+- [real quotes about love](https://love.allwomenstalk.com/realistic-quotes-about-love/)
+- [my first crush quotes](https://love.allwomenstalk.com/beautiful-first-love-quotes-that-will-make-you-feel-warm-inside/)
 - [quotes about accomplishing goals](https://inspiration.allwomenstalk.com/quotes-to-help-you-accomplish-your-goals-and-dreams/)
 - [best mottos to live by](https://inspiration.allwomenstalk.com/inspiring-life-mottos-to-live-by/)
-- [winnie the pooh your stronger](https://inspiration.allwomenstalk.com/quotes-from-winnie-the-pooh-that-resonate-whatever-your-age/)
-- [jiminy cricket citation](https://funny.allwomenstalk.com/silly-quotes-from-disney-films-that-give-good-life-advice/)
+- [body image quotes from celebrities](https://inspiration.allwomenstalk.com/quotes-about-body-confidence-from-your-favorite-celebrities/)
 - [5 Cool Quotes from Twilight ...](https://twilight.allwomenstalk.com/5-cool-quotes-from-twilight/)
 - [5 Cool Edward Quotes ...](https://twilight.allwomenstalk.com/5-cool-edward-quotes/)
 

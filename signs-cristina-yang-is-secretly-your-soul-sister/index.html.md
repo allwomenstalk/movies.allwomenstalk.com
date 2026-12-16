@@ -115,13 +115,13 @@ How are your feels? Who's joining my Yang sisterhood?
 ## Related Posts
 
 - [what does it mean when a guy calls you dangerous](https://love.allwomenstalk.com/are-you-a-dangerous-woman-to-date/)
-- [we need to talk'' text from boyfriend](https://love.allwomenstalk.com/what-goes-through-your-mind-when-he-says-we-need-to-talk/)
 - [one love 10 signs of an unhealthy relationship](https://love.allwomenstalk.com/signs-of-an-unhealthy-relationship/)
 - [warning signs of a cheater](https://love.allwomenstalk.com/signs-that-hes-secretly-an-emotional-cheater/)
-- [aakriti raina](https://love.allwomenstalk.com/warning-signs-you-arent-digging-your-new-relationship/)
+- [we need to talk'' text from boyfriend](https://love.allwomenstalk.com/what-goes-through-your-mind-when-he-says-we-need-to-talk/)
 - [getting on with life](https://lifestyle.allwomenstalk.com/subtle-signs-that-you-finally-have-your-life-together/)
 - [signs you're getting over him](https://love.allwomenstalk.com/signs-that-youre-officially-over-him-for-good/)
 - [guy says he will call but doesn't](https://love.allwomenstalk.com/why-does-he-always-call-later-than-he-says-he-will/)
+- [aakriti raina](https://love.allwomenstalk.com/warning-signs-you-arent-digging-your-new-relationship/)
 - [What Happens when You Realize Your BF is a Jerk .....](https://love.allwomenstalk.com/what-happens-when-you-realize-your-bf-is-a-jerk/)
 - [feeling like someone is hiding something from you](https://love.allwomenstalk.com/signs-that-your-boyfriend-is-hiding-something-from-you/)
 - [7 Definite Signs That You're Dating "the One" ...](https://love.allwomenstalk.com/signs-youre-dating-the-one/)

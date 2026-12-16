@@ -47,16 +47,16 @@ There are a lot of interesting movie facts that will totally blow your mind. I j
 
 ## Related Posts
 
-- [how many hairs are in your eyebrows](https://beauty.allwomenstalk.com/interesting-things-about-your-eyebrows/)
-- [where was the mighty quinn filmed](https://movies.allwomenstalk.com/surprising-things-you-didnt-know-about-pretty-woman/)
-- [amazing facts about hair](https://hair.allwomenstalk.com/fun-facts-and-bits-of-trivia-about-hair/)
-- [fun facts about eczema](https://skincare.allwomenstalk.com/facts-about-eczema-that-might-surprise-you/)
-- [banned boy meets world episode](https://movies.allwomenstalk.com/little-known-facts-about-boy-meets-world/)
 - [the rockettes nyc](https://music.allwomenstalk.com/interesting-facts-about-new-york-citys-radio-city-music-hall-and-the-rockettes/)
-- [shocking food facts](https://food.allwomenstalk.com/shocking-facts-about-genetically-modified-food/)
-- [fun facts about mount everest](https://travel.allwomenstalk.com/facts-about-mount-everest/)
+- [fun facts about eczema](https://skincare.allwomenstalk.com/facts-about-eczema-that-might-surprise-you/)
 - [facts about smiling](https://health.allwomenstalk.com/interesting-facts-about-smiling/)
+- [how many hairs are in your eyebrows](https://beauty.allwomenstalk.com/interesting-things-about-your-eyebrows/)
+- [banned boy meets world episode](https://movies.allwomenstalk.com/little-known-facts-about-boy-meets-world/)
+- [amazing facts about hair](https://hair.allwomenstalk.com/fun-facts-and-bits-of-trivia-about-hair/)
+- [where was the mighty quinn filmed](https://movies.allwomenstalk.com/surprising-things-you-didnt-know-about-pretty-woman/)
 - [new orleans facts](https://lifestyle.allwomenstalk.com/facts-about-the-history-of-the-new-orleans-mardi-gras-celebrations/)
+- [fun facts about mount everest](https://travel.allwomenstalk.com/facts-about-mount-everest/)
+- [shocking food facts](https://food.allwomenstalk.com/shocking-facts-about-genetically-modified-food/)
 - [19 Common Misconceptions from Movies ...](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
 - [7 Incredible Cult Movies Not to Miss ...](https://movies.allwomenstalk.com/incredible-cult-movies-not-to-miss/)
 

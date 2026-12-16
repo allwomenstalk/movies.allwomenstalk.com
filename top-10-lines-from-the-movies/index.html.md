@@ -77,15 +77,15 @@ Top Photo Credit: _James Whíte_
 ## Related Posts
 
 - [hilarious new movies](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
-- [best summer movies](https://movies.allwomenstalk.com/best-summer-movies/)
+- [best action movies for date night](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
 - [random list of movies](https://movies.allwomenstalk.com/random-movie-characters-i-adore/)
 - [stars of the silent screen](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
-- [colin firth film](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
-- [best action movies for date night](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
-- [movies for girls nights](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
 - [gripping movies](https://movies.allwomenstalk.com/gripping-legal-movies/)
+- [colin firth film](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
 - [funny the movie](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
 - [sexiest movie characters female](https://movies.allwomenstalk.com/sexiest-movie-characters/)
+- [movies for girls nights](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
+- [best summer movies](https://movies.allwomenstalk.com/best-summer-movies/)
 - [7 Romantic Lines from Movies ...](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
 - [10 Famous Movie One Liners ...](https://movies.allwomenstalk.com/10-famous-movie-one-liners/)
 

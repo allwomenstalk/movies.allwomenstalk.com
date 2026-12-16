@@ -42,16 +42,16 @@ Movie remakes aren’t always amazing. I can think of a few horrors that definit
 
 ## Related Posts
 
-- [drop dead diva netflix](https://movies.allwomenstalk.com/exciting-shows-to-watch-on-netflix/)
-- [movies with heart](https://movies.allwomenstalk.com/tragic-movies-that-will-break-your-heart/)
-- [harrison ford romantic movies](https://movies.allwomenstalk.com/harrison-ford-movies-to-rent-for-a-great-movie-night/)
-- [fairy tale movies to watch](https://movies.allwomenstalk.com/upcoming-fairy-tale-movies-to-look-forward-to/)
-- [movies about female friendship](https://movies.allwomenstalk.com/movies-about-friendship-to-watch-with-your-girls/)
-- [best of tyler perry movies](https://movies.allwomenstalk.com/tyler-perry-movies-that-teach-us-valuable-lessons/)
-- [comedy specials netflix](https://funny.allwomenstalk.com/hilarious-stand-up-specials-available-on-netflix/)
-- [movies starring drew barrymore](https://movies.allwomenstalk.com/amazing-films-featuring-drew-barrymore-that-youre-gonna-love/)
 - [what movies is anne hathaway in](https://movies.allwomenstalk.com/great-anne-hathaway-movies-that-i-enjoyed/)
+- [best of tyler perry movies](https://movies.allwomenstalk.com/tyler-perry-movies-that-teach-us-valuable-lessons/)
+- [fairy tale movies to watch](https://movies.allwomenstalk.com/upcoming-fairy-tale-movies-to-look-forward-to/)
 - [life is beautiful joshua](https://movies.allwomenstalk.com/great-moments-from-the-award-winning-film-life-is-beautiful/)
+- [harrison ford romantic movies](https://movies.allwomenstalk.com/harrison-ford-movies-to-rent-for-a-great-movie-night/)
+- [comedy specials netflix](https://funny.allwomenstalk.com/hilarious-stand-up-specials-available-on-netflix/)
+- [movies with heart](https://movies.allwomenstalk.com/tragic-movies-that-will-break-your-heart/)
+- [movies about female friendship](https://movies.allwomenstalk.com/movies-about-friendship-to-watch-with-your-girls/)
+- [drop dead diva netflix](https://movies.allwomenstalk.com/exciting-shows-to-watch-on-netflix/)
+- [movies starring drew barrymore](https://movies.allwomenstalk.com/amazing-films-featuring-drew-barrymore-that-youre-gonna-love/)
 - [7 Sequels That Were Better than the Original ...](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
 - [7 Awesome Hollywood Remakes ...](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
 

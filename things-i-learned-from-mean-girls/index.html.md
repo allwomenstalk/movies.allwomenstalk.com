@@ -42,16 +42,16 @@ What are some of the things you learned from Mean Girls? Did you learn the same 
 
 ## Related Posts
 
-- [which foundation shade is best for wheatish skin](https://makeup.allwomenstalk.com/most-common-foundation-mistakes/)
-- [funny simple pleasures](https://lifestyle.allwomenstalk.com/of-lifes-simple-pleasures/)
-- [lebowskis charlotte](https://movies.allwomenstalk.com/lessons-from-the-big-lebowski/)
-- [jenna marbles bra](https://lifestyle.allwomenstalk.com/life-lessons-jenna-marbles-taught-me/)
-- [social issues teens](https://lifestyle.allwomenstalk.com/issues-teens-face-today/)
-- [my family has made me...](https://parenting.allwomenstalk.com/things-my-parents-did-that-made-me-who-i-am/)
-- [famous person failed then succeeded](https://lifestyle.allwomenstalk.com/successful-people-who-failed-at-first/)
 - [is practice makes perfect a truism](https://lifestyle.allwomenstalk.com/truths-to-practice-makes-perfect/)
-- [penguins facts about love](https://love.allwomenstalk.com/love-lessons-from-penguins/)
+- [my family has made me...](https://parenting.allwomenstalk.com/things-my-parents-did-that-made-me-who-i-am/)
+- [funny simple pleasures](https://lifestyle.allwomenstalk.com/of-lifes-simple-pleasures/)
 - [secrets of happy people](https://lifestyle.allwomenstalk.com/new-secrets-of-happy-people/)
+- [famous person failed then succeeded](https://lifestyle.allwomenstalk.com/successful-people-who-failed-at-first/)
+- [social issues teens](https://lifestyle.allwomenstalk.com/issues-teens-face-today/)
+- [penguins facts about love](https://love.allwomenstalk.com/love-lessons-from-penguins/)
+- [which foundation shade is best for wheatish skin](https://makeup.allwomenstalk.com/most-common-foundation-mistakes/)
+- [jenna marbles bra](https://lifestyle.allwomenstalk.com/life-lessons-jenna-marbles-taught-me/)
+- [lebowskis charlotte](https://movies.allwomenstalk.com/lessons-from-the-big-lebowski/)
 - [7 Things I've Learned from the Jersey Shore ...](https://movies.allwomenstalk.com/things-ive-learned-from-the-jersey-shore/)
 - [7 Things Getting Older Has Taught Me ...](https://allwomenstalk.com/7-things-getting-older-has-taught-me/)
 

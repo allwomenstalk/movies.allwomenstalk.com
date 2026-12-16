@@ -57,15 +57,15 @@ These are my favorite reality TV programs that should come with a health warning
 ## Related Posts
 
 - [wales myths and legends](https://lifestyle.allwomenstalk.com/welsh-myths-and-legends-to-rival-hollywood/)
-- [seth macfarlane characters in family guy](https://movies.allwomenstalk.com/awesome-characters-voiced-by-seth-marfarlane/)
-- [tribe in rainforest](https://travel.allwomenstalk.com/tribes-of-the-rainforest/)
-- [victorian house in england](https://lifestyle.allwomenstalk.com/dangerous-things-in-homes-of-victorian-england/)
-- [american stereotypes in europe](https://travel.allwomenstalk.com/stereotypes-of-americans-held-by-other-countries/)
-- [sitcoms from the 1990s](https://movies.allwomenstalk.com/90s-sitcoms-we-need-to-see-make-a-revival/)
-- [friends rolling stone cover](https://movies.allwomenstalk.com/best-90s-shows-that-i-miss-dearly/)
 - [cory topanga first kiss episode](https://movies.allwomenstalk.com/best-boy-meets-world-episodes/)
-- [doggett orange is the new black](https://movies.allwomenstalk.com/amazing-orange-is-the-new-black-characters/)
 - [sarah hughes skater wedding](https://celebs.allwomenstalk.com/great-olympic-ice-skaters-from-past-olympics/)
+- [seth macfarlane characters in family guy](https://movies.allwomenstalk.com/awesome-characters-voiced-by-seth-marfarlane/)
+- [doggett orange is the new black](https://movies.allwomenstalk.com/amazing-orange-is-the-new-black-characters/)
+- [victorian house in england](https://lifestyle.allwomenstalk.com/dangerous-things-in-homes-of-victorian-england/)
+- [sitcoms from the 1990s](https://movies.allwomenstalk.com/90s-sitcoms-we-need-to-see-make-a-revival/)
+- [tribe in rainforest](https://travel.allwomenstalk.com/tribes-of-the-rainforest/)
+- [american stereotypes in europe](https://travel.allwomenstalk.com/stereotypes-of-americans-held-by-other-countries/)
+- [friends rolling stone cover](https://movies.allwomenstalk.com/best-90s-shows-that-i-miss-dearly/)
 - [7 Travel Channel Shows I Inexplicably Love ...](https://travel.allwomenstalk.com/7-travel-channel-shows-i-inexplicably-love/)
 - [7 TV Shows That I Miss Dearly ...](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
 

@@ -56,16 +56,16 @@ Some of these princesses might not get as much screen time as the likes of Tiana
 
 ## Related Posts
 
-- [on wednesdays we wear pink date](https://teen.allwomenstalk.com/mean-girls-references-you-need-to-be-aware-of-for-any-conversation/)
-- [is geena davis nice?](https://celebs.allwomenstalk.com/actresses-that-speak-their-minds/)
-- [when is the vmas 2023](https://music.allwomenstalk.com/fabulous-female-singers-who-have-won-a-grammy/)
-- [the wild swans movie 1994](https://movies.allwomenstalk.com/fairytale-princesses-who-dont-have-disney-movies/)
-- [50s models](https://celebs.allwomenstalk.com/most-beautiful-and-inspiring-over-50s-models/)
 - [most fashionable women](https://celebs.allwomenstalk.com/most-stylish-women-to-emulate/)
-- [angelinia jolie](https://celebs.allwomenstalk.com/iconic-actresses-we-love-to-watch-on-the-big-screen/)
-- [red dress blair waldorf](https://movies.allwomenstalk.com/kick-ass-female-characters-that-are-truly-inspiring/)
-- [most beautiful actresses under 25](https://celebs.allwomenstalk.com/wonderful-actresses-under-25-to-look-up-to/)
 - [be the woman you would look up to](https://inspiration.allwomenstalk.com/powerful-women-to-look-up-to/)
+- [when is the vmas 2023](https://music.allwomenstalk.com/fabulous-female-singers-who-have-won-a-grammy/)
+- [most beautiful actresses under 25](https://celebs.allwomenstalk.com/wonderful-actresses-under-25-to-look-up-to/)
+- [angelinia jolie](https://celebs.allwomenstalk.com/iconic-actresses-we-love-to-watch-on-the-big-screen/)
+- [50s models](https://celebs.allwomenstalk.com/most-beautiful-and-inspiring-over-50s-models/)
+- [red dress blair waldorf](https://movies.allwomenstalk.com/kick-ass-female-characters-that-are-truly-inspiring/)
+- [is geena davis nice?](https://celebs.allwomenstalk.com/actresses-that-speak-their-minds/)
+- [the wild swans movie 1994](https://movies.allwomenstalk.com/fairytale-princesses-who-dont-have-disney-movies/)
+- [on wednesdays we wear pink date](https://teen.allwomenstalk.com/mean-girls-references-you-need-to-be-aware-of-for-any-conversation/)
 - [10 Famous Princesses Throughout History ...](https://celebs.allwomenstalk.com/famous-princesses-throughout-history/)
 - [7 Most Loved Disney Characters ...](https://allwomenstalk.com/7-most-loved-disney-characters/)
 

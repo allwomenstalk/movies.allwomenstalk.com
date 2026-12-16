@@ -54,16 +54,16 @@ These movies will not disappoint if you want to watch movies like Pride and Prej
 
 ## Related Posts
 
-- [seventeen 2011 movie](https://movies.allwomenstalk.com/movies-like-the-edge-of-seventeen/)
-- [movie like perks of being a wallflower](https://movies.allwomenstalk.com/movies-like-the-perks-of-being-a-wallflower/)
 - [american pie rated](https://movies.allwomenstalk.com/movies-like-american-pie/)
+- [movies like stronger](https://movies.allwomenstalk.com/movies-like-me-before-you/)
 - [movie like gone girl](https://movies.allwomenstalk.com/movies-like-gone-girl/)
 - [similar to 500 days of summer](https://movies.allwomenstalk.com/movies-like-500-days-of-summer/)
-- [similar movies to sydney white](https://movies.allwomenstalk.com/movies-like-she-s-the-man/)
-- [movies like 10 things](https://movies.allwomenstalk.com/movies-like-ten-things-i-hate-about-you/)
+- [movie like perks of being a wallflower](https://movies.allwomenstalk.com/movies-like-the-perks-of-being-a-wallflower/)
 - [movies like the favourite](https://movies.allwomenstalk.com/movies-like-the-proposal/)
+- [similar movies to sydney white](https://movies.allwomenstalk.com/movies-like-she-s-the-man/)
+- [seventeen 2011 movie](https://movies.allwomenstalk.com/movies-like-the-edge-of-seventeen/)
 - [movies like what is a woman](https://movies.allwomenstalk.com/movies-like-easy-a/)
-- [movies like stronger](https://movies.allwomenstalk.com/movies-like-me-before-you/)
+- [movies like 10 things](https://movies.allwomenstalk.com/movies-like-ten-things-i-hate-about-you/)
 - [7 of My Favorite Jane Austen Movies ...](https://lifestyle.allwomenstalk.com/of-my-favorite-jane-austen-movies/)
 - [Pride and Prejudice: a Classic Love Story ...](https://allwomenstalk.com/pride-and-prejudice-a-classic-love-story/)
 

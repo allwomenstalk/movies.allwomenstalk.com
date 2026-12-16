@@ -56,16 +56,16 @@ I love Simon’s innocent logic as he comes downstairs exhausted one morning and
 
 ## Related Posts
 
-- [quote from adele](https://inspiration.allwomenstalk.com/adele-quotes-you-should-pay-attention-to/)
-- [wayne dyer quotes on relationships](https://love.allwomenstalk.com/simple-quotes-about-the-language-of-love/)
-- [coco chanel - quotes, fashion & facts](https://inspiration.allwomenstalk.com/fabulous-quotes-from-coco-chanel/)
-- [olaf quotes from frozen](https://funny.allwomenstalk.com/frozen-quotes-to-use-in-your-everyday-life/)
-- [jessica day character traits](https://funny.allwomenstalk.com/most-relatable-jessica-day-quotes-that-prove-youre-just-like-her/)
 - [noah's poem from the notebook](https://books.allwomenstalk.com/engrossing-quotes-from-the-notebook/)
+- [coco chanel - quotes, fashion & facts](https://inspiration.allwomenstalk.com/fabulous-quotes-from-coco-chanel/)
 - [the boy done good](https://funny.allwomenstalk.com/frequently-misquoted-sayings-youll-love-to-read/)
+- [quote from adele](https://inspiration.allwomenstalk.com/adele-quotes-you-should-pay-attention-to/)
+- [olaf quotes from frozen](https://funny.allwomenstalk.com/frozen-quotes-to-use-in-your-everyday-life/)
 - [i fell in love slowly and then all at once](https://inspiration.allwomenstalk.com/inspiring-quotes-from-john-green-that-youll-love/)
-- [great gatsby quotes about gatsby](https://inspiration.allwomenstalk.com/touching-quotes-from-the-great-gatsby/)
 - [the best thing one can do when it's raining is to ...](https://inspiration.allwomenstalk.com/enlightening-quotes-about-acceptance/)
+- [great gatsby quotes about gatsby](https://inspiration.allwomenstalk.com/touching-quotes-from-the-great-gatsby/)
+- [jessica day character traits](https://funny.allwomenstalk.com/most-relatable-jessica-day-quotes-that-prove-youre-just-like-her/)
+- [wayne dyer quotes on relationships](https://love.allwomenstalk.com/simple-quotes-about-the-language-of-love/)
 - [7 of My Favorite TV Shows ...](https://allwomenstalk.com/7-ofmy-favorite-tv-shows/)
 - [7 of My Favorite Friendship Quotes ...](https://allwomenstalk.com/7-of-my-favorite-friendship-quotes/)
 

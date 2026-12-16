@@ -42,16 +42,16 @@ There is no right way to view a movie and book combo. Sometimes the movie is mor
 
 ## Related Posts
 
-- [flirty wine captions](https://food.allwomenstalk.com/excellent-reasons-to-love-red-wine/)
-- [why was the 90s so good](https://lifestyle.allwomenstalk.com/reasons-why-the-90s-were-the-best/)
-- [dating a writer](https://love.allwomenstalk.com/sweet-reasons-to-date-a-writer/)
-- [the reason why the twins love me](https://lifestyle.allwomenstalk.com/reasons-why-being-a-twin-is-awesome/)
-- [where can i watch the hart of dixie](https://movies.allwomenstalk.com/reasons-why-hart-of-dixie-is-my-favourite-tv-show/)
-- [notman reedus son](https://celebs.allwomenstalk.com/facts-about-norman-reedus-that-will-make-you-love-him-more/)
-- [burberry on sale women's](https://fashion.allwomenstalk.com/reasons-why-burberry-is-awesome/)
-- [why is alvin ailey important](https://lifestyle.allwomenstalk.com/reasons-to-see-an-alvin-ailey-american-dance-theater-performance/)
 - [girl meets love](https://movies.allwomenstalk.com/reasons-to-be-excited-for-girl-meets-world/)
 - [maximalist eyeshadow blinged](https://movies.allwomenstalk.com/awesome-reasons-to-watch-supernatural-if-you-dont-yet/)
+- [dating a writer](https://love.allwomenstalk.com/sweet-reasons-to-date-a-writer/)
+- [the reason why the twins love me](https://lifestyle.allwomenstalk.com/reasons-why-being-a-twin-is-awesome/)
+- [why is alvin ailey important](https://lifestyle.allwomenstalk.com/reasons-to-see-an-alvin-ailey-american-dance-theater-performance/)
+- [notman reedus son](https://celebs.allwomenstalk.com/facts-about-norman-reedus-that-will-make-you-love-him-more/)
+- [why was the 90s so good](https://lifestyle.allwomenstalk.com/reasons-why-the-90s-were-the-best/)
+- [burberry on sale women's](https://fashion.allwomenstalk.com/reasons-why-burberry-is-awesome/)
+- [flirty wine captions](https://food.allwomenstalk.com/excellent-reasons-to-love-red-wine/)
+- [where can i watch the hart of dixie](https://movies.allwomenstalk.com/reasons-why-hart-of-dixie-is-my-favourite-tv-show/)
 - [5 Reasons to Read Twilight ...](https://twilight.allwomenstalk.com/5-reasons-to-read-twilight/)
 - [5 Reasons the Book is Better than the Movie ...](https://twilight.allwomenstalk.com/5-reasons-the-book-is-better-than-the-movie/)
 

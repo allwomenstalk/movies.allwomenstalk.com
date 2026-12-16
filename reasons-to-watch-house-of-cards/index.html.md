@@ -42,16 +42,16 @@ This look at the sick and twisted things Senator Underwood, his wife, and many o
 
 ## Related Posts
 
-- [demi lovato neon lights tour](https://music.allwomenstalk.com/reasons-i-loved-demis-neon-lights-tour/)
-- [geeks are cool](https://lifestyle.allwomenstalk.com/reasons-why-its-awesome-to-be-a-geek/)
+- [is kerry washington in a sorority](https://celebs.allwomenstalk.com/reasons-to-be-totally-obsessed-with-kerry-washington/)
+- [is ghost adventures fake](https://movies.allwomenstalk.com/reasons-i-love-watching-ghost-adventures/)
+- [francofest](https://movies.allwomenstalk.com/reasons-why-franco-fest-was-the-best-thing-to-have-happened-in-a-while/)
+- [tv shows like orphan black](https://movies.allwomenstalk.com/reasons-why-orphan-black-is-a-show-you-should-be-watching/)
 - [demi lovato voice type](https://music.allwomenstalk.com/reasons-you-should-see-demi-lovato-in-concert/)
 - [7 Awesome Reasons to Love Madelaine Hasson ...](https://celebs.allwomenstalk.com/awesome-reasons-to-love-madelaine-hasson/)
-- [is ghost adventures fake](https://movies.allwomenstalk.com/reasons-i-love-watching-ghost-adventures/)
-- [is kerry washington in a sorority](https://celebs.allwomenstalk.com/reasons-to-be-totally-obsessed-with-kerry-washington/)
+- [geeks are cool](https://lifestyle.allwomenstalk.com/reasons-why-its-awesome-to-be-a-geek/)
 - [tina fey height and weight](https://celebs.allwomenstalk.com/awesome-reasons-to-love-tina-fey/)
+- [demi lovato neon lights tour](https://music.allwomenstalk.com/reasons-i-loved-demis-neon-lights-tour/)
 - [emo adam lambert](https://celebs.allwomenstalk.com/reasons-im-obsessed-with-adam-lambert/)
-- [tv shows like orphan black](https://movies.allwomenstalk.com/reasons-why-orphan-black-is-a-show-you-should-be-watching/)
-- [francofest](https://movies.allwomenstalk.com/reasons-why-franco-fest-was-the-best-thing-to-have-happened-in-a-while/)
 - [7 Reasons to Have Dr. House's Children ...](https://allwomenstalk.com/7-reasons-to-have-dr-houses-children/)
 - [7 Reasons to Watch CSI ...](https://allwomenstalk.com/7-reasons-to-watch-csi/)
 

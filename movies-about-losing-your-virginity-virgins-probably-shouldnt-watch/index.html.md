@@ -55,16 +55,16 @@ Are you willing to tell us if your first time was anything like these virginal e
 
 ## Related Posts
 
-- [breakup blues film](https://movies.allwomenstalk.com/best-movies-to-beat-the-breakup-blues/)
-- [movie with siblings](https://movies.allwomenstalk.com/watch-these-movies-about-sisters-with-your-siblings/)
-- [high school romance comedy movies](https://movies.allwomenstalk.com/romantic-comedies-set-in-high-school/)
-- [best pixar shorts](https://movies.allwomenstalk.com/the-most-adorable-pixar-shorts-ever-created/)
-- [what is considered a chick flick](https://movies.allwomenstalk.com/the-problem-with-chick-flicks/)
 - [acapella movies like pitch perfect](https://movies.allwomenstalk.com/love-pitch-perfect-youll-love-these-movies-too/)
+- [movie with siblings](https://movies.allwomenstalk.com/watch-these-movies-about-sisters-with-your-siblings/)
+- [netnaija romance movies](https://movies.allwomenstalk.com/movies-thatll-encourage-a-make-out-session/)
+- [best pixar shorts](https://movies.allwomenstalk.com/the-most-adorable-pixar-shorts-ever-created/)
+- [high school romance comedy movies](https://movies.allwomenstalk.com/romantic-comedies-set-in-high-school/)
+- [breakup blues film](https://movies.allwomenstalk.com/best-movies-to-beat-the-breakup-blues/)
 - [movies about a chef](https://movies.allwomenstalk.com/films-guaranteed-to-make-you-super-hungry/)
 - [movies for single girls](https://movies.allwomenstalk.com/movies-thatll-make-you-love-the-single-life/)
-- [netnaija romance movies](https://movies.allwomenstalk.com/movies-thatll-encourage-a-make-out-session/)
 - [hot men movie](https://movies.allwomenstalk.com/hot-men-with-accents-star-in-these-thrilling-movies/)
+- [what is considered a chick flick](https://movies.allwomenstalk.com/the-problem-with-chick-flicks/)
 - [5 Reasons You May Not like the Twilight Movie ...](https://twilight.allwomenstalk.com/5-reasons-you-may-not-like-the-twilight-movie/)
 - [19 Common Misconceptions from Movies ...](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
 

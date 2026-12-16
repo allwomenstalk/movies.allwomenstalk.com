@@ -42,16 +42,16 @@ Whenever someone says, "it's not what it looks like," I immediately think it's e
 
 ## Related Posts
 
-- [list of distractions in life](https://health.allwomenstalk.com/major-distractions-in-your-life/)
+- [jenna marbles bra](https://lifestyle.allwomenstalk.com/life-lessons-jenna-marbles-taught-me/)
+- [funny simple pleasures](https://lifestyle.allwomenstalk.com/of-lifes-simple-pleasures/)
+- [is practice makes perfect a truism](https://lifestyle.allwomenstalk.com/truths-to-practice-makes-perfect/)
+- [lebowskis charlotte](https://movies.allwomenstalk.com/lessons-from-the-big-lebowski/)
 - [hello dolly movie soundtrack](https://movies.allwomenstalk.com/things-i-learned-from-hello-dolly/)
 - [social issues teens](https://lifestyle.allwomenstalk.com/issues-teens-face-today/)
-- [lebowskis charlotte](https://movies.allwomenstalk.com/lessons-from-the-big-lebowski/)
-- [penguins facts about love](https://love.allwomenstalk.com/love-lessons-from-penguins/)
-- [which foundation shade is best for wheatish skin](https://makeup.allwomenstalk.com/most-common-foundation-mistakes/)
-- [jenna marbles bra](https://lifestyle.allwomenstalk.com/life-lessons-jenna-marbles-taught-me/)
+- [list of distractions in life](https://health.allwomenstalk.com/major-distractions-in-your-life/)
 - [don't judge a book by its cover netflix](https://movies.allwomenstalk.com/things-i-learned-from-mean-girls/)
-- [is practice makes perfect a truism](https://lifestyle.allwomenstalk.com/truths-to-practice-makes-perfect/)
-- [funny simple pleasures](https://lifestyle.allwomenstalk.com/of-lifes-simple-pleasures/)
+- [which foundation shade is best for wheatish skin](https://makeup.allwomenstalk.com/most-common-foundation-mistakes/)
+- [penguins facts about love](https://love.allwomenstalk.com/love-lessons-from-penguins/)
 - [7 Love Lessons I've Learned from ABC's the Bachelo...](https://allwomenstalk.com/love-lessons-ive-learned-from-abcs-the-bachelorette/)
 - [7 Life Lessons from Awkward ...](https://lifestyle.allwomenstalk.com/life-lessons-from-awkward/)
 

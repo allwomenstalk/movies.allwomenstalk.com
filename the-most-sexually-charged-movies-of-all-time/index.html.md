@@ -42,16 +42,16 @@ What's your favorite steamy movie?
 
 ## Related Posts
 
-- [cutest couples in movies](https://movies.allwomenstalk.com/the-cutest-movie-couples-to-watch-on-valentines-day/)
 - [remakes of tv shows](https://movies.allwomenstalk.com/tv-shows-and-movies-that-definitely-deserve-a-reboot/)
-- [seduces movie](https://movies.allwomenstalk.com/the-sexiest-seduction-scenes-from-movies/)
-- [horror movies you shouldn't watch alone](https://movies.allwomenstalk.com/dont-watch-these-scary-movies-while-youre-alone/)
-- [funny movie scene](https://movies.allwomenstalk.com/the-best-i-quit-moments-from-the-movies/)
-- [films about being single](https://love.allwomenstalk.com/the-best-movies-about-being-single/)
 - [movie that motivates you](https://movies.allwomenstalk.com/movies-thatll-motivate-you-to-be-a-better-person/)
+- [films about being single](https://love.allwomenstalk.com/the-best-movies-about-being-single/)
+- [seduces movie](https://movies.allwomenstalk.com/the-sexiest-seduction-scenes-from-movies/)
 - [good movies to watch when sick](https://movies.allwomenstalk.com/the-best-movies-to-watch-on-a-sick-day/)
 - [country love movies](https://movies.allwomenstalk.com/movies-about-love-that-dont-actually-suck/)
 - [boss tattoo rocky horror](https://beauty.allwomenstalk.com/these-tattoos-will-impress-any-movie-buff/)
+- [cutest couples in movies](https://movies.allwomenstalk.com/the-cutest-movie-couples-to-watch-on-valentines-day/)
+- [horror movies you shouldn't watch alone](https://movies.allwomenstalk.com/dont-watch-these-scary-movies-while-youre-alone/)
+- [funny movie scene](https://movies.allwomenstalk.com/the-best-i-quit-moments-from-the-movies/)
 - [The 7 Best Movie Trilogies Ever ...](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
 - [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 

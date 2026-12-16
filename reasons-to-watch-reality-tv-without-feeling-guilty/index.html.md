@@ -42,16 +42,16 @@ Whether you’ve refused to watch reality TV, or have been secretly watching it 
 
 ## Related Posts
 
-- [divergent ways to watch](https://movies.allwomenstalk.com/reasons-to-be-excited-for-the-divergent-movie/)
-- [watching sherlock](https://movies.allwomenstalk.com/reasons-to-start-watching-sherlock-asap/)
 - [is zendaya nice](https://celebs.allwomenstalk.com/awesome-reasons-to-love-zendaya/)
-- [mindy rock of love](https://celebs.allwomenstalk.com/awesome-reasons-to-love-mindy-kaling/)
-- [emma watson scuba](https://celebs.allwomenstalk.com/reasons-why-emma-watson-is-awesome/)
-- [riche le stylo eye always pink](https://movies.allwomenstalk.com/compelling-reasons-to-jump-on-the-wahlburgers-bandwagon/)
-- [love a girl right little mix](https://music.allwomenstalk.com/awesome-reasons-to-love-little-mix/)
+- [watching sherlock](https://movies.allwomenstalk.com/reasons-to-start-watching-sherlock-asap/)
 - [long distance friendships](https://lifestyle.allwomenstalk.com/awesome-reasons-long-distance-friendships-rock/)
-- [lucy hale with glasses](https://celebs.allwomenstalk.com/reasons-why-lucy-hale-is-bff-material/)
 - [zooey deschanel personality](https://celebs.allwomenstalk.com/awesome-reasons-you-should-love-zooey-deschanel/)
+- [mindy rock of love](https://celebs.allwomenstalk.com/awesome-reasons-to-love-mindy-kaling/)
+- [love a girl right little mix](https://music.allwomenstalk.com/awesome-reasons-to-love-little-mix/)
+- [emma watson scuba](https://celebs.allwomenstalk.com/reasons-why-emma-watson-is-awesome/)
+- [divergent ways to watch](https://movies.allwomenstalk.com/reasons-to-be-excited-for-the-divergent-movie/)
+- [riche le stylo eye always pink](https://movies.allwomenstalk.com/compelling-reasons-to-jump-on-the-wahlburgers-bandwagon/)
+- [lucy hale with glasses](https://celebs.allwomenstalk.com/reasons-why-lucy-hale-is-bff-material/)
 - [10 Guilty TV Pleasures ...](https://lifestyle.allwomenstalk.com/guilty-tv-pleasures/)
 - [7 Brilliant Reasons to Watch Jersey Shore ...](https://lifestyle.allwomenstalk.com/brilliant-reasons-to-watch-jersey-shore/)
 

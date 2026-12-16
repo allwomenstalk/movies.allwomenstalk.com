@@ -34,14 +34,14 @@ These are just a few examples of times that Iris West helped save the day on The
 
 ## Related Posts
 
-- [60s spider-man memes](https://funny.allwomenstalk.com/spiderman-memes/)
-- [tv show married to medicine](https://movies.allwomenstalk.com/how-married-to-medicine-surpassed-real-housewives/)
 - [sayings for kindness rocks](https://diy.allwomenstalk.com/origin-of-the-kindness-rocks-project/)
-- [luke perry 90s](https://celebs.allwomenstalk.com/a-goodbye-message-to-dylan-mckay-luke-perry/)
-- [game of thrones arts](https://movies.allwomenstalk.com/game-of-thrones-art/)
-- [if i should grow frail poem](https://inspiration.allwomenstalk.com/the-last-battle-poem/)
-- [michael jackson problems](https://celebs.allwomenstalk.com/the-michael-jackson-problem/)
 - [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/magical-sensations-of-autumn/)
+- [game of thrones arts](https://movies.allwomenstalk.com/game-of-thrones-art/)
+- [luke perry 90s](https://celebs.allwomenstalk.com/a-goodbye-message-to-dylan-mckay-luke-perry/)
+- [michael jackson problems](https://celebs.allwomenstalk.com/the-michael-jackson-problem/)
+- [tv show married to medicine](https://movies.allwomenstalk.com/how-married-to-medicine-surpassed-real-housewives/)
+- [60s spider-man memes](https://funny.allwomenstalk.com/spiderman-memes/)
+- [if i should grow frail poem](https://inspiration.allwomenstalk.com/the-last-battle-poem/)
 - [allwomentalk](https://allwomenstalk.com/legacy-of-lost-laundry-socks/)
 - [mysterious love facts](https://love.allwomenstalk.com/love-moves-in-mysterious-ways/)
 - [8 Inspirational Personalities Who Have Overcome th...](https://celebs.allwomenstalk.com/8-inspirational-personalities-who-have-overcome-the-odds/)

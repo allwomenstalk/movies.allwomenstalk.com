@@ -56,16 +56,16 @@ Drama, intrigue, romance, battles and fabulous costumes – what do you enjoy mo
 
 ## Related Posts
 
-- [glamorous homes](https://movies.allwomenstalk.com/gorgeous-homes-in-movies-worth-envying/)
+- [old long movie names](https://movies.allwomenstalk.com/movies-with-incredibly-long-titles/)
+- [popcorn fun facts](https://food.allwomenstalk.com/fun-popcorn-facts-for-your-next-movie-night/)
 - [movies set in south of france](https://movies.allwomenstalk.com/fantastic-films-to-watch-before-visiting-france/)
 - [movies with one syllable titles](https://movies.allwomenstalk.com/movies-with-one-word-titles/)
-- [popcorn fun facts](https://food.allwomenstalk.com/fun-popcorn-facts-for-your-next-movie-night/)
-- [hot man movie](https://funny.allwomenstalk.com/funny-movies-with-hot-actors/)
-- [movies about world war 1](https://movies.allwomenstalk.com/movies-about-world-war-i/)
 - [movies where actors really did it](https://movies.allwomenstalk.com/movies-featuring-real-life-related-actors/)
-- [old long movie names](https://movies.allwomenstalk.com/movies-with-incredibly-long-titles/)
-- [movies that were surprisingly good](https://movies.allwomenstalk.com/movies-that-were-surprisingly-successful/)
+- [hot man movie](https://funny.allwomenstalk.com/funny-movies-with-hot-actors/)
 - [are nick nolte and robert redford friends](https://movies.allwomenstalk.com/robert-redford-movies-that-prove-he-is-a-masterful-actor/)
+- [glamorous homes](https://movies.allwomenstalk.com/gorgeous-homes-in-movies-worth-envying/)
+- [movies about world war 1](https://movies.allwomenstalk.com/movies-about-world-war-i/)
+- [movies that were surprisingly good](https://movies.allwomenstalk.com/movies-that-were-surprisingly-successful/)
 - [8 Colin Firth Movies I Can't Get Enough of ...](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
 - [8 Classic British Movies ...](https://movies.allwomenstalk.com/classic-british-movies/)
 

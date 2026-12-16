@@ -32,16 +32,16 @@ Different types of women (including the single dad playing the mom role), differ
 
 ## Related Posts
 
-- [what movies need a sequel](https://movies.allwomenstalk.com/movies-that-need-a-sequel/)
 - [top 5 love movies](https://love.allwomenstalk.com/things-that-happen-in-romantic-movies-we-wish-were-real/)
+- [horror movie addict](https://movies.allwomenstalk.com/lesser-known-horror-movies-every-horror-addict-will-love/)
+- [break time tv](https://movies.allwomenstalk.com/netflix-shows-to-watch-on-your-lunch-break/)
+- [watch movies in car](https://movies.allwomenstalk.com/best-car-movies-for-date-night/)
 - [scary scenes from movies](https://movies.allwomenstalk.com/scary-movie-moments/)
 - [woody allen manhattan](https://movies.allwomenstalk.com/realism-in-woody-allens-movie-manhattan/)
-- [break time tv](https://movies.allwomenstalk.com/netflix-shows-to-watch-on-your-lunch-break/)
-- [movies for the month of november](https://movies.allwomenstalk.com/movies-to-watch-in-november/)
 - [romcoms to watch](https://movies.allwomenstalk.com/romcoms-to-watch-during-the-holidays/)
+- [movies for the month of november](https://movies.allwomenstalk.com/movies-to-watch-in-november/)
 - [2007 romantic movies](https://movies.allwomenstalk.com/romantic-movies-for-a-solo-night-in/)
-- [watch movies in car](https://movies.allwomenstalk.com/best-car-movies-for-date-night/)
-- [horror movie addict](https://movies.allwomenstalk.com/lesser-known-horror-movies-every-horror-addict-will-love/)
+- [what movies need a sequel](https://movies.allwomenstalk.com/movies-that-need-a-sequel/)
 - [8 Inspiring Family Films ...](https://movies.allwomenstalk.com/inspiring-family-films/)
 - [8 Great Family Movies ...](https://allwomenstalk.com/8-great-family-movies/)
 

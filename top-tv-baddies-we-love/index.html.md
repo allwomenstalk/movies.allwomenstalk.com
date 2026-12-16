@@ -42,16 +42,16 @@ There are so many characters that can be considered baddies and it is not hard f
 
 ## Related Posts
 
-- [celebrity overexposure](https://celebs.allwomenstalk.com/overexposed-celebrities-im-sick-of/)
-- [famous person who learned from their mistakes](https://celebs.allwomenstalk.com/celebrities-who-blew-it-and-how-not-to-repeat-their-mistakes/)
-- [hot irish actor](https://celebs.allwomenstalk.com/most-talented-irish-actors/)
-- [famous couples in tv](https://movies.allwomenstalk.com/of-the-best-tv-couples/)
 - [famous tv show families](https://movies.allwomenstalk.com/famous-tv-families/)
-- [girl celeb crushes](https://movies.allwomenstalk.com/celebrity-girl-crushes-on-tv/)
-- [role models for teenagers](https://celebs.allwomenstalk.com/best-tv-teen-role-models/)
-- [teen role model](https://celebs.allwomenstalk.com/good-celebrity-teen-role-models/)
-- [engaged celebrities](https://wedding.allwomenstalk.com/recently-engaged-celebrities/)
+- [celebrity overexposure](https://celebs.allwomenstalk.com/overexposed-celebrities-im-sick-of/)
+- [famous couples in tv](https://movies.allwomenstalk.com/of-the-best-tv-couples/)
+- [hot irish actor](https://celebs.allwomenstalk.com/most-talented-irish-actors/)
 - [who looks like cillian murphy](https://lifestyle.allwomenstalk.com/famous-introverts/)
+- [famous person who learned from their mistakes](https://celebs.allwomenstalk.com/celebrities-who-blew-it-and-how-not-to-repeat-their-mistakes/)
+- [girl celeb crushes](https://movies.allwomenstalk.com/celebrity-girl-crushes-on-tv/)
+- [engaged celebrities](https://wedding.allwomenstalk.com/recently-engaged-celebrities/)
+- [teen role model](https://celebs.allwomenstalk.com/good-celebrity-teen-role-models/)
+- [role models for teenagers](https://celebs.allwomenstalk.com/best-tv-teen-role-models/)
 - [7 of My Favorite Bridezillas from TV ...](https://wedding.allwomenstalk.com/7-of-my-favorite-bridezillas-from-tv/)
 - [10 Celebrities We Love to Hate ...](https://allwomenstalk.com/top-8-most-loved-celebrities/)
 

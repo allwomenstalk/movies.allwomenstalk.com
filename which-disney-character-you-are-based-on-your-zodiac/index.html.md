@@ -86,16 +86,16 @@ Can you think of which other Disney heroines who match your star sign?
 
 ## Related Posts
 
-- [aquarius cake ideas](https://food.allwomenstalk.com/choose-the-right-cupcake-based-on-your-star-sign/)
-- [sweetest zodiac signs](https://love.allwomenstalk.com/the-sweetest-thing-your-zodiac-says-you-want-to-hear/)
 - [zodiac sign positions](https://love.allwomenstalk.com/which-sexual-position-should-you-try-based-on-your-zodiac-sign/)
+- [sweetest zodiac signs](https://love.allwomenstalk.com/the-sweetest-thing-your-zodiac-says-you-want-to-hear/)
 - [taurus hair colour](https://hair.allwomenstalk.com/the-absolute-perfect-hair-color-for-you-based-on-star-sign/)
-- [what is gemini's superpower](https://lifestyle.allwomenstalk.com/let-the-stars-reveal-your-secret-superpower-based-on-your-zodiac/)
-- [which zodiac sign has the cutest smile](https://lifestyle.allwomenstalk.com/this-is-cutest-thing-about-you-according-to-your-star-sign/)
-- [where do aries like to be kissed](https://love.allwomenstalk.com/the-secrets-to-how-he-kisses-based-on-his-zodiac/)
-- [zodiac signs breakfast](https://food.allwomenstalk.com/the-best-breakfast-for-your-zodiac/)
+- [aquarius cake ideas](https://food.allwomenstalk.com/choose-the-right-cupcake-based-on-your-star-sign/)
 - [zodiac signs as emotions](https://inspiration.allwomenstalk.com/how-your-zodiac-expresses-emotions/)
+- [which zodiac sign has the cutest smile](https://lifestyle.allwomenstalk.com/this-is-cutest-thing-about-you-according-to-your-star-sign/)
+- [zodiac signs breakfast](https://food.allwomenstalk.com/the-best-breakfast-for-your-zodiac/)
+- [what is gemini's superpower](https://lifestyle.allwomenstalk.com/let-the-stars-reveal-your-secret-superpower-based-on-your-zodiac/)
 - [underestimate what you can do in a year](https://inspiration.allwomenstalk.com/the-things-people-underestimate-about-you-based-on-your-star-sign/)
+- [where do aries like to be kissed](https://love.allwomenstalk.com/the-secrets-to-how-he-kisses-based-on-his-zodiac/)
 - [Disney Characters Who Would Make the Best Dates .....](https://movies.allwomenstalk.com/disney-characters-who-would-make-the-best-dates/)
 - [Which Sin is Yours Based on Your Zodiac Sign? ...](https://lifestyle.allwomenstalk.com/which-sin-is-yours-based-on-your-zodiac-sign/)
 

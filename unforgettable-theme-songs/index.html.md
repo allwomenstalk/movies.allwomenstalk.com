@@ -42,15 +42,15 @@ Well, now that I have "The Fresh Prince of Bel-Air" theme song stuck in my head 
 
 ## Related Posts
 
-- [best ed sheeran song lyrics](https://celebs.allwomenstalk.com/best-ed-sheeran-lyrics/)
-- [bruno mars best dance song](https://lifestyle.allwomenstalk.com/dance-songs-to-run-to/)
-- [upbeat cheer songs](https://lifestyle.allwomenstalk.com/songs-to-cheer-you-up/)
-- [good songs 2012](https://lifestyle.allwomenstalk.com/new-songs-on-my-running-playlist/)
+- [musical comedians](https://celebs.allwomenstalk.com/musical-comedians-worth-listening-to/)
 - [romantic songs 2012](https://lifestyle.allwomenstalk.com/songs-of-that-i-love/)
+- [best ed sheeran song lyrics](https://celebs.allwomenstalk.com/best-ed-sheeran-lyrics/)
+- [dad and daughter dance songs wedding](https://wedding.allwomenstalk.com/father-and-daughter-wedding-dance-songs/)
+- [good songs 2012](https://lifestyle.allwomenstalk.com/new-songs-on-my-running-playlist/)
+- [upbeat cheer songs](https://lifestyle.allwomenstalk.com/songs-to-cheer-you-up/)
 - [clean good songs](https://lifestyle.allwomenstalk.com/songs-to-clean-your-house-to/)
 - [solo dance styles](https://lifestyle.allwomenstalk.com/dances-everyone-should-know/)
-- [musical comedians](https://celebs.allwomenstalk.com/musical-comedians-worth-listening-to/)
-- [dad and daughter dance songs wedding](https://wedding.allwomenstalk.com/father-and-daughter-wedding-dance-songs/)
+- [bruno mars best dance song](https://lifestyle.allwomenstalk.com/dance-songs-to-run-to/)
 - [songs to win your ex back](https://love.allwomenstalk.com/best-songs-to-get-over-your-ex/)
 - [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 - [7 Unforgettable John Williams Soundtracks ...](https://movies.allwomenstalk.com/unforgettable-john-williams-soundtracks/)

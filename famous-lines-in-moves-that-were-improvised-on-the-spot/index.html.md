@@ -70,16 +70,16 @@ This article was written in collaboration with editor Vladlena Lee.
 
 ## Related Posts
 
-- [cliches in writing](https://lifestyle.allwomenstalk.com/overused-cliches-to-avoid-when-writing/)
 - [talkers](https://lifestyle.allwomenstalk.com/most-entertaining-types-of-talkers/)
-- [how to pronounce billerica ma](https://travel.allwomenstalk.com/towns-in-massachusetts-youve-been-mispronouncing/)
-- [victorian english words](https://lifestyle.allwomenstalk.com/victorian-words-you-should-add-to-your-vocabulary/)
-- [aleni name meaning](https://parenting.allwomenstalk.com/not-so-common-baby-names-that-are-thankfully-not-strange/)
-- [code name for friends](https://lifestyle.allwomenstalk.com/creative-ways-to-create-nicknames-for-your-friends/)
 - [rare vocabulary words](https://lifestyle.allwomenstalk.com/uncommon-words-to-add-to-your-vocabulary/)
-- [kalology facts](https://lifestyle.allwomenstalk.com/more-words-you-probably-dont-know/)
+- [cliches in writing](https://lifestyle.allwomenstalk.com/overused-cliches-to-avoid-when-writing/)
+- [victorian english words](https://lifestyle.allwomenstalk.com/victorian-words-you-should-add-to-your-vocabulary/)
 - [small boutique ideas](https://lifestyle.allwomenstalk.com/ridiculous-questions-you-hear-as-a-small-boutique-owner/)
 - [nc romeo and juliet law](https://lifestyle.allwomenstalk.com/weird-laws-in-the-united-states-thatll-make-you-laugh/)
+- [code name for friends](https://lifestyle.allwomenstalk.com/creative-ways-to-create-nicknames-for-your-friends/)
+- [how to pronounce billerica ma](https://travel.allwomenstalk.com/towns-in-massachusetts-youve-been-mispronouncing/)
+- [kalology facts](https://lifestyle.allwomenstalk.com/more-words-you-probably-dont-know/)
+- [aleni name meaning](https://parenting.allwomenstalk.com/not-so-common-baby-names-that-are-thankfully-not-strange/)
 - [19 Common Misconceptions from Movies ...](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
 - [7 Romantic Lines from Movies ...](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
 

@@ -74,16 +74,16 @@ Superhero movies are some of the most popular movies these days and it's no surp
 
 ## Related Posts
 
-- [the mentors movie](https://movies.allwomenstalk.com/top-movie-mentors/)
-- [romance movies france](https://movies.allwomenstalk.com/french-films-about-love/)
-- [disney movies with sequels](https://movies.allwomenstalk.com/dreadful-disney-sequels/)
-- [unusual movies](https://movies.allwomenstalk.com/most-unusual-movies-of/)
-- [movies related to international relations](https://movies.allwomenstalk.com/movies-about-international-politics/)
-- [funny movies to watch with mom](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
 - [mean girls musical movie trailor](https://movies.allwomenstalk.com/movies-that-should-be-broadway-musicals/)
-- [why are there so many remakes](https://movies.allwomenstalk.com/reasons-why-its-time-to-stop-movie-remakes/)
-- [best movies to motivate you to workout](https://movies.allwomenstalk.com/movies-to-inspire-you-to-get-fit/)
+- [the mentors movie](https://movies.allwomenstalk.com/top-movie-mentors/)
+- [unusual movies](https://movies.allwomenstalk.com/most-unusual-movies-of/)
+- [disney movies with sequels](https://movies.allwomenstalk.com/dreadful-disney-sequels/)
+- [romance movies france](https://movies.allwomenstalk.com/french-films-about-love/)
+- [movies related to international relations](https://movies.allwomenstalk.com/movies-about-international-politics/)
 - [move you die movie](https://movies.allwomenstalk.com/powerful-movie-scenes-that-will-move-you/)
+- [best movies to motivate you to workout](https://movies.allwomenstalk.com/movies-to-inspire-you-to-get-fit/)
+- [why are there so many remakes](https://movies.allwomenstalk.com/reasons-why-its-time-to-stop-movie-remakes/)
+- [funny movies to watch with mom](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
 - [8 Most Evil Movie Villains of All Time ...](https://movies.allwomenstalk.com/8-most-evil-movie-villains-of-all-time/)
 - [9 Most Iconic Super Heroes ...](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
 

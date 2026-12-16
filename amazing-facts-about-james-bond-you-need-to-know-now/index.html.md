@@ -80,16 +80,16 @@ Now you know some little known facts about James Bond movies that most people do
 
 ## Related Posts
 
-- [Disgusting Things You Didn't Know about Your Booty...](https://health.allwomenstalk.com/disgusting-things-you-didnt-know-about-your-booty/)
-- [facts about christmas cookies](https://food.allwomenstalk.com/facts-about-christmas-cookies-you-never-knew/)
-- [who eats salmon](https://food.allwomenstalk.com/awesome-facts-everyone-who-eats-salmon-needs-to-know/)
-- [blazing saddles paddle ball gif](https://health.allwomenstalk.com/who-knew-these-awesome-facts-about-breasts/)
-- [facts to blow your mind](https://lifestyle.allwomenstalk.com/facts-thatll-blow-your-mind/)
 - [fun facts about proteins](https://diet.allwomenstalk.com/did-you-know-this-about-protein/)
-- [red head and anesthesia](https://hair.allwomenstalk.com/a-few-interesting-facts-about-redheads/)
-- [cosas que pasan en el mundo y no sabemos](https://lifestyle.allwomenstalk.com/huge-things-you-didnt-know-were-happening-in-the-world/)
+- [blazing saddles paddle ball gif](https://health.allwomenstalk.com/who-knew-these-awesome-facts-about-breasts/)
 - [infographics about environment](https://lifestyle.allwomenstalk.com/infographics-to-help-you-understand-environmental-issues/)
 - [site:allwomenstalk.com](https://lifestyle.allwomenstalk.com/cool-things-that-you-definitely-didnt-learn-in-school/)
+- [who eats salmon](https://food.allwomenstalk.com/awesome-facts-everyone-who-eats-salmon-needs-to-know/)
+- [facts to blow your mind](https://lifestyle.allwomenstalk.com/facts-thatll-blow-your-mind/)
+- [Disgusting Things You Didn't Know about Your Booty...](https://health.allwomenstalk.com/disgusting-things-you-didnt-know-about-your-booty/)
+- [facts about christmas cookies](https://food.allwomenstalk.com/facts-about-christmas-cookies-you-never-knew/)
+- [cosas que pasan en el mundo y no sabemos](https://lifestyle.allwomenstalk.com/huge-things-you-didnt-know-were-happening-in-the-world/)
+- [red head and anesthesia](https://hair.allwomenstalk.com/a-few-interesting-facts-about-redheads/)
 - [7 Unique Facts about Diamonds You Did Not Know ...](https://jewelry.allwomenstalk.com/unique-facts-about-diamonds-you-did-not-know/)
 - [10 Little Known Facts about 9/11 ...](https://lifestyle.allwomenstalk.com/interesting-facts-about-911/)
 

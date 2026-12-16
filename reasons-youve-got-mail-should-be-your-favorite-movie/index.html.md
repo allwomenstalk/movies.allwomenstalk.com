@@ -50,16 +50,16 @@ Do you love You’ve Got Mail? What’s your favorite part? I love the email exc
 
 ## Related Posts
 
-- [bastille itunes](https://music.allwomenstalk.com/amazing-reasons-to-love-bastille/)
-- [teen wolf love](https://movies.allwomenstalk.com/reasons-why-you-should-give-teen-wolf-a-chance/)
-- [lorde love club](https://music.allwomenstalk.com/reasons-to-love-lorde-and-get-on-her-team/)
-- [watcharrow](https://movies.allwomenstalk.com/reasons-to-watch-arrow-and-love-it/)
-- [amanda seyfried](https://celebs.allwomenstalk.com/awesome-reasons-to-love-amanda-seyfried/)
-- [orange is the new black season 1 cast](https://movies.allwomenstalk.com/reasons-to-watch-orange-is-the-new-black/)
-- [books like divergent with romance](https://books.allwomenstalk.com/wonderful-reasons-to-read-divergent/)
 - [what film did leonardo dicaprio win an oscar for](https://celebs.allwomenstalk.com/reasons-why-leonardo-dicaprio-deserves-an-oscar/)
 - [neon hitch](https://music.allwomenstalk.com/awesome-reasons-to-love-neon-hitch/)
+- [books like divergent with romance](https://books.allwomenstalk.com/wonderful-reasons-to-read-divergent/)
+- [lorde love club](https://music.allwomenstalk.com/reasons-to-love-lorde-and-get-on-her-team/)
+- [amanda seyfried](https://celebs.allwomenstalk.com/awesome-reasons-to-love-amanda-seyfried/)
+- [watcharrow](https://movies.allwomenstalk.com/reasons-to-watch-arrow-and-love-it/)
+- [bastille itunes](https://music.allwomenstalk.com/amazing-reasons-to-love-bastille/)
 - [awkward. show](https://movies.allwomenstalk.com/reasons-to-love-awkward-and-add-it-to-your-favorites/)
+- [teen wolf love](https://movies.allwomenstalk.com/reasons-why-you-should-give-teen-wolf-a-chance/)
+- [orange is the new black season 1 cast](https://movies.allwomenstalk.com/reasons-to-watch-orange-is-the-new-black/)
 - [5 Reasons Why I Love Twilight ...](https://twilight.allwomenstalk.com/5-reasons-why-i-love-twilight/)
 - [5 Reasons the Book is Better than the Movie ...](https://twilight.allwomenstalk.com/5-reasons-the-book-is-better-than-the-movie/)
 

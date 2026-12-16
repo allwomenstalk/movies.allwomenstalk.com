@@ -42,16 +42,16 @@ Well, there you have it! These are just 7 out of many epic TV bromances. I know 
 
 ## Related Posts
 
-- [best fantasy shows on tv](https://movies.allwomenstalk.com/great-fantasy-shows-for-young-adults/)
-- [good things to watch on yourube](https://lifestyle.allwomenstalk.com/must-watch-youtube-videos-for-when-youre-bored/)
-- [why did topanga break up with cory](https://movies.allwomenstalk.com/ways-cory-and-topanga-ruined-real-life-for-us/)
 - [what movie is playing on syfy right now](https://movies.allwomenstalk.com/syfy-shows-you-need-to-be-watching/)
-- [funny frozen](https://funny.allwomenstalk.com/funny-videos-inspired-by-disneys-frozen/)
-- [watch truly strange](https://fitness.allwomenstalk.com/strange-olympic-sports-that-are-actually-fun-to-watch/)
-- [steve buscemi makeup](https://movies.allwomenstalk.com/career-defining-steve-buscemi-perfomances/)
-- [promise phan](https://makeup.allwomenstalk.com/disney-makeup-transformations-that-are-simply-amazing/)
-- [kids dog cartoons](https://movies.allwomenstalk.com/tolerable-kids-cartoons-to-dvr-right-now/)
+- [good things to watch on yourube](https://lifestyle.allwomenstalk.com/must-watch-youtube-videos-for-when-youre-bored/)
 - [awesome tv shows](https://movies.allwomenstalk.com/entertaining-but-eclectic-tv-series-for-your-next-binge-watch/)
+- [promise phan](https://makeup.allwomenstalk.com/disney-makeup-transformations-that-are-simply-amazing/)
+- [best fantasy shows on tv](https://movies.allwomenstalk.com/great-fantasy-shows-for-young-adults/)
+- [steve buscemi makeup](https://movies.allwomenstalk.com/career-defining-steve-buscemi-perfomances/)
+- [kids dog cartoons](https://movies.allwomenstalk.com/tolerable-kids-cartoons-to-dvr-right-now/)
+- [why did topanga break up with cory](https://movies.allwomenstalk.com/ways-cory-and-topanga-ruined-real-life-for-us/)
+- [watch truly strange](https://fitness.allwomenstalk.com/strange-olympic-sports-that-are-actually-fun-to-watch/)
+- [funny frozen](https://funny.allwomenstalk.com/funny-videos-inspired-by-disneys-frozen/)
 - [7 TV Shows That I Miss Dearly ...](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
 - [8 Best Movie Bromances ...](https://movies.allwomenstalk.com/best-movie-bromances/)
 

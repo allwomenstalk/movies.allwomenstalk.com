@@ -42,16 +42,16 @@ Well, there you have it! These are just seven out of many awesome facts about Pi
 
 ## Related Posts
 
-- [simon cowell style](https://celebs.allwomenstalk.com/things-to-know-about-simon-cowell/)
-- [amazing facts about hair](https://hair.allwomenstalk.com/fun-facts-and-bits-of-trivia-about-hair/)
-- [shocking food facts](https://food.allwomenstalk.com/shocking-facts-about-genetically-modified-food/)
+- [fun facts about mount everest](https://travel.allwomenstalk.com/facts-about-mount-everest/)
+- [new orleans facts](https://lifestyle.allwomenstalk.com/facts-about-the-history-of-the-new-orleans-mardi-gras-celebrations/)
 - [how many hairs are in your eyebrows](https://beauty.allwomenstalk.com/interesting-things-about-your-eyebrows/)
 - [fun facts about eczema](https://skincare.allwomenstalk.com/facts-about-eczema-that-might-surprise-you/)
-- [watch the fault in our stars movie](https://movies.allwomenstalk.com/fun-facts-from-the-fault-in-our-stars-movie/)
-- [new orleans facts](https://lifestyle.allwomenstalk.com/facts-about-the-history-of-the-new-orleans-mardi-gras-celebrations/)
+- [amazing facts about hair](https://hair.allwomenstalk.com/fun-facts-and-bits-of-trivia-about-hair/)
 - [where was the mighty quinn filmed](https://movies.allwomenstalk.com/surprising-things-you-didnt-know-about-pretty-woman/)
-- [fun facts about mount everest](https://travel.allwomenstalk.com/facts-about-mount-everest/)
 - [movies for film buffs](https://movies.allwomenstalk.com/interesting-movie-facts-that-movie-buffs-dont-know/)
+- [shocking food facts](https://food.allwomenstalk.com/shocking-facts-about-genetically-modified-food/)
+- [simon cowell style](https://celebs.allwomenstalk.com/things-to-know-about-simon-cowell/)
+- [watch the fault in our stars movie](https://movies.allwomenstalk.com/fun-facts-from-the-fault-in-our-stars-movie/)
 - [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 - [7 Items of Movie News You're Going to Love ...](https://movies.allwomenstalk.com/items-of-movie-news-youre-going-to-love/)
 

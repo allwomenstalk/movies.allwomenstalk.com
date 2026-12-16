@@ -42,16 +42,16 @@ There you have it! These are just seven out of many reasons why you should watch
 
 ## Related Posts
 
-- [new girl nick's room](https://movies.allwomenstalk.com/reasons-nick-miller-would-make-the-perfect-best-friend/)
-- [the carrie diaries season 2 episode 7](https://movies.allwomenstalk.com/reasons-to-watch-the-carrie-diaries-regardless-of-your-age/)
-- [two broke girls cast](https://movies.allwomenstalk.com/legitimately-funny-reasons-to-watch-2-broke-girls/)
-- [psych show](https://movies.allwomenstalk.com/reasons-you-should-be-binge-watching-psych/)
-- [marshall erickson](https://movies.allwomenstalk.com/reasons-why-youd-want-marshall-eriksen-as-a-best-friend/)
 - [jenna fischer undeclared](https://movies.allwomenstalk.com/reasons-to-watch-and-love-undeclared/)
+- [the carrie diaries season 2 episode 7](https://movies.allwomenstalk.com/reasons-to-watch-the-carrie-diaries-regardless-of-your-age/)
+- [marshall erickson](https://movies.allwomenstalk.com/reasons-why-youd-want-marshall-eriksen-as-a-best-friend/)
 - [why we should watch anime](https://movies.allwomenstalk.com/brilliant-reasons-to-watch-anime/)
-- [you've got mail 2](https://movies.allwomenstalk.com/reasons-youve-got-mail-should-be-your-favorite-movie/)
-- [how tall is blair waldorf](https://teen.allwomenstalk.com/reasons-why-a-little-part-of-all-of-us-wants-to-be-blair-waldorf/)
 - [is modern family a family show](https://movies.allwomenstalk.com/awesome-reasons-to-watch-modern-family/)
+- [new girl nick's room](https://movies.allwomenstalk.com/reasons-nick-miller-would-make-the-perfect-best-friend/)
+- [you've got mail 2](https://movies.allwomenstalk.com/reasons-youve-got-mail-should-be-your-favorite-movie/)
+- [psych show](https://movies.allwomenstalk.com/reasons-you-should-be-binge-watching-psych/)
+- [how tall is blair waldorf](https://teen.allwomenstalk.com/reasons-why-a-little-part-of-all-of-us-wants-to-be-blair-waldorf/)
+- [two broke girls cast](https://movies.allwomenstalk.com/legitimately-funny-reasons-to-watch-2-broke-girls/)
 - [8 Reasons Why I Love Being a Mom ...](https://parenting.allwomenstalk.com/8-reasons-why-i-love-being-a-mom/)
 - [7 Reasons I Love Being a Mommy ...](https://allwomenstalk.com/7-reasons-i-love-being-a-mommy/)
 

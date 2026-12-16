@@ -50,16 +50,16 @@ I always stay up all night for the Oscars ceremony (I’m in the UK so it kicks 
 
 ## Related Posts
 
-- [oscar nominations 2014 best dress](https://celebs.allwomenstalk.com/of-the-best-dressed-celebs-at-the-oscars/)
-- [singers wearing red](https://makeup.allwomenstalk.com/celebrities-wearing-a-red-lip-who-wore-it-best/)
-- [michelle obama myers briggs](https://celebs.allwomenstalk.com/of-michelle-obamas-best-looks/)
-- [figure skating uniforms](https://fashion.allwomenstalk.com/of-the-most-gorgeous-ice-skating-costumes-of-the-sochi-winter-olympics/)
-- [who are divas in music](https://music.allwomenstalk.com/best-musical-divas-in-the-last-decade/)
 - [best dressed couple](https://celebs.allwomenstalk.com/best-dressed-couples-at-the-oscars/)
-- [celebrity skirts](https://celebs.allwomenstalk.com/celebrities-wearing-patent-skirts-who-wore-it-best/)
-- [male celebrities with braids](https://hair.allwomenstalk.com/celebrities-wearing-braids-who-wore-it-best/)
-- [sheer panels dress](https://fashion.allwomenstalk.com/sheer-panel-outfits-that-took-over-the-red-carpet/)
 - [famous band t shirts](https://celebs.allwomenstalk.com/celebrities-wearing-band-t-shirts-who-wore-it-best/)
+- [michelle obama myers briggs](https://celebs.allwomenstalk.com/of-michelle-obamas-best-looks/)
+- [who are divas in music](https://music.allwomenstalk.com/best-musical-divas-in-the-last-decade/)
+- [celebrity skirts](https://celebs.allwomenstalk.com/celebrities-wearing-patent-skirts-who-wore-it-best/)
+- [sheer panels dress](https://fashion.allwomenstalk.com/sheer-panel-outfits-that-took-over-the-red-carpet/)
+- [oscar nominations 2014 best dress](https://celebs.allwomenstalk.com/of-the-best-dressed-celebs-at-the-oscars/)
+- [figure skating uniforms](https://fashion.allwomenstalk.com/of-the-most-gorgeous-ice-skating-costumes-of-the-sochi-winter-olympics/)
+- [singers wearing red](https://makeup.allwomenstalk.com/celebrities-wearing-a-red-lip-who-wore-it-best/)
+- [male celebrities with braids](https://hair.allwomenstalk.com/celebrities-wearing-braids-who-wore-it-best/)
 - [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
 - [Top 7 Romantic Comedies ...](https://movies.allwomenstalk.com/top-romantic-comedies/)
 

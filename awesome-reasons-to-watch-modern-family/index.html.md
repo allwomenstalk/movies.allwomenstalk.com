@@ -42,16 +42,16 @@ So, there you have it! These are just seven out of many reasons why you should w
 
 ## Related Posts
 
-- [you've got mail 2](https://movies.allwomenstalk.com/reasons-youve-got-mail-should-be-your-favorite-movie/)
-- [lorde love club](https://music.allwomenstalk.com/reasons-to-love-lorde-and-get-on-her-team/)
-- [psych show](https://movies.allwomenstalk.com/reasons-you-should-be-binge-watching-psych/)
-- [amanda seyfried](https://celebs.allwomenstalk.com/awesome-reasons-to-love-amanda-seyfried/)
-- [why we should watch anime](https://movies.allwomenstalk.com/brilliant-reasons-to-watch-anime/)
-- [books like divergent with romance](https://books.allwomenstalk.com/wonderful-reasons-to-read-divergent/)
-- [new girl nick's room](https://movies.allwomenstalk.com/reasons-nick-miller-would-make-the-perfect-best-friend/)
 - [neon hitch](https://music.allwomenstalk.com/awesome-reasons-to-love-neon-hitch/)
-- [marshall erickson](https://movies.allwomenstalk.com/reasons-why-youd-want-marshall-eriksen-as-a-best-friend/)
+- [psych show](https://movies.allwomenstalk.com/reasons-you-should-be-binge-watching-psych/)
+- [why we should watch anime](https://movies.allwomenstalk.com/brilliant-reasons-to-watch-anime/)
+- [new girl nick's room](https://movies.allwomenstalk.com/reasons-nick-miller-would-make-the-perfect-best-friend/)
+- [amanda seyfried](https://celebs.allwomenstalk.com/awesome-reasons-to-love-amanda-seyfried/)
 - [what film did leonardo dicaprio win an oscar for](https://celebs.allwomenstalk.com/reasons-why-leonardo-dicaprio-deserves-an-oscar/)
+- [lorde love club](https://music.allwomenstalk.com/reasons-to-love-lorde-and-get-on-her-team/)
+- [books like divergent with romance](https://books.allwomenstalk.com/wonderful-reasons-to-read-divergent/)
+- [you've got mail 2](https://movies.allwomenstalk.com/reasons-youve-got-mail-should-be-your-favorite-movie/)
+- [marshall erickson](https://movies.allwomenstalk.com/reasons-why-youd-want-marshall-eriksen-as-a-best-friend/)
 - [7 Reasons to Watch Commercials ...](https://movies.allwomenstalk.com/7-reasons-to-watch-commercials/)
 - [7 Brilliant Reasons to Watch Jersey Shore ...](https://lifestyle.allwomenstalk.com/brilliant-reasons-to-watch-jersey-shore/)
 

@@ -50,16 +50,16 @@ I don’t know about you, but I definitely didn't expect such gruesome and distu
 
 ## Related Posts
 
-- [horror genre elements](https://movies.allwomenstalk.com/standard-characters-in-almost-every-horror-movie/)
-- [tv shows that make you think](https://movies.allwomenstalk.com/brilliant-tv-shows-that-will-make-you-smarter/)
-- [cope 7tv](https://movies.allwomenstalk.com/tv-show-techniques-that-have-been-overused-and-abused/)
-- [weird talents](https://lifestyle.allwomenstalk.com/creative-talents-that-are-underrated-and-underappreciated/)
-- [inventions that were a mistake](https://lifestyle.allwomenstalk.com/amazing-inventions-that-were-mistakes-come-good/)
+- [best vsauce videos](https://lifestyle.allwomenstalk.com/most-fascinating-and-educational-youtube-channels-you-cant-miss/)
 - [good luck rabbit foot](https://lifestyle.allwomenstalk.com/common-good-luck-charms-and-their-origins/)
 - [did robin hood exist](https://celebs.allwomenstalk.com/amazingly-influential-figures-who-never-actually-existed/)
+- [tv shows that make you think](https://movies.allwomenstalk.com/brilliant-tv-shows-that-will-make-you-smarter/)
+- [cope 7tv](https://movies.allwomenstalk.com/tv-show-techniques-that-have-been-overused-and-abused/)
+- [horror genre elements](https://movies.allwomenstalk.com/standard-characters-in-almost-every-horror-movie/)
 - [i wish it was real](https://lifestyle.allwomenstalk.com/fictitious-things-we-wish-existed-in-real-life/)
+- [weird talents](https://lifestyle.allwomenstalk.com/creative-talents-that-are-underrated-and-underappreciated/)
+- [inventions that were a mistake](https://lifestyle.allwomenstalk.com/amazing-inventions-that-were-mistakes-come-good/)
 - [moving commercials](https://lifestyle.allwomenstalk.com/sad-tv-commercials-guaranteed-to-make-you-cry/)
-- [best vsauce videos](https://lifestyle.allwomenstalk.com/most-fascinating-and-educational-youtube-channels-you-cant-miss/)
 - [Top 10 Disney Animated Films ...](https://bilbr.com/top-disney-animated-films/)
 - [7 Most Loved Disney Characters ...](https://allwomenstalk.com/7-most-loved-disney-characters/)
 

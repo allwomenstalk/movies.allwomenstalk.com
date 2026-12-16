@@ -56,16 +56,16 @@ There are so many more female superheroes to look up to out there; these are mer
 
 ## Related Posts
 
-- [black woman inspirational](https://inspiration.allwomenstalk.com/inspirational-black-women-who-changed-history/)
-- [punk rock singers female](https://music.allwomenstalk.com/rocking-female-fronted-bands/)
-- [oscar mbo child](https://celebs.allwomenstalk.com/female-watch-brand-ambassadors/)
-- [misty copeland feet](https://celebs.allwomenstalk.com/famous-ballerinas-you-should-know/)
-- [lena dunham marilyn monroe](https://celebs.allwomenstalk.com/influential-women-from-tv-film/)
-- [girl role models](https://parenting.allwomenstalk.com/female-role-models-for-your-daughter/)
 - [female celebrities in the 90s](https://celebs.allwomenstalk.com/female-celebrities-who-were-my-role-models-when-i-was-younger/)
+- [carrie bradshaw 80s outfit](https://fashion.allwomenstalk.com/fashionable-female-characters-on-tv-today/)
+- [oscar mbo child](https://celebs.allwomenstalk.com/female-watch-brand-ambassadors/)
+- [lena dunham marilyn monroe](https://celebs.allwomenstalk.com/influential-women-from-tv-film/)
+- [punk rock singers female](https://music.allwomenstalk.com/rocking-female-fronted-bands/)
+- [girl role models](https://parenting.allwomenstalk.com/female-role-models-for-your-daughter/)
+- [black woman inspirational](https://inspiration.allwomenstalk.com/inspirational-black-women-who-changed-history/)
 - [inspirational fictional characters](https://inspiration.allwomenstalk.com/amazing-fictional-women-who-are-inspirational-in-my-life/)
 - [janet esteves mickey mouse](https://lifestyle.allwomenstalk.com/women-with-huge-collections/)
-- [carrie bradshaw 80s outfit](https://fashion.allwomenstalk.com/fashionable-female-characters-on-tv-today/)
+- [misty copeland feet](https://celebs.allwomenstalk.com/famous-ballerinas-you-should-know/)
 - [5 Great Women to Admire...](https://allwomenstalk.com/5-great-women-to-admire/)
 - [7 Legendary Women to Remember ...](https://allwomenstalk.com/7-legendary-women-to-remember/)
 

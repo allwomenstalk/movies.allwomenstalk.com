@@ -54,16 +54,16 @@ These are super fun movies like The Kissing booth that you and your bestie will 
 
 ## Related Posts
 
-- [seventeen 2011 movie](https://movies.allwomenstalk.com/movies-like-the-edge-of-seventeen/)
+- [similar movies to sydney white](https://movies.allwomenstalk.com/movies-like-she-s-the-man/)
 - [modern movies like pride and prejudice](https://movies.allwomenstalk.com/movies-like-pride-and-prejudice/)
-- [american pie rated](https://movies.allwomenstalk.com/movies-like-american-pie/)
 - [movies like stronger](https://movies.allwomenstalk.com/movies-like-me-before-you/)
+- [movie like gone girl](https://movies.allwomenstalk.com/movies-like-gone-girl/)
+- [seventeen 2011 movie](https://movies.allwomenstalk.com/movies-like-the-edge-of-seventeen/)
+- [american pie rated](https://movies.allwomenstalk.com/movies-like-american-pie/)
+- [similar to 500 days of summer](https://movies.allwomenstalk.com/movies-like-500-days-of-summer/)
 - [movie like perks of being a wallflower](https://movies.allwomenstalk.com/movies-like-the-perks-of-being-a-wallflower/)
 - [movies like the favourite](https://movies.allwomenstalk.com/movies-like-the-proposal/)
-- [similar to 500 days of summer](https://movies.allwomenstalk.com/movies-like-500-days-of-summer/)
 - [movies like what is a woman](https://movies.allwomenstalk.com/movies-like-easy-a/)
-- [movie like gone girl](https://movies.allwomenstalk.com/movies-like-gone-girl/)
-- [similar movies to sydney white](https://movies.allwomenstalk.com/movies-like-she-s-the-man/)
 - [8 Comedies to Watch with Your Boyfriend ...](https://movies.allwomenstalk.com/comedies-to-watch-with-your-boyfriend/)
 - [10 Classic High School Movies to Watch with Friend...](https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/)
 

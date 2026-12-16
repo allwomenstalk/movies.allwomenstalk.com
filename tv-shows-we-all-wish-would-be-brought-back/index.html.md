@@ -98,14 +98,14 @@ There are so many memorable shows that are no longer playing, but thankfully for
 
 ## Related Posts
 
-- [Why "Friends" is Still the Best Show out There ...](https://movies.allwomenstalk.com/why-friends-is-still-the-best-show-out-there/)
-- [Short Story: the Bachelorette (Part 2) ...](https://love.allwomenstalk.com/short-story-the-bachelorette-part-2/)
-- [! We Found Waldo ...](https://funny.allwomenstalk.com/look-we-found-waldo/)
-- [Short Story: the Bachelorette (Part 4) ...](https://love.allwomenstalk.com/short-story-the-bachelorette-part-4/)
 - [This Week's Challenge: #BestBondMoment! ...](https://lifestyle.allwomenstalk.com/this-week-challenge-bestbondmoment/)
+- [! We Found Waldo ...](https://funny.allwomenstalk.com/look-we-found-waldo/)
 - [The New Dating Site for Disney Lovers ...](https://love.allwomenstalk.com/the-new-dating-site-for-disney-lovers/)
+- [Why "Friends" is Still the Best Show out There ...](https://movies.allwomenstalk.com/why-friends-is-still-the-best-show-out-there/)
 - [Short Story: the Bachelorette (Part 3) ...](https://7fun.net/short-story-the-bachelorette-part-3/)
 - [The Most Anticipated Video Games of 2016 ...](https://lifestyle.allwomenstalk.com/the-most-anticipated-video-games-of/)
+- [Short Story: the Bachelorette (Part 2) ...](https://love.allwomenstalk.com/short-story-the-bachelorette-part-2/)
+- [Short Story: the Bachelorette (Part 4) ...](https://love.allwomenstalk.com/short-story-the-bachelorette-part-4/)
 - [Coming out Secrets from the LGBT ...](https://lifestyle.allwomenstalk.com/coming-out-secrets-from-the-lgbt/)
 - [Short Story: Dancing in the Sky ...](https://love.allwomenstalk.com/short-story-dancing-in-the-sky/)
 - [7 TV Shows That I Miss Dearly ...](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)

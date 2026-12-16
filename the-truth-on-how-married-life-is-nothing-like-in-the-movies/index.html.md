@@ -50,16 +50,16 @@ Can you think of any other movie marriage myths you'd like to dispel? Or are the
 
 ## Related Posts
 
-- [7 Things You Need to do during the Holidays to Fin...](https://love.allwomenstalk.com/things-you-need-to-do-during-the-holidays-to-find-out-if-bae-is-a-keeper/)
-- [9 Thoughts You Shouldn't Have about Your Partner, ...](https://love.allwomenstalk.com/thoughts-you-shouldnt-have-about-your-partner-no-matter-what/)
-- [I'm Bad at Expressing My Emotions , You Should Kno...](https://love.allwomenstalk.com/im-bad-at-expressing-my-emotions-you-should-know-that-before-dating-me/)
+- [21st Century Rules of Dating Everyone Knows and Fo...](https://love.allwomenstalk.com/21st-century-rules-of-dating-everyone-knows-and-follows/)
 - [how to keep a relationship forever](https://love.allwomenstalk.com/the-best-steps-to-take-for-a-relationship-youll-value-forever/)
 - [a gentleman's guide to old-fashioned dating](https://love.allwomenstalk.com/old-fashioned-dating-habits-we-should-make-trendy-again-for-sure/)
-- [vivian boyack](https://love.allwomenstalk.com/couples-who-prove-love-doesnt-age/)
-- [21st Century Rules of Dating Everyone Knows and Fo...](https://love.allwomenstalk.com/21st-century-rules-of-dating-everyone-knows-and-follows/)
-- [9 Laws of Attraction for Women Looking for Their S...](https://love.allwomenstalk.com/laws-of-attraction-for-women-looking-for-their-soulmate/)
-- [Best Relationship Advice Ever for People Who Are R...](https://love.allwomenstalk.com/best-relationship-advice-ever-for-people-who-are-realists-in-life/)
 - [The 10 Commandments of Happy Relationships ...](https://love.allwomenstalk.com/the-commandments-of-happy-relationships/)
+- [Best Relationship Advice Ever for People Who Are R...](https://love.allwomenstalk.com/best-relationship-advice-ever-for-people-who-are-realists-in-life/)
+- [I'm Bad at Expressing My Emotions , You Should Kno...](https://love.allwomenstalk.com/im-bad-at-expressing-my-emotions-you-should-know-that-before-dating-me/)
+- [9 Laws of Attraction for Women Looking for Their S...](https://love.allwomenstalk.com/laws-of-attraction-for-women-looking-for-their-soulmate/)
+- [vivian boyack](https://love.allwomenstalk.com/couples-who-prove-love-doesnt-age/)
+- [9 Thoughts You Shouldn't Have about Your Partner, ...](https://love.allwomenstalk.com/thoughts-you-shouldnt-have-about-your-partner-no-matter-what/)
+- [7 Things You Need to do during the Holidays to Fin...](https://love.allwomenstalk.com/things-you-need-to-do-during-the-holidays-to-find-out-if-bae-is-a-keeper/)
 - [Marriage Does Not Always Equate to Romance...](https://celebs.allwomenstalk.com/marriage-does-not-always-equate-to-romance/)
 - [The Truth behind a Good Marriage ...](https://allwomenstalk.com/the-truth-behind-a-good-marriage/)
 

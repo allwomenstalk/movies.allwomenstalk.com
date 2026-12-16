@@ -70,16 +70,16 @@ All of these men are incredibly good looking and have the acting talent on top o
 
 ## Related Posts
 
-- [9 Obnoxious Celebrities Who Really Need to Go Back...](https://celebs.allwomenstalk.com/obnoxious-celebrities-who-really-need-to-go-back-to-charm-school/)
-- [black haired female actresses](https://celebs.allwomenstalk.com/funniest-female-actresses-in-hollywood/)
-- [nicole richies biological parents](https://celebs.allwomenstalk.com/celebrities-who-were-adopted-that-you-probably-didnt-know-of/)
-- [laguna beach food](https://celebs.allwomenstalk.com/laguna-beach-celebrities-and-where-they-are-now/)
-- [weird looking actresses](https://celebs.allwomenstalk.com/adorkable-celebrities-you-cant-help-but-love/)
-- [role model celebrity](https://celebs.allwomenstalk.com/awesome-celebrity-moms-that-are-great-role-models/)
 - [celebrity stunt meaning](https://celebs.allwomenstalk.com/worst-celebrity-publicity-stunts-we-have-ever-seen/)
+- [role model celebrity](https://celebs.allwomenstalk.com/awesome-celebrity-moms-that-are-great-role-models/)
+- [black haired female actresses](https://celebs.allwomenstalk.com/funniest-female-actresses-in-hollywood/)
 - [stylish celebrities](https://fashion.allwomenstalk.com/stylish-celebrities-under-20-who-have-style-beyond-their-years/)
 - [florence welch haircut](https://hair.allwomenstalk.com/of-the-best-bangs-in-hollywood/)
 - [ginger denial midnight](https://celebs.allwomenstalk.com/of-the-most-amazing-redhead-celebrities/)
+- [weird looking actresses](https://celebs.allwomenstalk.com/adorkable-celebrities-you-cant-help-but-love/)
+- [9 Obnoxious Celebrities Who Really Need to Go Back...](https://celebs.allwomenstalk.com/obnoxious-celebrities-who-really-need-to-go-back-to-charm-school/)
+- [nicole richies biological parents](https://celebs.allwomenstalk.com/celebrities-who-were-adopted-that-you-probably-didnt-know-of/)
+- [laguna beach food](https://celebs.allwomenstalk.com/laguna-beach-celebrities-and-where-they-are-now/)
 - [The Top 10 Leading Men of All Time ...](https://movies.allwomenstalk.com/the-top-leading-men-of-all-time/)
 - [10 Hottest Men in Hollywood ...](https://celebs.allwomenstalk.com/hottest-men-in-hollywood/)
 

@@ -56,16 +56,16 @@ I love watching funny women on TV, as they make jokes about things all women can
 
 ## Related Posts
 
-- [maritoni fernandez cancer survivor](https://health.allwomenstalk.com/inspiring-breast-cancer-survivors/)
-- [why we need feminism](https://lifestyle.allwomenstalk.com/recent-events-that-show-us-why-we-still-need-feminism/)
 - [thoughts on feminism](https://lifestyle.allwomenstalk.com/thoughts-about-feminism-that-are-perfectly-fine/)
-- [curvy female athletes](https://fitness.allwomenstalk.com/of-the-fittest-women-in-the-world-and-how-they-achieved-this-status/)
 - [queens beyond beauty](https://beauty.allwomenstalk.com/women-who-went-beyond-being-beauty-queens/)
+- [curvy female athletes](https://fitness.allwomenstalk.com/of-the-fittest-women-in-the-world-and-how-they-achieved-this-status/)
 - [top characters in game of thrones](https://movies.allwomenstalk.com/most-fabulous-female-characters-in-game-of-thrones/)
-- [spunk movie](https://movies.allwomenstalk.com/female-movie-characters-with-spunk/)
-- [fangirl things](https://movies.allwomenstalk.com/different-types-of-fangirls-you-will-encounter/)
 - [love majewski](https://movies.allwomenstalk.com/outrageous-women-from-vh1s-mob-wives/)
+- [why we need feminism](https://lifestyle.allwomenstalk.com/recent-events-that-show-us-why-we-still-need-feminism/)
+- [spunk movie](https://movies.allwomenstalk.com/female-movie-characters-with-spunk/)
 - [different definitions of feminism](https://inspiration.allwomenstalk.com/different-definitions-of-feminism-that-will-empower-you/)
+- [maritoni fernandez cancer survivor](https://health.allwomenstalk.com/inspiring-breast-cancer-survivors/)
+- [fangirl things](https://movies.allwomenstalk.com/different-types-of-fangirls-you-will-encounter/)
 - [13 Sexiest Funny Stars ...](https://allwomenstalk.com/13-sexiest-funny-stars/)
 - [8 Favorite TV Moms ...](https://allwomenstalk.com/top-8-favorite-tv-moms/)
 

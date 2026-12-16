@@ -55,15 +55,15 @@ Here’s another female superhero who doesn’t get much attention. Batgirl, AKA
 ## Related Posts
 
 - [female immigrants](https://inspiration.allwomenstalk.com/female-immigrants-making-america-great/)
-- [2 types of women](https://lifestyle.allwomenstalk.com/types-of-women-according-to-psychology/)
-- [game of throne heroine](https://movies.allwomenstalk.com/kick-ass-got-heroines/)
-- [barbie sheroes](https://inspiration.allwomenstalk.com/who-are-the-barbie-sheroes/)
-- [genius women](https://inspiration.allwomenstalk.com/genius-women-everyone-should-know-about/)
-- [joram friedman](https://books.allwomenstalk.com/foundational-female-writers-every-woman-should-know/)
-- [support other women](https://inspiration.allwomenstalk.com/ways-to-support-other-women/)
 - [what makes you a strong woman](https://inspiration.allwomenstalk.com/what-makes-a-strong-woman/)
-- [business boss woman](https://money.allwomenstalk.com/inspirational-lady-bosses/)
+- [support other women](https://inspiration.allwomenstalk.com/ways-to-support-other-women/)
 - [bridget jones quotes](https://funny.allwomenstalk.com/why-every-woman-really-is-bridget-jones/)
+- [barbie sheroes](https://inspiration.allwomenstalk.com/who-are-the-barbie-sheroes/)
+- [joram friedman](https://books.allwomenstalk.com/foundational-female-writers-every-woman-should-know/)
+- [2 types of women](https://lifestyle.allwomenstalk.com/types-of-women-according-to-psychology/)
+- [business boss woman](https://money.allwomenstalk.com/inspirational-lady-bosses/)
+- [genius women](https://inspiration.allwomenstalk.com/genius-women-everyone-should-know-about/)
+- [game of throne heroine](https://movies.allwomenstalk.com/kick-ass-got-heroines/)
 - [7 Top Action Heros ...](https://movies.allwomenstalk.com/7-top-action-heros/)
 - [9 Most Iconic Super Heroes ...](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
 

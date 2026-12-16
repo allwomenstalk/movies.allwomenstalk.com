@@ -54,16 +54,16 @@ The best TV couples are the ones that make us laugh, cry, and get angry, happy, 
 
 ## Related Posts
 
-- [famous tv show families](https://movies.allwomenstalk.com/famous-tv-families/)
-- [celebrity overexposure](https://celebs.allwomenstalk.com/overexposed-celebrities-im-sick-of/)
+- [engaged celebrities](https://wedding.allwomenstalk.com/recently-engaged-celebrities/)
+- [when love crossed over](https://movies.allwomenstalk.com/movie-stars-that-crossed-over-to-tv/)
 - [girl celeb crushes](https://movies.allwomenstalk.com/celebrity-girl-crushes-on-tv/)
 - [hot irish actor](https://celebs.allwomenstalk.com/most-talented-irish-actors/)
-- [when love crossed over](https://movies.allwomenstalk.com/movie-stars-that-crossed-over-to-tv/)
-- [teen role model](https://celebs.allwomenstalk.com/good-celebrity-teen-role-models/)
-- [worst relationship advice](https://celebs.allwomenstalk.com/celebrities-whod-give-you-the-worst-relationship-advice-ever/)
-- [who looks like cillian murphy](https://lifestyle.allwomenstalk.com/famous-introverts/)
-- [engaged celebrities](https://wedding.allwomenstalk.com/recently-engaged-celebrities/)
 - [role models for teenagers](https://celebs.allwomenstalk.com/best-tv-teen-role-models/)
+- [famous tv show families](https://movies.allwomenstalk.com/famous-tv-families/)
+- [worst relationship advice](https://celebs.allwomenstalk.com/celebrities-whod-give-you-the-worst-relationship-advice-ever/)
+- [celebrity overexposure](https://celebs.allwomenstalk.com/overexposed-celebrities-im-sick-of/)
+- [teen role model](https://celebs.allwomenstalk.com/good-celebrity-teen-role-models/)
+- [who looks like cillian murphy](https://lifestyle.allwomenstalk.com/famous-introverts/)
 - [The Top 10 Leading Men of All Time ...](https://movies.allwomenstalk.com/the-top-leading-men-of-all-time/)
 - [Top 10 TV Dramas ...](https://movies.allwomenstalk.com/top-tv-dramas/)
 

@@ -42,16 +42,16 @@ Goodness, there are some fantastic musicals out there. This list spans the decad
 
 ## Related Posts
 
-- [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
-- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
-- [why are there so many remakes](https://movies.allwomenstalk.com/reasons-why-its-time-to-stop-movie-remakes/)
-- [unusual movies](https://movies.allwomenstalk.com/most-unusual-movies-of/)
-- [netflix caught out](https://movies.allwomenstalk.com/tv-shows-on-netflix-to-catch-up-on/)
 - [best musical autobiographies](https://lifestyle.allwomenstalk.com/interesting-musical-biographies/)
-- [the mentors movie](https://movies.allwomenstalk.com/top-movie-mentors/)
-- [walker hayes jawline](https://movies.allwomenstalk.com/top-superhero-movies/)
 - [movies related to international relations](https://movies.allwomenstalk.com/movies-about-international-politics/)
+- [netflix caught out](https://movies.allwomenstalk.com/tv-shows-on-netflix-to-catch-up-on/)
+- [why are there so many remakes](https://movies.allwomenstalk.com/reasons-why-its-time-to-stop-movie-remakes/)
+- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
+- [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
+- [walker hayes jawline](https://movies.allwomenstalk.com/top-superhero-movies/)
+- [the mentors movie](https://movies.allwomenstalk.com/top-movie-mentors/)
 - [romance movies france](https://movies.allwomenstalk.com/french-films-about-love/)
+- [unusual movies](https://movies.allwomenstalk.com/most-unusual-movies-of/)
 - [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
 - [9 Musicals I Never Tire of ...](https://movies.allwomenstalk.com/musicals-i-never-tire-of/)
 

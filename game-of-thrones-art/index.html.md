@@ -110,14 +110,14 @@ How stunning are these pieces of artwork! Which one's your favourite?
 
 ## Related Posts
 
-- [allwomentalk](https://allwomenstalk.com/legacy-of-lost-laundry-socks/)
 - [If Only Liberace Could Have Been Here ...](https://allwomenstalk.com/if-only-liberace-could-have-been-here/)
+- [The Morning after ...](https://allwomenstalk.com/the-morning-after-in-my-bag/)
+- [Blogdorf Goodman 101 ...](https://allwomenstalk.com/blogdorf-goodman-101/)
+- [allwomentalk](https://allwomenstalk.com/legacy-of-lost-laundry-socks/)
+- [Eulogy for a Mother ...](https://allwomenstalk.com/eulogy-for-a-mother/)
 - [In the Papers...](https://allwomenstalk.com/in-the-papers/)
 - [Quick 'American Idol' Recap from British Night ...](https://allwomenstalk.com/quick-american-idol-recap-from-british-night/)
-- [The Morning after ...](https://allwomenstalk.com/the-morning-after-in-my-bag/)
 - [This Monday's Picks ...](https://allwomenstalk.com/this-mondays-picks/)
-- [Blogdorf Goodman 101 ...](https://allwomenstalk.com/blogdorf-goodman-101/)
-- [Eulogy for a Mother ...](https://allwomenstalk.com/eulogy-for-a-mother/)
 - [Miroir, Miroir, on My Arm Â€¦](https://allwomenstalk.com/miroir-miroir-on-my-arm/)
 - [THEY Said It ...](https://allwomenstalk.com/they-said-it/)
 - [Tasteful Nudes ...](https://allwomenstalk.com/tasteful-nudes/)

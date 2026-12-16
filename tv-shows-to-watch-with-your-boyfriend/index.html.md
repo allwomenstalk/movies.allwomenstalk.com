@@ -42,15 +42,15 @@ These are mainly the TV shows that my boyfriend and I personally watch. I figure
 
 ## Related Posts
 
-- [homemade valentines gift for him](https://diy.allwomenstalk.com/diy-valentines-day-gifts-for-your-man/)
 - [most aphrodisiac foods](https://food.allwomenstalk.com/amazing-aphrodisiac-meals-for-valentines-day/)
 - [10 pleasure coupons for him ideas](https://love.allwomenstalk.com/low-cost-ideas-for-valentines-day/)
+- [date night parents](https://love.allwomenstalk.com/date-night-ideas-for-parents/)
 - [unexpected valentine's day gifts](https://love.allwomenstalk.com/unexpected-valentines-day-gifts-for-your-lover/)
+- [singles on valentine's day](https://love.allwomenstalk.com/valentines-day-tips-for-singles/)
 - [highly romantic scenes](https://movies.allwomenstalk.com/most-romantic-scenes-on-tv/)
 - [tell yourself i love you](https://lifestyle.allwomenstalk.com/ways-to-tell-yourself-i-love-you/)
-- [singles on valentine's day](https://love.allwomenstalk.com/valentines-day-tips-for-singles/)
+- [homemade valentines gift for him](https://diy.allwomenstalk.com/diy-valentines-day-gifts-for-your-man/)
 - [valentines day decor ideas](https://diy.allwomenstalk.com/delightful-valentines-day-decor/)
-- [date night parents](https://love.allwomenstalk.com/date-night-ideas-for-parents/)
 - [creative date night ideas at home](https://love.allwomenstalk.com/creative-ideas-for-date-nights-at-home/)
 - [7 Great TV Shows for Women ...](https://lifestyle.allwomenstalk.com/great-tv-shows-for-women/)
 - [7 Awesome TV Couples ...](https://allwomenstalk.com/awesome-tv-couples/)

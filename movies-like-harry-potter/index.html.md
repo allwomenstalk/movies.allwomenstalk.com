@@ -56,16 +56,16 @@ All the movies on this list are packed with adventure, shot in mysterious fantas
 
 ## Related Posts
 
-- [movies like stronger](https://movies.allwomenstalk.com/movies-like-me-before-you/)
-- [movies about supernatural](https://movies.allwomenstalk.com/movies-like-twilight-that-will-quench-your-thirst-for-the-supernatural/)
 - [blowmind movies](https://movies.allwomenstalk.com/movies-like-inception/)
-- [modern movies like pride and prejudice](https://movies.allwomenstalk.com/movies-like-pride-and-prejudice/)
-- [no kissing list](https://movies.allwomenstalk.com/movies-like-the-kissing-booth/)
 - [movies similar to 27 dresses](https://movies.allwomenstalk.com/movies-like-bridesmaids/)
-- [movie like gone girl](https://movies.allwomenstalk.com/movies-like-gone-girl/)
-- [movie like perks of being a wallflower](https://movies.allwomenstalk.com/movies-like-the-perks-of-being-a-wallflower/)
 - [movies like mean girls on netflix](https://movies.allwomenstalk.com/movies-like-the-duff-everyone-can-relate-to/)
 - [movies like the favourite](https://movies.allwomenstalk.com/movies-like-the-proposal/)
+- [movies about supernatural](https://movies.allwomenstalk.com/movies-like-twilight-that-will-quench-your-thirst-for-the-supernatural/)
+- [no kissing list](https://movies.allwomenstalk.com/movies-like-the-kissing-booth/)
+- [modern movies like pride and prejudice](https://movies.allwomenstalk.com/movies-like-pride-and-prejudice/)
+- [movie like perks of being a wallflower](https://movies.allwomenstalk.com/movies-like-the-perks-of-being-a-wallflower/)
+- [movies like stronger](https://movies.allwomenstalk.com/movies-like-me-before-you/)
+- [movie like gone girl](https://movies.allwomenstalk.com/movies-like-gone-girl/)
 - [9 Fantastical and Mindbending Time Travel Movies ....](https://movies.allwomenstalk.com/fantastical-and-mindbending-time-travel-movies/)
 - [10 Geek Movies to Love...](https://movies.allwomenstalk.com/geek-movies-to-love/)
 

@@ -44,16 +44,16 @@ Top Image Source: [pinterest.com](https://www.pinterest.com/pin/5284699559692067
 
 ## Related Posts
 
-- [celebrities favorite snacks](https://celebs.allwomenstalk.com/celebrity-snack-cravings/)
-- [waking up dehydrated meme](https://celebs.allwomenstalk.com/annoying-things-celebrities-do/)
 - [weddings while pregnant](https://wedding.allwomenstalk.com/gorgeous-pregnant-celebrity-brides/)
 - [hot peopel](https://allwomenstalk.com/guess-who-the-sexiest-men-celebrities-are/)
 - [hottest teen](https://allwomenstalk.com/15-hottest-teen-celebrities_/)
-- [rihanna no make up](https://celebs.allwomenstalk.com/no-makeup-celebrities-that-look-great/)
+- [celebrities favorite snacks](https://celebs.allwomenstalk.com/celebrity-snack-cravings/)
+- [hot hollywood news](https://celebs.allwomenstalk.com/hot-hollywood-stars-with-troubled-pasts/)
+- [waking up dehydrated meme](https://celebs.allwomenstalk.com/annoying-things-celebrities-do/)
 - [steve o back tatto](https://celebs.allwomenstalk.com/worst-celebrity-tattoos/)
 - [renee zellweger weight loss diet](https://celebs.allwomenstalk.com/celebs-who-drastically-lost-weight-for-roles/)
+- [rihanna no make up](https://celebs.allwomenstalk.com/no-makeup-celebrities-that-look-great/)
 - [teenage celebs](https://celebs.allwomenstalk.com/most-stylish-teen-celebrities-to-watch/)
-- [hot hollywood news](https://celebs.allwomenstalk.com/hot-hollywood-stars-with-troubled-pasts/)
 - [8 Classic British Movies ...](https://movies.allwomenstalk.com/classic-british-movies/)
 - [10 Amazing British Movie Stars ...](https://movies.allwomenstalk.com/amazing-british-movie-stars/)
 

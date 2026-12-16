@@ -56,16 +56,16 @@ There you have it! Marshall Eriksen is the best friend someone could have. What'
 
 ## Related Posts
 
-- [new girl nick's room](https://movies.allwomenstalk.com/reasons-nick-miller-would-make-the-perfect-best-friend/)
+- [lorde love club](https://music.allwomenstalk.com/reasons-to-love-lorde-and-get-on-her-team/)
 - [why we should watch anime](https://movies.allwomenstalk.com/brilliant-reasons-to-watch-anime/)
-- [amanda seyfried](https://celebs.allwomenstalk.com/awesome-reasons-to-love-amanda-seyfried/)
+- [psych show](https://movies.allwomenstalk.com/reasons-you-should-be-binge-watching-psych/)
+- [books like divergent with romance](https://books.allwomenstalk.com/wonderful-reasons-to-read-divergent/)
 - [neon hitch](https://music.allwomenstalk.com/awesome-reasons-to-love-neon-hitch/)
 - [what film did leonardo dicaprio win an oscar for](https://celebs.allwomenstalk.com/reasons-why-leonardo-dicaprio-deserves-an-oscar/)
-- [you've got mail 2](https://movies.allwomenstalk.com/reasons-youve-got-mail-should-be-your-favorite-movie/)
-- [lorde love club](https://music.allwomenstalk.com/reasons-to-love-lorde-and-get-on-her-team/)
-- [psych show](https://movies.allwomenstalk.com/reasons-you-should-be-binge-watching-psych/)
+- [amanda seyfried](https://celebs.allwomenstalk.com/awesome-reasons-to-love-amanda-seyfried/)
+- [new girl nick's room](https://movies.allwomenstalk.com/reasons-nick-miller-would-make-the-perfect-best-friend/)
 - [watcharrow](https://movies.allwomenstalk.com/reasons-to-watch-arrow-and-love-it/)
-- [books like divergent with romance](https://books.allwomenstalk.com/wonderful-reasons-to-read-divergent/)
+- [you've got mail 2](https://movies.allwomenstalk.com/reasons-youve-got-mail-should-be-your-favorite-movie/)
 - [6 Reasons to Be the Girlfriend His Buddies Want to...](https://allwomenstalk.com/6-reasons-to-be-the-girlfriend-his-buddies-want-to-have-around/)
 - [10 Reasons Best Friends Are Better than Boyfriends...](https://allwomenstalk.com/10-reasons-best-friends-are-better-than-boyfriends/)
 

@@ -110,16 +110,16 @@ This article was written in collaboration with editor Sabrina Yates.
 
 ## Related Posts
 
-- [kellyandryan com recipes](https://movies.allwomenstalk.com/classic-tv-couples-from-the-office/)
-- [24 moments](https://movies.allwomenstalk.com/24-moments-that-will-get-you-pumped-for-24-live-another-day/)
-- [neil patrick harris twitter](https://funny.allwomenstalk.com/hysterical-tweets-from-neil-patrick-harris/)
-- [most famous assassinations](https://celebs.allwomenstalk.com/most-famous-assassinations-in-history/)
-- [bizarre state laws](https://lifestyle.allwomenstalk.com/bizarre-state-laws-that-are-still-on-the-books/)
 - [shows we watched as a kid](https://movies.allwomenstalk.com/childhood-tv-shows-that-will-make-you-reminisce/)
 - [craziest sport](https://fitness.allwomenstalk.com/craziest-sports-that-really-exist/)
-- [ghosts videos](https://movies.allwomenstalk.com/ghost-videos-on-youtube-that-cant-be-explained/)
-- [sci fi villain](https://movies.allwomenstalk.com/best-science-fiction-villains/)
+- [bizarre state laws](https://lifestyle.allwomenstalk.com/bizarre-state-laws-that-are-still-on-the-books/)
+- [most famous assassinations](https://celebs.allwomenstalk.com/most-famous-assassinations-in-history/)
 - [celebrities in cars getting coffee](https://movies.allwomenstalk.com/must-see-interviews-on-comedians-in-cars-getting-coffee/)
+- [kellyandryan com recipes](https://movies.allwomenstalk.com/classic-tv-couples-from-the-office/)
+- [sci fi villain](https://movies.allwomenstalk.com/best-science-fiction-villains/)
+- [ghosts videos](https://movies.allwomenstalk.com/ghost-videos-on-youtube-that-cant-be-explained/)
+- [neil patrick harris twitter](https://funny.allwomenstalk.com/hysterical-tweets-from-neil-patrick-harris/)
+- [24 moments](https://movies.allwomenstalk.com/24-moments-that-will-get-you-pumped-for-24-live-another-day/)
 - [7 Best Shows on the Disney Channel ...](https://allwomenstalk.com/7-best-shows-on-the-disney-channel/)
 - [7 Most Loved Disney Characters ...](https://allwomenstalk.com/7-most-loved-disney-characters/)
 

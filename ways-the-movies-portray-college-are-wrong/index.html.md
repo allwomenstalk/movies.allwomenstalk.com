@@ -42,16 +42,16 @@ Everyone’s college experience is different, so some people may have these be a
 
 ## Related Posts
 
-- [7 effective study habits](https://teen.allwomenstalk.com/tips-on-how-to-create-good-study-habits-that-will-help-you-pass-all-the-exams/)
-- [best way to organize school work](https://teen.allwomenstalk.com/ways-to-organize-college-work/)
-- [advantages of taking ap classes in high school](https://lifestyle.allwomenstalk.com/pros-and-cons-of-taking-an-a-p-course-in-high-school/)
-- [pros and cons of a community college](https://teen.allwomenstalk.com/pros-and-cons-of-community-college/)
-- [7 types of friends in a group](https://teen.allwomenstalk.com/types-of-friends-to-make-in-high-school/)
-- [clubs to join in high school](https://teen.allwomenstalk.com/clubs-to-join-at-your-high-school/)
-- [9 things in the world](https://teen.allwomenstalk.com/things-i-wish-i-knew-about-the-real-world-in-university/)
 - [good health habits for students](https://teen.allwomenstalk.com/healthy-habits-to-start-in-high-school/)
-- [how to pledge a sorority](https://teen.allwomenstalk.com/things-i-wish-i-knew-when-i-was-pledging-a-sorority/)
 - [what has my school taught me essay](https://teen.allwomenstalk.com/important-lessons-high-school-taught-me/)
+- [7 effective study habits](https://teen.allwomenstalk.com/tips-on-how-to-create-good-study-habits-that-will-help-you-pass-all-the-exams/)
+- [clubs to join in high school](https://teen.allwomenstalk.com/clubs-to-join-at-your-high-school/)
+- [advantages of taking ap classes in high school](https://lifestyle.allwomenstalk.com/pros-and-cons-of-taking-an-a-p-course-in-high-school/)
+- [7 types of friends in a group](https://teen.allwomenstalk.com/types-of-friends-to-make-in-high-school/)
+- [how to pledge a sorority](https://teen.allwomenstalk.com/things-i-wish-i-knew-when-i-was-pledging-a-sorority/)
+- [best way to organize school work](https://teen.allwomenstalk.com/ways-to-organize-college-work/)
+- [9 things in the world](https://teen.allwomenstalk.com/things-i-wish-i-knew-about-the-real-world-in-university/)
+- [pros and cons of a community college](https://teen.allwomenstalk.com/pros-and-cons-of-community-college/)
 - [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 - [7 Movies That Shouldn't Be Remade ...](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
 

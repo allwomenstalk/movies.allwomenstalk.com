@@ -54,16 +54,16 @@ These are just a few of the most interesting facts about Grace Kelly, star of th
 
 ## Related Posts
 
-- [about the uk](https://travel.allwomenstalk.com/geographical-facts-about-the-uk/)
 - [what is the flattest continent](https://travel.allwomenstalk.com/geographical-facts-of-australia/)
-- [my freckled beauty](https://skincare.allwomenstalk.com/fun-facts-about-girls-with-freckles/)
-- [things about michigan](https://travel.allwomenstalk.com/cool-facts-about-michigan-you-probably-dont-know/)
-- [unique/interesting facts about thanksgiving](https://allwomenstalk.com/7-facts-on-thanksgiving/)
-- [gouffre mirolda](https://travel.allwomenstalk.com/geographical-facts-about-europe/)
 - [american indian custom](https://travel.allwomenstalk.com/fascinating-native-american-customs/)
 - [chinese culture customs](https://travel.allwomenstalk.com/interesting-customs-of-chinese-culture/)
+- [my freckled beauty](https://skincare.allwomenstalk.com/fun-facts-about-girls-with-freckles/)
+- [gouffre mirolda](https://travel.allwomenstalk.com/geographical-facts-about-europe/)
+- [unique/interesting facts about thanksgiving](https://allwomenstalk.com/7-facts-on-thanksgiving/)
 - [do pearls hurt oysters](https://jewelry.allwomenstalk.com/amazing-facts-about-pearls/)
 - [highest mountain in brazil](https://travel.allwomenstalk.com/brilliant-facts-about-brazil/)
+- [things about michigan](https://travel.allwomenstalk.com/cool-facts-about-michigan-you-probably-dont-know/)
+- [about the uk](https://travel.allwomenstalk.com/geographical-facts-about-the-uk/)
 - [5 Facts on Bella Swan ...](https://twilight.allwomenstalk.com/5-facts-on-bella-swan/)
 - [5 Ghost Facts ...](https://twilight.allwomenstalk.com/5-ghost-facts/)
 

@@ -49,16 +49,16 @@ Doctor Who is chock full of even more lessons, but these are the ones I think ar
 
 ## Related Posts
 
+- [list of distractions in life](https://health.allwomenstalk.com/major-distractions-in-your-life/)
 - [is it bad to be brutally honest](https://lifestyle.allwomenstalk.com/times-its-okay-to-be-brutally-honest/)
-- [which foundation shade is best for wheatish skin](https://makeup.allwomenstalk.com/most-common-foundation-mistakes/)
 - [childish things people do](https://lifestyle.allwomenstalk.com/childish-things-to-never-give-up-or-stop-loving/)
+- [funny simple pleasures](https://lifestyle.allwomenstalk.com/of-lifes-simple-pleasures/)
+- [hello dolly movie soundtrack](https://movies.allwomenstalk.com/things-i-learned-from-hello-dolly/)
 - [lebowskis charlotte](https://movies.allwomenstalk.com/lessons-from-the-big-lebowski/)
 - [what treatments is emily getting pll](https://movies.allwomenstalk.com/life-lessons-from-pretty-little-liars/)
-- [hello dolly movie soundtrack](https://movies.allwomenstalk.com/things-i-learned-from-hello-dolly/)
+- [which foundation shade is best for wheatish skin](https://makeup.allwomenstalk.com/most-common-foundation-mistakes/)
 - [is practice makes perfect a truism](https://lifestyle.allwomenstalk.com/truths-to-practice-makes-perfect/)
 - [don't judge a book by its cover netflix](https://movies.allwomenstalk.com/things-i-learned-from-mean-girls/)
-- [funny simple pleasures](https://lifestyle.allwomenstalk.com/of-lifes-simple-pleasures/)
-- [list of distractions in life](https://health.allwomenstalk.com/major-distractions-in-your-life/)
 - [8 Things I've Learned from Grey's Anatomy ...](https://movies.allwomenstalk.com/things-ive-learned-from-greys-anatomy/)
 - [5 Important Life Lessons to Think about...](https://allwomenstalk.com/5-important-life-lessons-to-think-about/)
 

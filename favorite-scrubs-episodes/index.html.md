@@ -42,14 +42,14 @@ There are so many amazing “Scrubs” episodes, it was hard to choose just seve
 
 ## Related Posts
 
-- [7 Addictive TV Shows That Are Worth Watching ...](https://celebs.allwomenstalk.com/addictive-tv-shows-that-are-worth-watching/)
-- [7 Great Animated TV Series for Adults That Won't D...](https://movies.allwomenstalk.com/great-animated-tv-series-for-adults-that-wont-disappoint/)
-- [7 Must See Cold Openings from the Office ...](https://movies.allwomenstalk.com/must-see-cold-openings-from-the-office/)
-- [7 'What Would You do' Videos ...](https://inspiration.allwomenstalk.com/what-would-you-do-videos/)
 - [best season finales](https://movies.allwomenstalk.com/best-season-finales-ever/)
-- [7 Reality Shows I Actually Enjoy ...](https://movies.allwomenstalk.com/reality-shows-i-actually-enjoy/)
+- [7 'What Would You do' Videos ...](https://inspiration.allwomenstalk.com/what-would-you-do-videos/)
 - [7 Plays That Should Be Brought Back to Broadway .....](https://movies.allwomenstalk.com/plays-that-should-be-brought-back-to-broadway/)
 - [loreal paris color le stylo bottomless](https://movies.allwomenstalk.com/shows-that-i-could-watch-over-and-over-again/)
+- [7 Must See Cold Openings from the Office ...](https://movies.allwomenstalk.com/must-see-cold-openings-from-the-office/)
+- [7 Reality Shows I Actually Enjoy ...](https://movies.allwomenstalk.com/reality-shows-i-actually-enjoy/)
+- [7 Addictive TV Shows That Are Worth Watching ...](https://celebs.allwomenstalk.com/addictive-tv-shows-that-are-worth-watching/)
+- [7 Great Animated TV Series for Adults That Won't D...](https://movies.allwomenstalk.com/great-animated-tv-series-for-adults-that-wont-disappoint/)
 - [9 Cory Monteith Glee Moments We'll Never Forget .....](https://celebs.allwomenstalk.com/cory-monteith-glee-moments-well-never-forget/)
 - [7 Worst Throwbacks I Pray Never Come Back ...](https://fashion.allwomenstalk.com/worst-throwbacks-i-pray-never-come-back/)
 - [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)

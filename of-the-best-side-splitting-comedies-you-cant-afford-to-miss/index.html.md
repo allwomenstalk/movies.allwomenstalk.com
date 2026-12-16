@@ -58,16 +58,16 @@ While dramas, romantic movies, and horror movies are all great, there will alway
 
 ## Related Posts
 
-- [weird romance movies](https://movies.allwomenstalk.com/unconventional-romantic-movies-that-are-a-bit-twisted/)
-- [warm and fuzzy movies](https://movies.allwomenstalk.com/warm-and-fuzzy-holiday-films-to-get-you-in-the-spirit/)
-- [films scarlett johansson](https://movies.allwomenstalk.com/extravagant-films-featuring-scarlett-johansson-that-showcase-her-talent/)
 - [9 film characters](https://movies.allwomenstalk.com/80s-film-characters-we-would-love-to-be/)
-- [things that only happen in movies](https://movies.allwomenstalk.com/things-that-only-happen-in-movies/)
-- [movies you can watch over and over again](https://movies.allwomenstalk.com/romantic-movies-you-can-watch-over-and-over-again/)
-- [alternative movies to watch](https://movies.allwomenstalk.com/indie-movies-on-netflix-you-need-to-watch-now/)
+- [films scarlett johansson](https://movies.allwomenstalk.com/extravagant-films-featuring-scarlett-johansson-that-showcase-her-talent/)
 - [90s slacker movies](https://movies.allwomenstalk.com/90s-movies-you-must-watch-before-you-die/)
+- [weird romance movies](https://movies.allwomenstalk.com/unconventional-romantic-movies-that-are-a-bit-twisted/)
+- [movies you can watch over and over again](https://movies.allwomenstalk.com/romantic-movies-you-can-watch-over-and-over-again/)
+- [things that only happen in movies](https://movies.allwomenstalk.com/things-that-only-happen-in-movies/)
 - [movies that changes your life](https://movies.allwomenstalk.com/wonderful-movies-that-will-change-your-life/)
 - [movies about appreciating life](https://movies.allwomenstalk.com/inspiring-movies-that-will-make-you-appreciate-life/)
+- [alternative movies to watch](https://movies.allwomenstalk.com/indie-movies-on-netflix-you-need-to-watch-now/)
+- [warm and fuzzy movies](https://movies.allwomenstalk.com/warm-and-fuzzy-holiday-films-to-get-you-in-the-spirit/)
 - [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
 - [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 

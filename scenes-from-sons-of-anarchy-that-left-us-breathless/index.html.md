@@ -56,16 +56,16 @@ Sons of Anarchy is definitely one of my favorite shows, and I'm slightly heartbr
 
 ## Related Posts
 
-- [best sitcom characters of all time](https://movies.allwomenstalk.com/massively-misunderstood-sitcom-characters/)
-- [political clothing inspiration](https://fashion.allwomenstalk.com/political-style-icons-we-all-look-up-to/)
 - [disney love stories](https://movies.allwomenstalk.com/disney-relationships-that-send-a-good-message/)
-- [hunger games bird](https://lifestyle.allwomenstalk.com/hunger-games-tattoo-ideas-for-huge-fans/)
 - [burj khalifa next to mount everest](https://travel.allwomenstalk.com/adrenaline-pumping-heart-in-throat-heights/)
+- [political clothing inspiration](https://fashion.allwomenstalk.com/political-style-icons-we-all-look-up-to/)
 - [underrated shows](https://movies.allwomenstalk.com/extremely-underrated-television-shows-to-start-watching-now/)
-- [what episode does andrew deluca die](https://movies.allwomenstalk.com/of-the-saddest-greys-anatomy-episodes-that-made-me-cry/)
 - [the little pleasures of life](https://inspiration.allwomenstalk.com/guilty-little-pleasures-of-life/)
-- [villains of history](https://lifestyle.allwomenstalk.com/historical-villains-that-you-couldnt-make-up/)
 - [isabella fife pageant age](https://movies.allwomenstalk.com/worst-reality-show-concepts-ever/)
+- [best sitcom characters of all time](https://movies.allwomenstalk.com/massively-misunderstood-sitcom-characters/)
+- [villains of history](https://lifestyle.allwomenstalk.com/historical-villains-that-you-couldnt-make-up/)
+- [hunger games bird](https://lifestyle.allwomenstalk.com/hunger-games-tattoo-ideas-for-huge-fans/)
+- [what episode does andrew deluca die](https://movies.allwomenstalk.com/of-the-saddest-greys-anatomy-episodes-that-made-me-cry/)
 - [7 Shocking Movie Moments ...](https://allwomenstalk.com/7-shocking-movie-moments/)
 - [7 Best Movie Fight Scenes ...](https://allwomenstalk.com/7-best-movie-fight-scenes/)
 

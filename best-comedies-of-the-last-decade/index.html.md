@@ -398,16 +398,16 @@ Start with Airplane! or The Princess Bride. Both are easy to love even if you do
 
 ## Related Posts
 
-- [shows family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
-- [7 Tearjerk Moments in Disney Movies ...](https://movies.allwomenstalk.com/tearjerk-moments-in-disney-movies/)
-- [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
-- [great movies 2013](https://movies.allwomenstalk.com/must-see-movies-of/)
-- [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
 - [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
-- [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
-- [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
-- [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
+- [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
 - [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
+- [great movies 2013](https://movies.allwomenstalk.com/must-see-movies-of/)
+- [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
+- [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
+- [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
+- [7 Tearjerk Moments in Disney Movies ...](https://movies.allwomenstalk.com/tearjerk-moments-in-disney-movies/)
+- [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
+- [shows family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
 - [8 Classic Romantic Comedies ...](https://movies.allwomenstalk.com/classic-romantic-comedies/)
 - [Top 8 Romantic Comedies of 2012 ...](https://movies.allwomenstalk.com/top-romantic-comedies-of-2012/)
 

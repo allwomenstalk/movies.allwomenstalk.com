@@ -58,16 +58,16 @@ Some Disney villains have gotten a bad rep when compared to their princess count
 
 ## Related Posts
 
-- [learn the lesson and move on](https://inspiration.allwomenstalk.com/life-lessons-that-can-help-you-move-forward/)
-- [websites to learn new skills](https://lifestyle.allwomenstalk.com/websites-that-will-teach-you-valuable-life-skills/)
 - [sailor senshi heights](https://inspiration.allwomenstalk.com/lessons-to-learn-from-sailor-moon-that-will-give-you-hope/)
+- [what's art therapy](https://health.allwomenstalk.com/interesting-things-to-know-about-art-therapy/)
+- [how to keep your life private on social media](https://lifestyle.allwomenstalk.com/parts-of-your-life-to-keep-private-and-off-social-media/)
+- [what makes a person indecisive](https://lifestyle.allwomenstalk.com/things-only-majorly-indecisive-individuals-understand/)
+- [websites to learn new skills](https://lifestyle.allwomenstalk.com/websites-that-will-teach-you-valuable-life-skills/)
+- [• was the first known greek scientist • believed a...](https://lifestyle.allwomenstalk.com/philosophers-from-ancient-history-that-we-still-talk-about-today/)
+- [different types of procrastination](https://lifestyle.allwomenstalk.com/very-common-types-of-procrastination/)
 - [anger management lessons](https://inspiration.allwomenstalk.com/extremely-important-anger-management-lessons-no-one-should-miss/)
 - [what does it mean when it feels like you've known ...](https://lifestyle.allwomenstalk.com/things-that-happen-when-youve-known-someone-forever/)
-- [different types of procrastination](https://lifestyle.allwomenstalk.com/very-common-types-of-procrastination/)
-- [what makes a person indecisive](https://lifestyle.allwomenstalk.com/things-only-majorly-indecisive-individuals-understand/)
-- [how to keep your life private on social media](https://lifestyle.allwomenstalk.com/parts-of-your-life-to-keep-private-and-off-social-media/)
-- [• was the first known greek scientist • believed a...](https://lifestyle.allwomenstalk.com/philosophers-from-ancient-history-that-we-still-talk-about-today/)
-- [what's art therapy](https://health.allwomenstalk.com/interesting-things-to-know-about-art-therapy/)
+- [learn the lesson and move on](https://inspiration.allwomenstalk.com/life-lessons-that-can-help-you-move-forward/)
 - [7 Things We Can Learn at the Expense of a Celebrit...](https://celebs.allwomenstalk.com/things-we-can-learn-at-the-expense-of-a-celebrity/)
 - [10 Useful Lessons I've Learned from Horror Movies ...](https://movies.allwomenstalk.com/useful-lessons-ive-learned-from-horror-movies/)
 

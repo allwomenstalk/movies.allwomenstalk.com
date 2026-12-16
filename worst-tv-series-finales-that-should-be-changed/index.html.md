@@ -92,15 +92,15 @@ So, while these are my 'WTF,' worst series finales, do you have any more that yo
 
 ## Related Posts
 
-- [taken miniseries streaming](https://movies.allwomenstalk.com/completed-tv-series-to-stream-instantly-on-netflix/)
-- [tv show from the 80s](https://movies.allwomenstalk.com/awesome-tv-shows-from-the-80s/)
+- [shows similar to dateline](https://lifestyle.allwomenstalk.com/best-true-crime-tv-shows/)
 - [regular show acid trip episode](https://movies.allwomenstalk.com/kids-cartoons-that-adults-watch-too/)
-- [ways to get news](https://lifestyle.allwomenstalk.com/unconventional-ways-to-get-the-news/)
-- [types of art movement](https://lifestyle.allwomenstalk.com/art-movements-explained/)
 - [jr ward book order](https://books.allwomenstalk.com/fatal-flaws-of-j-r-wards-black-dagger-brotherhood-series/)
 - [supervillains](https://celebs.allwomenstalk.com/sexiest-supervillains/)
 - [hottest asoiaf characters](https://books.allwomenstalk.com/of-my-favorite-asoiaf-characters/)
-- [shows similar to dateline](https://lifestyle.allwomenstalk.com/best-true-crime-tv-shows/)
+- [taken miniseries streaming](https://movies.allwomenstalk.com/completed-tv-series-to-stream-instantly-on-netflix/)
+- [ways to get news](https://lifestyle.allwomenstalk.com/unconventional-ways-to-get-the-news/)
+- [types of art movement](https://lifestyle.allwomenstalk.com/art-movements-explained/)
+- [tv show from the 80s](https://movies.allwomenstalk.com/awesome-tv-shows-from-the-80s/)
 - [if i could have a super power what would it be](https://lifestyle.allwomenstalk.com/superpowers-that-i-would-love-to-have/)
 - [7 Movie Endings I Would Love to Change ...](https://movies.allwomenstalk.com/7-movie-endings-i-would-love-to-change/)
 - [7 Movies That Shouldn't Be Remade ...](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)

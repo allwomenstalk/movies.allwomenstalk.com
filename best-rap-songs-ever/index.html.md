@@ -86,16 +86,16 @@ Top Photo Source: [itsonblast.com](https://goo.gl/un8DBG)
 
 ## Related Posts
 
-- [songs about fighting with someone you love](https://love.allwomenstalk.com/love-songs-to-listen-to-when-you-are-in-a-fight/)
-- [where do you typically go to discover new music](https://lifestyle.allwomenstalk.com/tips-on-how-to-discover-new-music/)
-- [loreal paris petite palette blinged and brilliant](https://lifestyle.allwomenstalk.com/up-and-coming-singers-you-should-know-about/)
-- [sport day outfits](https://celebs.allwomenstalk.com/most-amazing-girl-bands/)
-- [paris color riche stylo eye unforgettable](https://movies.allwomenstalk.com/unforgettable-theme-songs/)
 - [romantic songs 2012](https://lifestyle.allwomenstalk.com/songs-of-that-i-love/)
-- [songs with shake in it](https://lifestyle.allwomenstalk.com/energizing-songs-that-are-assured-to-make-you-shake-your-stuff/)
-- [good songs 2012](https://lifestyle.allwomenstalk.com/new-songs-on-my-running-playlist/)
 - [musical comedians](https://celebs.allwomenstalk.com/musical-comedians-worth-listening-to/)
+- [good songs 2012](https://lifestyle.allwomenstalk.com/new-songs-on-my-running-playlist/)
+- [songs about fighting with someone you love](https://love.allwomenstalk.com/love-songs-to-listen-to-when-you-are-in-a-fight/)
+- [sport day outfits](https://celebs.allwomenstalk.com/most-amazing-girl-bands/)
+- [where do you typically go to discover new music](https://lifestyle.allwomenstalk.com/tips-on-how-to-discover-new-music/)
+- [songs with shake in it](https://lifestyle.allwomenstalk.com/energizing-songs-that-are-assured-to-make-you-shake-your-stuff/)
+- [loreal paris petite palette blinged and brilliant](https://lifestyle.allwomenstalk.com/up-and-coming-singers-you-should-know-about/)
 - [modern love songs](https://love.allwomenstalk.com/modern-day-love-songs-that-will-melt-your-heart/)
+- [paris color riche stylo eye unforgettable](https://movies.allwomenstalk.com/unforgettable-theme-songs/)
 - [10 Funniest Songs Ever ...](https://allwomenstalk.com/10-funniest-songs-ever/)
 - [8 Inspirational Sayings ...](https://allwomenstalk.com/8-inspirational-sayings/)
 

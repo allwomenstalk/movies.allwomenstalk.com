@@ -42,16 +42,16 @@ Ally McBeal is one of my favorite shows because of it’s quirky nature and subt
 
 ## Related Posts
 
-- [things everybody does](https://funny.allwomenstalk.com/funny-things-everyone-does-when-theyre-alone/)
-- [beautiful in all aspects](https://inspiration.allwomenstalk.com/beautiful-aspects-about-you-that-make-you-unique/)
-- [things i take for granted](https://inspiration.allwomenstalk.com/things-to-never-take-for-granted/)
-- [life skills that can help you save money](https://lifestyle.allwomenstalk.com/valuable-skills-that-could-save-your-life-in-an-emergency/)
-- [glennon doyle ted talk](https://health.allwomenstalk.com/ted-talks-about-mental-health-that-will-change-your-perspective/)
-- [elementary lessons](https://inspiration.allwomenstalk.com/life-lessons-that-you-learned-in-elementary-school/)
-- [important values to have](https://inspiration.allwomenstalk.com/important-values-to-live-by/)
-- [things parents teach you](https://parenting.allwomenstalk.com/things-your-parents-cant-teach-you-about-life/)
 - [impossible vs improbable](https://inspiration.allwomenstalk.com/reasons-why-anything-is-possible-the-difference-between-improbable-and-impossible/)
 - [why i talk less](https://inspiration.allwomenstalk.com/interesting-benefits-of-speaking-less-and-listening-more/)
+- [elementary lessons](https://inspiration.allwomenstalk.com/life-lessons-that-you-learned-in-elementary-school/)
+- [beautiful in all aspects](https://inspiration.allwomenstalk.com/beautiful-aspects-about-you-that-make-you-unique/)
+- [things i take for granted](https://inspiration.allwomenstalk.com/things-to-never-take-for-granted/)
+- [important values to have](https://inspiration.allwomenstalk.com/important-values-to-live-by/)
+- [things everybody does](https://funny.allwomenstalk.com/funny-things-everyone-does-when-theyre-alone/)
+- [life skills that can help you save money](https://lifestyle.allwomenstalk.com/valuable-skills-that-could-save-your-life-in-an-emergency/)
+- [glennon doyle ted talk](https://health.allwomenstalk.com/ted-talks-about-mental-health-that-will-change-your-perspective/)
+- [things parents teach you](https://parenting.allwomenstalk.com/things-your-parents-cant-teach-you-about-life/)
 - [7 Shows That Can Teach You a Lot ...](https://allwomenstalk.com/7-shows-that-can-teach-you-a-lot/)
 - [9 Life Lessons to Learn from Mad Men ...](https://movies.allwomenstalk.com/life-lessons-to-learn-from-mad-men/)
 
