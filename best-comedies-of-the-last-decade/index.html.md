@@ -1,159 +1,137 @@
 ---
-title: "30 Best Comedies of the Last Decade ..."
-description: "Bruce Almighty; Napoleon Dynamite; Zombieland; My Big Fat Greek Wedding; Anchorman: the Legend of Ron Burgundy"
+title: "35 Best Comedy Movies of All Time"
+description: "The best comedy movies of all time, from Some Like It Hot and Airplane! to Bridesmaids and Barbie, with the year of each film."
 url: "https://movies.allwomenstalk.com/best-comedies-of-the-last-decade/"
 category: "movies"
 last_updated: "2026-12-16"
 ---
 
-# 30 Best Comedies of the Last Decade ...
+# 35 Best Comedy Movies of All Time
 
-Here it is, y'all, a comprehensive list containing the very best comedies of the decade – except I'm cheating just a little and including movies that came out between 2010-2012 as well. Hey, what's a few years between good movies? I've polled friends and random internet folks to find these, so if your favorite comedy doesn't make the list, sound off – you never know when it might get included! Until then, check out the best comedies of the decade! They're in no particular order and don't include animated films because those, my friends, are a post for another time!
+_Updated December 2026._
 
-## 1. Bruce Almighty
+Comedy ages faster than any other kind of film. A joke that killed in 1985 can fall flat today. The movies below still work, whether you are watching them for the first time or the fifteenth.
 
-Morgan Freeman as God – need I say more? Between that velvet voice and Jim Carrey's rubber-faced comedy stylings, Bruce Almighty was easily one of the best comedies of the decade. In recent years, in fact, Jim's made a ton of great, hilarious movies that are worlds away from his early funny films, like Ace Ventura and Dumb and Dumber. I Love You, Phillip Morris is another favorite, although I left that off since it's decidedly more romantic.
-[iTunes Link](https://itunes.apple.com/us/movie/bruce-almighty/id282029236?ign-mpt=uo%3D4)
+We have split the list into three eras, so you can pick a classic, a 2000s favorite or something from the last decade or so.
 
-## 2. Napoleon Dynamite
+### Our quick picks
 
-Napoleon Dynamite hit big, although most people either really love it or really hate it. In spite of only recently seeing the whole movie, I love it. Jon Heder was … well, he was something else, wasn't he? The animated show based on the film didn't do as well, but no one will ever be able to forget Napoleon's dancing skills or the unlikely but incredibly sweet romance between Kip and LaFawnduh.
-[iTunes link](https://itunes.apple.com/us/movie/napoleon-dynamite/id270007388?ign-mpt=uo%3D4)
+- **Funniest classic:** Some Like It Hot (1959)
 
-## 3. Zombieland
+- **Best spoof:** Airplane! (1980)
 
-Zombieland was one of the movies that started the whole Zombie revolution. It helped propel Jesse Eisenberg and the unbearably awesome Emma Stone into fame, plus it brought Woody Harrelson back into the A game, where he belongs. If for nothing else, this movie is worth the watch for the Twinkies and the Bill Murray scenes.
-[iTunes link](https://itunes.apple.com/us/movie/zombieland/id336702170?ign-mpt=uo%3D4)
+- **Best rom-com:** When Harry Met Sally... (1989)
 
-## 4. My Big Fat Greek Wedding
+- **Best with friends:** Bridesmaids (2011)
 
-Although more a romantic comedy than a straight comedy, this one had people rolling in the aisles. It came out of left field as an indie film, and it was filled with incredible actors, spot on dialogue, and just the right amount of physical comedy. I know it made me wish for a big, fat Greek wedding of my own, but I'll settle for rewatching this every chance I get.
-[iTunes link](https://itunes.apple.com/us/movie/my-big-fat-greek-wedding/id325572996?ign-mpt=uo%3D4)
+- **Best recent comedy:** Palm Springs (2020)
 
-## 5. Anchorman: the Legend of Ron Burgundy
+### The classics
 
-There are so many Will Ferrell movies that I wanted to choose, and many of them I did, but people are crazy for Ron Burgundy. It was no contest. The entire cast just gels together perfectly, and as a genre and retro film, it's spot-on. You might prefer Talladega Nights or Step Brothers (I happen to love any pairing that involves Ferrell and John C. Reilly), but this one is the superstar.
+When the American Film Institute ranked the funniest American films in "100 Years...100 Laughs" in 2000, its top five were Some Like It Hot, Tootsie, Dr. Strangelove, Annie Hall and Duck Soup. All five are still worth your time.
 
-## 6. Pineapple Express
+- **Some Like It Hot (1959):** two musicians hide from the mob by joining an all-woman band. Marilyn Monroe, Jack Lemmon and one of the best closing lines in film.
 
-Although this wasn't Seth Rogen's first rodeo, it definitely helped launch him into super stardom. It takes the stoner comedy and turns it into something indescribably darker – but it's also smarter and funnier than most movies in the genre. It's a great twist on the “loser gets chased by bad guys” comedy, plus it has James Franco.
-[iTunes link](https://itunes.apple.com/us/movie/pineapple-express-unrated/id293561003?ign-mpt=uo%3D4)
+- **Tootsie (1982):** Dustin Hoffman plays an out-of-work actor who lands a soap role as a woman.
 
-## 7. Bridesmaids
+- **Dr. Strangelove (1964):** a nuclear war comedy that is still sharp.
 
-Bridesmaids is one of the reasons I decided to include movies that came out after 2009. I love this movie so much that I watch it every time I see it on HBO. A lot of people called it out for being too raunchy, plus there was some flak for that scene – you know, that scene where Kristen Wiig calls that little snotty girl exactly what she needs to be called. However, I love seeing strong, funny women in roles that go against the norm. Besides, it featured Melissa McCarthy wonderfully – and I don't give a damn what Rex Reed has to say about her.
-[iTunes link](https://itunes.apple.com/us/movie/bridesmaids-unrated/id460403139?ign-mpt=uo%3D4)
+- **Annie Hall (1977):** a messy, funny breakup story.
 
-## 8. Bad Santa
+- **Duck Soup (1933):** the Marx Brothers at full speed.
 
-Billy Bob Thorton and booze and Christmas. Does it get any better than that? This is the raunchiest, wrongest Christmas-themed movie ever made. It's iconic. In another ten years, cable networks will be playing this for 24 hours on Christmas Eve – and by then, there probably won't be any censoring, either.
+- **Monty Python and the Holy Grail (1975):** coconuts, killer rabbits and the Black Knight.
 
-_iTunes link_
+- **Young Frankenstein (1974):** Mel Brooks and Gene Wilder's loving horror spoof.
 
-## 9. Meet the Parents
+- **Airplane! (1980):** a joke every few seconds, and most of them land.
 
-I'm trying to steer clear of including any sequels on this list, so forgive the lack of Meet the Fockers and Little Fockers. Besides, the first one was best. I love seeing really great, talented, old school method actors in comedic roles. Robert de Niro is the perfect straight man to Ben Stiller. In the sequel, I equally loved the play between Dustin Hoffman and Bob. I sort of hope that Little Fockers was the last one, though.
-[iTunes link](https://itunes.apple.com/us/movie/meet-the-parents/id295119433?ign-mpt=uo%3D4)
+- **Ferris Bueller's Day Off (1986):** the best sick day ever filmed.
 
-## 10. Forgetting Sarah Marshall
+- **The Princess Bride (1987):** an adventure, a romance and a comedy at once.
 
-Forgetting Sarah Marshall is my favorite movie of all time and Jason Segel is my secret husband. The ensemble cast plays together so perfectly that I completely understand why Segel and Rudd, especially, get cast together so often. This movie still makes me wish that Jason Segel and Mila Kunis were dating each other, rather than their current partners. This is a love story with a twist, it's a ballad for heartbroken average Joes all over the world. Plus Jason gets naked, hello!
-[iTunes link](https://itunes.apple.com/us/movie/forgetting-sarah-marshall/id281004634?ign-mpt=uo%3D4)
+- **Coming to America (1988):** Eddie Murphy as a prince looking for a wife in Queens.
 
-## 11. Waiting...
+- **When Harry Met Sally... (1989):** the rom-com every other rom-com is measured against.
 
-Ah, the film that briefly made people treat their servers better, for fear of getting a side of “Fromunda cheese.” This was raunchy and horrible and absolutely hilarious. Ryan Reynolds blew up soon after this, but he's at his wittiest, snarkiest level in this movie, especially against the relatively laid back quality of Justin Long.
+### The 1990s and 2000s
 
-## 12. The Hangover
+- **Groundhog Day (1993):** Bill Murray lives the same day over and over until he gets it right.
 
-I couldn't in good conscience include The Hangover II, because it was basically the same movie with a facial tattoo. The original, however, was the business. It took the world by storm and made sure that moviegoers everywhere finally received a proper introduction to Zach Galifianakis.
+- **Clueless (1995):** Jane Austen's Emma moved to a Beverly Hills high school.
 
-## 13. Ted
+- **The Big Lebowski (1998):** a slacker gets caught up in a kidnapping plot.
 
-When I first saw previews for this film, I thought it would be wicked stupid, in spite of starring my girl crush Mila Kunis. Never mind that I'm one of the last people in the world who still loves watching Family Guy and American Dad, predictions were either really good or really bad. Then the actual reviews started coming in and I finally caved. I wasn't sorry. You wouldn't think a movie about a stoner teddy bear would ever be this funny, but it was – although not to everyone, granted.
+- **Legally Blonde (2001):** Elle Woods takes on Harvard Law.
 
-## 14. Role Models
+- **Elf (2003):** Will Ferrell as a human raised by elves. A Christmas staple.
 
-I'll see pretty much anything with Paul Rudd in it, although it helps that his movies are largely hilarious. This one was unexpectedly brilliant, partially because I think a lot of people identify with the characters – especially Christopher Mintz-Plasse's awkward LARPer. Seann William Scott overacted just a little, but that's pretty common and it worked in this flick.
+- **Mean Girls (2004):** Tina Fey's script is still quoted daily.
 
-## 15. Easy a
+- **Anchorman (2004):** a 1970s news team meets its first female anchor.
 
-I can't say anything bad about this movie. Emma Stone is a goddess, and as a play on “The Scarlet Letter,” it was actually a thousand times better than the actual movie. It was Mean Girls for a new generation, but much smarter, much funnier, and much more charming. Plus, I don't think the gorgeous Emma is going to be turning into LiLo anytime soon.
+- **Shaun of the Dead (2004):** a zombie apocalypse seen from the pub.
 
-## 16. Wedding Crashers
+- **Hot Fuzz (2007):** a big-city cop is sent to a too-quiet village.
 
-Wedding Crashers took everyone by surprise as well. I generally enjoy anything that stars Vince Vaughn, even when it's awful, and this even took me by surprise. Everything about it worked, right down to the clever fact that these two divorce mediators crash happy occasions any time it feels right. Add an ensemble cast composed of Christopher Walken, Rachel McAdams, and Isla Fisher, and you've got yourself one of the best comedies of the decade.
+- **Superbad (2007):** two high school friends try to get to one party.
 
-## 17. Next Friday
+### The last decade or so
 
-So I said I tried to stay away from sequels, not that I completely succeeded. I loved Friday without reservation; I even thought Chris Tucker was ten kinds of sexy. Several things made me love this one just as much: Ice Cube, as always; the return of John Witherspoon; and Mike Epps. The story was fantastic, of course, you have to love anything that involves a guy named DayDay, but the comedic stylings of all the players did it for me.
+- **Bridesmaids (2011):** Kristen Wiig as the maid of honor whose life is falling apart.
 
-## 18. Borat
+- **21 Jump Street (2012):** two cops go undercover at a high school.
 
-I apologize to everyone who hates Sacha Baron Cohen, but you have to admit, his movies are successful, even though many of them are horrible – read: Bruno. However, the incredibly awkward, raunchy Borat made people go insane. Whether they loved it or hated it, they had visceral reactions, and no matter how you look at it, that tends to make a movie successful.
+- **The Grand Budapest Hotel (2014):** Wes Anderson's caper about a hotel concierge and a stolen painting.
 
-## 19. Superbad
+- **Spy (2015):** Melissa McCarthy's desk-bound CIA analyst gets sent into the field.
 
-Although I never had the desire to try and buy beer illegally when I was in high school, I imagine that it would have been a lot like this. Michael Cera (as you'll see) is an ace at the awkward comedy, and the trifecta of Cera, Hill, and Mintz-Plassee is just stellar. Add in a young Emma Stone and lots of questionable material, and you get a great comedy. Also? McLovin'.
+- **Game Night (2018):** a couple's game night turns into a real kidnapping.
 
-## 20. Juno
+- **Booksmart (2019):** two straight-A students try to fit four years of partying into one night.
 
-Similarly, Juno was all the better because of Michael Cera. However, it goes without saying that Ellen Page made this movie, although I loved J. K. Simmons as her father and Jason Bateman, making a huge comeback, as her adult-buddy as well. This movie, too, got a lot of flak, mainly with people saying that it promoted teenage pregnancy, but I think it successfully showed how often painful, awkward, and sometimes unintentionally funny these real life situations can be.
+- **Knives Out (2019):** a murder mystery that is also very funny.
 
-## 21. Zoolander
+- **Palm Springs (2020):** a time-loop romance at a desert wedding.
 
-Zoolander is certifiably iconic now. Zoolander's model face is perhaps the best model face ever made. Who needs to smize when you've got a pout like that? This cast is strong, turning an admittedly ludicrous premise into something not just amazing, but constantly funny. It proves, too, that Owen Wilson and Ben Stiller are a dream team.
+- **Barbie (2023):** Greta Gerwig's pink, sharp take on a toy everyone knows.
 
-## 22. Tropic Thunder
+- **Bottoms (2023):** two unpopular girls start a fight club to meet cheerleaders.
 
-In fact, when Ben Stiller is on, he's on. This movie made such a huge impact. I think a lot of that had to do with Robert Downey, Jr., who's also made a monumentally successful comeback. This movie is crazy, and it wouldn't work so well if it wasn't for the cast. As it stands, however, it became a classic even before it premiered.
+- **Crazy Rich Asians (2018):** a rom-com about meeting your boyfriend's very rich family.
 
-## 23. Shaun of the Dead
+- **Girls Trip (2017):** four friends on a wild weekend in New Orleans.
 
-Simon Pegg is kind of seriously awesome. I don't know if anyone expected this movie to do as well as it did, or to be quite as funny. It's a total farce. I mean, it's a zombie apocalypse movie that got nominated for a BAFTA! The best part? Writers Pegg and Edgar Wright knew when to quit. Bravo!
+- **Jojo Rabbit (2019):** a boy in Nazi Germany whose imaginary friend is Hitler. Odd, funny and moving.
 
-## 24. Harold and Kumar Go to White Castle
+Want more? See our list of [comedies to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/) and [the best comedy movies on Netflix](https://movies.allwomenstalk.com/of-the-best-comedy-movies-on-netflix/).
 
-Why is it that stoner movies are so uproariously funny? It might have something to do with starring such honestly brilliant leads. I mean, Kal Penn is the man. In my personal opinion, I think Neil Patrick Harris had a lot to do with this film's success as well. Besides, even if you don't partake, most people know what it's like to go through debacle after debacle just to score a burger.
+### FAQ
 
-## 25. I Love You, Man
+**What is the funniest movie of all time?**
+There is no single answer, but the American Film Institute named Some Like It Hot (1959) the funniest American film in 2000.
 
-Another Paul Rudd/Jason Segel pairing! This was filled with so many amazing one-liners, I can practically quote the movie in its entirety. It capitalized on the whole bromance trend, but it steered clear of the cheese. To me, it didn't have a single lackluster moment. Also, Lou Ferrigno beats up Jason Segel. Winning!
+**What are the best comedies of the last decade?**
+Bridesmaids, Game Night, Booksmart, Palm Springs and Barbie are a good start.
 
-## 26. Super Troopers
+**What are the best comedy movies to watch with friends?**
+Bridesmaids, Superbad, Game Night and Girls Trip all play best with a group.
 
-I swear this is the last stoner comedy, but it really brought Broken Lizard to the fore. This movie is uproariously funny, even though it's a total joke. Still, ever since seeing it, I can't see State Troopers and city or county cops anywhere near each other without imagining a bunch of behind the scenes hatred.
-
-## 27. The 40-Year-Old Virgin
-
-Steve Carrell had a pretty steady career going before this, but this film catapulted him into the stratosphere. Everyone was talking about this when it came out; people saw it in droves, and they didn't leave disappointed. Steve makes such an amazing loser, and the ensemble cast played off each other beautifully.
-
-## 28. Madea's Family Reunion
-
-I couldn't find a trailer for this to save my life, so enjoy the clip instead! I think Tyler Perry does a lot of amazing things, in spite of the flak he often gets. His plays, of course, are ten times better than the versions on screen. Diary of a Mad, Black Woman marked my introduction, and like tons of other people, I promptly fell in love with Madea. I thought the underlying plots and issues in this movie were beautifully done; in addition to being comedic, it had a very touching, very strong serious side.
-
-## 29. Horrible Bosses
-
-This one's kind of iffy, but I love Jason Bateman and I thought the premise was hilarious. I also enjoy any movie that puts Jennifer Aniston outside of her comfort zone, plus it was worth it to see Colin Farrell with a pot belly and a combover.
-
-## 30. American Pie
-
-I couldn't possibly leave this off the list. It remains one of the best high school movies ever. If you were in high school or college when this came out, you identified with at least one character – and you got to grow up with them! I imagine we're going to end up seeing American Children or something before the franchise ends, but beyond one-off bombs like Band Camp, I've loved every continuing film in this series.
-
-I love comedies, and looking back, I have to agree that the 2000s gave birth to some great ones. Some of them were dark, some of them were esoteric, smart comedies, and others were totally screwball. Now, hit me with your opinions: did your favorites make the list or are you totally outraged that your favorite laugh-out-loud flick wasn't represented?
+**What are good classic comedies for a first watch?**
+Start with Airplane! or The Princess Bride. Both are easy to love even if you don't usually watch older films.
 
 ## Related Posts
 
-- [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
-- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
-- [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
-- [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
 - [shows family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
-- [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
 - [7 Tearjerk Moments in Disney Movies ...](https://movies.allwomenstalk.com/tearjerk-moments-in-disney-movies/)
-- [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
+- [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
 - [great movies 2013](https://movies.allwomenstalk.com/must-see-movies-of/)
+- [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
+- [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
 - [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
+- [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
+- [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
+- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
 - [8 Classic Romantic Comedies ...](https://movies.allwomenstalk.com/classic-romantic-comedies/)
 - [Top 8 Romantic Comedies of 2012 ...](https://movies.allwomenstalk.com/top-romantic-comedies-of-2012/)
 
