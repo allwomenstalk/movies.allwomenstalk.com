@@ -86,6 +86,8 @@ We picked 25 films from the last five decades, grouped by mood, so you can find 
 
 **25. Brave (2012).** Merida refuses an arranged marriage and has to repair the damage her choice does to her mother.
 
+Poster artwork sourced from [The Movie Database](https://www.themoviedb.org/).
+
 ### What makes a strong female lead?
 
 The best female characters have three things in common. They want something specific. They make the choices that move the story, instead of waiting for someone else to make them. And they are allowed to be flawed: Clarice is scared, Lady Bird is selfish, Furiosa is angry. That is what makes them feel like real people rather than symbols.
