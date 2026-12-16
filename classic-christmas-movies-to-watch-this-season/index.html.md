@@ -3,7 +3,7 @@ title: "7 Classic Christmas Movies to Watch This Season ..."
 description: "A Christmas Carol; The Nightmare before Christmas; It’s a Wonderful Life; White Christmas; Rudolph the Red-Nosed Reindeer"
 url: "https://movies.allwomenstalk.com/classic-christmas-movies-to-watch-this-season/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Classic Christmas Movies to Watch This Season ...
@@ -42,16 +42,16 @@ Any more movies you want to add to this list?
 
 ## Related Posts
 
-- [highlander rotten tomatoes](https://movies.allwomenstalk.com/movies-that-became-a-tv-series/)
-- [harry potter map easter egg](https://movies.allwomenstalk.com/easter-eggs-you-never-noticed-in-your-favorite-movies/)
+- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
+- [most iconic movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-i/)
 - [anti valentine's day movies](https://movies.allwomenstalk.com/anti-love-movies-for-singles-to-watch-on-valentines-day/)
 - [movies with confusing endings](https://movies.allwomenstalk.com/movies-ruined-by-uncanny-endings/)
-- [books that became musicals](https://music.allwomenstalk.com/musicals-based-on-novels/)
 - [ravenous rotten tomatoes](https://movies.allwomenstalk.com/worst-comic-book-movies-of-all-time/)
-- [great movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-ii/)
-- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
+- [harry potter map easter egg](https://movies.allwomenstalk.com/easter-eggs-you-never-noticed-in-your-favorite-movies/)
+- [highlander rotten tomatoes](https://movies.allwomenstalk.com/movies-that-became-a-tv-series/)
 - [films by john hughes](https://movies.allwomenstalk.com/of-the-best-john-hughes-movies/)
-- [most iconic movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-i/)
+- [great movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-ii/)
+- [books that became musicals](https://music.allwomenstalk.com/musicals-based-on-novels/)
 - [10 Classic Old Christmas Movies You'll Love ...](https://movies.allwomenstalk.com/classic-old-christmas-movies-youll-love/)
 - [10 Fun Christmas Movies You Have to Watch This Hol...](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
 

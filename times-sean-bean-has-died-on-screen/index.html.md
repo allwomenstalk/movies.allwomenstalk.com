@@ -3,7 +3,7 @@ title: "9 Times Sean Bean Has Died on Screen ..."
 description: "Alec Trevelyan in Goldeneye; Ulrich in Black Death; Sean Miller in Patriot Games; Ranuccio in Caravaggio; Lord Eddard Stark – Game of Thrones"
 url: "https://movies.allwomenstalk.com/times-sean-bean-has-died-on-screen/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 9 Times Sean Bean Has Died on Screen ...
@@ -87,15 +87,15 @@ Of all the times Sean Bean has died on screen I am glad to say that two of his g
 ## Related Posts
 
 - [period piece actors](https://movies.allwomenstalk.com/absolutely-swoon-worthy-period-drama-men-and-the-actors-that-brought-them-to-life/)
-- [how to find college parties](https://lifestyle.allwomenstalk.com/of-the-craziest-college-parties-around-the-country/)
 - [tv show with most reruns](https://movies.allwomenstalk.com/popular-rerun-shows-that-never-seem-to-get-old/)
-- [once upon a time medusa](https://movies.allwomenstalk.com/awesome-disney-characters-who-should-appear-on-once-upon-a-time/)
-- [guilty pleasure netflix](https://movies.allwomenstalk.com/guilty-pleasure-reality-shows-we-cant-resist/)
+- [things children are afraid of](https://lifestyle.allwomenstalk.com/things-that-scared-us-all-as-kids/)
 - [hope for a strong future essay](https://inspiration.allwomenstalk.com/of-my-hopes-for-our-future-world/)
 - [tv shows science](https://movies.allwomenstalk.com/mind-boggling-science-fiction-tv-shows-youll-definitely-enjoy/)
 - [minions cartoon characters](https://movies.allwomenstalk.com/cutest-cartoon-characters-we-all-tend-to-like/)
-- [things children are afraid of](https://lifestyle.allwomenstalk.com/things-that-scared-us-all-as-kids/)
 - [hachiko death scene](https://movies.allwomenstalk.com/heartbreaking-fictional-deaths-i-will-never-get-over/)
+- [guilty pleasure netflix](https://movies.allwomenstalk.com/guilty-pleasure-reality-shows-we-cant-resist/)
+- [once upon a time medusa](https://movies.allwomenstalk.com/awesome-disney-characters-who-should-appear-on-once-upon-a-time/)
+- [how to find college parties](https://lifestyle.allwomenstalk.com/of-the-craziest-college-parties-around-the-country/)
 - [Top 9 Movie Kisses ...](https://7fun.net/my-top-9-movie-kisses/)
 - [7 Best James Bond Actors ...](https://movies.allwomenstalk.com/7-best-james-bond-actors/)
 

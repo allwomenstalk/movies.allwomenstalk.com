@@ -3,7 +3,7 @@ title: "10 Surprising Fun Facts about Scandal ..."
 description: "FLOTUS; Auditions for Olivia; Shooting Location; Guillermo Diaz; Dancing"
 url: "https://movies.allwomenstalk.com/surprising-fun-facts-about-scandal/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 10 Surprising Fun Facts about Scandal ...
@@ -55,12 +55,12 @@ Were you surprised by any of these facts?
 ## Related Posts
 
 - [nerdy fun facts](https://movies.allwomenstalk.com/nerdy-facts-about-star-wars/)
-- [food industry secrets](https://food.allwomenstalk.com/shocking-secrets-of-the-fast-food-industry/)
-- [frozen 3d movie](https://movies.allwomenstalk.com/little-known-facts-about-disneys-frozen/)
-- [10 surprising health facts](https://health.allwomenstalk.com/surprising-health-facts-you-wont-believe/)
-- [raven fun facts](https://lifestyle.allwomenstalk.com/interesting-facts-about-ravens-you-might-not-know-about/)
 - [facts on wildlife](https://lifestyle.allwomenstalk.com/startling-and-mind-blowing-new-facts-about-wildlife-extinction/)
 - [strange facts about dolphins](https://lifestyle.allwomenstalk.com/facts-about-dolphins-you-probably-didnt-know/)
+- [frozen 3d movie](https://movies.allwomenstalk.com/little-known-facts-about-disneys-frozen/)
+- [10 surprising health facts](https://health.allwomenstalk.com/surprising-health-facts-you-wont-believe/)
+- [food industry secrets](https://food.allwomenstalk.com/shocking-secrets-of-the-fast-food-industry/)
+- [raven fun facts](https://lifestyle.allwomenstalk.com/interesting-facts-about-ravens-you-might-not-know-about/)
 - [facts on vegetarianism](https://food.allwomenstalk.com/interesting-facts-about-vegetarianism/)
 - [myths about vikings](https://lifestyle.allwomenstalk.com/myths-about-the-vikings-debunked/)
 - [google when is the first day of fall](https://lifestyle.allwomenstalk.com/facts-about-the-first-day-of-fall/)

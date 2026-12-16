@@ -3,7 +3,7 @@ title: "Thanksgiving Movies for Every Mood, From Comedy to Family Drama"
 description: "Choose Thanksgiving movies by mood: travel comedy, family dinner drama, food-centered stories, animated choices and clearly labeled adult horror."
 url: "https://movies.allwomenstalk.com/movies-to-watch-in-november/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Thanksgiving Movies for Every Mood, From Comedy to Family Drama
@@ -201,16 +201,16 @@ Miracle on 34th Street begins with a Thanksgiving-parade connection before movin
 
 ## Related Posts
 
-- [2007 romantic movies](https://movies.allwomenstalk.com/romantic-movies-for-a-solo-night-in/)
-- [girl party movies](https://movies.allwomenstalk.com/best-chick-flicks-for-a-slumber-party/)
-- [break time tv](https://movies.allwomenstalk.com/netflix-shows-to-watch-on-your-lunch-break/)
-- [scary scenes from movies](https://movies.allwomenstalk.com/scary-movie-moments/)
-- [romcoms to watch](https://movies.allwomenstalk.com/romcoms-to-watch-during-the-holidays/)
 - [moviestowatch apk](https://movies.allwomenstalk.com/best-movies-to-watch-with-friends-on-halloween/)
-- [christmas movies love](https://movies.allwomenstalk.com/best-romantic-christmas-movies/)
-- [movies about hunting animals](https://movies.allwomenstalk.com/best-animal-movies-to-watch-with-your-kids/)
 - [napoleon dynamite haircut](https://movies.allwomenstalk.com/movies-to-watch-when-your-day-sucks/)
+- [christmas movies love](https://movies.allwomenstalk.com/best-romantic-christmas-movies/)
+- [romcoms to watch](https://movies.allwomenstalk.com/romcoms-to-watch-during-the-holidays/)
+- [girl party movies](https://movies.allwomenstalk.com/best-chick-flicks-for-a-slumber-party/)
+- [scary scenes from movies](https://movies.allwomenstalk.com/scary-movie-moments/)
+- [2007 romantic movies](https://movies.allwomenstalk.com/romantic-movies-for-a-solo-night-in/)
 - [what christmas movies are free on amazon prime](https://movies.allwomenstalk.com/christmas-movies-free-on-amazon-prime/)
+- [break time tv](https://movies.allwomenstalk.com/netflix-shows-to-watch-on-your-lunch-break/)
+- [movies about hunting animals](https://movies.allwomenstalk.com/best-animal-movies-to-watch-with-your-kids/)
 - [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
 - [5 New Movies Coming out on November 13 ...](https://allwomenstalk.com/5-new-movies-coming-out-on-november-13/)
 

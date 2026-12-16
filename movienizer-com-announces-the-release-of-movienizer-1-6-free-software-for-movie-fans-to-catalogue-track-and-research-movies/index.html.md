@@ -3,7 +3,7 @@ title: "Movienizer.com Announces the Release of Movienizer 1.6, Free Software fo
 description: "(PRWEB) April 24, 2008 (PRWEB) Movienizer is an advanced movie organizer that keeps all information about movies and videos in one place. It can use powerful…"
 url: "https://movies.allwomenstalk.com/movienizer-com-announces-the-release-of-movienizer-1-6-free-software-for-movie-fans-to-catalogue-track-and-research-movies/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Movienizer.com Announces the Release of Movienizer 1.6, Free Software for Movie Fans to Catalogue, Track and Research Movies

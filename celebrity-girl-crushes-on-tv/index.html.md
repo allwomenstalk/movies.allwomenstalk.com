@@ -3,7 +3,7 @@ title: "10 Celebrity Girl Crushes on TV ..."
 description: "Temperance Brennan (Bones); Joan Harris; Phoebe Halliwell; Hannah/Belle; Aria Montgomery"
 url: "https://movies.allwomenstalk.com/celebrity-girl-crushes-on-tv/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 10 Celebrity Girl Crushes on TV ...
@@ -54,16 +54,16 @@ I know for a fact that there are a lot that I missed! There are so many amazing 
 
 ## Related Posts
 
-- [role models for teenagers](https://celebs.allwomenstalk.com/best-tv-teen-role-models/)
-- [best celebrity marriages](https://celebs.allwomenstalk.com/long-lasting-celebrity-marriages/)
-- [when love crossed over](https://movies.allwomenstalk.com/movie-stars-that-crossed-over-to-tv/)
 - [hot irish actor](https://celebs.allwomenstalk.com/most-talented-irish-actors/)
-- [worst relationship advice](https://celebs.allwomenstalk.com/celebrities-whod-give-you-the-worst-relationship-advice-ever/)
-- [who looks like cillian murphy](https://lifestyle.allwomenstalk.com/famous-introverts/)
-- [engaged celebrities](https://wedding.allwomenstalk.com/recently-engaged-celebrities/)
-- [famous tv show families](https://movies.allwomenstalk.com/famous-tv-families/)
+- [role models for teenagers](https://celebs.allwomenstalk.com/best-tv-teen-role-models/)
 - [teen role model](https://celebs.allwomenstalk.com/good-celebrity-teen-role-models/)
+- [who looks like cillian murphy](https://lifestyle.allwomenstalk.com/famous-introverts/)
+- [worst relationship advice](https://celebs.allwomenstalk.com/celebrities-whod-give-you-the-worst-relationship-advice-ever/)
+- [famous tv show families](https://movies.allwomenstalk.com/famous-tv-families/)
+- [when love crossed over](https://movies.allwomenstalk.com/movie-stars-that-crossed-over-to-tv/)
+- [best celebrity marriages](https://celebs.allwomenstalk.com/long-lasting-celebrity-marriages/)
 - [celebrity overexposure](https://celebs.allwomenstalk.com/overexposed-celebrities-im-sick-of/)
+- [engaged celebrities](https://wedding.allwomenstalk.com/recently-engaged-celebrities/)
 - [Top 10 Sexy Women in Hollywood ...](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
 - [12 Hottest Actors from TV Shows ...](https://celebs.allwomenstalk.com/hottest-actors-from-tv-shows/)
 

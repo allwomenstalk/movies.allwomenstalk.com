@@ -3,7 +3,7 @@ title: "The Yes Movie"
 description: "The Yes Movie Outrageous Conversions!!! 80 minute Dvd Interviews with 35 Millionaire Entrepreneurs Teaching you How to Become the Next Millionaire. Cast…"
 url: "https://movies.allwomenstalk.com/the-yes-movie/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # The Yes Movie

@@ -3,7 +3,7 @@ title: "9 Movies with Awesome Soundtracks You Can't Stop Listening to ..."
 description: "Pitch Perfect; Dear John; Les Mis; Burlesque; Country Strong"
 url: "https://movies.allwomenstalk.com/movies-with-awesome-soundtracks-you-cant-stop-listening-to/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 9 Movies with Awesome Soundtracks You Can't Stop Listening to ...
@@ -50,16 +50,16 @@ That sums up the list of movies with awesome soundtracks. There are always new m
 
 ## Related Posts
 
-- [best live vocals](https://music.allwomenstalk.com/of-miley-cyrus-best-vocal-performances-thatll-amaze-you/)
-- [childhood christmas](https://music.allwomenstalk.com/childhood-christmas-tunes-to-make-you-smile/)
-- [taylor swift songs that aren't about breakups](https://music.allwomenstalk.com/taylor-swift-songs-to-help-you-get-over-heartbreak/)
 - [music festivals are overrated](https://music.allwomenstalk.com/amazing-music-festivals-everyone-should-try-and-attend/)
+- [falling in love lyrics taylor swift](https://music.allwomenstalk.com/taylor-swift-songs-to-listen-to-when-youre-falling-in-love/)
 - [songs about being yourself](https://music.allwomenstalk.com/of-the-best-empowering-songs-for-when-you-need-a-pick-me-up/)
+- [childhood christmas](https://music.allwomenstalk.com/childhood-christmas-tunes-to-make-you-smile/)
+- [best live vocals](https://music.allwomenstalk.com/of-miley-cyrus-best-vocal-performances-thatll-amaze-you/)
+- [best singers youtube](https://music.allwomenstalk.com/amazing-singers-on-youtube-that-you-might-not-know-about/)
+- [taylor swift songs that aren't about breakups](https://music.allwomenstalk.com/taylor-swift-songs-to-help-you-get-over-heartbreak/)
 - [list of one direction songs](https://music.allwomenstalk.com/one-direction-songs-you-need-to-listen-to-this-week/)
 - [songs confidence](https://music.allwomenstalk.com/songs-that-will-boost-your-confidence/)
-- [best singers youtube](https://music.allwomenstalk.com/amazing-singers-on-youtube-that-you-might-not-know-about/)
 - [songs by fifth harmony](https://music.allwomenstalk.com/amazing-covers-by-fifth-harmony-thatll-turn-you-into-a-fan/)
-- [falling in love lyrics taylor swift](https://music.allwomenstalk.com/taylor-swift-songs-to-listen-to-when-youre-falling-in-love/)
 - [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
 - [9 Musicals I Never Tire of ...](https://movies.allwomenstalk.com/musicals-i-never-tire-of/)
 

@@ -3,7 +3,7 @@ title: "Allison Williams Doesn't Want to Grow up in New 'Peter Pan Live' Promo .
 description: "It's the television event of the season! In the latest Peter Pan Live promo teaser, Allison Williams is seen singing and dancing as the title character. The…"
 url: "https://movies.allwomenstalk.com/allison-williams-doesnt-want-to-grow-up-in-new-peter-pan-live-promo/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Allison Williams Doesn't Want to Grow up in New 'Peter Pan Live' Promo ...
@@ -14,15 +14,15 @@ Peter Pan Live airs on NBC on Thursday, Dec. 4 at 8 PM EST! Will you be tuning i
 
 ## Related Posts
 
-- [Another One to Leave DWTS?](https://allwomenstalk.com/another-one-to-leave-dwts/)
 - [Anna Nicole's Journey Home to Daniel](https://allwomenstalk.com/anna-nicoles-journey-home-to-daniel/)
-- [pop a nosh](https://allwomenstalk.com/pop-nosh-britney-spears-quickie-break/)
-- [Blame Andre ...](https://allwomenstalk.com/blame-andre/)
 - [Another Reason Why Britney Might Have Ditched Reha...](https://allwomenstalk.com/another-reason-why-britney-might-have-ditched-rehab-last-week/)
+- [Another One to Leave DWTS?](https://allwomenstalk.com/another-one-to-leave-dwts/)
+- [Britney Likely Suffers from Post Partum Depression...](https://allwomenstalk.com/britney-likely-suffers-from-post-partum-depression/)
+- [Blame Andre ...](https://allwomenstalk.com/blame-andre/)
 - [Britney's Ex: "She Definitely Had a Problem with D...](https://allwomenstalk.com/britneys-ex-she-definitely-had-a-problem-with-drugs/)
 - [chris benoit text](https://allwomenstalk.com/wwe-releases-benoit-text-messages/)
+- [pop a nosh](https://allwomenstalk.com/pop-nosh-britney-spears-quickie-break/)
 - [justin timberlake fan](https://celebs.allwomenstalk.com/ten-year-old-fan-makes-justin-timberlake-cry-during-concert-its-so-sweet/)
-- [Britney Likely Suffers from Post Partum Depression...](https://allwomenstalk.com/britney-likely-suffers-from-post-partum-depression/)
 - [chandelier funny](https://funny.allwomenstalk.com/man-hilariously-recreates-sias-chandelier-video-after-losing-football-bet/)
 - [Michael Lohan Doesn't Mind Lindsay Movie...](https://celebs.allwomenstalk.com/michael-lohan-doesnt-mind-lindsay-movie/)
 - [Miley Sorry for Not Being a Better Role Model...](https://celebs.allwomenstalk.com/miley-sorry-for-not-being-a-better-role-model/)

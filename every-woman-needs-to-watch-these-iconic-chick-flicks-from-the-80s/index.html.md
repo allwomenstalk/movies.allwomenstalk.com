@@ -3,7 +3,7 @@ title: "7 Best 80s Chick Flicks You Need to Watch (Iconic Classic Movies)"
 description: "“Footloose”; “Top Gun”; “Dirty Dancing”; “Mannequin”; “Three Men and a Baby”"
 url: "https://movies.allwomenstalk.com/every-woman-needs-to-watch-these-iconic-chick-flicks-from-the-80s/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Best 80s Chick Flicks You Need to Watch \(Iconic Classic Movies\)
@@ -78,16 +78,16 @@ These seven 80s chick flicks continue to entertain generations of movie lovers w
 
 ## Related Posts
 
-- [little girl movie characters](https://movies.allwomenstalk.com/which-of-these-girl-power-movie-characters-is-you/)
-- [big sister and little sister simpsons](https://movies.allwomenstalk.com/fictional-sisters-you-wish-were-your-sibling/)
-- [women directors in hollywood](https://movies.allwomenstalk.com/film-focus-women-directors-in-hollywood/)
-- [becoming a femme fatale movie](https://movies.allwomenstalk.com/which-of-these-movie-femme-fatales-do-you-want-to-be/)
-- [best skywalks in the world](https://travel.allwomenstalk.com/incredible-skywalks-that-will-take-you-to-the-edge/)
 - [business lady outfit](https://fashion.allwomenstalk.com/check-out-business-lady-vibes-from-these-gorge-celebrities/)
-- [list of role models](https://teen.allwomenstalk.com/these-are-the-women-who-should-be-your-role-models/)
-- [is jack sparrow an anti hero](https://movies.allwomenstalk.com/female-anti-heroes-we-just-have-to-love/)
-- [what makes serena williams great](https://celebs.allwomenstalk.com/why-serena-williams-is-awesome/)
+- [becoming a femme fatale movie](https://movies.allwomenstalk.com/which-of-these-movie-femme-fatales-do-you-want-to-be/)
 - [disney movies with strong female leads](https://movies.allwomenstalk.com/strong-female-role-models-in-the-disney-movies/)
+- [little girl movie characters](https://movies.allwomenstalk.com/which-of-these-girl-power-movie-characters-is-you/)
+- [is jack sparrow an anti hero](https://movies.allwomenstalk.com/female-anti-heroes-we-just-have-to-love/)
+- [women directors in hollywood](https://movies.allwomenstalk.com/film-focus-women-directors-in-hollywood/)
+- [list of role models](https://teen.allwomenstalk.com/these-are-the-women-who-should-be-your-role-models/)
+- [best skywalks in the world](https://travel.allwomenstalk.com/incredible-skywalks-that-will-take-you-to-the-edge/)
+- [what makes serena williams great](https://celebs.allwomenstalk.com/why-serena-williams-is-awesome/)
+- [big sister and little sister simpsons](https://movies.allwomenstalk.com/fictional-sisters-you-wish-were-your-sibling/)
 - [8 Fabulous Celebrities It's Okay to Have a Girl Cr...](https://celebs.allwomenstalk.com/fabulous-celebrities-its-okay-to-have-a-girl-crush-on/)
 - [Iconic Swimsuit Moments in the Movies Every Beach ...](https://movies.allwomenstalk.com/iconic-swimsuit-moments-in-the-movies-every-beach-diva-must-see/)
 

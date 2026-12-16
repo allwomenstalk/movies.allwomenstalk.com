@@ -3,7 +3,7 @@ title: "How Married to Medicine Surpassed Real Housewives ..."
 description: "As I was watching the Real Housewives of New York reunion, I felt confused and a little irritated. One of my all time favorite reality shows was actually…"
 url: "https://movies.allwomenstalk.com/how-married-to-medicine-surpassed-real-housewives/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # How Married to Medicine Surpassed Real Housewives ...
@@ -20,16 +20,16 @@ Just to conclude my thoughts, I will still watch select Real Housewives cities b
 
 ## Related Posts
 
-- [luke perry 90s](https://celebs.allwomenstalk.com/a-goodbye-message-to-dylan-mckay-luke-perry/)
-- [sayings for kindness rocks](https://diy.allwomenstalk.com/origin-of-the-kindness-rocks-project/)
-- [The Morning after ...](https://allwomenstalk.com/the-morning-after-in-my-bag/)
-- [game of thrones arts](https://movies.allwomenstalk.com/game-of-thrones-art/)
 - [60s spider-man memes](https://funny.allwomenstalk.com/spiderman-memes/)
-- [mysterious love facts](https://love.allwomenstalk.com/love-moves-in-mysterious-ways/)
-- [michael jackson problems](https://celebs.allwomenstalk.com/the-michael-jackson-problem/)
-- [Blogdorf Goodman 101 ...](https://allwomenstalk.com/blogdorf-goodman-101/)
-- [allwomentalk](https://allwomenstalk.com/legacy-of-lost-laundry-socks/)
 - [If Only Liberace Could Have Been Here ...](https://allwomenstalk.com/if-only-liberace-could-have-been-here/)
+- [sayings for kindness rocks](https://diy.allwomenstalk.com/origin-of-the-kindness-rocks-project/)
+- [luke perry 90s](https://celebs.allwomenstalk.com/a-goodbye-message-to-dylan-mckay-luke-perry/)
+- [michael jackson problems](https://celebs.allwomenstalk.com/the-michael-jackson-problem/)
+- [mysterious love facts](https://love.allwomenstalk.com/love-moves-in-mysterious-ways/)
+- [The Morning after ...](https://allwomenstalk.com/the-morning-after-in-my-bag/)
+- [Blogdorf Goodman 101 ...](https://allwomenstalk.com/blogdorf-goodman-101/)
+- [game of thrones arts](https://movies.allwomenstalk.com/game-of-thrones-art/)
+- [allwomentalk](https://allwomenstalk.com/legacy-of-lost-laundry-socks/)
 - [Kyle Richards Not Sure about Being a Housewife…](https://celebs.allwomenstalk.com/kyle-richards-not-sure-about-being-a-housewife/)
 - [The Exes ...](https://allwomenstalk.com/the-exes/)
 

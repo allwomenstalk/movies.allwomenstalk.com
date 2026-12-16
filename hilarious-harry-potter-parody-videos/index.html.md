@@ -3,7 +3,7 @@ title: "11 Hilarious Harry Potter Parody Videos ..."
 description: "Potter Puppet Pals: the Mysterious Ticking Noise by NeilCicierega; Literal Harry Potter and the Deathly Hallows Trailer Parody by Tobuscus"
 url: "https://movies.allwomenstalk.com/hilarious-harry-potter-parody-videos/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 11 Hilarious Harry Potter Parody Videos ...
@@ -60,16 +60,16 @@ Top Photo Credit: [Profound Whatever](https://www.flickr.com/photos/hoyvinmayvin
 
 ## Related Posts
 
-- [8 Weird Things That Fell from the Sky …](https://paranormal.allwomenstalk.com/8-weird-things-that-fell-from-the-sky/)
-- [greatest cartoons of all time](https://movies.allwomenstalk.com/9-best-cartoons-of-all-time/)
-- [rags to rich movies](https://movies.allwomenstalk.com/best-rags-to-riches-stories/)
 - [7 Top Action Heros ...](https://movies.allwomenstalk.com/7-top-action-heros/)
-- [fun board games for family](https://parenting.allwomenstalk.com/7-most-interesting-family-board-games/)
-- [8 People I Want to Meet in the Afterlife ...](https://paranormal.allwomenstalk.com/8-people-i-want-to-meet-in-the-afterlife/)
-- [Top 7 Scary Creatures …](https://paranormal.allwomenstalk.com/top-7-scary-creatures/)
-- [popular hospital tv shows](https://movies.allwomenstalk.com/most-popular-medical-tv-series/)
-- [secret identities](https://movies.allwomenstalk.com/8-best-secret-identities/)
+- [rags to rich movies](https://movies.allwomenstalk.com/best-rags-to-riches-stories/)
+- [greatest cartoons of all time](https://movies.allwomenstalk.com/9-best-cartoons-of-all-time/)
 - [7 of the Top Picked Baby Names Throughout the Year...](https://parenting.allwomenstalk.com/of-the-top-picked-baby-names-throughout-the-years/)
+- [fun board games for family](https://parenting.allwomenstalk.com/7-most-interesting-family-board-games/)
+- [popular hospital tv shows](https://movies.allwomenstalk.com/most-popular-medical-tv-series/)
+- [8 People I Want to Meet in the Afterlife ...](https://paranormal.allwomenstalk.com/8-people-i-want-to-meet-in-the-afterlife/)
+- [8 Weird Things That Fell from the Sky …](https://paranormal.allwomenstalk.com/8-weird-things-that-fell-from-the-sky/)
+- [Top 7 Scary Creatures …](https://paranormal.allwomenstalk.com/top-7-scary-creatures/)
+- [secret identities](https://movies.allwomenstalk.com/8-best-secret-identities/)
 - [12 Wickedly Wizardly Places Where Harry Potter Was...](https://travel.allwomenstalk.com/wickedly-wizardly-places-where-harry-potter-was-filmed/)
 - [10 Ludicrous and Funny Horror Movies ...](https://7fun.net/ludicrous-and-funny-horror-movies/)
 

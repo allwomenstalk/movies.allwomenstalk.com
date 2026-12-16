@@ -3,7 +3,7 @@ title: "7 Fan Terms That You May Not Know ..."
 description: "Ship; OTP/BrOTP; Fangirl/Fanboy; Feels; Canon/Headcanon"
 url: "https://movies.allwomenstalk.com/fan-terms-that-you-may-not-know/"
 category: "movies"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Fan Terms That You May Not Know ...
@@ -44,14 +44,14 @@ Being a super fan of something can be so much fun! If you go on websites like Tu
 
 - [introverts facts](https://lifestyle.allwomenstalk.com/extremely-important-facts-about-introverts/)
 - [cool facts about jk rowling](https://celebs.allwomenstalk.com/fun-facts-about-j-k-rowling-that-will-make-you-love-her-even-more/)
-- [facts about extroverts](https://lifestyle.allwomenstalk.com/extremely-important-facts-about-extroverts/)
 - [simba getting thrown off cliff gif](https://movies.allwomenstalk.com/fun-facts-about-disneys-the-lion-king-you-didnt-know/)
-- [pros and cons of eating chia seeds](https://food.allwomenstalk.com/amazing-facts-about-chia-seeds-that-will-surely-impress-you/)
-- [holden caul](https://books.allwomenstalk.com/fun-facts-about-the-catcher-in-the-rye/)
-- [facts about the earth](https://travel.allwomenstalk.com/geographical-facts-about-planet-earth/)
-- [11 fun facts about tulips](https://travel.allwomenstalk.com/facts-about-disney-parks-that-you-probably-didnt-know/)
 - [emma watson fun facts](https://movies.allwomenstalk.com/fun-facts-about-the-harry-potter-cast/)
+- [facts about the earth](https://travel.allwomenstalk.com/geographical-facts-about-planet-earth/)
 - [grapefruit facts](https://food.allwomenstalk.com/facts-about-grapefruits-that-you-should-know/)
+- [pros and cons of eating chia seeds](https://food.allwomenstalk.com/amazing-facts-about-chia-seeds-that-will-surely-impress-you/)
+- [facts about extroverts](https://lifestyle.allwomenstalk.com/extremely-important-facts-about-extroverts/)
+- [11 fun facts about tulips](https://travel.allwomenstalk.com/facts-about-disney-parks-that-you-probably-didnt-know/)
+- [holden caul](https://books.allwomenstalk.com/fun-facts-about-the-catcher-in-the-rye/)
 - [7 Awesome Facts ...](https://allwomenstalk.com/7-awesome-facts/)
 - [7 Must-Know Facts ...](https://allwomenstalk.com/7-must-have-facts/)
 
