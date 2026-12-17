@@ -3,7 +3,7 @@ title: "7 Timeless Life Lessons from Doctor Who That Every Woman Should Know"
 description: "…but the Truth is, the World is so Much Stranger than That. It's so Much Darker. and so Much Madder. and so Much Better"
 url: "https://movies.allwomenstalk.com/great-doctor-who-life-lessons/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Timeless Life Lessons from Doctor Who That Every Woman Should Know
@@ -49,16 +49,16 @@ Doctor Who is chock full of even more lessons, but these are the ones I think ar
 
 ## Related Posts
 
-- [list of distractions in life](https://health.allwomenstalk.com/major-distractions-in-your-life/)
-- [is it bad to be brutally honest](https://lifestyle.allwomenstalk.com/times-its-okay-to-be-brutally-honest/)
-- [childish things people do](https://lifestyle.allwomenstalk.com/childish-things-to-never-give-up-or-stop-loving/)
-- [funny simple pleasures](https://lifestyle.allwomenstalk.com/of-lifes-simple-pleasures/)
-- [hello dolly movie soundtrack](https://movies.allwomenstalk.com/things-i-learned-from-hello-dolly/)
-- [lebowskis charlotte](https://movies.allwomenstalk.com/lessons-from-the-big-lebowski/)
 - [what treatments is emily getting pll](https://movies.allwomenstalk.com/life-lessons-from-pretty-little-liars/)
+- [funny simple pleasures](https://lifestyle.allwomenstalk.com/of-lifes-simple-pleasures/)
 - [which foundation shade is best for wheatish skin](https://makeup.allwomenstalk.com/most-common-foundation-mistakes/)
+- [lebowskis charlotte](https://movies.allwomenstalk.com/lessons-from-the-big-lebowski/)
 - [is practice makes perfect a truism](https://lifestyle.allwomenstalk.com/truths-to-practice-makes-perfect/)
+- [childish things people do](https://lifestyle.allwomenstalk.com/childish-things-to-never-give-up-or-stop-loving/)
+- [is it bad to be brutally honest](https://lifestyle.allwomenstalk.com/times-its-okay-to-be-brutally-honest/)
+- [hello dolly movie soundtrack](https://movies.allwomenstalk.com/things-i-learned-from-hello-dolly/)
 - [don't judge a book by its cover netflix](https://movies.allwomenstalk.com/things-i-learned-from-mean-girls/)
+- [list of distractions in life](https://health.allwomenstalk.com/major-distractions-in-your-life/)
 - [8 Things I've Learned from Grey's Anatomy ...](https://movies.allwomenstalk.com/things-ive-learned-from-greys-anatomy/)
 - [5 Important Life Lessons to Think about...](https://allwomenstalk.com/5-important-life-lessons-to-think-about/)
 

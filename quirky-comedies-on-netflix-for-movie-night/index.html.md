@@ -3,7 +3,7 @@ title: "7 Quirky Comedies on Netflix for Movie Night ..."
 description: "Frances Ha; GBF; Amelie; Penelope; Funny Face"
 url: "https://movies.allwomenstalk.com/quirky-comedies-on-netflix-for-movie-night/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Quirky Comedies on Netflix for Movie Night ...
@@ -43,15 +43,15 @@ Every movie has a time and place - dramas, mysteries, thrillers - but sometimes 
 ## Related Posts
 
 - [witches tv series list](https://movies.allwomenstalk.com/excellent-movies-and-tv-shows-about-witches/)
-- [veggietales kids](https://movies.allwomenstalk.com/great-veggie-tales-movies-for-kids/)
-- [films on disney plus uk](https://movies.allwomenstalk.com/disney-movies-set-in-the-uk/)
-- [film about a nanny](https://movies.allwomenstalk.com/movies-about-nannies/)
-- [films made in canada](https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/)
-- [inspirational teacher movies](https://movies.allwomenstalk.com/inspiring-teachers-from-movies/)
-- [robin williams height](https://movies.allwomenstalk.com/looking-forward-to-robin-williams-future-films/)
 - [movies about reporters](https://movies.allwomenstalk.com/insightful-movies-for-aspiring-journalists/)
-- [disney movie pictures](https://movies.allwomenstalk.com/great-images-from-some-of-the-best-disney-movies-of-all-time/)
+- [veggietales kids](https://movies.allwomenstalk.com/great-veggie-tales-movies-for-kids/)
+- [inspirational teacher movies](https://movies.allwomenstalk.com/inspiring-teachers-from-movies/)
+- [films on disney plus uk](https://movies.allwomenstalk.com/disney-movies-set-in-the-uk/)
 - [jack black rock](https://movies.allwomenstalk.com/reasons-why-school-of-rock-is-the-best-jack-black-film-ever/)
+- [robin williams height](https://movies.allwomenstalk.com/looking-forward-to-robin-williams-future-films/)
+- [films made in canada](https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/)
+- [disney movie pictures](https://movies.allwomenstalk.com/great-images-from-some-of-the-best-disney-movies-of-all-time/)
+- [film about a nanny](https://movies.allwomenstalk.com/movies-about-nannies/)
 - [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
 - [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 

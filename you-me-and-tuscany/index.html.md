@@ -3,7 +3,7 @@ title: "You, Me & Tuscany on Netflix: Cast, Plot and the Real Italian Locations"
 description: "Halle Bailey and Regé-Jean Page star in a fake-engagement rom-com. The fictional village borrows its streets from Pienza."
 url: "https://movies.allwomenstalk.com/you-me-and-tuscany/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # You, Me & Tuscany on Netflix: Cast, Plot and the Real Italian Locations

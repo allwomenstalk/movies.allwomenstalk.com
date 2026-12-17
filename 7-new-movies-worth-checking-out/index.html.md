@@ -3,7 +3,7 @@ title: "7 New Movies Worth Checking out ..."
 description: "The Tourist; Harry Potter and the Deathly Hallows Part 1; Little Fockers; Tangled; Burlesque"
 url: "https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 New Movies Worth Checking out ...
@@ -44,16 +44,16 @@ Top Photo Credit: [coxy](https://www.flickr.com/photos/coxy/2682439021/)
 
 ## Related Posts
 
-- [select the correct answer. identify the place show...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
-- [colin firth film](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
-- [common movie](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
 - [best summer movies](https://movies.allwomenstalk.com/best-summer-movies/)
-- [funny the movie](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
-- [hilarious new movies](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
-- [best action movies for date night](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
+- [select the correct answer. identify the place show...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
 - [stars of the silent screen](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
+- [best action movies for date night](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
+- [hilarious new movies](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
 - [movies for girls nights](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
+- [common movie](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
 - [gripping movies](https://movies.allwomenstalk.com/gripping-legal-movies/)
+- [funny the movie](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
+- [colin firth film](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
 - [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 - [7 Must-Have Flicks for Your Collection ...](https://movies.allwomenstalk.com/must-have-flicks-for-your-collection/)
 

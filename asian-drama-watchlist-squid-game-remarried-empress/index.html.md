@@ -3,7 +3,7 @@ title: "From Squid Game to The Remarried Empress: 15 Asian Dramas for Your Watch
 description: "Find your next Asian drama among 15 picks, from Squid Game and The Remarried Empress to Thai mysteries, Taiwanese hospital drama, and Chinese fantasy."
 url: "https://movies.allwomenstalk.com/asian-drama-watchlist-squid-game-remarried-empress/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # From Squid Game to The Remarried Empress: 15 Asian Dramas for Your Watchlist

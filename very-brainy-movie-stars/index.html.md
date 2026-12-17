@@ -3,7 +3,7 @@ title: "9 Very Brainy Movie Stars ..."
 description: "Stephen Fry; Emma Watson; Natalie Portman; Colin Firth; Reese Witherspoon"
 url: "https://movies.allwomenstalk.com/very-brainy-movie-stars/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 9 Very Brainy Movie Stars ...
@@ -80,16 +80,16 @@ Top Photo Credit: _David Hulme_
 
 ## Related Posts
 
-- [Top 8 Worst Movies Ever Made ...](https://movies.allwomenstalk.com/top-worst-movies-ever-made/)
-- [good war movies](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
-- [best old british films](https://movies.allwomenstalk.com/classic-british-movies/)
-- [movies that shouldn't be remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
 - [what to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
-- [barbara kingsolver movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
-- [treason movies](https://movies.allwomenstalk.com/movies-about-betrayal-2/)
+- [good war movies](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 - [kevin soacey films](https://movies.allwomenstalk.com/great-kevin-spacey-movies/)
+- [treason movies](https://movies.allwomenstalk.com/movies-about-betrayal-2/)
+- [Top 8 Worst Movies Ever Made ...](https://movies.allwomenstalk.com/top-worst-movies-ever-made/)
 - [chick flicks, best chick flicks](https://movies.allwomenstalk.com/good-chic-flicks-that-i-love/)
 - [best remakes movies](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [movies that shouldn't be remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
+- [barbara kingsolver movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
+- [best old british films](https://movies.allwomenstalk.com/classic-british-movies/)
 - [8 Most Memorable Silent Movie Stars ...](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
 - [9 Female Movie Superheroes ...](https://movies.allwomenstalk.com/female-movie-superheroes/)
 

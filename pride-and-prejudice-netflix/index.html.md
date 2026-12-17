@@ -3,7 +3,7 @@ title: "Netflix’s Pride and Prejudice: Release Date, Cast, and Trailer"
 description: "Netflix’s six-part Pride and Prejudice premieres December 3. See who plays the Bennets, where to watch the trailer, and how it compares with the film."
 url: "https://movies.allwomenstalk.com/pride-and-prejudice-netflix/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Netflix’s Pride and Prejudice: Release Date, Cast, and Trailer

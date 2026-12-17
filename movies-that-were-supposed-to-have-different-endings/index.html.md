@@ -3,7 +3,7 @@ title: "What if Your Favorite Film Had a Different Ending?"
 description: "Pretty Woman; The Shining; Titanic; Pirates of the Caribbean: at World’s End; Australia"
 url: "https://movies.allwomenstalk.com/movies-that-were-supposed-to-have-different-endings/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # What if Your Favorite Film Had a Different Ending?
@@ -60,12 +60,12 @@ There are actually so many movies out there that have been filmed with alternate
 - [are dating apps ruining relationships](https://gadgets.allwomenstalk.com/are-apps-ruining-your-relationship/)
 - [Are You Dealing with Social Anxiety? ...](https://lifestyle.allwomenstalk.com/are-you-dealing-with-social-anxiety/)
 - [loreal paris riche le stylo blue spark](https://lifestyle.allwomenstalk.com/ever-wondered-what-your-favorite-superheroes-would-look-like-in-the-olden-days/)
-- [Subscription Services: Which One Should You Sign u...](https://beauty.allwomenstalk.com/subscription-services-which-one-should-you-sign-up-for/)
-- [Are You Hooked on Social Media? ...](https://lifestyle.allwomenstalk.com/are-you-hooked-on-social-media/)
-- [What Would You Pick - Creative Control or One Mill...](https://inspiration.allwomenstalk.com/what-would-you-pick-creative-control-or-one-million-dollars/)
 - [Are You Conveying Insecurity with These Behaviors?...](https://inspiration.allwomenstalk.com/ways-you-show-your-insecurity-to-others/)
-- [Do You Smooch Your Sweetie like Miley Kisses Patri...](https://celebs.allwomenstalk.com/do-you-smooch-your-sweetie-like-miley-kisses-patrick/)
+- [Are You Hooked on Social Media? ...](https://lifestyle.allwomenstalk.com/are-you-hooked-on-social-media/)
+- [Subscription Services: Which One Should You Sign u...](https://beauty.allwomenstalk.com/subscription-services-which-one-should-you-sign-up-for/)
 - [Is You Favorite Video on This List of Most Popular...](https://movies.allwomenstalk.com/is-you-favorite-video-on-this-list-of-most-popular-youtube-videos/)
+- [Do You Smooch Your Sweetie like Miley Kisses Patri...](https://celebs.allwomenstalk.com/do-you-smooch-your-sweetie-like-miley-kisses-patrick/)
+- [What Would You Pick - Creative Control or One Mill...](https://inspiration.allwomenstalk.com/what-would-you-pick-creative-control-or-one-million-dollars/)
 - [5 Reasons You May Not like the Twilight Movie ...](https://twilight.allwomenstalk.com/5-reasons-you-may-not-like-the-twilight-movie/)
 - [When I Fall in Love with a Film](https://allwomenstalk.com/when-i-fall-in-love-with-a-film/)
 

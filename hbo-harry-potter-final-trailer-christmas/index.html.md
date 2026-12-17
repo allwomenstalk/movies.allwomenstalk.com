@@ -3,7 +3,7 @@ title: "HBO’s Final Harry Potter Trailer Brings Peeves Back for Christmas"
 description: "The São Paulo convention screening put the mischievous poltergeist on screen and offered a fleeting glimpse of Voldemort. Here’s what audiences can actually watch now, and when the series starts."
 url: "https://movies.allwomenstalk.com/hbo-harry-potter-final-trailer-christmas/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # HBO’s Final Harry Potter Trailer Brings Peeves Back for Christmas

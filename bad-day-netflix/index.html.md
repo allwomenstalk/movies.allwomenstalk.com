@@ -3,7 +3,7 @@ title: "Bad Day on Netflix: Cameron Diaz’s Mom-Com, From Cast to Release Date"
 description: "Cameron Diaz plays a single mom trying to make her daughter’s soccer game. The comedy comes to Netflix on December 11."
 url: "https://movies.allwomenstalk.com/bad-day-netflix/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Bad Day on Netflix: Cameron Diaz’s Mom\-Com, From Cast to Release Date

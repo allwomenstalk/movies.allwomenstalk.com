@@ -3,7 +3,7 @@ title: "7 Most Controversial TV Moments ..."
 description: "”Nipplegate”; MIA's “sign Language”; Seth MacFarlane Hosting the Oscars; Jackass' “Human BBQ”; NYPD Blue"
 url: "https://movies.allwomenstalk.com/most-controversial-tv-moments/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Most Controversial TV Moments ...
@@ -43,15 +43,15 @@ If I were to list all of the interesting and relevant controversial TV moments I
 ## Related Posts
 
 - [segment ideas for talk show](https://funny.allwomenstalk.com/hilarious-segments-from-the-ellen-degeneres-show/)
-- [california eating orange in bathtub](https://funny.allwomenstalk.com/of-americas-strangest-laws/)
-- [sorry for others s01e04 hdtv](https://movies.allwomenstalk.com/tv-characters-we-feel-sorry-for/)
-- [ross funny](https://movies.allwomenstalk.com/of-ross-gellers-best-moments-from-the-f-r-i-e-n-d-s-series/)
+- [hollywood acting dynasty of kirk and michael](https://movies.allwomenstalk.com/great-acting-dynasties-and-families/)
+- [dj roomba parks and rec](https://movies.allwomenstalk.com/parks-and-rec-characters-weve-all-identified-with/)
 - [hot episode guys](https://movies.allwomenstalk.com/great-shows-with-shirtless-guys-that-we-cant-help-but-drool-over/)
+- [sorry for others s01e04 hdtv](https://movies.allwomenstalk.com/tv-characters-we-feel-sorry-for/)
+- [how tall was anne boleyn](https://movies.allwomenstalk.com/pieces-of-popular-culture-inspired-by-anne-boleyn/)
 - [michelle phan angelina jolie makeup](https://beauty.allwomenstalk.com/incredible-transformations-on-youtube/)
 - [late cartoon](https://movies.allwomenstalk.com/late-great-cartoons-and-why-we-miss-them/)
-- [dj roomba parks and rec](https://movies.allwomenstalk.com/parks-and-rec-characters-weve-all-identified-with/)
-- [how tall was anne boleyn](https://movies.allwomenstalk.com/pieces-of-popular-culture-inspired-by-anne-boleyn/)
-- [hollywood acting dynasty of kirk and michael](https://movies.allwomenstalk.com/great-acting-dynasties-and-families/)
+- [california eating orange in bathtub](https://funny.allwomenstalk.com/of-americas-strangest-laws/)
+- [ross funny](https://movies.allwomenstalk.com/of-ross-gellers-best-moments-from-the-f-r-i-e-n-d-s-series/)
 - [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 - [7 Shocking Movie Moments ...](https://allwomenstalk.com/7-shocking-movie-moments/)
 

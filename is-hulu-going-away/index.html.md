@@ -3,7 +3,7 @@ title: "Will Disney Discontinue the Hulu Standalone App?"
 description: "Will Disney discontinue the Hulu standalone app? See what changes on Disney+ in December 2026 and what Disney has said about a shutdown date."
 url: "https://movies.allwomenstalk.com/is-hulu-going-away/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Will Disney Discontinue the Hulu Standalone App?

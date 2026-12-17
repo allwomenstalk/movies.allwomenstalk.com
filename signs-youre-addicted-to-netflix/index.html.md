@@ -3,7 +3,7 @@ title: "8 Signs You're Addicted to Netflix ..."
 description: "Watching Netflix is More Desirable than Spending Time with Your Own …; You Prefer Binge-watching for a Day than Meeting with Actual Friends"
 url: "https://movies.allwomenstalk.com/signs-youre-addicted-to-netflix/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 8 Signs You're Addicted to Netflix ...
@@ -70,16 +70,16 @@ Be truthful now!
 
 ## Related Posts
 
-- [lobster romantic meaning](https://love.allwomenstalk.com/this-is-how-you-know-youve-found-your-lobster/)
-- [should i drop a course](https://teen.allwomenstalk.com/signs-you-should-drop-that-class-asap/)
-- [signs you're a rebel](https://lifestyle.allwomenstalk.com/clear-cut-signs-youre-a-risk-taking-rebel/)
-- [signs you should not accept job offer](https://money.allwomenstalk.com/signs-you-shouldnt-actually-accept-a-job-offer/)
-- [signs you are a girly girl](https://inspiration.allwomenstalk.com/signs-that-youre-far-from-a-girly-girl/)
-- [when its time to move](https://love.allwomenstalk.com/signs-its-time-to-move-out/)
-- [sign for trouble](https://love.allwomenstalk.com/stop-running-at-the-first-sign-of-trouble/)
-- [signs im bisexual](https://love.allwomenstalk.com/signs-you-are-bisexual-for-girls-who-keep-getting-girl-crushes/)
-- [crystal clear signs](https://funny.allwomenstalk.com/crystal-clear-signs-that-youre-an-old-millennial/)
 - [is it time for a new phone](https://lifestyle.allwomenstalk.com/telling-signs-its-time-to-get-a-new-phone/)
+- [signs you are a girly girl](https://inspiration.allwomenstalk.com/signs-that-youre-far-from-a-girly-girl/)
+- [signs you should not accept job offer](https://money.allwomenstalk.com/signs-you-shouldnt-actually-accept-a-job-offer/)
+- [signs you're a rebel](https://lifestyle.allwomenstalk.com/clear-cut-signs-youre-a-risk-taking-rebel/)
+- [crystal clear signs](https://funny.allwomenstalk.com/crystal-clear-signs-that-youre-an-old-millennial/)
+- [signs im bisexual](https://love.allwomenstalk.com/signs-you-are-bisexual-for-girls-who-keep-getting-girl-crushes/)
+- [should i drop a course](https://teen.allwomenstalk.com/signs-you-should-drop-that-class-asap/)
+- [lobster romantic meaning](https://love.allwomenstalk.com/this-is-how-you-know-youve-found-your-lobster/)
+- [sign for trouble](https://love.allwomenstalk.com/stop-running-at-the-first-sign-of-trouble/)
+- [when its time to move](https://love.allwomenstalk.com/signs-its-time-to-move-out/)
 - [10 Signs That You Need a Vacation ...](https://travel.allwomenstalk.com/10-signs-that-you-need-a-vacation/)
 - [8 Signs You're Addicted to Facebook ...](https://allwomenstalk.com/8-signs-youre-addicted-to-facebook/)
 

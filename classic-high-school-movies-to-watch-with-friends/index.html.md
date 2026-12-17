@@ -3,7 +3,7 @@ title: "10 Classic High School Movies to Watch with Friends ..."
 description: "The Breakfast Club; Dazed and Confused; Ferris Bueller’s Day off; Can’t Hardly Wait; American Graffiti"
 url: "https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 10 Classic High School Movies to Watch with Friends ...
@@ -56,16 +56,16 @@ Top Image Source: [weheartit.com](https://weheartit.com/entry/24761393)
 
 ## Related Posts
 
-- [movies about the old south](https://movies.allwomenstalk.com/marvelous-movies-about-the-south/)
-- [richmond va theater](https://travel.allwomenstalk.com/great-american-movie-theaters/)
-- [audrey hepburn film list](https://movies.allwomenstalk.com/classic-audrey-hepburn-movies/)
-- [movies with witchcraft and magic](https://movies.allwomenstalk.com/magical-movies-about-witchcraft/)
-- [brad pitt gypsy boxer movie](https://movies.allwomenstalk.com/top-8-brad-pitt-movies/)
+- [movie about breakup](https://movies.allwomenstalk.com/best-movies-to-watch-after-a-breakup/)
+- [comedy movie british](https://movies.allwomenstalk.com/top-british-crime-comedy-movies/)
+- [funny detective movie](https://movies.allwomenstalk.com/smart-and-funny-movie-detectives-we-love/)
 - [will ferrell ricky bobby quotes](https://movies.allwomenstalk.com/best-movie-quotes-from-will-ferrell/)
 - [best chick flick of all time](https://movies.allwomenstalk.com/fabulous-chick-flicks-to-watch-during-sleepovers/)
-- [funny detective movie](https://movies.allwomenstalk.com/smart-and-funny-movie-detectives-we-love/)
-- [comedy movie british](https://movies.allwomenstalk.com/top-british-crime-comedy-movies/)
-- [movie about breakup](https://movies.allwomenstalk.com/best-movies-to-watch-after-a-breakup/)
+- [audrey hepburn film list](https://movies.allwomenstalk.com/classic-audrey-hepburn-movies/)
+- [movies about the old south](https://movies.allwomenstalk.com/marvelous-movies-about-the-south/)
+- [movies with witchcraft and magic](https://movies.allwomenstalk.com/magical-movies-about-witchcraft/)
+- [brad pitt gypsy boxer movie](https://movies.allwomenstalk.com/top-8-brad-pitt-movies/)
+- [richmond va theater](https://travel.allwomenstalk.com/great-american-movie-theaters/)
 - [7 Good Comedies to Watch with Friends ...](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
 - [10 Timeless Black and White Romantic Movies to Wat...](https://movies.allwomenstalk.com/timeless-black-and-white-romantic-movies-to-watch/)
 

@@ -3,7 +3,7 @@ title: "You Missed These Dirty Jokes in Your Favorite Kids Movies ..."
 description: "When you're young, there are plenty of adult jokes that will go right over your head. Of course, now that you're older, you'll be able to understand those…"
 url: "https://movies.allwomenstalk.com/you-missed-these-dirty-jokes-in-your-favorite-kids-movies/"
 category: "movies"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # You Missed These Dirty Jokes in Your Favorite Kids Movies ...
@@ -16,16 +16,16 @@ What other innuendos have you heard in kid movies before?
 
 ## Related Posts
 
-- [funny ways to leave a group chat](https://funny.allwomenstalk.com/silly-lines-you-can-use-to-end-a-conversation/)
-- [funny comebacks and insults](https://funny.allwomenstalk.com/comebacks-to-use-when-speaking-to-someone-stupid/)
-- [plain black tattoo](https://funny.allwomenstalk.com/silly-tattoos-you-wont-believe-someone-actually-stuck-with/)
-- [smile then frown meme](https://funny.allwomenstalk.com/funny-replies-when-for-someone-tells-you-to-smile/)
 - [funny words for period](https://funny.allwomenstalk.com/silly-period-puns-to-make-that-time-of-the-month-feel-better/)
-- [celebs close up](https://love.allwomenstalk.com/funny-quotes-about-sex-from-your-favorite-female-celebs/)
 - [porcepine](https://lifestyle.allwomenstalk.com/these-french-phrases-are-hidden-in-our-english-words/)
-- [how to hold your tongue](https://inspiration.allwomenstalk.com/you-should-hold-your-tongue-in-these-situations/)
+- [smile then frown meme](https://funny.allwomenstalk.com/funny-replies-when-for-someone-tells-you-to-smile/)
 - [words to sound intelligent](https://lifestyle.allwomenstalk.com/avoid-these-words-that-can-make-you-sound-uneducated/)
+- [funny ways to leave a group chat](https://funny.allwomenstalk.com/silly-lines-you-can-use-to-end-a-conversation/)
 - [idiom let sleeping dogs lie](https://lifestyle.allwomenstalk.com/idioms-you-should-start-using-more-often/)
+- [how to hold your tongue](https://inspiration.allwomenstalk.com/you-should-hold-your-tongue-in-these-situations/)
+- [funny comebacks and insults](https://funny.allwomenstalk.com/comebacks-to-use-when-speaking-to-someone-stupid/)
+- [celebs close up](https://love.allwomenstalk.com/funny-quotes-about-sex-from-your-favorite-female-celebs/)
+- [plain black tattoo](https://funny.allwomenstalk.com/silly-tattoos-you-wont-believe-someone-actually-stuck-with/)
 - [19 Common Misconceptions from Movies ...](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
 - [10 Famous Movie One Liners ...](https://movies.allwomenstalk.com/10-famous-movie-one-liners/)
 
