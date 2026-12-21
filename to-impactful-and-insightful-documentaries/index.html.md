@@ -3,7 +3,7 @@ title: "8 Top Impactful and Insightful Documentaries ..."
 description: "Bowling for Columbine; Super Size Me; Sicko; Grizzly Man; Capturing the Friedmans"
 url: "https://movies.allwomenstalk.com/to-impactful-and-insightful-documentaries/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 8 Top Impactful and Insightful Documentaries ...
@@ -48,14 +48,14 @@ Top Image Source: [weheartit.com](https://weheartit.com/entry/339472)
 
 ## Related Posts
 
-- [love movies 2012](https://movies.allwomenstalk.com/top-romantic-movies-of-2012/)
 - [best archeology movies](https://movies.allwomenstalk.com/age-defying-archaeological-movies-you-should-really-dig/)
-- [Top 10 Biggest Box Office Bombs of All Time ...](https://bilbr.com/top-biggest-box-office-bombs-of-all-time/)
-- [Top 8 Crazy Christmas Comedies to See ...](https://7fun.net/top-crazy-christmas-comedies-to-see/)
-- [10 Ludicrous and Funny Horror Movies ...](https://7fun.net/ludicrous-and-funny-horror-movies/)
 - [my favourite](https://movies.allwomenstalk.com/of-my-favorite-action-movies/)
+- [10 Ludicrous and Funny Horror Movies ...](https://7fun.net/ludicrous-and-funny-horror-movies/)
+- [Top 10 Biggest Box Office Bombs of All Time ...](https://bilbr.com/top-biggest-box-office-bombs-of-all-time/)
 - [inspirational family movie](https://movies.allwomenstalk.com/inspiring-family-films/)
 - [funny sports movie](https://movies.allwomenstalk.com/super-funny-sports-movies/)
+- [Top 8 Crazy Christmas Comedies to See ...](https://7fun.net/top-crazy-christmas-comedies-to-see/)
+- [love movies 2012](https://movies.allwomenstalk.com/top-romantic-movies-of-2012/)
 - [7 Incredible Cult Movies Not to Miss ...](https://movies.allwomenstalk.com/incredible-cult-movies-not-to-miss/)
 - [Top 10 Biggest Box Office Hits of All Time ...](https://movies.allwomenstalk.com/top-biggest-box-office-hits-of-all-time/)
 - [9 Inspiring LGBT Films ...](https://movies.allwomenstalk.com/inspiring-lgbt-films/)

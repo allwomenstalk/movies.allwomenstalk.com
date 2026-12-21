@@ -3,7 +3,7 @@ title: "The Hunting Wives Season 2 Moments Your Group Chat Needs to Discuss"
 description: "All eight episodes are on Netflix. Start here for a spoiler-light catch-up, then scroll to the clearly marked finale discussion."
 url: "https://movies.allwomenstalk.com/hunting-wives-season-two-finale-and-recap/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # The Hunting Wives Season 2 Moments Your Group Chat Needs to Discuss

@@ -3,7 +3,7 @@ title: "Lifetime's Whitney Houston Biopic Gets an Emotional First Trailer ..."
 description: "Lifetime's been working on the legendary late singer's biopic and just released the first trailer for it! I'll let you decide for yourself but, if you ask me…"
 url: "https://movies.allwomenstalk.com/lifetimes-whitney-houston-biopic-gets-an-emotional-first-trailer/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Lifetime's Whitney Houston Biopic Gets an Emotional First Trailer ...
@@ -14,16 +14,16 @@ Angela Bassett, the movie's director, told E! News that she hopes viewers will t
 
 ## Related Posts
 
+- [This Woman Perfectly Impersonates 25 Celebs While ...](https://funny.allwomenstalk.com/this-woman-perfectly-impersonates-celebs-while-spreading-christmas-cheer/)
+- [Let's Have Some Love for Renée Zellweger ...](https://celebs.allwomenstalk.com/reasons-to-love-renee-zellweger/)
 - [Beyoncé Reflects on Fame & Feminism in "yours and ...](https://celebs.allwomenstalk.com/beyonce-reflects-on-fame-feminism-in-yours-and-mine-short-film/)
+- [Madonna Stuns in Interview Spread ...](https://celebs.allwomenstalk.com/madonna-stuns-in-interview-spread/)
+- [7 Times Chrissy Teigen Proved She's the Realest Th...](https://celebs.allwomenstalk.com/times-chrissy-teigen-proved-shes-the-realest-there-is/)
+- [Pregnant Kourtney Kardashian Bares It All for Dujo...](https://celebs.allwomenstalk.com/pregnant-kourtney-kardashian-bares-it-all-for-dujour/)
+- [This Dad Was Challenged to a Hip-hop Dance Battle ...](https://funny.allwomenstalk.com/this-dad-was-challenged-to-a-hip-hop-dance-battle-by-his-daughter-who-won/)
 - [Victoria Beckham Wins "Brand of the Year" and Than...](https://fashion.allwomenstalk.com/victoria-beckham-wins-brand-of-the-year-and-thanks-family-in-sweet-speech-watch/)
 - [orange is the new black christmas song](https://music.allwomenstalk.com/orange-is-the-new-blacks-cast-gets-in-the-holiday-spirit-with-new-christmas-song/)
-- [Let's Have Some Love for Renée Zellweger ...](https://celebs.allwomenstalk.com/reasons-to-love-renee-zellweger/)
-- [Pregnant Kourtney Kardashian Bares It All for Dujo...](https://celebs.allwomenstalk.com/pregnant-kourtney-kardashian-bares-it-all-for-dujour/)
-- [7 Times Chrissy Teigen Proved She's the Realest Th...](https://celebs.allwomenstalk.com/times-chrissy-teigen-proved-shes-the-realest-there-is/)
 - [Which Classic Actress is Your Soul Sister?](https://celebs.allwomenstalk.com/which-classic-actress-is-your-soul-sister/)
-- [Madonna Stuns in Interview Spread ...](https://celebs.allwomenstalk.com/madonna-stuns-in-interview-spread/)
-- [This Woman Perfectly Impersonates 25 Celebs While ...](https://funny.allwomenstalk.com/this-woman-perfectly-impersonates-celebs-while-spreading-christmas-cheer/)
-- [This Dad Was Challenged to a Hip-hop Dance Battle ...](https://funny.allwomenstalk.com/this-dad-was-challenged-to-a-hip-hop-dance-battle-by-his-daughter-who-won/)
 - [Pop Nosh: Milli Vanilli Gets a Biopic ...](https://allwomenstalk.com/pop-nosh-milli-vanilli-gets-a-biopic/)
 - [Upcoming Movies for Hollywood Stars ...](https://allwomenstalk.com/upcoming-movies-for-hollywood-stars/)
 

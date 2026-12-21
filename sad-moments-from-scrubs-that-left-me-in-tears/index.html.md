@@ -3,7 +3,7 @@ title: "7 Saddest Scrubs Episodes and Moments That Still Leave Us in Tears"
 description: "\"My Screw Up\"; Laverne's Death; Season 8 Finale; \"My Old Lady\"; \"My Lunch\""
 url: "https://movies.allwomenstalk.com/sad-moments-from-scrubs-that-left-me-in-tears/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Saddest Scrubs Episodes and Moments That Still Leave Us in Tears
@@ -66,16 +66,16 @@ There you have it! These iconic scenes from Scrubs still leave me in tears. Beli
 
 ## Related Posts
 
-- [what episode do serena and nate get together in se...](https://movies.allwomenstalk.com/memorable-gossip-girl-moments-i-will-never-get-over/)
-- [disney series movies](https://movies.allwomenstalk.com/disney-movie-spin-off-shows-i-loved-as-a-kid/)
-- [sequels to gone with the wind](https://books.allwomenstalk.com/sequels-that-were-not-penned-by-the-authors-of-the-originals/)
-- [when someone you loved becomes a stranger](https://lifestyle.allwomenstalk.com/struggles-of-becoming-strangers-again/)
-- [2013 big events](https://lifestyle.allwomenstalk.com/most-memorable-things-about/)
-- [crazy news headlines](https://funny.allwomenstalk.com/real-but-crazy-newspaper-headlines/)
-- [famous street magicians](https://celebs.allwomenstalk.com/best-magicians-who-will-boggle-your-mind/)
 - [what spider is the most poisonous](https://lifestyle.allwomenstalk.com/of-the-worlds-most-poisonous-spiders/)
-- [when the bad guy is actually talented](https://movies.allwomenstalk.com/bad-guys-we-love-even-though-we-shouldnt/)
+- [disney series movies](https://movies.allwomenstalk.com/disney-movie-spin-off-shows-i-loved-as-a-kid/)
+- [when someone you loved becomes a stranger](https://lifestyle.allwomenstalk.com/struggles-of-becoming-strangers-again/)
+- [what episode do serena and nate get together in se...](https://movies.allwomenstalk.com/memorable-gossip-girl-moments-i-will-never-get-over/)
+- [famous street magicians](https://celebs.allwomenstalk.com/best-magicians-who-will-boggle-your-mind/)
+- [crazy news headlines](https://funny.allwomenstalk.com/real-but-crazy-newspaper-headlines/)
 - [watch usa network online](https://movies.allwomenstalk.com/usa-network-tv-shows-to-watch/)
+- [sequels to gone with the wind](https://books.allwomenstalk.com/sequels-that-were-not-penned-by-the-authors-of-the-originals/)
+- [2013 big events](https://lifestyle.allwomenstalk.com/most-memorable-things-about/)
+- [when the bad guy is actually talented](https://movies.allwomenstalk.com/bad-guys-we-love-even-though-we-shouldnt/)
 - [7 Shocking Movie Moments ...](https://allwomenstalk.com/7-shocking-movie-moments/)
 - [7 Seriously Funny Bloopers ...](https://7fun.net/7-seriously-funny-bloopers/)
 

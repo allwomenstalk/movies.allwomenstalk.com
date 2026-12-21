@@ -3,7 +3,7 @@ title: "Three Holiday Double Features to Pair With In a Holidaze"
 description: "Pair Maddie Ziegler’s Christmas time loop with the comedy, family drama or ensemble romance she cited as influences."
 url: "https://movies.allwomenstalk.com/in-a-holidaze-holiday-double-features/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Three Holiday Double Features to Pair With In a Holidaze

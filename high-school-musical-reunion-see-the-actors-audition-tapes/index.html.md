@@ -3,7 +3,7 @@ title: "High School Musical Reunion: See the Actors' Audition Tapes ..."
 description: "Can you believe it's been a whole ten years since Gabriella and Troy first got together? High School Musical was a major phenomenon, which is why most of us…"
 url: "https://movies.allwomenstalk.com/high-school-musical-reunion-see-the-actors-audition-tapes/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # High School Musical Reunion: See the Actors' Audition Tapes ...
@@ -16,15 +16,15 @@ Did you like High School Musical 1, 2, or 3 better?
 
 ## Related Posts
 
-- [famous women who wear glasses](https://celebs.allwomenstalk.com/how-to-wear-glasses-as-told-by-celebrities/)
-- [rowan blanchard pixie](https://fashion.allwomenstalk.com/these-teen-stars-have-some-serious-style/)
-- [non binary celebrity](https://celebs.allwomenstalk.com/these-gender-fluid-celebs-are-just-plain-sexy/)
 - [clare elaine woodgate](https://celebs.allwomenstalk.com/you-will-not-believe-the-real-names-of-these-celebs/)
-- [what is considered a crop top](https://fashion.allwomenstalk.com/these-celebs-that-prove-every-body-type-can-rock-a-crop-top/)
-- [light skin actors in their 20s](https://celebs.allwomenstalk.com/dont-feel-bad-what-successful-celebs-were-doing-in-their-20s/)
-- [eminem alf](https://celebs.allwomenstalk.com/celebrity-tbt-photos-youre-going-to-flip-over/)
+- [famous women who wear glasses](https://celebs.allwomenstalk.com/how-to-wear-glasses-as-told-by-celebrities/)
 - [crying celebs](https://music.allwomenstalk.com/precious-celebs-breaking-down-crying-while-singing/)
+- [what is considered a crop top](https://fashion.allwomenstalk.com/these-celebs-that-prove-every-body-type-can-rock-a-crop-top/)
+- [rowan blanchard pixie](https://fashion.allwomenstalk.com/these-teen-stars-have-some-serious-style/)
 - [emma stone lip filler](https://celebs.allwomenstalk.com/see-how-celebs-responded-perfectly-to-sexism/)
+- [light skin actors in their 20s](https://celebs.allwomenstalk.com/dont-feel-bad-what-successful-celebs-were-doing-in-their-20s/)
+- [non binary celebrity](https://celebs.allwomenstalk.com/these-gender-fluid-celebs-are-just-plain-sexy/)
+- [eminem alf](https://celebs.allwomenstalk.com/celebrity-tbt-photos-youre-going-to-flip-over/)
 - [color le shadow hollywood icon](https://hair.allwomenstalk.com/yeah-we-all-wish-we-had-these-celebs-hair/)
 - [Backstage Buzz at the SAG Awards ...](https://bilbr.com/backstage-buzz-at-the-sag-awards/)
 - [Upcoming Movies for Hollywood Stars ...](https://allwomenstalk.com/upcoming-movies-for-hollywood-stars/)

@@ -3,7 +3,7 @@ title: "7 of the Worst Directors to Work with ..."
 description: "David O. Russell; Francis Ford Coppola; Stanley Kubrick; Michael Bay; Otto Preminger"
 url: "https://movies.allwomenstalk.com/of-the-worst-directors-to-work-with/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 of the Worst Directors to Work with ...
@@ -56,16 +56,16 @@ Then again, maybe not. Some of these folks are a little heinous. I suddenly don'
 
 ## Related Posts
 
-- [down east music festival](https://movies.allwomenstalk.com/things-we-learned-from-historys-down-east-dickering/)
-- [funny french commercials](https://movies.allwomenstalk.com/strangest-tv-commercials-to-ever-exist/)
-- [anime for all ages](https://movies.allwomenstalk.com/anime-shows-to-enjoy-at-any-age/)
-- [@love jade teen](https://lifestyle.allwomenstalk.com/mysterious-creatures-that-only-exist-in-urban-legends/)
-- [career in dancing](https://lifestyle.allwomenstalk.com/highs-and-lows-of-a-career-in-dancing/)
-- [girl meets world free online](https://movies.allwomenstalk.com/ways-girl-meets-world-is-living-up-to-boy-meets-world/)
-- [tales of survival](https://inspiration.allwomenstalk.com/tales-of-survival-you-wont-believe/)
-- [the real mccoy sketch show](https://movies.allwomenstalk.com/british-sketch-shows-that-will-get-you-laughing/)
 - [unexpected nudity in movies](https://celebs.allwomenstalk.com/cases-of-embarrassing-accidental-nudity-caught-on-camera/)
 - [old disney cartoons shows](https://movies.allwomenstalk.com/old-disney-tv-shows-that-i-wish-came-back/)
+- [girl meets world free online](https://movies.allwomenstalk.com/ways-girl-meets-world-is-living-up-to-boy-meets-world/)
+- [anime for all ages](https://movies.allwomenstalk.com/anime-shows-to-enjoy-at-any-age/)
+- [@love jade teen](https://lifestyle.allwomenstalk.com/mysterious-creatures-that-only-exist-in-urban-legends/)
+- [funny french commercials](https://movies.allwomenstalk.com/strangest-tv-commercials-to-ever-exist/)
+- [the real mccoy sketch show](https://movies.allwomenstalk.com/british-sketch-shows-that-will-get-you-laughing/)
+- [career in dancing](https://lifestyle.allwomenstalk.com/highs-and-lows-of-a-career-in-dancing/)
+- [tales of survival](https://inspiration.allwomenstalk.com/tales-of-survival-you-wont-believe/)
+- [down east music festival](https://movies.allwomenstalk.com/things-we-learned-from-historys-down-east-dickering/)
 - [7 Horrible Diseases ...](https://health.allwomenstalk.com/7-horrible-diseases/)
 - [7 Ways to Say No to Your Boss ...](https://lifestyle.allwomenstalk.com/ways-to-say-no-to-your-boss/)
 

@@ -3,7 +3,7 @@ title: "8 Movies to Get You in the Halloween Spirit ..."
 description: "Halloween Town; Hocus Pocus; Coraline; The Nightmare before Christmas; Corpse Bride"
 url: "https://movies.allwomenstalk.com/movies-to-get-you-in-the-halloween-spirit/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 8 Movies to Get You in the Halloween Spirit ...
@@ -46,11 +46,11 @@ This movie is for the ultimate horror movie junkie. There are 8 of these terrify
 
 ## Related Posts
 
-- [crown and coke costume](https://lifestyle.allwomenstalk.com/adorable-couple-costumes-for-halloween/)
-- [sims diamond diy](https://diy.allwomenstalk.com/cheap-diy-halloween-costumes/)
-- [jim pam halloween costume](https://fashion.allwomenstalk.com/tv-couples-halloween-costumes/)
-- [halloween cocktails](https://food.allwomenstalk.com/frightfully-good-halloween-cocktails/)
 - [evil ice queen makeup](https://makeup.allwomenstalk.com/creepy-halloween-makeup-ideas-from-instagram/)
+- [halloween cocktails](https://food.allwomenstalk.com/frightfully-good-halloween-cocktails/)
+- [sims diamond diy](https://diy.allwomenstalk.com/cheap-diy-halloween-costumes/)
+- [crown and coke costume](https://lifestyle.allwomenstalk.com/adorable-couple-costumes-for-halloween/)
+- [jim pam halloween costume](https://fashion.allwomenstalk.com/tv-couples-halloween-costumes/)
 - [halloween makeup videos](https://makeup.allwomenstalk.com/youtube-halloween-makeup-tutorials/)
 - [makeup inspired](https://makeup.allwomenstalk.com/halloween-makeup-inspiration/)
 - [halloween costume blond hair](https://lifestyle.allwomenstalk.com/halloween-costume-ideas-for-girls-who-cant-decide/)

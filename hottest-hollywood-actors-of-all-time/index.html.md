@@ -3,7 +3,7 @@ title: "15 Hottest Hollywood Actors of All Time That Put Today's Hunks to Shame 
 description: "Paul Newman; Cary Grant; James Dean; Gregory Peck; Warren Beatty"
 url: "https://movies.allwomenstalk.com/hottest-hollywood-actors-of-all-time/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 15 Hottest Hollywood Actors of All Time That Put Today's Hunks to Shame ...
@@ -107,15 +107,15 @@ Who do you think is a classic Hollywood hunk? Share in the comments!
 ## Related Posts
 
 - [best housewives of all time](https://movies.allwomenstalk.com/the-best-real-housewives-of-beverly-hills/)
-- [was joan crawford beautiful](https://movies.allwomenstalk.com/classic-hollywood-stars/)
-- [most famous child actors](https://celebs.allwomenstalk.com/child-stars-who-changed-dramatically/)
-- [jamie dornan modeling](https://celebs.allwomenstalk.com/little-known-facts-about-jamie-dornan/)
-- [male us actors](https://movies.allwomenstalk.com/hottest-male-voice-actors/)
-- [celebs born in 1976](https://celebs.allwomenstalk.com/celebrities-born-in-february/)
-- [lyia liu](https://fitness.allwomenstalk.com/celebrities-who-wear-waist-trainers/)
-- [2018 coachella headliners](https://music.allwomenstalk.com/coachella-headliners/)
-- [hot dubai prince](https://love.allwomenstalk.com/hot-princes-who-are-still-eligible/)
 - [designer valentines day gifts](https://celebs.allwomenstalk.com/most-expensive-valentines-gifts-given-by-celebrities/)
+- [lyia liu](https://fitness.allwomenstalk.com/celebrities-who-wear-waist-trainers/)
+- [was joan crawford beautiful](https://movies.allwomenstalk.com/classic-hollywood-stars/)
+- [jamie dornan modeling](https://celebs.allwomenstalk.com/little-known-facts-about-jamie-dornan/)
+- [most famous child actors](https://celebs.allwomenstalk.com/child-stars-who-changed-dramatically/)
+- [hot dubai prince](https://love.allwomenstalk.com/hot-princes-who-are-still-eligible/)
+- [celebs born in 1976](https://celebs.allwomenstalk.com/celebrities-born-in-february/)
+- [male us actors](https://movies.allwomenstalk.com/hottest-male-voice-actors/)
+- [2018 coachella headliners](https://music.allwomenstalk.com/coachella-headliners/)
 - [Top 10 Sexy Women in Hollywood ...](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
 - [10 Hottest Men in Hollywood ...](https://celebs.allwomenstalk.com/hottest-men-in-hollywood/)
 

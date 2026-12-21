@@ -3,7 +3,7 @@ title: "Top 8 Worst Movies Ever Made ..."
 description: "Plan 9 from Outer Space; The Matrix 2 & 3; Spiderman 3; Southland Tales; White Chicks"
 url: "https://movies.allwomenstalk.com/top-worst-movies-ever-made/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Top 8 Worst Movies Ever Made ...
@@ -50,14 +50,14 @@ Top Photo Credit: [weheartit.com](https://weheartit.com/entry/12408896)
 
 - [movies that shouldn't be remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
 - [best remakes movies](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
-- [treason movies](https://movies.allwomenstalk.com/movies-about-betrayal-2/)
-- [barbara kingsolver movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
-- [best old british films](https://movies.allwomenstalk.com/classic-british-movies/)
-- [chick flicks, best chick flicks](https://movies.allwomenstalk.com/good-chic-flicks-that-i-love/)
-- [kevin soacey films](https://movies.allwomenstalk.com/great-kevin-spacey-movies/)
 - [funny movies 2011](https://movies.allwomenstalk.com/top-romantic-comedies-of-2011/)
-- [what to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
 - [good war movies](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [kevin soacey films](https://movies.allwomenstalk.com/great-kevin-spacey-movies/)
+- [what to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
+- [barbara kingsolver movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
+- [chick flicks, best chick flicks](https://movies.allwomenstalk.com/good-chic-flicks-that-i-love/)
+- [best old british films](https://movies.allwomenstalk.com/classic-british-movies/)
+- [treason movies](https://movies.allwomenstalk.com/movies-about-betrayal-2/)
 - [8 Most Evil Movie Villains of All Time ...](https://movies.allwomenstalk.com/8-most-evil-movie-villains-of-all-time/)
 - [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
 

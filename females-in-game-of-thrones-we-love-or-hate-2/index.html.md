@@ -3,7 +3,7 @@ title: "Women of Game of Thrones We Love or Hate (Part 2 of 2) ..."
 description: "Myranda (Charlotte Hope) - Hate; Osha (Natalia Tena) and Meera Reed (Ellie Kendrick) - Love; Shae (Sibel Kekilli) - Hate; Arya Stark (Maisie Williams) - Love"
 url: "https://movies.allwomenstalk.com/females-in-game-of-thrones-we-love-or-hate-2/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Women of Game of Thrones We Love or Hate \(Part 2 of 2\) ...
@@ -58,16 +58,16 @@ So that is the complete list. Share in the comments which characters you love an
 
 ## Related Posts
 
+- [woman superheroes](https://movies.allwomenstalk.com/female-superheroes-who-kick-ass/)
+- [joram friedman](https://books.allwomenstalk.com/foundational-female-writers-every-woman-should-know/)
+- [lady power quotes](https://inspiration.allwomenstalk.com/girl-power-quotes/)
 - [what makes you a strong woman](https://inspiration.allwomenstalk.com/what-makes-a-strong-woman/)
 - [what is a pullow princess](https://lifestyle.allwomenstalk.com/lesbian-stereotypes/)
-- [myrcella game of thrones actress](https://movies.allwomenstalk.com/females-in-game-of-thrones-we-love-or-hate/)
-- [woman superheroes](https://movies.allwomenstalk.com/female-superheroes-who-kick-ass/)
-- [lady power quotes](https://inspiration.allwomenstalk.com/girl-power-quotes/)
-- [barbie sheroes](https://inspiration.allwomenstalk.com/who-are-the-barbie-sheroes/)
 - [site:allwomenstalk.com](https://music.allwomenstalk.com/divas-of-hip-hop/)
 - [female immigrants](https://inspiration.allwomenstalk.com/female-immigrants-making-america-great/)
-- [joram friedman](https://books.allwomenstalk.com/foundational-female-writers-every-woman-should-know/)
+- [barbie sheroes](https://inspiration.allwomenstalk.com/who-are-the-barbie-sheroes/)
 - [branches of feminism](https://lifestyle.allwomenstalk.com/the-major-types-of-feminism/)
+- [myrcella game of thrones actress](https://movies.allwomenstalk.com/females-in-game-of-thrones-we-love-or-hate/)
 - [Women Who Inspire ...](https://allwomenstalk.com/women-who-inspire/)
 - [A Tale of Two Women](https://allwomenstalk.com/a-tale-of-two-women/)
 

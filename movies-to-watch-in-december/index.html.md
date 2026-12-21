@@ -3,7 +3,7 @@ title: "Movies to Watch in December 2026: Dunesday, Awards Contenders and Whatâ€
 description: "Plan your December viewing with US release dates for Dune, Avengers, The Debut, Werwulf, and Netflix picks."
 url: "https://movies.allwomenstalk.com/movies-to-watch-in-december/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Movies to Watch in December 2026: Dunesday, Awards Contenders and Whatâ€™s Streaming

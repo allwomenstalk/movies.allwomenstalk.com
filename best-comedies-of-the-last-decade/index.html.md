@@ -3,7 +3,7 @@ title: "35 Best Comedy Movies of All Time"
 description: "The best comedy movies of all time, from Some Like It Hot and Airplane! to Bridesmaids and Barbie, with the year of each film."
 url: "https://movies.allwomenstalk.com/best-comedies-of-the-last-decade/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 35 Best Comedy Movies of All Time
@@ -398,16 +398,16 @@ Start with Airplane! or The Princess Bride. Both are easy to love even if you do
 
 ## Related Posts
 
-- [7 Tearjerk Moments in Disney Movies ...](https://movies.allwomenstalk.com/tearjerk-moments-in-disney-movies/)
 - [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
-- [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
-- [shows family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
 - [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
-- [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
-- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
-- [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
 - [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
 - [great movies 2013](https://movies.allwomenstalk.com/must-see-movies-of/)
+- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
+- [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
+- [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
+- [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
+- [7 Tearjerk Moments in Disney Movies ...](https://movies.allwomenstalk.com/tearjerk-moments-in-disney-movies/)
+- [shows family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
 - [8 Classic Romantic Comedies ...](https://movies.allwomenstalk.com/classic-romantic-comedies/)
 - [Top 8 Romantic Comedies of 2012 ...](https://movies.allwomenstalk.com/top-romantic-comedies-of-2012/)
 

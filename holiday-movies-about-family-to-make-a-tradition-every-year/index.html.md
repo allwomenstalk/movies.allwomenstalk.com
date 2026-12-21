@@ -3,7 +3,7 @@ title: "Holiday Movies about Family to Make a Tradition to Watch Every Year ..."
 description: "The Family Stone; Happy Christmas; A Merry Friggin’ Christmas; The Godfather; Love, Actually"
 url: "https://movies.allwomenstalk.com/holiday-movies-about-family-to-make-a-tradition-every-year/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Holiday Movies about Family to Make a Tradition to Watch Every Year ...
@@ -42,16 +42,16 @@ What’s your favorite holiday movie about family? Let me know in the comments w
 
 ## Related Posts
 
-- [highlander rotten tomatoes](https://movies.allwomenstalk.com/movies-that-became-a-tv-series/)
-- [harry potter map easter egg](https://movies.allwomenstalk.com/easter-eggs-you-never-noticed-in-your-favorite-movies/)
-- [books that became musicals](https://music.allwomenstalk.com/musicals-based-on-novels/)
-- [ravenous rotten tomatoes](https://movies.allwomenstalk.com/worst-comic-book-movies-of-all-time/)
 - [most iconic movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-i/)
 - [great movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-ii/)
-- [movies with confusing endings](https://movies.allwomenstalk.com/movies-ruined-by-uncanny-endings/)
-- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
-- [films by john hughes](https://movies.allwomenstalk.com/of-the-best-john-hughes-movies/)
 - [classic christmas claymation movies](https://movies.allwomenstalk.com/classic-christmas-movies-to-watch-this-season/)
+- [ravenous rotten tomatoes](https://movies.allwomenstalk.com/worst-comic-book-movies-of-all-time/)
+- [films by john hughes](https://movies.allwomenstalk.com/of-the-best-john-hughes-movies/)
+- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
+- [books that became musicals](https://music.allwomenstalk.com/musicals-based-on-novels/)
+- [harry potter map easter egg](https://movies.allwomenstalk.com/easter-eggs-you-never-noticed-in-your-favorite-movies/)
+- [movies with confusing endings](https://movies.allwomenstalk.com/movies-ruined-by-uncanny-endings/)
+- [highlander rotten tomatoes](https://movies.allwomenstalk.com/movies-that-became-a-tv-series/)
 - [5 Must See Movies This Thanksgiving Weekend ...](https://allwomenstalk.com/5-must-see-movies-this-thanksgiving-weekend/)
 - [8 Great Movies to Watch with Your Mom ...](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
 

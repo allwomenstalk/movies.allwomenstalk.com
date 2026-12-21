@@ -3,7 +3,7 @@ title: "Ryan Gosling’s Star Wars: Starfighter Teaser in 7 Details"
 description: "A rogue pilot, a kid with a message, and one jacket worth pausing for. Here’s what Lucasfilm’s first teaser actually shows."
 url: "https://movies.allwomenstalk.com/ryan-gosling-star-wars-starfighter-teaser/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Ryan Gosling’s Star Wars: Starfighter Teaser in 7 Details

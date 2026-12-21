@@ -3,7 +3,7 @@ title: "Dove Cameron Is Joining The Hunting Wives Season 3"
 description: "Netflix confirmed its newest cast member. The details of her role and the Season 3 release date are still under wraps."
 url: "https://movies.allwomenstalk.com/dove-cameron-hunting-wives-season-three/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Dove Cameron Is Joining The Hunting Wives Season 3

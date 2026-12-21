@@ -3,7 +3,7 @@ title: "7 Movies about International Politics ..."
 description: "Argo; Apocalypse Now; The Manchurian Candidate; Battle of Algiers; Children of Men"
 url: "https://movies.allwomenstalk.com/movies-about-international-politics/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Movies about International Politics ...
@@ -45,13 +45,13 @@ Although many movies about international politics may exaggerate or make humor o
 - [mean girls musical movie trailor](https://movies.allwomenstalk.com/movies-that-should-be-broadway-musicals/)
 - [romance movies france](https://movies.allwomenstalk.com/french-films-about-love/)
 - [unusual movies](https://movies.allwomenstalk.com/most-unusual-movies-of/)
-- [funny movies to watch with mom](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
+- [the mentors movie](https://movies.allwomenstalk.com/top-movie-mentors/)
 - [natalie.portman movies](https://movies.allwomenstalk.com/great-natalie-portman-movies/)
 - [why are there so many remakes](https://movies.allwomenstalk.com/reasons-why-its-time-to-stop-movie-remakes/)
-- [move you die movie](https://movies.allwomenstalk.com/powerful-movie-scenes-that-will-move-you/)
 - [disney movies with sequels](https://movies.allwomenstalk.com/dreadful-disney-sequels/)
+- [move you die movie](https://movies.allwomenstalk.com/powerful-movie-scenes-that-will-move-you/)
 - [best movies to motivate you to workout](https://movies.allwomenstalk.com/movies-to-inspire-you-to-get-fit/)
-- [the mentors movie](https://movies.allwomenstalk.com/top-movie-mentors/)
+- [funny movies to watch with mom](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
 - [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
 - [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 

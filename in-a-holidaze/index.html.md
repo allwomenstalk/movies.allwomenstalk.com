@@ -3,7 +3,7 @@ title: "In a Holidaze on Netflix: Cast, Plot, and Is It Worth Watching?"
 description: "Meet Maddie Ziegler and the Netflix holiday rom-com cast, get the time-loop premise, and see how critics reacted to the Christina Lauren adaptation."
 url: "https://movies.allwomenstalk.com/in-a-holidaze/"
 category: "movies"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # In a Holidaze on Netflix: Cast, Plot, and Is It Worth Watching?
