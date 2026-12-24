@@ -1,12 +1,12 @@
 ---
-title: "7 Movies That Make a Joke of Science ..."
-description: "2012; Independence Day; Starship Troopers; The Day after Tomorrow; Total Recall"
+title: "7 Movies That Make a Joke of Science"
+description: "Sci-fi movies are meant to be fun, not educational. We get that."
 url: "https://movies.allwomenstalk.com/7-movies-that-make-a-joke-of-science/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Movies That Make a Joke of Science ...
+# 7 Movies That Make a Joke of Science
 
 Sci-fi movies are meant to be fun, not educational. We get that. After all, if we were looking to brush up on the 3 laws of Newton (or is it 4?) we’d be attending a Physics 101 lecture, right? However, even if we do allow for creative license and the director’s discretion to bend the laws of science any which way he wants, there are still some limits to which you can mess around with science. Here are some top offenders that have taken things a bit too far.
 
@@ -40,22 +40,20 @@ The world has been taken over by robots and humans have been turned into Duracel
 
 Well, that should teach us to believe all that we see. Can you think of any other fanciful movies to add to this list?
 
-Top image source: [1.bp.blogspot.com](http://1.bp.blogspot.com/_gv6dFGB972o/SxJxgJFAmPI/AAAAAAAAAus/5BeOQVX2gDs/s1600/2012+1.jpg)
-
 ## Related Posts
 
-- [good movie trilogies](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
-- [9 Comedies to Watch before You Die ...](https://7fun.net/comedies-to-watch-before-you-die/)
-- [film word](https://movies.allwomenstalk.com/favourite-four-word-film-reviews/)
-- [9 Great Disaster Movies ...](https://movies.allwomenstalk.com/great-disaster-movies/)
-- [nect flicks](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
-- [underdog story movies](https://movies.allwomenstalk.com/inspiring-underdog-movies-youll-love/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
-- [harry potter food scenes](https://movies.allwomenstalk.com/memorable-and-tasty-food-scenes-in-a-movie/)
+- [Ten Worst Horror Movies of All Times](https://movies.allwomenstalk.com/ten-worst-horror-movies-of-all-times/)
 - [glbt movies](https://movies.allwomenstalk.com/inspiring-lgbt-films/)
-- [Ten Worst Horror Movies of All Times ...](https://movies.allwomenstalk.com/ten-worst-horror-movies-of-all-times/)
-- [7 Really Stupid Action Movies ...](https://movies.allwomenstalk.com/really-stupid-action-movies/)
-- [7 Hilarious Comedies to Rent ...](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
+- [underdog story movies](https://movies.allwomenstalk.com/inspiring-underdog-movies-youll-love/)
+- [nect flicks](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
+- [9 Great Disaster Movies](https://movies.allwomenstalk.com/great-disaster-movies/)
+- [film word](https://movies.allwomenstalk.com/favourite-four-word-film-reviews/)
+- [9 Comedies to Watch before You Die](https://7fun.net/comedies-to-watch-before-you-die/)
+- [harry potter food scenes](https://movies.allwomenstalk.com/memorable-and-tasty-food-scenes-in-a-movie/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
+- [good movie trilogies](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
+- [7 Really Stupid Action Movies](https://movies.allwomenstalk.com/really-stupid-action-movies/)
+- [7 Hilarious Comedies to Rent](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
 
 ## Site Information
 
