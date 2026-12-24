@@ -1,12 +1,12 @@
 ---
-title: "My 7 All-time Favorite Movies ..."
-description: "The Sound of Music; Pretty Woman; E.T; How to Steal a Million; Chocoalat"
+title: "My 7 All-time Favorite Movies"
+description: "I am a movie buff…the craziest kind there is. I love all sorts of movies and I am not partial to any particular genre."
 url: "https://movies.allwomenstalk.com/my-all-time-favorite-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# My 7 All\-time Favorite Movies ...
+# My 7 All\-time Favorite Movies
 
 I am a movie buff…the craziest kind there is. I love all sorts of movies and I am not partial to any particular genre. Romance, comedies, thrillers, action, drama, horror, and period movies – bring them all on and you shall hear no complaints from me at all. However, no matter how much I might look forward to new movies, they cannot match the passion with which I watch some of my all-time favorite movies. These are the movies that I can watch again and again, without tiring of them. Wanna join my enthusiasm? Read on…
 
@@ -40,22 +40,20 @@ Take a spunky, outspoken Las Vegas showgirl and put her in a convent, dressed in
 
 Was my passion infectious? I knew it would be. Of course, there are a dozen other names I could add to this list but right now I am interested in knowing which your all-time favorite movies are. C’mon, I know you are dying to share your list. Spill the beans, will you!
 
-Top image source: _memphisflyer.com_
-
 ## Related Posts
 
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
-- [movies that men like](https://movies.allwomenstalk.com/8-love-movies-guys-secretly-like/)
-- [7 Scintillating Civil War Movies ...](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
-- [8 New Action Movies ...](https://bilbr.com/new-action-movies/)
-- [7 Romantic Lines from Movies ...](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
-- [relatable movie characters male](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [7 Scintillating Civil War Movies](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
 - [untouchable comedies girlfriend](https://movies.allwomenstalk.com/comedies-to-watch-with-your-girlfriends/)
 - [loreal le stylo smoky always pearly pink](https://movies.allwomenstalk.com/best-sports-movies-ever-made/)
-- [8 Funniest Movie Lines Ever ...](https://movies.allwomenstalk.com/funniest-movie-lines-ever/)
+- [movies that men like](https://movies.allwomenstalk.com/8-love-movies-guys-secretly-like/)
+- [7 Romantic Lines from Movies](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
 - [comfort movie to watch](https://movies.allwomenstalk.com/7-greatest-comfort-movies-ever/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [The 7 Best Movie Trilogies Ever ...](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
+- [relatable movie characters male](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
+- [8 Funniest Movie Lines Ever](https://movies.allwomenstalk.com/funniest-movie-lines-ever/)
+- [8 New Action Movies](https://bilbr.com/new-action-movies/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [The 7 Best Movie Trilogies Ever](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
 
 ## Site Information
 
