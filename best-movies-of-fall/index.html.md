@@ -1,12 +1,12 @@
 ---
-title: "7 Best Movies of Fall 2011 ..."
-description: "Abduction; Johnny English Reborn; Jack and Jill; Apollo 18; Dream House"
+title: "7 Best Movies of Fall 2011"
+description: "Best Movies of Fall 2011 , huh? Yes, I totally see what you mean!"
 url: "https://movies.allwomenstalk.com/best-movies-of-fall/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Best Movies of Fall 2011 ...
+# 7 Best Movies of Fall 2011
 
 **Best Movies of Fall 2011**, huh? Yes, I totally see what you mean! With so many new movies scheduled to air this fall, it’s very hard to tell which ones are worth watching. I’ve been reading a lot about new movies in this past couple of months and that helped me create a list of movies that I think will be the **best movies of fall 2011**. I’m not sure if we all have the same taste in movies, but I bet you’ll like most of these so don’t waste a second more but take a peek at my list of **best movies of fall 2011** now:
 
@@ -48,26 +48,26 @@ Saying this wacky comedy is one of the best movies of fall 2011 would certainly 
 
 ## 7. Immortals
 
-_ Scheduled for 11/11/2011, this movie certainly promises to become as famous as Troy. The plot is very interesting too so if you love history, myths and legends, I’m sure you’ll have a lot of fun watching it. Mickey Rourke will play the role of King Hyperion, a mortal who hopes finding the lost Bow of Epirus will give him powers strong enough to defeat Gods and become the one and only ruler of the world.
+![Immortals](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/ba/m6/awb8jf4x54c9381e555a2680952138_213x317.jpg)
+
+Scheduled for 11/11/2011, this movie certainly promises to become as famous as Troy. The plot is very interesting too so if you love history, myths and legends, I’m sure you’ll have a lot of fun watching it. Mickey Rourke will play the role of King Hyperion, a mortal who hopes finding the lost Bow of Epirus will give him powers strong enough to defeat Gods and become the one and only ruler of the world.
 
 I hope you think these movies will prove to be the **best movies of fall 2011.** I think they will and I’m especially looking forward to that scary Apollo 18 alien story. How about you? Are you looking forward to seeing only the **best movies of fall 2011** on any movie pretty much does it for you in times of boredom? If you've been seeing previews that pique your interest, let me know what you think the **best movies of fall 2011** will be, too.
 
-Top image source: wallpapersmovie.com_
-
 ## Related Posts
 
-- [cop thrillers](https://movies.allwomenstalk.com/best-cop-movies-you-cant-resist/)
-- [adam sandler movies top 10](https://movies.allwomenstalk.com/top-adam-sandler-movies/)
-- [best movie love scenes](https://movies.allwomenstalk.com/best-romantic-movie-scenes/)
 - [johnny depp films list](https://movies.allwomenstalk.com/top-johnny-depp-movies/)
 - [best vintage christmas movies](https://movies.allwomenstalk.com/classic-old-christmas-movies-youll-love/)
-- [vampire movie old school](https://movies.allwomenstalk.com/awesome-old-school-vampire-flicks/)
-- [romantic movies 2013](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
-- [movies set in paris](https://movies.allwomenstalk.com/divine-movies-set-in-paris/)
-- [touching movies](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
+- [cop thrillers](https://movies.allwomenstalk.com/best-cop-movies-you-cant-resist/)
 - [movies that are based on books](https://movies.allwomenstalk.com/movies-based-on-books/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [vampire movie old school](https://movies.allwomenstalk.com/awesome-old-school-vampire-flicks/)
+- [movies set in paris](https://movies.allwomenstalk.com/divine-movies-set-in-paris/)
+- [romantic movies 2013](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
+- [best movie love scenes](https://movies.allwomenstalk.com/best-romantic-movie-scenes/)
+- [touching movies](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
+- [adam sandler movies top 10](https://movies.allwomenstalk.com/top-adam-sandler-movies/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 
