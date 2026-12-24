@@ -1,12 +1,12 @@
 ---
-title: "Top 7 Johnny Depp Movies ..."
-description: "Edward Scissorhands; Chocolat; Blow; Pirates of the Caribbean Franchise; Sweeney Todd: the Demon Barber of Fleet Street"
+title: "Top 7 Johnny Depp Movies"
+description: "Johnny Depp Movies seem to get better with time."
 url: "https://movies.allwomenstalk.com/top-johnny-depp-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# Top 7 Johnny Depp Movies ...
+# Top 7 Johnny Depp Movies
 
 Johnny Depp Movies seem to get better with time. As I write this, I'm kicking myself for limiting my list to seven, but what the heck, it'll be a challenge! I'm inviting you now, though, to share your favorite Johnny Depp movies with me. When you're dealing with such a talented and prolific (and hot) actor, it's hard to pick ten favorites, let alone seven. Frankly, most if not all of Johnny's movies are excellent, but let me put it this way: if I was stranded on a deserted island and was somehow able to watch movies, these are the Johnny Depp movies I would absolutely have to take with me.
 
@@ -40,22 +40,20 @@ Last but most certainly not least, I round out my list of Johnny Depp movies wit
 
 Whew, I knew it would be hard to limit myself to so few Johnny Depp movies, but I had no idea it would be THAT hard! Perhaps I'd be better off making sure that I had access to Netflix on my deserted island, huh? There are so many good Johnny Depp movies, from his first instant classics to his latest releases, and I'm absolutely thrilled in the knowledge that he's going to keep making awesome flicks for years to come. But let's get down to it – start sounding off and sharing your favorite Johnny Depp movies, too!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/4236922)
-
 ## Related Posts
 
-- [romantic movies 2013](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
 - [best vintage christmas movies](https://movies.allwomenstalk.com/classic-old-christmas-movies-youll-love/)
-- [movie scenes best](https://movies.allwomenstalk.com/best-movie-scenes-from-iconic-movies/)
-- [movies set in paris](https://movies.allwomenstalk.com/divine-movies-set-in-paris/)
-- [best movie love scenes](https://movies.allwomenstalk.com/best-romantic-movie-scenes/)
 - [cop thrillers](https://movies.allwomenstalk.com/best-cop-movies-you-cant-resist/)
-- [touching movies](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
-- [vampire movie old school](https://movies.allwomenstalk.com/awesome-old-school-vampire-flicks/)
-- [adam sandler movies top 10](https://movies.allwomenstalk.com/top-adam-sandler-movies/)
 - [movies that are based on books](https://movies.allwomenstalk.com/movies-based-on-books/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
-- [7 Best Movie Kisses ...](https://movies.allwomenstalk.com/best-movie-kisses/)
+- [vampire movie old school](https://movies.allwomenstalk.com/awesome-old-school-vampire-flicks/)
+- [movies set in paris](https://movies.allwomenstalk.com/divine-movies-set-in-paris/)
+- [romantic movies 2013](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
+- [best movie love scenes](https://movies.allwomenstalk.com/best-romantic-movie-scenes/)
+- [touching movies](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
+- [adam sandler movies top 10](https://movies.allwomenstalk.com/top-adam-sandler-movies/)
+- [movie scenes best](https://movies.allwomenstalk.com/best-movie-scenes-from-iconic-movies/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [7 Best Movie Kisses](https://movies.allwomenstalk.com/best-movie-kisses/)
 
 ## Site Information
 
