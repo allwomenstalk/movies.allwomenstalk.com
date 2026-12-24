@@ -1,12 +1,12 @@
 ---
-title: "7 Kevin Smith Movies I Love ..."
-description: "Dogma; Clerks; Zach and Miri Make a Porno; Chasing Amy; Mallrats"
+title: "7 Kevin Smith Movies I Love"
+description: "I think Kevin Smith is a genius."
 url: "https://movies.allwomenstalk.com/kevin-smith-movies-i-love/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Kevin Smith Movies I Love ...
+# 7 Kevin Smith Movies I Love
 
 I think Kevin Smith is a genius. He's one of my favorite writers, one of my favorite directors, and one of my favorite actors too – I love that chubby face! He's also the mastermind behind many of my favorite movies. Some of his films are uniformly adored, some of them universally panned – there are probably several of each on this list of Kevin Smith movies I love!
 
@@ -52,27 +52,27 @@ As a follow-up to a cult classic, Clerks II had the potential to really suck. I 
 
 ## 7. Jay and Silent Bob Strike Back
 
-_ **Price:** $11.99 at [amazon.com](http://www.amazon.com?ref=allwomenstalk.com)
+![Jay and Silent Bob Strike Back](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/kl/f8/gujj1nm354c92888e59f6971778091_300x424.jpg)
+
+**Price:** $11.99 at [amazon.com](http://www.amazon.com?ref=allwomenstalk.com)
 This movie is just fun. It's absolutely ludicrous, probably too many of the characters from the other films – double played – show up, and the story is crazy, but those are all the reasons I love it. It was a great wrap-up for the best twosome since Beavis and Butthead. And frankly, I thought all the interweaving characters were full of awesome sauce.
 
 The Kevin Smith movies I love most are kind of mainstream, I know, but they represent some of his best work – at least I think so. As you can see, many of my favorites feature him as Silent Bob with Jay, or just Jason Mewes himself – I love me some Jason Mewes, too! I even watch the episodes of Degrassi when the two of them starred, I must admit. What do you think of Kevin Smith's movies?
 
-Top image source: dignews.com_
-
 ## Related Posts
 
 - [like what you see movie](https://movies.allwomenstalk.com/ways-to-know-if-youll-like-a-movie/)
-- [iconic role](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
-- [7 Must-Have Flicks for Your Collection ...](https://movies.allwomenstalk.com/must-have-flicks-for-your-collection/)
 - [caddyshack party theme](https://movies.allwomenstalk.com/movie-night-party-ideas-that-rock/)
-- [most pirated movie of all time](https://movies.allwomenstalk.com/most-pirated-movies/)
-- [color stylo timeless spark](https://movies.allwomenstalk.com/best-movie-bromances/)
 - [favorite movie characters](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
-- [best classic romantic comedy movies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
 - [topless scenes in movies](https://movies.allwomenstalk.com/hottest-nude-movie-scenes/)
-- [7 Stellar Summer Camp Movies ...](https://movies.allwomenstalk.com/stellar-summer-camp-movies/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [10 Action Movies I Love (and Why!) ...](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
+- [color stylo timeless spark](https://movies.allwomenstalk.com/best-movie-bromances/)
+- [7 Must-Have Flicks for Your Collection](https://movies.allwomenstalk.com/must-have-flicks-for-your-collection/)
+- [7 Stellar Summer Camp Movies](https://movies.allwomenstalk.com/stellar-summer-camp-movies/)
+- [iconic role](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
+- [most pirated movie of all time](https://movies.allwomenstalk.com/most-pirated-movies/)
+- [best classic romantic comedy movies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [10 Action Movies I Love (and Why!)](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
 
 ## Site Information
 
