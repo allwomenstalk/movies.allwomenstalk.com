@@ -1,12 +1,12 @@
 ---
-title: "Top 10 Biggest Box Office Hits of All Time ..."
-description: "Avatar (2009); Titanic (1997); The Dark Knight (2008); Star Wars: Episode IV – a New Hope (1977); Shrek 2 (2004)"
+title: "Top 10 Biggest Box Office Hits of All Time"
+description: "Top Box Office Hits can be surprising. They run the gamut from comedies to dramas to kids movies."
 url: "https://movies.allwomenstalk.com/top-biggest-box-office-hits-of-all-time/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# Top 10 Biggest Box Office Hits of All Time ...
+# Top 10 Biggest Box Office Hits of All Time
 
 Top Box Office Hits can be surprising. They run the gamut from comedies to dramas to kids movies. Sometimes they're sleeper hits no one thought would do anything big, but most of the top box office hits promised to be winners right from the start. I apologize in advance that there are no Harry Potter films in the top 10, but don't worry – they little the list when it goes down to 100! Here, though, are ten of the top box office hits, so let's see if you agree with them!
 
@@ -52,22 +52,20 @@ You have to wonder if the Spider-Man reboot can ever hope to do as well as Tobey
 
 **Other top box office hits include Transformers:** Revenge of the Fallen, Harry Potter and the Deathly Hallows: Part 2, Star Wars: Episode III – Revenge of the Sith, The Lord of the Rings: The Return of the King, and Spider-Man 2, taking up spots 11-15 respectively. There are have been a ton of really fantastic top box office hits but some of them are a little confusing. I sometimes wonder if they made it big because of a great story or because of good publicity. Take a look at the lists on IMDb and FilmSite, and tell me – are your favorite films top box office hits?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/20101091)
-
 ## Related Posts
 
-- [7 Incredible Cult Movies Not to Miss ...](https://movies.allwomenstalk.com/incredible-cult-movies-not-to-miss/)
-- [8 Top Historical Movies ...](https://movies.allwomenstalk.com/top-historical-movies/)
-- [Top 10 Biggest Box Office Bombs of All Time ...](https://bilbr.com/top-biggest-box-office-bombs-of-all-time/)
-- [funny sports movie](https://movies.allwomenstalk.com/super-funny-sports-movies/)
-- [8 Awesome Movie Directors You'll Love ...](https://movies.allwomenstalk.com/awesome-movie-directors-youll-love/)
-- [What Are the Twilight Movies: 10 Things to Know ab...](https://movies.allwomenstalk.com/what-are-the-twilight-movies-10-things-to-know-about-twilight-saga/)
-- [Top 8 Crazy Christmas Comedies to See ...](https://7fun.net/top-crazy-christmas-comedies-to-see/)
-- [Top 8 Musicals of All Time ...](https://movies.allwomenstalk.com/top-musicals-of-all-time/)
-- [Top 7 Amazing Pixar Flicks ...](https://movies.allwomenstalk.com/top-amazing-pixar-flicks/)
+- [Top 10 Biggest Box Office Bombs of All Time](https://bilbr.com/top-biggest-box-office-bombs-of-all-time/)
 - [my favourite](https://movies.allwomenstalk.com/of-my-favorite-action-movies/)
-- [10 Best Chick Flicks of All Time ...](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
-- [Top 10 Lines from the Movies ...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
+- [Top 8 Crazy Christmas Comedies to See](https://7fun.net/top-crazy-christmas-comedies-to-see/)
+- [7 Incredible Cult Movies Not to Miss](https://movies.allwomenstalk.com/incredible-cult-movies-not-to-miss/)
+- [funny sports movie](https://movies.allwomenstalk.com/super-funny-sports-movies/)
+- [8 Top Historical Movies](https://movies.allwomenstalk.com/top-historical-movies/)
+- [8 Awesome Movie Directors You'll Love](https://movies.allwomenstalk.com/awesome-movie-directors-youll-love/)
+- [What Are the Twilight Movies: 10 Things to Know about Twilight Saga](https://movies.allwomenstalk.com/what-are-the-twilight-movies-10-things-to-know-about-twilight-saga/)
+- [Top 7 Amazing Pixar Flicks](https://movies.allwomenstalk.com/top-amazing-pixar-flicks/)
+- [Top 8 Musicals of All Time](https://movies.allwomenstalk.com/top-musicals-of-all-time/)
+- [10 Best Chick Flicks of All Time](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
+- [Top 10 Lines from the Movies](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
 
 ## Site Information
 
