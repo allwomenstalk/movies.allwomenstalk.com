@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Old-School Vampire Flicks ..."
-description: "Vampire in Brooklyn; Fright Night; Shadow of the Vampire; The Lost Boys; From Dusk Till Dawn"
+title: "7 Awesome Old-School Vampire Flicks"
+description: "Vampire Movies have been around for a long time, although vampires themselves are obviously seeing a surge in popularity."
 url: "https://movies.allwomenstalk.com/awesome-old-school-vampire-flicks/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Awesome Old\-School Vampire Flicks ...
+# 7 Awesome Old\-School Vampire Flicks
 
 **Vampire Movies** have been around for a long time, although vampires themselves are obviously seeing a surge in popularity. From shows like True Blood and The Vampire Diaries (mmm, Ian Somerhalder) to movies like … Twilight, and all its parodies, there are a lot of **vampire movies**, shows, books, and so on, popping up everywhere. And that's cool, I like vampires! However, I think it's my duty as a vamp-fan to introduce you to a few awesome, old-school **vampire movies**. Enjoy!
 
@@ -40,22 +40,20 @@ I want so badly to hate this movie, because I abhor Kirsten Dunst's character an
 
 Bear in mind, these are just old-school **vampire movies**, the kind with just a bit of camp, even when they're serious. For some really great **vampire movies**, I suggest all the black and white numbers, from Nosferatu to the original Dracula. I'm not going to diss on Twilight (anymore), though – people love it, and that's totally cool. But if, in falling in love with the Cullens, you develop a love for vampires in general, then these are definitely the **vampire movies** you need to watch. In the meantime, are there any other vampire flicks you can recommend?
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/17310779787224947/)
-
 ## Related Posts
 
-- [10 Worst Movies of 2011 ...](https://movies.allwomenstalk.com/worst-movies-of/)
-- [mindbending movies](https://movies.allwomenstalk.com/fantastical-and-mindbending-time-travel-movies/)
-- [movie scenes best](https://movies.allwomenstalk.com/best-movie-scenes-from-iconic-movies/)
-- [touching movies](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
-- [romantic movies 2013](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
-- [10 Best Movies of 2011 ...](https://7fun.net/best-movies-of-2011/)
 - [movies set in paris](https://movies.allwomenstalk.com/divine-movies-set-in-paris/)
+- [romantic movies 2013](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
 - [best movie love scenes](https://movies.allwomenstalk.com/best-romantic-movie-scenes/)
+- [touching movies](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
 - [adam sandler movies top 10](https://movies.allwomenstalk.com/top-adam-sandler-movies/)
+- [movie scenes best](https://movies.allwomenstalk.com/best-movie-scenes-from-iconic-movies/)
+- [10 Best Movies of 2011](https://7fun.net/best-movies-of-2011/)
+- [10 Worst Movies of 2011](https://movies.allwomenstalk.com/worst-movies-of/)
+- [mindbending movies](https://movies.allwomenstalk.com/fantastical-and-mindbending-time-travel-movies/)
 - [movie with great cinematography](https://movies.allwomenstalk.com/stunning-examples-of-best-cinematography/)
-- [5 Popular Vampires from Movies ...](https://twilight.allwomenstalk.com/5-popular-vampires-from-movies/)
-- [5 Werewolf Movies ...](https://twilight.allwomenstalk.com/5-werewolf-movies/)
+- [5 Popular Vampires from Movies](https://twilight.allwomenstalk.com/5-popular-vampires-from-movies/)
+- [5 Werewolf Movies](https://twilight.allwomenstalk.com/5-werewolf-movies/)
 
 ## Site Information
 
