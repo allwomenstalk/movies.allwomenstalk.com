@@ -1,12 +1,12 @@
 ---
-title: "7 Must-Have Flicks for Your Collection ..."
-description: "The Godfather; Gone with the Wind; The African Queen; Mr. Smith Goes to Washington; Some like It Hot"
+title: "7 Must-Have Flicks for Your Collection"
+description: "I'm a huge fan of classic movies, so that's what this post is going to be devoted to: those must-haves that withstand the test of time and Hollywood's…"
 url: "https://movies.allwomenstalk.com/must-have-flicks-for-your-collection/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Must\-Have Flicks for Your Collection ...
+# 7 Must\-Have Flicks for Your Collection
 
 I'm a huge fan of classic movies, so that's what this post is going to be devoted to: those must-haves that withstand the test of time and Hollywood's rampant love of special effects and explosions. I like the movies you can watch over and over again, no matter how many times you've seen them before. Those are the kinds of movies I'm talking about when I discuss all the must-have flicks for your collection you're about to see.
 
@@ -61,22 +61,20 @@ Bogey makes the list again – but this time it's Bogey and Bacall. You cannot b
 
 Now, without question, there are plenty of other must-have flicks for your collection. There are a lot of modern movies that are already becoming classics, in facts. Whether older or more recent, what movies do you think are missing from this list?
 
-Top image source: [doctormacro.com](https://www.doctormacro.com/Images/Leigh,%20Vivien/Annex/Annex%20-%20Leigh,%20Vivien%20(Gone%20With%20the%20Wind)_16.jpg)
-
 ## Related Posts
 
-- [tom hanks movies 1990s](https://movies.allwomenstalk.com/best-tom-hanks-movies-you-might-have-missed/)
-- [best funny chick flicks](https://movies.allwomenstalk.com/great-chick-flicks-he-will-love-too/)
-- [top grossing films](https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/)
-- [best classic romantic comedy movies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
-- [most pirated movie of all time](https://movies.allwomenstalk.com/most-pirated-movies/)
+- [7 Stellar Summer Camp Movies](https://movies.allwomenstalk.com/stellar-summer-camp-movies/)
 - [iconic role](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
+- [most pirated movie of all time](https://movies.allwomenstalk.com/most-pirated-movies/)
+- [best classic romantic comedy movies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
+- [best funny chick flicks](https://movies.allwomenstalk.com/great-chick-flicks-he-will-love-too/)
 - [silent films on netflix](https://movies.allwomenstalk.com/8-reasons-i-love-silent-movies/)
+- [top grossing films](https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/)
 - [top romantic comedies](https://movies.allwomenstalk.com/top-romantic-comedies/)
-- [7 Stellar Summer Camp Movies ...](https://movies.allwomenstalk.com/stellar-summer-camp-movies/)
+- [tom hanks movies 1990s](https://movies.allwomenstalk.com/best-tom-hanks-movies-you-might-have-missed/)
 - [totally tubular movie](https://movies.allwomenstalk.com/totally-tubular-80s-flicks/)
-- [7 Books for Your Child's Collection ...](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Books for Your Child's Collection](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
 
 ## Site Information
 
