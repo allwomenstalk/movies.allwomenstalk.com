@@ -1,12 +1,12 @@
 ---
-title: "7 Highest Grossing Films in History ..."
-description: "Avatar (2009); Titanic (1997); The Lord of the Rings: the Return of the King (2003); Pirates of the Caribbean: Dead Man’s Chest (2006); Toy Story 3 (2010)"
+title: "7 Highest Grossing Films in History"
+description: "At the end of the day, movie making is about making money."
 url: "https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Highest Grossing Films in History ...
+# 7 Highest Grossing Films in History
 
 At the end of the day, movie making is about making money. Quite apart from the stars and awards, what matters is the bottom line and the results of the box office in terms of how much money the movie grosses. Let’s look at this list of highest grossing films in history.
 
@@ -40,22 +40,20 @@ The Dark Knight is the only comic-based superhero film that makes it to this lis
 
 As you can see, this list only contains the highest grossing films of recent times. It is possible to adjust the amount of money an old film grossed by adjusting the price for ticket inflation, in which case a number of classic movies like Gone with the Wind and Star Wars would have made the list. This list only concerns itself with actual grosses, not adjusted ones.
 
-Top image source: [filmofilia.com](https://www.filmofilia.com/wp-content/uploads/2009/08/avatar_photo.jpg)
-
 ## Related Posts
 
-- [steamy scenes movie](https://movies.allwomenstalk.com/steamiest-sex-scenes-in-hollywood/)
-- [subtitled movies](https://movies.allwomenstalk.com/great-foreign-films-with-subtitles/)
-- [stellar movie](https://movies.allwomenstalk.com/stellar-movie-franchises/)
-- [movies everyone must watch](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
-- [totally tubular movie](https://movies.allwomenstalk.com/totally-tubular-80s-flicks/)
-- [tom hanks movies 1990s](https://movies.allwomenstalk.com/best-tom-hanks-movies-you-might-have-missed/)
-- [romantic movies 2011](https://7fun.net/romantic-movies-of-2011/)
 - [top romantic comedies](https://movies.allwomenstalk.com/top-romantic-comedies/)
-- [9 Irrespressible Movies Hollywood Should Remake .....](https://movies.allwomenstalk.com/irrespressible-movies-hollywood-should-remake/)
+- [tom hanks movies 1990s](https://movies.allwomenstalk.com/best-tom-hanks-movies-you-might-have-missed/)
+- [totally tubular movie](https://movies.allwomenstalk.com/totally-tubular-80s-flicks/)
+- [stellar movie](https://movies.allwomenstalk.com/stellar-movie-franchises/)
+- [subtitled movies](https://movies.allwomenstalk.com/great-foreign-films-with-subtitles/)
+- [9 Irrespressible Movies Hollywood Should Remake](https://movies.allwomenstalk.com/irrespressible-movies-hollywood-should-remake/)
 - [liner movie](https://movies.allwomenstalk.com/10-famous-movie-one-liners/)
-- [7 Awesome Hollywood Remakes ...](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [movies everyone must watch](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [romantic movies 2011](https://7fun.net/romantic-movies-of-2011/)
+- [steamy scenes movie](https://movies.allwomenstalk.com/steamiest-sex-scenes-in-hollywood/)
+- [7 Awesome Hollywood Remakes](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 
 ## Site Information
 
