@@ -1,12 +1,12 @@
 ---
-title: "9 Inspiring LGBT Films ..."
-description: "A Single Man; Boys Don't Cry; Brokeback Mountain; The Incredibly True Adventure of Two Girls in Love; Beautiful Thing"
+title: "9 Inspiring LGBT Films"
+description: "Throughout the last ten or fifteen years, LGBT – lesbian, gay, bisexual, and transgender – movies have finally gotten the recognition they deserve."
 url: "https://movies.allwomenstalk.com/inspiring-lgbt-films/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Inspiring LGBT Films ...
+# 9 Inspiring LGBT Films
 
 Throughout the last ten or fifteen years, LGBT – lesbian, gay, bisexual, and transgender – movies have finally gotten the recognition they deserve. As a result, more have been made, although many great ones date back to the 1970s and 1980s. Films like this mean a lot to me and to many of my friends; sometimes all you need is to see something in mainstream entertainment, whether it's a comedy, drama, or documentary, to realize that it's okay to be a certain way. This is a list of inspiring LGBT films that mean a lot to me, for many different reasons. I really wanted to share them with you.
 
@@ -75,22 +75,20 @@ This movie is so incredibly important. Not only is it a raging good flick, but t
 
 There are a number of other inspiring LGBT films; however, these are the ones that have appealed, touched, entertained, and inspired me the most. There are many others that I love nearly as much, though. Maybe we can make a trade, and I'll later reveal some others. First, though, what films most touch and inspire you?
 
-Top image source: [data.whicdn.com](http://data.whicdn.com/images/6463701/Heath_Ledger_in_Brokeback_Mountain_Wallpaper_1_1280_large.jpg?1295600711)
-
 ## Related Posts
 
 - [underdog story movies](https://movies.allwomenstalk.com/inspiring-underdog-movies-youll-love/)
-- [good movie trilogies](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 - [nect flicks](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
-- [harry potter food scenes](https://movies.allwomenstalk.com/memorable-and-tasty-food-scenes-in-a-movie/)
-- [9 Great Disaster Movies ...](https://movies.allwomenstalk.com/great-disaster-movies/)
+- [9 Great Disaster Movies](https://movies.allwomenstalk.com/great-disaster-movies/)
 - [film word](https://movies.allwomenstalk.com/favourite-four-word-film-reviews/)
+- [9 Comedies to Watch before You Die](https://7fun.net/comedies-to-watch-before-you-die/)
+- [harry potter food scenes](https://movies.allwomenstalk.com/memorable-and-tasty-food-scenes-in-a-movie/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
+- [good movie trilogies](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
 - [romantic movie ever](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [9 Comedies to Watch before You Die ...](https://7fun.net/comedies-to-watch-before-you-die/)
-- [8 Truly Inspirational Movies ...](https://movies.allwomenstalk.com/truly-inspirational-movies/)
-- [8 Inspiring Family Films ...](https://movies.allwomenstalk.com/inspiring-family-films/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [8 Truly Inspirational Movies](https://movies.allwomenstalk.com/truly-inspirational-movies/)
+- [8 Inspiring Family Films](https://movies.allwomenstalk.com/inspiring-family-films/)
 
 ## Site Information
 
