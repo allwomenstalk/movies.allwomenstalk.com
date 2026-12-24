@@ -1,12 +1,12 @@
 ---
-title: "Ten Worst Horror Movies of All Times ..."
-description: "Progeny; Jason X; Exorcist II: the Heretic; Dreamcatcher; Wicker Man (2006)"
+title: "Ten Worst Horror Movies of All Times"
+description: "A horror movie offers remarkable scope for drama and edge-of-the-seat storytelling."
 url: "https://movies.allwomenstalk.com/ten-worst-horror-movies-of-all-times/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# Ten Worst Horror Movies of All Times ...
+# Ten Worst Horror Movies of All Times
 
 A horror movie offers remarkable scope for drama and edge-of-the-seat storytelling. However, if the director gets carried away and starts trying to deliver sequence after sequence of chills, gore and flesh, what results is as complete a screen disaster as one can possibly imagine. Here are what I consider the ten worst horror movies of all times.
 
@@ -52,22 +52,20 @@ It’s a 1959 film that nobody with good sense watches anymore, and it could onl
 
 This was my list of the ten worst horror movies of all times, but I cannot but mention the unfortunate fact that this list could easily be extended to a hundred. The best lesson you could take away is to avoid the entire genre of Hollywood sci-fi horror, barring extremely rare exceptions. What movies would you add to the list?
 
-Top image source: [austinchronicle.com](http://www.austinchronicle.com/binary/b872/jasonX.jpg)
-
 ## Related Posts
 
-- [romantic movie ever](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [9 Comedies to Watch before You Die ...](https://7fun.net/comedies-to-watch-before-you-die/)
-- [nect flicks](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
-- [good movie trilogies](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
 - [glbt movies](https://movies.allwomenstalk.com/inspiring-lgbt-films/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
-- [9 Great Disaster Movies ...](https://movies.allwomenstalk.com/great-disaster-movies/)
-- [film word](https://movies.allwomenstalk.com/favourite-four-word-film-reviews/)
-- [harry potter food scenes](https://movies.allwomenstalk.com/memorable-and-tasty-food-scenes-in-a-movie/)
 - [underdog story movies](https://movies.allwomenstalk.com/inspiring-underdog-movies-youll-love/)
-- [5 Scary Movies ...](https://twilight.allwomenstalk.com/5-scary-movies/)
-- [5 Horrible Horror Movies to Miss ...](https://twilight.allwomenstalk.com/5-horrible-horror-movies-to-miss/)
+- [nect flicks](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
+- [9 Great Disaster Movies](https://movies.allwomenstalk.com/great-disaster-movies/)
+- [film word](https://movies.allwomenstalk.com/favourite-four-word-film-reviews/)
+- [9 Comedies to Watch before You Die](https://7fun.net/comedies-to-watch-before-you-die/)
+- [harry potter food scenes](https://movies.allwomenstalk.com/memorable-and-tasty-food-scenes-in-a-movie/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
+- [good movie trilogies](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
+- [romantic movie ever](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [5 Scary Movies](https://twilight.allwomenstalk.com/5-scary-movies/)
+- [5 Horrible Horror Movies to Miss](https://twilight.allwomenstalk.com/5-horrible-horror-movies-to-miss/)
 
 ## Site Information
 
