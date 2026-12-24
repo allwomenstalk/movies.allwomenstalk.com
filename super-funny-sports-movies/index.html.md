@@ -1,12 +1,12 @@
 ---
-title: "9 Super Funny Sports Movies ..."
-description: "Dodgeball: a True Underdog Story; A League of Their Own; Caddyshack; Major League; The Waterboy"
+title: "9 Super Funny Sports Movies"
+description: "Funny Sports Movies are some of my favorites."
 url: "https://movies.allwomenstalk.com/super-funny-sports-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Super Funny Sports Movies ...
+# 9 Super Funny Sports Movies
 
 Funny Sports Movies are some of my favorites. I don't know why because I've never been a sporty girl, except when it comes to street hockey and that's mostly because, in high school, I always enjoyed beating up my guy friends with my hockey stick. There are a ton of really funny sports movies, some of which teach a message, of course, but many of which are just hilarious for the sake of it. From kids movies to adult flicks, here's a great list of the top funny sports movies you'll ever see!
 
@@ -48,22 +48,20 @@ I was a '90s kid, so it's sort of a rule that The Might Ducks has to end up on m
 
 As you can see, there are funny sports movies for just about every sport – even golf! Actually, I've tried to find sports films that incorporate the most popular sports, just to keep things on an even keel. They might not be realistic and some of them even border of ludicrous. Some funny sports movies have a definite underdog theme, while others are just filled with madcap comedy. What are your favorite funny sports movies – and your favorite serious, dramatic ones?
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/235172411761253893/)
-
 ## Related Posts
 
+- [8 Top Historical Movies](https://movies.allwomenstalk.com/top-historical-movies/)
+- [8 Awesome Movie Directors You'll Love](https://movies.allwomenstalk.com/awesome-movie-directors-youll-love/)
+- [What Are the Twilight Movies: 10 Things to Know about Twilight Saga](https://movies.allwomenstalk.com/what-are-the-twilight-movies-10-things-to-know-about-twilight-saga/)
+- [Top 7 Amazing Pixar Flicks](https://movies.allwomenstalk.com/top-amazing-pixar-flicks/)
+- [Top 8 Musicals of All Time](https://movies.allwomenstalk.com/top-musicals-of-all-time/)
 - [watch new movies for free websites](https://movies.allwomenstalk.com/websites-where-you-can-watch-movies-online/)
 - [2011 famous movies](https://movies.allwomenstalk.com/best-movies-of-fall/)
-- [8 Top Historical Movies ...](https://movies.allwomenstalk.com/top-historical-movies/)
-- [8 Awesome Movie Directors You'll Love ...](https://movies.allwomenstalk.com/awesome-movie-directors-youll-love/)
+- [johnny depp films list](https://movies.allwomenstalk.com/top-johnny-depp-movies/)
 - [best vintage christmas movies](https://movies.allwomenstalk.com/classic-old-christmas-movies-youll-love/)
 - [cop thrillers](https://movies.allwomenstalk.com/best-cop-movies-you-cant-resist/)
-- [Top 8 Musicals of All Time ...](https://movies.allwomenstalk.com/top-musicals-of-all-time/)
-- [Top 7 Amazing Pixar Flicks ...](https://movies.allwomenstalk.com/top-amazing-pixar-flicks/)
-- [What Are the Twilight Movies: 10 Things to Know ab...](https://movies.allwomenstalk.com/what-are-the-twilight-movies-10-things-to-know-about-twilight-saga/)
-- [johnny depp films list](https://movies.allwomenstalk.com/top-johnny-depp-movies/)
-- [9 Black and White Flicks You Should See ...](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
-- [9 Comedies to Watch before You Die ...](https://7fun.net/comedies-to-watch-before-you-die/)
+- [9 Black and White Flicks You Should See](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
+- [9 Comedies to Watch before You Die](https://7fun.net/comedies-to-watch-before-you-die/)
 
 ## Site Information
 
