@@ -1,12 +1,12 @@
 ---
-title: "7 Good Comedies to Watch with Friends ..."
-description: "Your Highness; The Pacifier; The Naked Gun; Idiocracy; Grandma’s Boy"
+title: "7 Good Comedies to Watch with Friends"
+description: "I absolutely love comedies and, when it comes to watching them with my friends, I have to agree there is simply no better way to spend a lazy evening."
 url: "https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Good Comedies to Watch with Friends ...
+# 7 Good Comedies to Watch with Friends
 
 I absolutely love comedies and, when it comes to watching them with my friends, I have to agree there is simply no better way to spend a lazy evening. Now, when it comes to good comedies to watch with friends, I can’t really say I prefer this or that- Anything goes as long as we’re all having fun. So, with that being said, I’m giving you the list of movies I consider Good Comedies to Watch with Friends:
 
@@ -61,22 +61,20 @@ Speaking about good comedies to watch with friends – have you seen this one? I
 
 Well, those were my suggestions on Good Comedies to Watch with Friends so if you have anything to add, feel free to do so anytime. The ones I’ve listed here are pretty old so if you know of a few new but good comedies to watch with friends, I definitely want to hear about them. When was the last time you had a good laugh, anyways?
 
-Top image source: [badassness.wpengine.netdna-cdn.com](https://goo.gl/wzzVZg)
-
 ## Related Posts
 
-- [funny movies 2011](https://movies.allwomenstalk.com/top-romantic-comedies-of-2011/)
-- [best old british films](https://movies.allwomenstalk.com/classic-british-movies/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [treason movies](https://movies.allwomenstalk.com/movies-about-betrayal-2/)
-- [barbara kingsolver movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
 - [chick flicks, best chick flicks](https://movies.allwomenstalk.com/good-chic-flicks-that-i-love/)
-- [movies that shouldn't be remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
 - [best remakes movies](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [movies that shouldn't be remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
+- [best old british films](https://movies.allwomenstalk.com/classic-british-movies/)
+- [treason movies](https://movies.allwomenstalk.com/movies-about-betrayal-2/)
 - [kevin soacey films](https://movies.allwomenstalk.com/great-kevin-spacey-movies/)
+- [barbara kingsolver movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
+- [funny movies 2011](https://movies.allwomenstalk.com/top-romantic-comedies-of-2011/)
 - [action movies in 2010](https://movies.allwomenstalk.com/best-action-movies-of/)
-- [9 Comedies to Watch before You Die ...](https://7fun.net/comedies-to-watch-before-you-die/)
-- [7 Hilarious Comedies to Rent ...](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [9 Comedies to Watch before You Die](https://7fun.net/comedies-to-watch-before-you-die/)
+- [7 Hilarious Comedies to Rent](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
 
 ## Site Information
 
