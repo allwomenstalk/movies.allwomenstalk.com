@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Awards-Show Hosts ..."
-description: "James Franco – 83rd Annual Academy Awards; David Letterman – 67th Annual Academy Awards; Donald Duck – 30th Academy Awards"
+title: "7 Worst Awards-Show Hosts"
+description: "As a rule, most award shows – starting with the prestigious Academy Awards to the Emmy Awards and even MTV Music Awards – do a fairly good job of hosting…"
 url: "https://movies.allwomenstalk.com/7-worst-awards-show-hosts/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Worst Awards\-Show Hosts ...
+# 7 Worst Awards\-Show Hosts
 
 As a rule, most award shows – starting with the prestigious Academy Awards to the Emmy Awards and even MTV Music Awards – do a fairly good job of hosting and presenting them. However, once in a while there comes a display of talent, or rather the lack of it, which makes the audience cringe and turn away from their TV sets. Here are the 8 worst awards-show hosts that have made organizers and viewers pray for time machines and stronger pain killers.
 
@@ -40,22 +40,20 @@ The idea was novel – get together the 5 people nominated for the Best Reality 
 
 Well, these are the guys I picked for doing a not-so-great job as awards show hosts. Who would you add to the list?
 
-Top image source: _chiqmontes.com_
-
 ## Related Posts
 
-- [blanca from sopranos](https://celebs.allwomenstalk.com/the-losers-premiere/)
-- [36 Photos of the "GLEE" Spring Premiere Soiree ...](https://celebs.allwomenstalk.com/glee-premiere/)
-- [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-on-tour-premiere/)
-- [27 Photos of 21st Annual GLAAD Media Awards ...](https://celebs.allwomenstalk.com/21st-annual-glaad-media-awards/)
-- [jane march clash of the titans](https://celebs.allwomenstalk.com/clash-of-the-titans-premieres-in-london/)
+- [36 Photos of the "GLEE" Spring Premiere Soiree](https://celebs.allwomenstalk.com/glee-premiere/)
+- [27 Photos of 21st Annual GLAAD Media Awards](https://celebs.allwomenstalk.com/21st-annual-glaad-media-awards/)
 - [45th grammys](https://celebs.allwomenstalk.com/45th-annual-academy-of-country-music-awards/)
-- [Pick the Best and Worst Dressed at the "Clash of t...](https://celebs.allwomenstalk.com/clash-of-the-titans-premiere/)
-- [Pick Best Dressed at the "Kick-Ass" Premiere in L....](https://celebs.allwomenstalk.com/kick-ass-premiere/)
+- [Pick the Best and Worst Dressed at the "Clash of the Titans" Premiere](https://celebs.allwomenstalk.com/clash-of-the-titans-premiere/)
+- [blanca from sopranos](https://celebs.allwomenstalk.com/the-losers-premiere/)
+- [33 Photos of the Met Costume Institute Gala](https://celebs.allwomenstalk.com/met-costume-gala/)
+- [Pick Best Dressed at the "Kick-Ass" Premiere in L.a](https://celebs.allwomenstalk.com/kick-ass-premiere/)
+- [jane march clash of the titans](https://celebs.allwomenstalk.com/clash-of-the-titans-premieres-in-london/)
 - [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-robin-hood-premiere/)
-- [33 Photos of the Met Costume Institute Gala ...](https://celebs.allwomenstalk.com/met-costume-gala/)
-- [7 Biggest Celebrity Weddings ...](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-on-tour-premiere/)
+- [7 Biggest Celebrity Weddings](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 
