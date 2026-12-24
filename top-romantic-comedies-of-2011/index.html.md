@@ -1,12 +1,12 @@
 ---
-title: "Top 8 Romantic Comedies of 2011 ..."
-description: "No Strings Attached; Prom; Something Borrowed; Just Go with It; Bridesmaids"
+title: "Top 8 Romantic Comedies of 2011"
+description: "This year has brought us many great rom-com flicks, so I thought I'd take a look at some of the top romantic comedies of 2011."
 url: "https://movies.allwomenstalk.com/top-romantic-comedies-of-2011/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# Top 8 Romantic Comedies of 2011 ...
+# Top 8 Romantic Comedies of 2011
 
 This year has brought us many great rom-com flicks, so I thought I'd take a look at some of the top romantic comedies of 2011. After all, I adore the genre, even if I'm not always willing to admit it. Still, it's been a great year for them, even though it's only a little over halfway over. There may be more and better rom-coms as the year progresses, but for now, check out my list of the top 8 romantic comedies of 2011!
 
@@ -44,22 +44,20 @@ Justin Timberlake. Mila Kunis. This is basically No Strings Attached with a diff
 
 At the moment, these are definitely the top romantic comedies of 2011 – at least in my book. If you've got a favorite that didn't make it on the list, don't be afraid to sound off! What are your favorites, and what rom-coms are you looking forward to as the year continues?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/11030876)
-
 ## Related Posts
 
-- [best summer movies](https://movies.allwomenstalk.com/best-summer-movies/)
-- [common movie](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
-- [select the correct answer. identify the place show...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
-- [gripping movies](https://movies.allwomenstalk.com/gripping-legal-movies/)
-- [colin firth film](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
-- [funny the movie](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
-- [hilarious new movies](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
-- [movies for girls nights](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
 - [action movies in 2010](https://movies.allwomenstalk.com/best-action-movies-of/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [10 Romantic Movies of 2010 ...](https://bilbr.com/romantic-movies-of/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [common movie](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
+- [select the correct answer. identify the place shown in the picture. a. machu picchu b. copán c. teotihuacán d. la sagrada familia](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
+- [movies for girls nights](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
+- [best summer movies](https://movies.allwomenstalk.com/best-summer-movies/)
+- [hilarious new movies](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
+- [gripping movies](https://movies.allwomenstalk.com/gripping-legal-movies/)
+- [funny the movie](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
+- [colin firth film](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [10 Romantic Movies of 2010](https://bilbr.com/romantic-movies-of/)
 
 ## Site Information
 
