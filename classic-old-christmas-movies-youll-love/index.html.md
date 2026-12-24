@@ -1,12 +1,12 @@
 ---
-title: "10 Classic Old Christmas Movies You'll Love ..."
-description: "It's a Wonderful Life; Miracle on 34th Street; White Christmas; Christmas in Connecticut; An Affair to Remember"
+title: "10 Classic Old Christmas Movies You'll Love"
+description: "Old Christmas Movies are just fantastic. They're full of nostalgia, and the kind of innocent, homespun morals you don't normally see."
 url: "https://movies.allwomenstalk.com/classic-old-christmas-movies-youll-love/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Classic Old Christmas Movies You'll Love ...
+# 10 Classic Old Christmas Movies You'll Love
 
 Old Christmas Movies are just fantastic. They're full of nostalgia, and the kind of innocent, homespun morals you don't normally see. I mean, can you even imagine anyone today trying to reprise Jimmy Stewart's iconic role in It's a Wonderful Life? Don't get me wrong, I love Bad Santa and A Christmas Store like crazy, but there's just something about old Christmas movies, even though I don't quite share all of those values myself. If you're looking for some really classic holiday flicks to watch with your family, though, here are some fantastic old Christmas movies you're sure to love!
 
@@ -52,22 +52,20 @@ Charlie Brown's specials always have slightly religious undertones, yet I can't 
 
 I just love old Christmas movies, and if they're black and white, so much the better. I hate when Hollywood tries to remake older films, especially old Christmas movies – Miracle on 34th Street, anyone? The good news is that, even if all of these films get remade, you know the new versions will be nothing like the originals. So, tell me, what are your favorite old Christmas movies to watch with your family?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/18838992)
-
 ## Related Posts
 
-- [movies that are based on books](https://movies.allwomenstalk.com/movies-based-on-books/)
-- [touching movies](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
 - [cop thrillers](https://movies.allwomenstalk.com/best-cop-movies-you-cant-resist/)
+- [movies that are based on books](https://movies.allwomenstalk.com/movies-based-on-books/)
+- [vampire movie old school](https://movies.allwomenstalk.com/awesome-old-school-vampire-flicks/)
 - [movies set in paris](https://movies.allwomenstalk.com/divine-movies-set-in-paris/)
+- [romantic movies 2013](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
+- [best movie love scenes](https://movies.allwomenstalk.com/best-romantic-movie-scenes/)
+- [touching movies](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
 - [adam sandler movies top 10](https://movies.allwomenstalk.com/top-adam-sandler-movies/)
 - [movie scenes best](https://movies.allwomenstalk.com/best-movie-scenes-from-iconic-movies/)
-- [vampire movie old school](https://movies.allwomenstalk.com/awesome-old-school-vampire-flicks/)
-- [best movie love scenes](https://movies.allwomenstalk.com/best-romantic-movie-scenes/)
-- [10 Best Movies of 2011 ...](https://7fun.net/best-movies-of-2011/)
-- [romantic movies 2013](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
-- [10 Fun Christmas Movies You Have to Watch This Hol...](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
-- [13 Best Christmas Movies ...](https://bilbr.com/13-best-christmas-movies/)
+- [10 Best Movies of 2011](https://7fun.net/best-movies-of-2011/)
+- [10 Fun Christmas Movies You Have to Watch This Holiday Season](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
+- [13 Best Christmas Movies](https://bilbr.com/13-best-christmas-movies/)
 
 ## Site Information
 
