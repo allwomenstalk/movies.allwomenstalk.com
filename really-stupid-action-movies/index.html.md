@@ -1,12 +1,12 @@
 ---
-title: "7 Really Stupid Action Movies ..."
-description: "Crank 1 & 2; Kill Bill 1; The Marine; Iron Man 2; The Gamer"
+title: "7 Really Stupid Action Movies"
+description: "I love a good action movie and by that I don’t mean movies that start with the sound of a thousand bullets going off and end with a tanker falling from…"
 url: "https://movies.allwomenstalk.com/really-stupid-action-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Really Stupid Action Movies ...
+# 7 Really Stupid Action Movies
 
 I love a good action movie and by that I don’t mean movies that start with the sound of a thousand bullets going off and end with a tanker falling from the sky and going ‘kaboom’ on impact with the ground and very little in between to hold your attention. For me a good action movie has to have a great story as well, not just super-sonic car chases, gravity defying stunts, and Dolby digital sound effects. Now, the list of really stupid action movies that I am drawing up here is from a purely subjective point of view. Please don’t go all defensive on me, if you happen to like any of them. At the same time, your feedback on these movies is, as always, heartily welcomed. So, let’s get straight to where the action is and see what has made it to my list of ridiculous action movies.
 
@@ -42,22 +42,20 @@ It breaks my heart to put this movie on the list coz I really like Sylvester Sta
 
 Uff…I am exhausted. Drawing up this list of really stupid action movies has taken its toll on me. Now, I am going to rejuvenate myself by watching something from my all-time favorite collection. By the way, what’s your contribution to this list?
 
-Top image source: [4.bp.blogspot.com](http://4.bp.blogspot.com/_ZTiaKU-NcJQ/TTmo1Q_eruI/AAAAAAAAADc/rE3t5C8vdGo/s1600/crank_high_voltage03.jpg)
-
 ## Related Posts
 
-- [best archeology movies](https://movies.allwomenstalk.com/age-defying-archaeological-movies-you-should-really-dig/)
-- [10 Ludicrous and Funny Horror Movies ...](https://7fun.net/ludicrous-and-funny-horror-movies/)
-- [inspirational family movie](https://movies.allwomenstalk.com/inspiring-family-films/)
-- [my favourite](https://movies.allwomenstalk.com/of-my-favorite-action-movies/)
-- [love movies 2012](https://movies.allwomenstalk.com/top-romantic-movies-of-2012/)
-- [Top 10 Biggest Box Office Bombs of All Time ...](https://bilbr.com/top-biggest-box-office-bombs-of-all-time/)
-- [documentaries like jesus camp](https://movies.allwomenstalk.com/to-impactful-and-insightful-documentaries/)
-- [good tv shows to watcg](https://movies.allwomenstalk.com/best-british-tv-shows-to-watch/)
-- [Top 10 Biggest Box Office Hits of All Time ...](https://movies.allwomenstalk.com/top-biggest-box-office-hits-of-all-time/)
 - [great place to watch a movie](https://movies.allwomenstalk.com/great-places-to-watch-movies/)
-- [5 Scary Movies ...](https://twilight.allwomenstalk.com/5-scary-movies/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [good tv shows to watcg](https://movies.allwomenstalk.com/best-british-tv-shows-to-watch/)
+- [documentaries like jesus camp](https://movies.allwomenstalk.com/to-impactful-and-insightful-documentaries/)
+- [inspirational family movie](https://movies.allwomenstalk.com/inspiring-family-films/)
+- [10 Ludicrous and Funny Horror Movies](https://7fun.net/ludicrous-and-funny-horror-movies/)
+- [love movies 2012](https://movies.allwomenstalk.com/top-romantic-movies-of-2012/)
+- [best archeology movies](https://movies.allwomenstalk.com/age-defying-archaeological-movies-you-should-really-dig/)
+- [Top 10 Biggest Box Office Hits of All Time](https://movies.allwomenstalk.com/top-biggest-box-office-hits-of-all-time/)
+- [Top 10 Biggest Box Office Bombs of All Time](https://bilbr.com/top-biggest-box-office-bombs-of-all-time/)
+- [my favourite](https://movies.allwomenstalk.com/of-my-favorite-action-movies/)
+- [5 Scary Movies](https://twilight.allwomenstalk.com/5-scary-movies/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
 
 ## Site Information
 
