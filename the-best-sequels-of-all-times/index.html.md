@@ -1,12 +1,12 @@
 ---
-title: "The 7 Best Sequels of All Times ..."
-description: "The Dark Knight; Terminator 2: Judgment Day; Quantum of Solace; Toy Story 2; X2: X-Men United"
+title: "The 7 Best Sequels of All Times"
+description: "A long time ago when sequels weren’t the instantaneous formula to make cash registers ring, they were a part of a complete story."
 url: "https://movies.allwomenstalk.com/the-best-sequels-of-all-times/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# The 7 Best Sequels of All Times ...
+# The 7 Best Sequels of All Times
 
 A long time ago when sequels weren’t the instantaneous formula to make cash registers ring, they were a part of a complete story. Some were as meaningful as the original and there was none of the forced burden of a half-dead story that the director would try to drag along for an hour and a half. While these days, you do have sequels that make great money at the box office, I always question the motive of the producers behind it. Do they see it as only a money-making enterprise? If yes, they fail dismally in my estimation. That said, I’d like to take you through the 7 best sequels of all times…
 
@@ -40,22 +40,20 @@ Of course I had to mention this movie. Who wouldn’t when they are drawing up a
 
 There you go, ladies – the 7 best sequels of all times – movies that didn’t make you cringe when you heard the words “Part 2” or “Part 3”; movies that surpassed our expectations and, in many cases, outdid the original; movies that were, in plain and simple words, great fun to watch. Of course, the list isn’t exhaustive and there’s always scope for new additions. Which movies do you propose should be on this list?
 
-Top image source: [screensavers.brothersoft.com](https://goo.gl/ES4JoI)
-
 ## Related Posts
 
-- [good war movies](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
-- [9 Very Brainy Movie Stars ...](https://movies.allwomenstalk.com/very-brainy-movie-stars/)
 - [films to watch when sad](https://movies.allwomenstalk.com/8-movies-to-watch-when-you-are-sad/)
-- [best remakes movies](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
-- [what to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
 - [les choristes where to watch](https://movies.allwomenstalk.com/fabulous-french-films/)
 - [john williams movie soundtracks](https://movies.allwomenstalk.com/unforgettable-john-williams-soundtracks/)
+- [9 Very Brainy Movie Stars](https://movies.allwomenstalk.com/very-brainy-movie-stars/)
+- [Top 8 Worst Movies Ever Made](https://movies.allwomenstalk.com/top-worst-movies-ever-made/)
+- [good war movies](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [what to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
 - [chick flicks, best chick flicks](https://movies.allwomenstalk.com/good-chic-flicks-that-i-love/)
-- [Top 8 Worst Movies Ever Made ...](https://movies.allwomenstalk.com/top-worst-movies-ever-made/)
+- [best remakes movies](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
 - [movies that shouldn't be remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
-- [The 7 Best Movie Trilogies Ever ...](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
-- [7 Sequels That Were Better than the Original ...](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
+- [The 7 Best Movie Trilogies Ever](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
+- [7 Sequels That Were Better than the Original](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
 
 ## Site Information
 
