@@ -1,12 +1,12 @@
 ---
-title: "8 of My Favourite Movie Characters ..."
-description: "Aragorn; Jack Sparrow; Marty McFly and Doc Brown; Indiana Jones; Nicolas Angel"
+title: "8 of My Favourite Movie Characters"
+description: "The history of film is littered with great characters; performances that have stuck in the popular imagination for decades."
 url: "https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 of My Favourite Movie Characters ...
+# 8 of My Favourite Movie Characters
 
 The history of film is littered with great characters; performances that have stuck in the popular imagination for decades. Han Solo, Rhett Butler, even Ace Ventura: these are figures from films – classic and cult classics – made years ago but we still remember them today. This is a list of my personal favourites; they may not all be Oscar winners, but they’ve proved unforgettable.
 
@@ -76,22 +76,20 @@ The title character of the bizarre phenomenon Napoleon Dynamite is a gawky, geek
 
 So there we have it ladies, an odd assortment of figures from film. What are your favourites? I’d love to compare notes!
 
-Top image source: [mariapaola.edublogs.org](https://mariapaola.edublogs.org/files/2010/10/ritorna-bridget-jones-la-pasticciona-piu-amata-2cqowms.jpg)
-
 ## Related Posts
 
-- [most pirated movie of all time](https://movies.allwomenstalk.com/most-pirated-movies/)
-- [top grossing films](https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/)
-- [color stylo timeless spark](https://movies.allwomenstalk.com/best-movie-bromances/)
-- [best classic romantic comedy movies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
-- [silent films on netflix](https://movies.allwomenstalk.com/8-reasons-i-love-silent-movies/)
 - [topless scenes in movies](https://movies.allwomenstalk.com/hottest-nude-movie-scenes/)
+- [color stylo timeless spark](https://movies.allwomenstalk.com/best-movie-bromances/)
+- [7 Must-Have Flicks for Your Collection](https://movies.allwomenstalk.com/must-have-flicks-for-your-collection/)
+- [7 Stellar Summer Camp Movies](https://movies.allwomenstalk.com/stellar-summer-camp-movies/)
 - [iconic role](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
-- [7 Stellar Summer Camp Movies ...](https://movies.allwomenstalk.com/stellar-summer-camp-movies/)
+- [most pirated movie of all time](https://movies.allwomenstalk.com/most-pirated-movies/)
+- [best classic romantic comedy movies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
 - [best funny chick flicks](https://movies.allwomenstalk.com/great-chick-flicks-he-will-love-too/)
-- [7 Must-Have Flicks for Your Collection ...](https://movies.allwomenstalk.com/must-have-flicks-for-your-collection/)
-- [8 Most Memorable Silent Movie Stars ...](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
-- [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [silent films on netflix](https://movies.allwomenstalk.com/8-reasons-i-love-silent-movies/)
+- [top grossing films](https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/)
+- [8 Most Memorable Silent Movie Stars](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
+- [My 7 All-time Favorite Movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
 
 ## Site Information
 
