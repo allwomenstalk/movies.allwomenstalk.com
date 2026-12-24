@@ -1,12 +1,12 @@
 ---
-title: "9 Movies about Betrayal ..."
-description: "The Social Network; Fatal Attraction; Antitrust; Wanted; Pirates of Silicone Valley"
+title: "9 Movies about Betrayal"
+description: "Why is it, I wonder, that movies about betrayal and heartbreak intrigue people so much? Trust me, I'm including myself in this."
 url: "https://movies.allwomenstalk.com/movies-about-betrayal-2/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Movies about Betrayal ...
+# 9 Movies about Betrayal
 
 Why is it, I wonder, that movies about betrayal and heartbreak intrigue people so much? Trust me, I'm including myself in this. Give me a movie where someone gets messed over, whether it's a spouse, a significant other, a friend, or a business partner, and I'm all over it. It's odd, because I myself am extremely loyal to the people I love and the people I work with, but when people do it in the movies … wow. Here are just a few movies about betrayal I find particularly intriguing. Let's see if it compares to your list!
 
@@ -57,22 +57,20 @@ Wow. Edward Summer is crazy. Of course, he's the one who gets betrayed, but I'm 
 
 There are many more movies about betrayal, but these are the ones that kept me on the edge of my seat, wondering how the characters could do that to one another. So many lies, so much deceit, such sly, sneaking behavior – I could never imagine doing that! How do you feel about films that feature betrayals like these?
 
-Top image source: _images2.fanpop.com_
-
 ## Related Posts
 
-- [funny movies 2011](https://movies.allwomenstalk.com/top-romantic-comedies-of-2011/)
-- [barbara kingsolver movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
-- [select the correct answer. identify the place show...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
-- [movies for girls nights](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
-- [action movies in 2010](https://movies.allwomenstalk.com/best-action-movies-of/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [best summer movies](https://movies.allwomenstalk.com/best-summer-movies/)
-- [common movie](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
 - [kevin soacey films](https://movies.allwomenstalk.com/great-kevin-spacey-movies/)
+- [barbara kingsolver movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
+- [funny movies 2011](https://movies.allwomenstalk.com/top-romantic-comedies-of-2011/)
+- [action movies in 2010](https://movies.allwomenstalk.com/best-action-movies-of/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [common movie](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
+- [select the correct answer. identify the place shown in the picture. a. machu picchu b. copán c. teotihuacán d. la sagrada familia](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
+- [movies for girls nights](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
+- [best summer movies](https://movies.allwomenstalk.com/best-summer-movies/)
 - [hilarious new movies](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [9 Great Disaster Movies ...](https://movies.allwomenstalk.com/great-disaster-movies/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [9 Great Disaster Movies](https://movies.allwomenstalk.com/great-disaster-movies/)
 
 ## Site Information
 
