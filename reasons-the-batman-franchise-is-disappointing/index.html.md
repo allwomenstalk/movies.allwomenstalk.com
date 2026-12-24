@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons the Batman Franchise is Disappointing ..."
-description: "The Joker; Continuity; The Batman Girls; The Villains; The Batman Role"
+title: "7 Reasons the Batman Franchise is Disappointing"
+description: "Batman Movies are spectacular. I have to get that out there, I'm a huge fan of all the Batman movies."
 url: "https://movies.allwomenstalk.com/reasons-the-batman-franchise-is-disappointing/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Reasons the Batman Franchise is Disappointing ...
+# 7 Reasons the Batman Franchise is Disappointing
 
 Batman Movies are spectacular. I have to get that out there, I'm a huge fan of all the Batman movies. I loved Michael Keaton's Batman, I was one of maybe twelve people who liked Val Kilmer's version, and I didn't even completely hate on George Clooney's, primarily because his film had Poison Ivy. And I love the current Batman franchise as well … but there are certain things about it I find disappointing. So, as an enormous fan of the caped crusader, as a lover of both past and current versions, here are a few reasons I find the most recent Batman movies disappointing.
 
@@ -40,22 +40,20 @@ The most disappointing thing about the Batman movies is the precedent. Like say,
 
 I have to wonder what's going to happen to the Batman movies next, since Christian Bale has already announced that, after The Dark Knight Rises. I'll always love the Batman movies, simply because I will always love Batman, but there are little things that just get on my nerves, things I wish they'd address if they're going to keep the franchise going. What do you think of the newest Batman movies, do you think they're perfect the way they are or would you like to see some improvements?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/18654383)
-
 ## Related Posts
 
-- [42 Photos of 21st Annual "a Time for Heroes" ...](https://celebs.allwomenstalk.com/21st-annual-a-time-for-heroes/)
 - [disturbing true crime documentaries youtube](https://movies.allwomenstalk.com/shockingly-true-crime-documentaries/)
-- [8 Pretty Weekenders ...](https://bags.allwomenstalk.com/8-pretty-weekenders/)
-- [celebs with ms](https://celebs.allwomenstalk.com/17th-annual-race-to-erase-ms/)
-- [Justin and Jesse's Social Network Woes ...](https://celebs.allwomenstalk.com/justin-and-jesses-social-network-woes/)
-- [stella rose gahan height](https://celebs.allwomenstalk.com/gahan-has-a-laugh/)
-- [hunger games bread scene](https://movies.allwomenstalk.com/hunger-games-highlights/)
-- [Top 10 TV Dramas ...](https://movies.allwomenstalk.com/top-tv-dramas/)
-- [The Magical Journey across Middle Earth Continues ...](https://celebs.allwomenstalk.com/the-magical-journey-across-middle-earth-continues/)
+- [8 Pretty Weekenders](https://bags.allwomenstalk.com/8-pretty-weekenders/)
+- [Top 10 TV Dramas](https://movies.allwomenstalk.com/top-tv-dramas/)
 - [old tv shows worth watching](https://movies.allwomenstalk.com/old-tv-shows-worth-watching-again/)
-- [5 Reasons the Book is Better than the Movie ...](https://twilight.allwomenstalk.com/5-reasons-the-book-is-better-than-the-movie/)
-- [5 Reasons Someone May Not like Twilight ...](https://twilight.allwomenstalk.com/5-reasons-someone-may-not-like-twilight/)
+- [celebs with ms](https://celebs.allwomenstalk.com/17th-annual-race-to-erase-ms/)
+- [hunger games bread scene](https://movies.allwomenstalk.com/hunger-games-highlights/)
+- [stella rose gahan height](https://celebs.allwomenstalk.com/gahan-has-a-laugh/)
+- [42 Photos of 21st Annual "a Time for Heroes"](https://celebs.allwomenstalk.com/21st-annual-a-time-for-heroes/)
+- [Justin and Jesse's Social Network Woes](https://celebs.allwomenstalk.com/justin-and-jesses-social-network-woes/)
+- [The Magical Journey across Middle Earth Continues](https://celebs.allwomenstalk.com/the-magical-journey-across-middle-earth-continues/)
+- [5 Reasons the Book is Better than the Movie](https://twilight.allwomenstalk.com/5-reasons-the-book-is-better-than-the-movie/)
+- [5 Reasons Someone May Not like Twilight](https://twilight.allwomenstalk.com/5-reasons-someone-may-not-like-twilight/)
 
 ## Site Information
 
