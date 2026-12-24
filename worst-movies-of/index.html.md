@@ -1,12 +1,12 @@
 ---
-title: "10 Worst Movies of 2011 ..."
-description: "Conan the Barbarian; The Smurfs; Johnny English Reborn; Arthur; Green Lantern"
+title: "10 Worst Movies of 2011"
+description: "Worst Movies 2011 edition**:** designed to save you from checking out any of this year's movies that may not be worth your time."
 url: "https://movies.allwomenstalk.com/worst-movies-of/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Worst Movies of 2011 ...
+# 10 Worst Movies of 2011
 
 **Worst Movies 2011** edition**:** designed to save you from checking out any of this year's movies that may not be worth your time. Coming up with any **worst movies 2011** list is pretty difficult, just because 2011 was a year for pretty stellar movies. Don't worry, though, there were still plenty of stinkers. Now, mind, not everyone will think the films on my **worst movies 2011** list are bad, and that's totally cool – most of the movies I like best are described as clunkers, so don't be afraid to present your case and change my mind after reading this!
 
@@ -52,22 +52,20 @@ The problem with this movie is actually its title. I think if it had been titled
 
 Okay, apparently I was wrong; there were a lot of really bad movies this year. Then again, lots of reviewers hated on really popular movies, like Pirates of the Caribbean. Any **worst movies 2011** list is subjective, because everyone likes different movies. And what defines the “**worst movies 2011**” criteria, anyway? Generally, if something did horribly at the box office, it falls on a list like this. Sometimes, however, underrated films end up on lists of the **worst movies 2011**. So what's your opinion of this year's worst movies? Let me know if you agree or disagree, and why!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/19703484)
-
 ## Related Posts
 
-- [9 Devastatingly Disastrous Movie Remakes ...](https://movies.allwomenstalk.com/devastatingly-disastrous-movie-remakes/)
-- [8 Fantastic Foreign Films ...](https://movies.allwomenstalk.com/fantastic-foreign-films/)
-- [9 Believable and Memorable Biopics ...](https://movies.allwomenstalk.com/believable-and-memorable-biopics/)
-- [movie with great cinematography](https://movies.allwomenstalk.com/stunning-examples-of-best-cinematography/)
 - [mindbending movies](https://movies.allwomenstalk.com/fantastical-and-mindbending-time-travel-movies/)
+- [movie with great cinematography](https://movies.allwomenstalk.com/stunning-examples-of-best-cinematography/)
+- [8 Fantastic Foreign Films](https://movies.allwomenstalk.com/fantastic-foreign-films/)
+- [9 Devastatingly Disastrous Movie Remakes](https://movies.allwomenstalk.com/devastatingly-disastrous-movie-remakes/)
 - [coen brothers filmography](https://movies.allwomenstalk.com/fantastic-films-from-the-coen-brothers/)
 - [great movie snacks](https://movies.allwomenstalk.com/delicious-must-have-movie-snacks/)
+- [9 Believable and Memorable Biopics](https://movies.allwomenstalk.com/believable-and-memorable-biopics/)
+- [old romance movies](https://movies.allwomenstalk.com/timeless-black-and-white-romantic-movies-to-watch/)
 - [movie motivation](https://movies.allwomenstalk.com/most-beautiful-and-inspirational-movies-ever-made/)
 - [girl glow up movie](https://movies.allwomenstalk.com/movies-where-the-geeky-girl-gets-a-makeover/)
-- [old romance movies](https://movies.allwomenstalk.com/timeless-black-and-white-romantic-movies-to-watch/)
-- [10 Best Action Movies of 2010 …](https://movies.allwomenstalk.com/best-action-movies-of/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [10 Best Action Movies of 2010](https://movies.allwomenstalk.com/best-action-movies-of/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 
 ## Site Information
 
