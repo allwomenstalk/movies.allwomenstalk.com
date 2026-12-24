@@ -1,12 +1,12 @@
 ---
-title: "8 Movies to Watch when You Are Sad ..."
-description: "Little Miss Sunshine; Dunston Checks in; Top Gun; The Indiana Jones Series; Independence Day"
+title: "8 Movies to Watch when You Are Sad"
+description: "Life is not always kind. Sometimes it delivers blows that leave you feeling sad and low."
 url: "https://movies.allwomenstalk.com/8-movies-to-watch-when-you-are-sad/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Movies to Watch when You Are Sad ...
+# 8 Movies to Watch when You Are Sad
 
 Life is not always kind. Sometimes it delivers blows that leave you feeling sad and low. Such are the moments when you are left looking for something to lift your spirits: an outing with friends, a nice meal, or perhaps an entertaining, ‘feel good’ movie. I often resort to this last choice, and on several occasions a movie has ended up lifting my spirits and transforming my mood. Hearty entertainment is the idea, and I believe each title in this list of movies to watch when you are really sad delivers without fail.
 
@@ -46,22 +46,20 @@ I must admit that I’m not a big Jim Carrey fan, but this one still makes it to
 
 I assure you that any of the flicks in this list of movies to watch when you are really sad will give your mood a serious lift. It will be best if you watch them with friends. Go ahead and enjoy but before that tell me what feel-good movie is your favorite?
 
-Top image source: [2.bp.blogspot.com](http://2.bp.blogspot.com/_qJQQ6GDNiIU/S60qcJNq07I/AAAAAAAABrw/ZtFFbE6R5cw/s1600/little-miss-sunshine-6.jpg)
-
 ## Related Posts
 
-- [chick flicks, best chick flicks](https://movies.allwomenstalk.com/good-chic-flicks-that-i-love/)
-- [Top 8 Worst Movies Ever Made ...](https://movies.allwomenstalk.com/top-worst-movies-ever-made/)
-- [best old british films](https://movies.allwomenstalk.com/classic-british-movies/)
-- [best remakes movies](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
-- [john williams movie soundtracks](https://movies.allwomenstalk.com/unforgettable-john-williams-soundtracks/)
 - [les choristes where to watch](https://movies.allwomenstalk.com/fabulous-french-films/)
-- [what to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
-- [9 Very Brainy Movie Stars ...](https://movies.allwomenstalk.com/very-brainy-movie-stars/)
-- [movies that shouldn't be remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
+- [john williams movie soundtracks](https://movies.allwomenstalk.com/unforgettable-john-williams-soundtracks/)
+- [9 Very Brainy Movie Stars](https://movies.allwomenstalk.com/very-brainy-movie-stars/)
+- [Top 8 Worst Movies Ever Made](https://movies.allwomenstalk.com/top-worst-movies-ever-made/)
 - [good war movies](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [what to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
+- [chick flicks, best chick flicks](https://movies.allwomenstalk.com/good-chic-flicks-that-i-love/)
+- [best remakes movies](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [movies that shouldn't be remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
+- [best old british films](https://movies.allwomenstalk.com/classic-british-movies/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
 
 ## Site Information
 
