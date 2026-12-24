@@ -1,12 +1,12 @@
 ---
-title: "8 Incredible Tim Burton Movies ..."
-description: "Batman; Pee-Wee's Big Adventure; Ed Wood; Charlie and the Chocolate Factory; Alice in Wonderland"
+title: "8 Incredible Tim Burton Movies"
+description: "Tim Burton Movies are creative, creepy, and brilliant. This man is an incredible visionary and he's responsible for many of my favorite films."
 url: "https://movies.allwomenstalk.com/incredible-tim-burton-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Incredible Tim Burton Movies ...
+# 8 Incredible Tim Burton Movies
 
 **Tim Burton Movies** are creative, creepy, and brilliant. This man is an incredible visionary and he's responsible for many of my favorite films. Ironically, a shared love for The Nightmare before Christmas, one of the most famous Tim Burton movies, helped bring the Better Half and I together. From animated masterpieces to visually stunning live action films, Tim Burton has created some of the most incredible worlds you'll ever see on the big or small screens. So come along with me while I take you on a journey through some of the most incredible Tim Burton movies – mind you, that he's directed!
 
@@ -28,7 +28,7 @@ I love the original Willy Wonka & the Chocolate Factory starring Gene Wilder, bu
 
 ## 5. Alice in Wonderland
 
-This is one of the most beautiful **Tim Burton movies** I've ever seen – and, of course, it's another pairing between Burton and Depp. And that is a good thing, because the way he and Johnny worked out the Mad Hatter was genius. The recitation of “Jabberwocky” remains one of the most chilling things I've ever heard. However, again, the effects, the cinematography, the stills, the art, the costumes – it's all signature Burton, and almost unbearably gorgeous.
+This is one of the most beautiful **Tim Burton movies** I've ever seen – and, of course, it's another pairing between Burton and Depp. And that is a good thing, because the way he and Johnny worked out the Mad Hatter was genius. The recitation of “Jabberwocky�� remains one of the most chilling things I've ever heard. However, again, the effects, the cinematography, the stills, the art, the costumes – it's all signature Burton, and almost unbearably gorgeous.
 
 ## 6. Sweeney Todd: the Demon Barber of Fleet Street
 
@@ -44,22 +44,20 @@ Last but most certainly not least, there's Beetlejuice. No one made better use o
 
 As you can see, there have never really been any **Tim Burton movies** I don't like. They all speak to me in some way, often by sparking my imagination and inspiring my own creativity. Honestly, that's my favorite thing about Tim Burton movies: they make me think and they make me want to create, too. I didn't include The Nightmare before Christmas, you'll notice, but that's because for that one, Tim Burton was a writer and a producer; sadly he didn't direct – although I think he might as well have. I know that future Tim Burton movies will get better and better, because the man just seems to improve with age. What do you think of his films, and what's your favorite?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/14255124)
-
 ## Related Posts
 
-- [new movies that just come out](https://lifestyle.allwomenstalk.com/awesome-new-movies-i-cant-wait-to-come-out/)
-- [When I Fall in Love with a Film](https://allwomenstalk.com/when-i-fall-in-love-with-a-film/)
+- [8 Awesome Judd Apatow Movies](https://bilbr.com/awesome-judd-apatow-movies/)
 - [stylo smoky sunshine](https://celebs.allwomenstalk.com/screening-of-twelve/)
+- [Giveaway Contest: Lionsgate Films Blu-Ray Combo Pack](https://7fun.net/giveaway-contest-lionsgate-films-blu-ray-combo-pack/)
+- [new movies that just come out](https://lifestyle.allwomenstalk.com/awesome-new-movies-i-cant-wait-to-come-out/)
 - [shows from 2011](https://lifestyle.allwomenstalk.com/broadway-shows-of-you-have-to-see/)
-- [10 Fun Christmas Movies You Have to Watch This Hol...](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
-- [Giveaway Contest: Lionsgate Films Blu-Ray Combo Pa...](https://7fun.net/giveaway-contest-lionsgate-films-blu-ray-combo-pack/)
-- [ab negative movie](https://allwomenstalk.com/my-life-as-a-b-movie-2/)
 - [movies inspired by jane austen](https://lifestyle.allwomenstalk.com/of-my-favorite-jane-austen-movies/)
-- [Premiere of Night at the Museum ...](https://allwomenstalk.com/premiere-of-night-at-the-museum/)
-- [8 Awesome Judd Apatow Movies ...](https://bilbr.com/awesome-judd-apatow-movies/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [10 Fun Christmas Movies You Have to Watch This Holiday Season](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
+- [When I Fall in Love with a Film](https://allwomenstalk.com/when-i-fall-in-love-with-a-film/)
+- [ab negative movie](https://allwomenstalk.com/my-life-as-a-b-movie-2/)
+- [Premiere of Night at the Museum](https://allwomenstalk.com/premiere-of-night-at-the-museum/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
 
 ## Site Information
 
