@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Hollywood Remakes ..."
-description: "Charlie and the Chocolate Factory (2005); The Women (2008); 'Psycho' (1998); A Nightmare on Elm Street (2010); Godzilla (1998)"
+title: "7 Worst Hollywood Remakes"
+description: "Creative expression and entertainment aside, Hollywood is a business like any other. People put money into it expecting good returns."
 url: "https://movies.allwomenstalk.com/worst-hollywood-remakes/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Worst Hollywood Remakes ...
+# 7 Worst Hollywood Remakes
 
 Creative expression and entertainment aside, Hollywood is a business like any other. People put money into it expecting good returns. But every once in a while, people latch on to the easiest way to make cash registers ring - by remaking old blockbusters – movies that have been tried and tested and passed the harshest scrutiny of critics and movie-goers alike. After all, what worked once must work again. However, people looking to make quick bucks by recycling and selling the same old thing in a newer, glitzier, jazzier, and more technologically advanced package would do well to remember these 7 worst Hollywood remakes and learn that there’s a lot more to cinema than looking for a formula for success.
 
@@ -40,22 +40,20 @@ The amazingly hilarious British farce that was released in 2007 inspired Hollywo
 
 Oh, don’t be so sad…all is not bleak in the world of cinema and entertainment. I know these 7 worst Hollywood remakes do put a dampener on the spirit but remember…where there’s the awful…there are also bound to be the really good remakes as well. So while you are cheering up with happy thoughts of good movies spare a moment for people who are in the business of indiscriminate and rather poor “remaking”. What advice do you have for them?
 
-Top image source: _makeupmag.com_
-
 ## Related Posts
 
-- [15 Glorious Gangster Movies ...](https://bilbr.com/glorious-gangster-movies/)
-- [nect flicks](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
-- [classic chick flicks](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
-- [romantic movie 2012](https://movies.allwomenstalk.com/top-romantic-comedies-of-2012/)
-- [underdog story movies](https://movies.allwomenstalk.com/inspiring-underdog-movies-youll-love/)
-- [8 Reasons to Go to the Movies This Year ...](https://7fun.net/8-reasons-to-go-to-the-movies-this-year/)
-- [glbt movies](https://movies.allwomenstalk.com/inspiring-lgbt-films/)
+- [15 Glorious Gangster Movies](https://bilbr.com/glorious-gangster-movies/)
 - [riche le stylo smoky shadow bottomless](https://movies.allwomenstalk.com/flicks-about-the-beach/)
-- [Ten Worst Horror Movies of All Times ...](https://movies.allwomenstalk.com/ten-worst-horror-movies-of-all-times/)
-- [7 Movies That Make a Joke of Science ...](https://movies.allwomenstalk.com/7-movies-that-make-a-joke-of-science/)
-- [7 Sequels That Were Better than the Original ...](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
-- [7 Awesome Hollywood Remakes ...](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [romantic movie 2012](https://movies.allwomenstalk.com/top-romantic-comedies-of-2012/)
+- [classic chick flicks](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
+- [8 Reasons to Go to the Movies This Year](https://7fun.net/8-reasons-to-go-to-the-movies-this-year/)
+- [7 Movies That Make a Joke of Science](https://movies.allwomenstalk.com/7-movies-that-make-a-joke-of-science/)
+- [Ten Worst Horror Movies of All Times](https://movies.allwomenstalk.com/ten-worst-horror-movies-of-all-times/)
+- [glbt movies](https://movies.allwomenstalk.com/inspiring-lgbt-films/)
+- [underdog story movies](https://movies.allwomenstalk.com/inspiring-underdog-movies-youll-love/)
+- [nect flicks](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
+- [7 Sequels That Were Better than the Original](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
+- [7 Awesome Hollywood Remakes](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
 
 ## Site Information
 
