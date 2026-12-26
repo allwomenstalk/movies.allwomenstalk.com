@@ -1,12 +1,12 @@
 ---
-title: "7 Comic Books That Deserve to Be Movies ..."
-description: "The Stand; Hush; 1985; The Punisher; Daredevil"
+title: "7 Comic Books That Deserve to Be Movies"
+description: "All of us nerds secretly dream to have our favorite comics books made into movies, and even more we dream to have it made into good movies."
 url: "https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 7 Comic Books That Deserve to Be Movies ...
+# 7 Comic Books That Deserve to Be Movies
 
 All of us nerds secretly dream to have our favorite comics books made into movies, and even more we dream to have it made into good movies. A couple on this list have had a shot, but they haven’t turned out in the best way. Others haven’t even come close to seeing the green light, but I aim to change that…
 
@@ -44,18 +44,18 @@ Top Photo Credit: [AnnaRenee](https://www.flickr.com/photos/annarenee/1977623638
 
 ## Related Posts
 
-- [7 Scintillating Civil War Movies ...](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
 - [good movie trilogies](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
-- [my all time favorite movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
 - [romantic movie ever](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [my all time favorite movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [7 Scintillating Civil War Movies](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
 - [untouchable comedies girlfriend](https://movies.allwomenstalk.com/comedies-to-watch-with-your-girlfriends/)
 - [loreal le stylo smoky always pearly pink](https://movies.allwomenstalk.com/best-sports-movies-ever-made/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 - [movies that men like](https://movies.allwomenstalk.com/8-love-movies-guys-secretly-like/)
-- [7 Romantic Lines from Movies ...](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
-- [7 Books That Should Be Movies ...](https://movies.allwomenstalk.com/books-that-should-be-movies/)
-- [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [7 Romantic Lines from Movies](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
+- [7 Books That Should Be Movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
+- [7 War Movies That You Can't Miss](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 
 ## Site Information
 

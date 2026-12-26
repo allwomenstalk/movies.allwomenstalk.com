@@ -1,12 +1,12 @@
 ---
-title: "15 Best Costume Dramas for History Lovers ..."
-description: "The Favourite; Ever after; Lady Jane; Much Ado about Nothing; The Scarlet Pimpernel"
+title: "15 Best Costume Dramas for History Lovers"
+description: "If you are a history lover, then one of the best entertainment pleasures that you can have is a really great period drama."
 url: "https://movies.allwomenstalk.com/best-movie-costume-dramas-for-history-lovers/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 15 Best Costume Dramas for History Lovers ...
+# 15 Best Costume Dramas for History Lovers
 
 If you are a history lover, then one of the best entertainment pleasures that you can have is a really great period drama. The costumes, the language, the accents, the grand stories ... it’s all heaven to someone who is obsessed with the past! However, it’s fair to say that there are a lot of stinkers out there! To stay on the right track, here are fifteen of the **best movie costume dramas** for history lovers.
 
@@ -72,18 +72,18 @@ Keira Knightley loves a period drama, doesn’t she!? Colette was released just 
 
 ## Related Posts
 
-- [movies like mean girls on netflix](https://movies.allwomenstalk.com/movies-like-the-duff-everyone-can-relate-to/)
-- [modern movies like pride and prejudice](https://movies.allwomenstalk.com/movies-like-pride-and-prejudice/)
+- [romance movies that will make you cry](https://movies.allwomenstalk.com/movies-like-notebook/)
+- [movies similar to harry potter and lord of the rings](https://movies.allwomenstalk.com/movies-like-harry-potter/)
+- [blowmind movies](https://movies.allwomenstalk.com/movies-like-inception/)
 - [movies similar to 27 dresses](https://movies.allwomenstalk.com/movies-like-bridesmaids/)
-- [movies like stronger](https://movies.allwomenstalk.com/movies-like-me-before-you/)
+- [movies like mean girls on netflix](https://movies.allwomenstalk.com/movies-like-the-duff-everyone-can-relate-to/)
 - [movies about supernatural](https://movies.allwomenstalk.com/movies-like-twilight-that-will-quench-your-thirst-for-the-supernatural/)
 - [no kissing list](https://movies.allwomenstalk.com/movies-like-the-kissing-booth/)
-- [blowmind movies](https://movies.allwomenstalk.com/movies-like-inception/)
-- [movies similar to harry potter and lord of the rin...](https://movies.allwomenstalk.com/movies-like-harry-potter/)
-- [romance movies that will make you cry](https://movies.allwomenstalk.com/movies-like-notebook/)
+- [modern movies like pride and prejudice](https://movies.allwomenstalk.com/movies-like-pride-and-prejudice/)
+- [movies like stronger](https://movies.allwomenstalk.com/movies-like-me-before-you/)
 - [movie like gone girl](https://movies.allwomenstalk.com/movies-like-gone-girl/)
-- [10 Classic Old Christmas Movies You'll Love ...](https://movies.allwomenstalk.com/classic-old-christmas-movies-youll-love/)
-- [8 Top Historical Movies ...](https://movies.allwomenstalk.com/top-historical-movies/)
+- [10 Classic Old Christmas Movies You'll Love](https://movies.allwomenstalk.com/classic-old-christmas-movies-youll-love/)
+- [8 Top Historical Movies](https://movies.allwomenstalk.com/top-historical-movies/)
 
 ## Site Information
 

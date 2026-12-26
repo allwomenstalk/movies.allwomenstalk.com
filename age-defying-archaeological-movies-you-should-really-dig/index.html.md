@@ -1,12 +1,12 @@
 ---
-title: "8 Age-Defying Archaeological Movies You Should Really Dig ..."
-description: "The Mummy; Stargate; Sahara; Lara Croft, Tomb Raider; Jurassic Park"
+title: "8 Age-Defying Archaeological Movies You Should Really Dig"
+description: "I have always been fascinated by archaeology. This subject isn’t just about digging up old bones and fossils or remnants of ages past."
 url: "https://movies.allwomenstalk.com/age-defying-archaeological-movies-you-should-really-dig/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 8 Age\-Defying Archaeological Movies You Should Really Dig ...
+# 8 Age\-Defying Archaeological Movies You Should Really Dig
 
 I have always been fascinated by archaeology. This subject isn’t just about digging up old bones and fossils or remnants of ages past. An archaeologist is just another historian. Whereas a historian in the traditional sense will use documents and stories and existing treasures to inform us of past events and how life was, the archaeologist works at the very bedrock (groan) of civilisation and unlocks many clues to our social evolution. When you first think of subjects for Hollywood blockbusters, archaeological movies probably isn’t the first thing that springs to mind but there are a surprising amount of really good flicks where unearthing the Earth’s rich past is central to or plays a big part in the plot/story. Here are 8 Age-Defying Archaelogical Movies You Should Really Dig:
 
@@ -48,18 +48,18 @@ Top Photo Credit: [weheartit.com](https://weheartit.com/entry/11972590)
 
 ## Related Posts
 
-- [7 Incredible Cult Movies Not to Miss ...](https://movies.allwomenstalk.com/incredible-cult-movies-not-to-miss/)
-- [Top 8 Crazy Christmas Comedies to See ...](https://7fun.net/top-crazy-christmas-comedies-to-see/)
-- [Top 10 Biggest Box Office Bombs of All Time ...](https://bilbr.com/top-biggest-box-office-bombs-of-all-time/)
-- [Top 10 Biggest Box Office Hits of All Time ...](https://movies.allwomenstalk.com/top-biggest-box-office-hits-of-all-time/)
+- [Top 10 Biggest Box Office Hits of All Time](https://movies.allwomenstalk.com/top-biggest-box-office-hits-of-all-time/)
+- [Top 10 Biggest Box Office Bombs of All Time](https://bilbr.com/top-biggest-box-office-bombs-of-all-time/)
 - [my favourite](https://movies.allwomenstalk.com/of-my-favorite-action-movies/)
-- [8 Top Historical Movies ...](https://movies.allwomenstalk.com/top-historical-movies/)
-- [What Are the Twilight Movies: 10 Things to Know ab...](https://movies.allwomenstalk.com/what-are-the-twilight-movies-10-things-to-know-about-twilight-saga/)
-- [8 Awesome Movie Directors You'll Love ...](https://movies.allwomenstalk.com/awesome-movie-directors-youll-love/)
+- [Top 8 Crazy Christmas Comedies to See](https://7fun.net/top-crazy-christmas-comedies-to-see/)
+- [7 Incredible Cult Movies Not to Miss](https://movies.allwomenstalk.com/incredible-cult-movies-not-to-miss/)
 - [funny sports movie](https://movies.allwomenstalk.com/super-funny-sports-movies/)
-- [Top 7 Amazing Pixar Flicks ...](https://movies.allwomenstalk.com/top-amazing-pixar-flicks/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [8 Top Historical Movies](https://movies.allwomenstalk.com/top-historical-movies/)
+- [8 Awesome Movie Directors You'll Love](https://movies.allwomenstalk.com/awesome-movie-directors-youll-love/)
+- [What Are the Twilight Movies: 10 Things to Know about Twilight Saga](https://movies.allwomenstalk.com/what-are-the-twilight-movies-10-things-to-know-about-twilight-saga/)
+- [Top 7 Amazing Pixar Flicks](https://movies.allwomenstalk.com/top-amazing-pixar-flicks/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
 
 ## Site Information
 

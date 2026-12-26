@@ -1,12 +1,12 @@
 ---
-title: "Disney Characters Who Would Make the Best Dates ..."
-description: "Aladdin; Kristoff; Prince Adam/Beast; Flynn Rider; Robin Hood"
+title: "Disney Characters Who Would Make the Best Dates"
+description: "I’ve grown up watching Disney movies and I’m pretty sure my first crush was Prince Eric from The Little Mermaid."
 url: "https://movies.allwomenstalk.com/disney-characters-who-would-make-the-best-dates/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Disney Characters Who Would Make the Best Dates ...
+# Disney Characters Who Would Make the Best Dates
 
 I’ve grown up watching Disney movies and I’m pretty sure my first crush was Prince Eric from The Little Mermaid. But then I grew up and the list of my Disney crushes did too, with a new character emerging every few years or so that would be just so date-worthy. And so here is my list of Disney characters that I think would make the best dates.
 
@@ -68,18 +68,18 @@ If I could live in the world of Disney, I’d do it in a heartbeat. And then I�
 
 ## Related Posts
 
+- [harry potter bar toronto](https://movies.allwomenstalk.com/a-harry-potter-themed-bar-just-opened-its-doors/)
+- [scariest rollercoaster ride](https://travel.allwomenstalk.com/terrifying-theme-park-rides-most-people-wont-dare-to-go-on/)
+- [l2 waterslide](https://travel.allwomenstalk.com/extreme-experiences-only-adrenaline-junkies-need-apply/)
+- [nancy karrigan](https://fitness.allwomenstalk.com/you-will-not-believe-what-these-athletes-have-done/)
 - [the finder cancelled](https://movies.allwomenstalk.com/cancelled-tv-shows-that-should-definitely-come-back/)
 - [best shows to learn history](https://movies.allwomenstalk.com/history-buffs-will-love-these-tv-series/)
-- [l2 waterslide](https://travel.allwomenstalk.com/extreme-experiences-only-adrenaline-junkies-need-apply/)
-- [funny logos](https://funny.allwomenstalk.com/funniest-logo-design-fails-ever-who-designed-these/)
 - [tim burton personality type](https://movies.allwomenstalk.com/of-tim-burtons-greatest-characters/)
-- [scariest rollercoaster ride](https://travel.allwomenstalk.com/terrifying-theme-park-rides-most-people-wont-dare-to-go-on/)
-- [nancy karrigan](https://fitness.allwomenstalk.com/you-will-not-believe-what-these-athletes-have-done/)
-- [best black and white romantic movies](https://movies.allwomenstalk.com/epic-black-and-white-romances/)
 - [jk rowling twotter](https://apps.allwomenstalk.com/times-j-k-rowling-owned-twitter/)
-- [harry potter bar toronto](https://movies.allwomenstalk.com/a-harry-potter-themed-bar-just-opened-its-doors/)
-- [Once upon a Time: Pick Your Favorite Character and...](https://allwomenstalk.com/once-upon-a-time-pick-your-favorite-character-and-win/)
-- [If Disney Princesses Were Real ...](https://allwomenstalk.com/if-disney-princesses-were-real/)
+- [best black and white romantic movies](https://movies.allwomenstalk.com/epic-black-and-white-romances/)
+- [funny logos](https://funny.allwomenstalk.com/funniest-logo-design-fails-ever-who-designed-these/)
+- [Once upon a Time: Pick Your Favorite Character and WIN!](https://allwomenstalk.com/once-upon-a-time-pick-your-favorite-character-and-win/)
+- [If Disney Princesses Were Real](https://allwomenstalk.com/if-disney-princesses-were-real/)
 
 ## Site Information
 

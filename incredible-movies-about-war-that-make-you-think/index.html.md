@@ -1,12 +1,12 @@
 ---
-title: "9 Incredible Movies about War That Make You Think ..."
-description: "The Pianist; The Great Escape; Schindler’s List; Saving Private Ryan; The Boy in the Striped Pajamas"
+title: "9 Incredible Movies about War That Make You Think"
+description: "Movies about war aren’t for everybody, and most people wouldn’t really consider them family night movies."
 url: "https://movies.allwomenstalk.com/incredible-movies-about-war-that-make-you-think/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 9 Incredible Movies about War That Make You Think ...
+# 9 Incredible Movies about War That Make You Think
 
 Movies about war aren’t for everybody, and most people wouldn’t really consider them family night movies. However I like to think that as general critics of the art world, we all stand to learn something new from all movies and works of art. Everyone has a story to tell and something stories that follow actual events can be the most powerful and moving. Here is a detailed list of movies about war that you absolutely must watch when you’re ready to question things, people, and most importantly history itself. In my opinion, it’s important to make sure we stand by our promise when we commit to making sure history does not repeat itself.
 
@@ -60,18 +60,18 @@ Everyone has different opinions when it comes to movies in general let alone mov
 
 ## Related Posts
 
-- [movie with orange car](https://movies.allwomenstalk.com/awesome-movie-cars-wed-all-love-to-drive/)
-- [biographical movies](https://movies.allwomenstalk.com/best-biographical-movies-about-the-fabulous-and-famous/)
-- [films with joseph gordon-levitt](https://movies.allwomenstalk.com/great-and-intriguing-movies-featuring-joseph-gordon-levitt/)
-- [action movie cliches](https://movies.allwomenstalk.com/action-movie-cliches-that-would-be-fun-to-live-out/)
-- [old hollywood movies name](https://movies.allwomenstalk.com/old-school-hollywood-movies-i-adore/)
-- [movie night names](https://movies.allwomenstalk.com/awesome-movie-night-ideas-to-liven-up-your-night/)
-- [nip tuck on netflix](https://movies.allwomenstalk.com/best-tv-series-on-netflix-youve-gotta-watch/)
-- [movie zac efron](https://movies.allwomenstalk.com/awesome-movies-starring-zac-efron/)
-- [moviegeeks](https://movies.allwomenstalk.com/movie-geeks-you-just-have-to-love/)
 - [family road trip movie](https://travel.allwomenstalk.com/movie-road-trips-you-can-take-in-real-life/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
-- [9 Great Disaster Movies ...](https://movies.allwomenstalk.com/great-disaster-movies/)
+- [movie with orange car](https://movies.allwomenstalk.com/awesome-movie-cars-wed-all-love-to-drive/)
+- [moviegeeks](https://movies.allwomenstalk.com/movie-geeks-you-just-have-to-love/)
+- [movie night names](https://movies.allwomenstalk.com/awesome-movie-night-ideas-to-liven-up-your-night/)
+- [movie zac efron](https://movies.allwomenstalk.com/awesome-movies-starring-zac-efron/)
+- [old hollywood movies name](https://movies.allwomenstalk.com/old-school-hollywood-movies-i-adore/)
+- [films with joseph gordon-levitt](https://movies.allwomenstalk.com/great-and-intriguing-movies-featuring-joseph-gordon-levitt/)
+- [nip tuck on netflix](https://movies.allwomenstalk.com/best-tv-series-on-netflix-youve-gotta-watch/)
+- [action movie cliches](https://movies.allwomenstalk.com/action-movie-cliches-that-would-be-fun-to-live-out/)
+- [biographical movies](https://movies.allwomenstalk.com/best-biographical-movies-about-the-fabulous-and-famous/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [9 Great Disaster Movies](https://movies.allwomenstalk.com/great-disaster-movies/)
 
 ## Site Information
 

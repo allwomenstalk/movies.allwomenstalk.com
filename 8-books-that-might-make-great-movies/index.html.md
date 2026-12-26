@@ -1,12 +1,12 @@
 ---
-title: "8 Books That Might Make Great Movies ..."
-description: "Rip Van Winkle by Washington Irving; The Temple of My Familiar by Alice Walker; She's Come Undone by Wally Lamb; Boy's Life by Robert McCammon"
+title: "8 Books That Might Make Great Movies"
+description: "It's no secret that I love to read. On occasion, I also enjoy watching movies made out of the books I like – sometimes, but not always."
 url: "https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 8 Books That Might Make Great Movies ...
+# 8 Books That Might Make Great Movies
 
 It's no secret that I love to read. On occasion, I also enjoy watching movies made out of the books I like – sometimes, but not always. I also hate it more than anything when a movie doesn't stay true to the story as much as it possibly can. All the same, there are still some novels and stories I wish would be made into films. Here's my list of 8 books that might make great movies. You've probably seen some of these titles on my book lists before – they're my favorites, I can't help it!
 
@@ -70,18 +70,18 @@ I will go nuts if any of these books ever make it to movie land – and then hav
 
 ## Related Posts
 
-- [who has the best deal on downloading audiobooks](https://lifestyle.allwomenstalk.com/best-places-to-download-audio-books-online/)
-- [7 Children’s Books Every Adult Should Read …](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
-- [7 Books for Your Child's Collection ...](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
-- [19th century novelists](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
-- [8 Surprisingly Good Books by Celebrities ...](https://celebs.allwomenstalk.com/surprisingly-good-books-by-celebrities/)
+- [7 Children’s Books Every Adult Should Read](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
+- [7 Books for Your Child's Collection](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)
+- [9 Books That Did Not Make Great Movies](https://movies.allwomenstalk.com/9-books-that-did-not-make-great-movies/)
+- [8 Cookbooks for You and the Kids](https://cooking.allwomenstalk.com/cookbooks-for-you-and-the-kids/)
 - [poorly written books](https://celebs.allwomenstalk.com/8-worst-books-written-by-celebs/)
-- [7 Great Books on Mental Illness ...](https://health.allwomenstalk.com/great-books-on-mental-illness/)
-- [9 Books That Did Not Make Great Movies ...](https://movies.allwomenstalk.com/9-books-that-did-not-make-great-movies/)
-- [7 Massive Books for Holiday Reading ...](https://lifestyle.allwomenstalk.com/massive-books-for-holiday-reading/)
-- [8 Cookbooks for You and the Kids ...](https://cooking.allwomenstalk.com/cookbooks-for-you-and-the-kids/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
-- [8 Great Movies Based on Comic Books ...](https://movies.allwomenstalk.com/great-movies-based-on-comic-books/)
+- [8 Surprisingly Good Books by Celebrities](https://celebs.allwomenstalk.com/surprisingly-good-books-by-celebrities/)
+- [7 Great Books on Mental Illness](https://health.allwomenstalk.com/great-books-on-mental-illness/)
+- [7 Massive Books for Holiday Reading](https://lifestyle.allwomenstalk.com/massive-books-for-holiday-reading/)
+- [19th century novelists](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
+- [who has the best deal on downloading audiobooks](https://lifestyle.allwomenstalk.com/best-places-to-download-audio-books-online/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [8 Great Movies Based on Comic Books](https://movies.allwomenstalk.com/great-movies-based-on-comic-books/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Real Life Whistleblowers Portrayed in the Movies ..."
-description: "The Fifth EState; Silkwood; Serpico; All the President’s Men; The Whistleblower"
+title: "7 Real Life Whistleblowers Portrayed in the Movies"
+description: "There have been a number of high profile whistleblowers in very recent times – Julian Assange founded Wikileaks and of course, there’s been Bradley…"
 url: "https://movies.allwomenstalk.com/real-life-whistleblowers-portrayed-in-the-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Real Life Whistleblowers Portrayed in the Movies ...
+# 7 Real Life Whistleblowers Portrayed in the Movies
 
 There have been a number of high profile whistleblowers in very recent times – Julian Assange founded Wikileaks and of course, there’s been Bradley Manning and Edward Snowden, so I thought we could look at some past and present real life whistleblowers in the movies. I think this kind of movie is quite interesting because they try and help us understand why these people were so compelled to release information that is not only damaging to the party being leaked about, but also leads to personal condemnation and vilification from some quarters. I think whistleblowers believe they are doing it for the greater good. Why not judge for yourself with these whistleblowers in the movies.
 
@@ -42,18 +42,18 @@ Is this a subject matter that interests you? Are whistleblowers saints or villai
 
 ## Related Posts
 
-- [7 Broadway Shows That Should Be Movies ...](https://movies.allwomenstalk.com/broadway-shows-that-should-be-movies/)
-- [7 Films to Get You in the Christmas Spirit ...](https://bilbr.com/films-to-get-you-in-the-christmas-spirit/)
-- [9 Compelling Movies Featuring Ryan Gosling to Look...](https://movies.allwomenstalk.com/compelling-movies-featuring-ryan-gosling-to-look-out-for/)
-- [9 Marvelous Movies Set in New York ...](https://bilbr.com/marvelous-movies-set-in-new-york/)
-- [7 Festive Romantic Comedies You Need to Watch This...](https://movies.allwomenstalk.com/festive-romantic-comedies-you-need-to-watch-this-holiday-season/)
-- [childhood movies disney](https://movies.allwomenstalk.com/entertaining-animated-non-disney-movies-from-my-childhood/)
-- [11 Eighties Movies Everyone Has to Watch at Least ...](https://movies.allwomenstalk.com/eighties-movies-everyone-has-to-watch-at-least-once/)
-- [7 of the Most Anticipated Movies of 2014 ...](https://movies.allwomenstalk.com/of-the-most-anticipated-movies-of-2014-2/)
+- [7 Films to Get You in the Christmas Spirit](https://bilbr.com/films-to-get-you-in-the-christmas-spirit/)
+- [9 Marvelous Movies Set in New York](https://bilbr.com/marvelous-movies-set-in-new-york/)
+- [7 Festive Romantic Comedies You Need to Watch This Holiday Season](https://movies.allwomenstalk.com/festive-romantic-comedies-you-need-to-watch-this-holiday-season/)
 - [riche stylo smoky unforgettable lilac](https://movies.allwomenstalk.com/of-the-best-book-to-movie-adaptations/)
-- [9 Awesome TV Shows You Should Binge-Watch This Wee...](https://movies.allwomenstalk.com/awesome-tv-shows-you-should-binge-watch-this-weekend/)
-- [7 Inspiring Male Characters from Movies ...](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
-- [7 Shockingly True Crime Documentaries ...](https://movies.allwomenstalk.com/shockingly-true-crime-documentaries/)
+- [childhood movies disney](https://movies.allwomenstalk.com/entertaining-animated-non-disney-movies-from-my-childhood/)
+- [9 Compelling Movies Featuring Ryan Gosling to Look out for](https://movies.allwomenstalk.com/compelling-movies-featuring-ryan-gosling-to-look-out-for/)
+- [9 Awesome TV Shows You Should Binge-Watch This Weekend](https://movies.allwomenstalk.com/awesome-tv-shows-you-should-binge-watch-this-weekend/)
+- [7 of the Most Anticipated Movies of 2014](https://movies.allwomenstalk.com/of-the-most-anticipated-movies-of-2014-2/)
+- [11 Eighties Movies Everyone Has to Watch at Least Once](https://movies.allwomenstalk.com/eighties-movies-everyone-has-to-watch-at-least-once/)
+- [7 Broadway Shows That Should Be Movies](https://movies.allwomenstalk.com/broadway-shows-that-should-be-movies/)
+- [7 Inspiring Male Characters from Movies](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
+- [7 Shockingly True Crime Documentaries](https://movies.allwomenstalk.com/shockingly-true-crime-documentaries/)
 
 ## Site Information
 

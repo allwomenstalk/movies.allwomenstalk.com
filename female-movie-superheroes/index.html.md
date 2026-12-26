@@ -1,12 +1,12 @@
 ---
-title: "9 Female Movie Superheroes ..."
-description: "Hit Girl; Supergirl; Storm; Buffy the Vampire Slayer; Tank Girl"
+title: "9 Female Movie Superheroes"
+description: "Superheroes are a big feature of many of our best big budget movies because of the special effects required to show their powers in action."
 url: "https://movies.allwomenstalk.com/female-movie-superheroes/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 9 Female Movie Superheroes ...
+# 9 Female Movie Superheroes
 
 Superheroes are a big feature of many of our best big budget movies because of the special effects required to show their powers in action. When they do actually get around to using women with special powers it’s always pretty spectacular in both senses of the word. Here are 9 female movie superheroes worthy of mention.
 
@@ -54,16 +54,16 @@ Top Photo Credit: [Dunechaser](https://www.flickr.com/photos/dunechaser/)
 
 - [hollywood sey movie](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
 - [female villain movies](https://movies.allwomenstalk.com/female-movie-villians/)
+- [7 Most Popular Girls Names and What They Mean](https://parenting.allwomenstalk.com/7-most-popular-girls-names-and-what-they-mean/)
 - [romance movies with blonde actress](https://movies.allwomenstalk.com/8-best-actresses-in-a-romantic-role/)
-- [7 Most Popular Girls Names and What They Mean ...](https://parenting.allwomenstalk.com/7-most-popular-girls-names-and-what-they-mean/)
-- [notorious women](https://celebs.allwomenstalk.com/8-notorious-women/)
 - [lady bond](https://movies.allwomenstalk.com/female-bond-villains/)
-- [7 Most Influential Women of the Last Decade ...](https://celebs.allwomenstalk.com/7-most-influential-women-of-the-last-decade/)
 - [leading ladies list](https://movies.allwomenstalk.com/stunning-leading-ladies/)
 - [classic actresses](https://celebs.allwomenstalk.com/8-of-my-favorite-classic-actresses/)
 - [well known black actresses](https://celebs.allwomenstalk.com/7-wonderful-black-actresses/)
-- [9 Most Iconic Super Heroes ...](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [7 Most Influential Women of the Last Decade](https://celebs.allwomenstalk.com/7-most-influential-women-of-the-last-decade/)
+- [notorious women](https://celebs.allwomenstalk.com/8-notorious-women/)
+- [9 Most Iconic Super Heroes](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
 
 ## Site Information
 

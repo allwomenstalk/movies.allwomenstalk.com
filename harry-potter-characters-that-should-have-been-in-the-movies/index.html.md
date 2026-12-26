@@ -1,12 +1,12 @@
 ---
-title: "9 Harry Potter Characters That Should Have Been in the Movies ..."
-description: "Peeves; Winky; Professor Binns; Charlie Weasley; Blast-Ended Skrewts"
+title: "9 Harry Potter Characters That Should Have Been in the Movies"
+description: "There were so many brilliant Harry Potter characters that I was looking forward to seeing on the big screen."
 url: "https://movies.allwomenstalk.com/harry-potter-characters-that-should-have-been-in-the-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2013-09-18"
 ---
 
-# 9 Harry Potter Characters That Should Have Been in the Movies ...
+# 9 Harry Potter Characters That Should Have Been in the Movies
 
 There were so many brilliant Harry Potter characters that I was looking forward to seeing on the big screen. Unfortunately, they left out quite a few of the most colorful, if fairly minor characters, and people who enjoyed the movies but have never read the books will probably never even have heard of them. This makes me feel quite sad for them – they’re missing out! Here are 9 Harry Potter characters that I think should have made the movies.
 
@@ -50,18 +50,18 @@ There are many other Harry Potter characters that should have been in the movies
 
 ## Related Posts
 
+- [best movies set in england](https://movies.allwomenstalk.com/brilliant-movies-set-in-new-england/)
+- [is untamed heart based on a true story](https://movies.allwomenstalk.com/christian-slater-films-you-simply-have-to-see/)
+- [rainy thriller movies](https://movies.allwomenstalk.com/heart-racing-suspense-thrillers-to-watch-on-a-rainy-day/)
+- [movies with a message](https://movies.allwomenstalk.com/kids-movies-with-a-message/)
 - [true romance tattoo scene](https://movies.allwomenstalk.com/most-gut-wrenching-movie-moments-that-will-bring-out-your-inner-romantic/)
 - [bendict cumberbatch](https://movies.allwomenstalk.com/captivating-benedict-cumberbatch-projects-that-are-awe-inducing/)
-- [movies with a message](https://movies.allwomenstalk.com/kids-movies-with-a-message/)
-- [tv shows with supernatural powers](https://movies.allwomenstalk.com/great-superpower-themed-tv-shows-you-should-watch/)
-- [is untamed heart based on a true story](https://movies.allwomenstalk.com/christian-slater-films-you-simply-have-to-see/)
-- [best movies set in england](https://movies.allwomenstalk.com/brilliant-movies-set-in-new-england/)
 - [the blondes movie](https://movies.allwomenstalk.com/movies-where-blondes-have-more-fun/)
 - [anime cutest character](https://movies.allwomenstalk.com/of-the-cutest-anime-film-characters-you-cant-help-but-love/)
-- [rainy thriller movies](https://movies.allwomenstalk.com/heart-racing-suspense-thrillers-to-watch-on-a-rainy-day/)
+- [tv shows with supernatural powers](https://movies.allwomenstalk.com/great-superpower-themed-tv-shows-you-should-watch/)
 - [movies that are unintentionally funny](https://movies.allwomenstalk.com/unintentionally-hilarious-movies-that-will-have-you-cracking-up/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
-- [9 Most Iconic Super Heroes ...](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [9 Most Iconic Super Heroes](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
 
 ## Site Information
 

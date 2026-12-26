@@ -1,12 +1,12 @@
 ---
-title: "Movies to Watch when You're Looking to Pee Your Pants from Laughter ..."
-description: "Bridesmaids; The Heat; Hot Pursuit; Sex Tape; Ghostbusters"
+title: "Movies to Watch when You're Looking to Pee Your Pants from Laughter"
+description: "There’s nothing quite like a comedy movie to lift your spirits."
 url: "https://movies.allwomenstalk.com/movies-to-watch-when-youre-looking-to-pee-your-pants-from-laughter/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# Movies to Watch when You're Looking to Pee Your Pants from Laughter ...
+# Movies to Watch when You're Looking to Pee Your Pants from Laughter
 
 There’s nothing quite like a comedy movie to lift your spirits. Whether you want to be grossed out by something contemporary or just have some belly laughs from a classic, there’s always something that bits the bill.
 
@@ -84,15 +84,17 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/spy/id1017088138)
 
 ## 13. Pride
 
+_
 As hilarious as it is heart-warming, this is a wonderful British movie that tells that story of a group of gay and lesbian Londoners who decide to raise funds for and visit a group of Welsh miners who are being badly affected by the strike of the 1980s. Full of laugh out loud humor and a few cry out loud moments too, this one has a bit of everything.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 14. Bad Moms
 
+_
 Another great movie along the lines of Bridesmaids about three moms who decide that they don’t want to abide by the PTA rules anymore and go on a rampage of sex, drugs and rock and roll, with plenty of hilarious occurrences along the way!
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 15. The First Wives Club
 
@@ -102,9 +104,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/the-first-wives-clu
 
 ## 16. Bridget Jones’s Diary
 
+_
 Still the best of all Bridget’s adventures. We can all relate to her diary entries - how many of us took up keeping a diary simply because of Bridget, her big pants, blue string soup and kiss in the snow?
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 17. The Life of Brian
 
@@ -125,18 +128,18 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/the-boss/id10954929
 
 ## Related Posts
 
+- [top ten saddest movies](https://movies.allwomenstalk.com/the-saddest-movies-of/)
+- [romantic obsession movies on netflix](https://movies.allwomenstalk.com/must-watch-movies-for-girls-who-want-dark-ominous-love-stories/)
+- [inspiring romance movies](https://movies.allwomenstalk.com/inspiring-movies-about-love-based-on-true-life-events/)
+- [best thanksgiving.movies](https://movies.allwomenstalk.com/the-best-thanksgiving-movies-for-people-who-need-to-get-in-the-mood/)
 - [movies to make you smile](https://movies.allwomenstalk.com/these-are-the-funniest-movies-to-put-a-smile-on-your-face/)
 - [movies for knowledge](https://movies.allwomenstalk.com/movies-to-watch-if-you-want-to-increase-your-intelligence/)
-- [romantic obsession movies on netflix](https://movies.allwomenstalk.com/must-watch-movies-for-girls-who-want-dark-ominous-love-stories/)
 - [outlet.naiston glorious](https://movies.allwomenstalk.com/movies-thatll-give-you-the-perfect-outlet-for-your-pms-outbursts/)
-- [best thanksgiving.movies](https://movies.allwomenstalk.com/the-best-thanksgiving-movies-for-people-who-need-to-get-in-the-mood/)
 - [cheesy christmas romance movies](https://movies.allwomenstalk.com/cheesy-holiday-movies-to-get-you-excited-for-xmas/)
-- [loreal riche stylo smoky eternal sunshine](https://movies.allwomenstalk.com/iconic-movie-relationships-that-taught-us-all-about-love/)
 - [best motivational movies](https://movies.allwomenstalk.com/inspirational-movies-that-will-show-you-your-dreams-are-within-reach/)
-- [inspiring romance movies](https://movies.allwomenstalk.com/inspiring-movies-about-love-based-on-true-life-events/)
-- [top ten saddest movies](https://movies.allwomenstalk.com/the-saddest-movies-of/)
-- [8 Comedies to Watch with Your Girlfriends ...](https://movies.allwomenstalk.com/comedies-to-watch-with-your-girlfriends/)
-- [8 Comedies to Watch with Your Boyfriend ...](https://movies.allwomenstalk.com/comedies-to-watch-with-your-boyfriend/)
+- [loreal riche stylo smoky eternal sunshine](https://movies.allwomenstalk.com/iconic-movie-relationships-that-taught-us-all-about-love/)
+- [8 Comedies to Watch with Your Girlfriends](https://movies.allwomenstalk.com/comedies-to-watch-with-your-girlfriends/)
+- [8 Comedies to Watch with Your Boyfriend](https://movies.allwomenstalk.com/comedies-to-watch-with-your-boyfriend/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Goldie Hawn Movies That Are Pure Comedy Gold ..."
-description: "The Duchess and the Dirtwater Fox; Private Benjamin; Overboard; Death Becomes Her; The First Wives Club"
+title: "7 Goldie Hawn Movies That Are Pure Comedy Gold"
+description: "Goldie Hawn is one of those great actors who have graced our screens since the 60s and there are some fabulous Goldie Hawn movies that are pure comedy…"
 url: "https://movies.allwomenstalk.com/goldie-hawn-movies-that-are-pure-comedy-gold/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-05-19"
 ---
 
-# 7 Goldie Hawn Movies That Are Pure Comedy Gold ...
+# 7 Goldie Hawn Movies That Are Pure Comedy Gold
 
 Goldie Hawn is one of those great actors who have graced our screens since the 60s and there are some fabulous Goldie Hawn movies that are pure comedy gold. At 68 years old, the actress still looks amazing and although she has been putting her efforts into other more philanthropic endeavours, I wish she would make more movies, but that's clearly just me being selfish. For now however, we can satiate ourselves with her fabulous back catalogue of movies from the 60s to the 90s. Here are some of my favorite Goldie Hawn movies.
 
@@ -42,18 +42,18 @@ These are my favorite Goldie Hawn movies. Is any one else a fan? Which are yours
 
 ## Related Posts
 
-- [classic pirate movies](https://movies.allwomenstalk.com/pirate-movies-to-make-you-say-arrrgh-me-hearties/)
-- [7movies](https://movies.allwomenstalk.com/movies-set-in-africa/)
-- [must see indie movies](https://movies.allwomenstalk.com/must-watch-indie-films-for-the-weekend/)
-- [film with nicole kidman](https://movies.allwomenstalk.com/great-movies-featuring-nicole-kidman-that-youre-gonna-love/)
-- [challenging movies](https://movies.allwomenstalk.com/most-mentally-challenging-tv-shows-and-movies/)
-- [marathon tv series](https://movies.allwomenstalk.com/awesome-shows-to-marathon-watch/)
-- [funny teen girl movies](https://funny.allwomenstalk.com/funny-college-movies-all-students-should-watch/)
-- [victoria rickman](https://movies.allwomenstalk.com/alan-rickman-movies-that-show-how-great-he-is/)
 - [2014 summer movies](https://movies.allwomenstalk.com/summer-movies-of-we-cant-wait-to-watch/)
+- [film with nicole kidman](https://movies.allwomenstalk.com/great-movies-featuring-nicole-kidman-that-youre-gonna-love/)
+- [must see indie movies](https://movies.allwomenstalk.com/must-watch-indie-films-for-the-weekend/)
+- [7movies](https://movies.allwomenstalk.com/movies-set-in-africa/)
+- [classic pirate movies](https://movies.allwomenstalk.com/pirate-movies-to-make-you-say-arrrgh-me-hearties/)
 - [top 10 movie mistakes](https://funny.allwomenstalk.com/funniest-movie-mistakes-you-didnt-pick-up-on/)
-- [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
-- [Top 7 Romantic Comedies ...](https://movies.allwomenstalk.com/top-romantic-comedies/)
+- [marathon tv series](https://movies.allwomenstalk.com/awesome-shows-to-marathon-watch/)
+- [victoria rickman](https://movies.allwomenstalk.com/alan-rickman-movies-that-show-how-great-he-is/)
+- [challenging movies](https://movies.allwomenstalk.com/most-mentally-challenging-tv-shows-and-movies/)
+- [funny teen girl movies](https://funny.allwomenstalk.com/funny-college-movies-all-students-should-watch/)
+- [My 7 All-time Favorite Movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [Top 7 Romantic Comedies](https://movies.allwomenstalk.com/top-romantic-comedies/)
 
 ## Site Information
 

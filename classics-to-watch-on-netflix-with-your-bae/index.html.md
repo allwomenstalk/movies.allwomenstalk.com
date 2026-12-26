@@ -1,12 +1,12 @@
 ---
-title: "21 Classics to Watch on Netflix with Your Partner ..."
-description: "Dirty Dancing; Jerry Maguire; Pretty in Pink; Amelie; Chasing Amy"
+title: "21 Classics to Watch on Netflix with Your Partner"
+description: "Fall is the season to really hunker down on the cold, rainy nights with you bae and watch some classics!"
 url: "https://movies.allwomenstalk.com/classics-to-watch-on-netflix-with-your-bae/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 21 Classics to Watch on Netflix with Your Partner ...
+# 21 Classics to Watch on Netflix with Your Partner
 
 Fall is the season to really hunker down on the cold, rainy nights with you bae and watch some classics! If you girls are like me, you have no idea what to watch and end up scrolling for an hour through Netflix trying to find the perfect movie. Look no more, I got the best list of classic movies for you and your bae to watch!
 
@@ -102,18 +102,18 @@ An 80s classic that everyone should have seen!
 
 ## Related Posts
 
-- [young love movies to watch](https://movies.allwomenstalk.com/best-romantic-movies-for-teens/)
-- [corny movies](https://movies.allwomenstalk.com/corny-lifetime-christmas-movies-that-are-actually-romantic/)
-- [how to watch horror movies without being scared](https://movies.allwomenstalk.com/how-to-watch-a-scary-movie-without-peeing-your-pants/)
-- [movies about empowering women](https://movies.allwomenstalk.com/empowering-movies-independent-women-will-love/)
-- [not your typical christmas movie](https://movies.allwomenstalk.com/non-traditional-christmas-movies-to-watch-this-holiday/)
-- [movies taking place in rome](https://movies.allwomenstalk.com/feel-classy-by-watching-these-old-movies-set-in-rome/)
 - [shakespear movies](https://movies.allwomenstalk.com/modern-movie-adaptations-of-shakespeare-plays/)
-- [it's true all of it](https://movies.allwomenstalk.com/star-wars-memes-to-get-you-in-the-mood-for-the-new-movie/)
+- [young love movies to watch](https://movies.allwomenstalk.com/best-romantic-movies-for-teens/)
+- [how to watch horror movies without being scared](https://movies.allwomenstalk.com/how-to-watch-a-scary-movie-without-peeing-your-pants/)
 - [best movies about video games](https://movies.allwomenstalk.com/video-games-thatll-make-you-feel-like-youre-watching-a-movie/)
 - [schools movies](https://movies.allwomenstalk.com/best-fictional-schools-in-the-movies/)
-- [8 Comedies to Watch with Your Boyfriend ...](https://movies.allwomenstalk.com/comedies-to-watch-with-your-boyfriend/)
-- [7 New Romantic Movies You Have to Watch ...](https://allwomenstalk.com/7-new-romantic-movies-you-have-to-watch/)
+- [corny movies](https://movies.allwomenstalk.com/corny-lifetime-christmas-movies-that-are-actually-romantic/)
+- [movies taking place in rome](https://movies.allwomenstalk.com/feel-classy-by-watching-these-old-movies-set-in-rome/)
+- [movies about empowering women](https://movies.allwomenstalk.com/empowering-movies-independent-women-will-love/)
+- [it's true all of it](https://movies.allwomenstalk.com/star-wars-memes-to-get-you-in-the-mood-for-the-new-movie/)
+- [not your typical christmas movie](https://movies.allwomenstalk.com/non-traditional-christmas-movies-to-watch-this-holiday/)
+- [8 Comedies to Watch with Your Boyfriend](https://movies.allwomenstalk.com/comedies-to-watch-with-your-boyfriend/)
+- [7 New Romantic Movies You Have to Watch](https://allwomenstalk.com/7-new-romantic-movies-you-have-to-watch/)
 
 ## Site Information
 

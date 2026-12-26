@@ -1,12 +1,12 @@
 ---
-title: "10 Cult TV Shows Worth Watching ..."
-description: "Lost; Buffy; Firefly; Pushing Daisies; Arrested Development"
+title: "10 Cult TV Shows Worth Watching"
+description: "Cult TV shows are shows that have a huge and obsessive following."
 url: "https://movies.allwomenstalk.com/cult-tv-shows-worth-watching/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-05-04"
 ---
 
-# 10 Cult TV Shows Worth Watching ...
+# 10 Cult TV Shows Worth Watching
 
 Cult TV shows are shows that have a huge and obsessive following. Some shows have big followings, but cult TV shows have fans that will lock themselves in the house and refuse to have contact with the outside world on the night their show airs. This may sound crazy to some, but the following list proves that it happens more than you think. Let’s take a look at 9 cult TV shows definitely worth checking out.
 
@@ -54,18 +54,18 @@ Cult TV shows are few and far between, but when they come around there’s no st
 
 ## Related Posts
 
-- [popular tv shows of the 80s](https://movies.allwomenstalk.com/tv-shows-that-make-you-laugh-out-loud/)
-- [the 60s tv series](https://movies.allwomenstalk.com/enjoyable-60s-tv-series/)
-- [sitcoms set in nyc](https://movies.allwomenstalk.com/ways-life-in-nyc-is-different-from-tv-shows/)
-- [currencies no longer in circulation](https://money.allwomenstalk.com/currencies-that-have-disappeared/)
 - [7 oldest african tribes](https://travel.allwomenstalk.com/ancient-tribes-of-africa/)
-- [prime suspect cancelled](https://movies.allwomenstalk.com/shows-cancelled-before-their-time/)
+- [popular tv shows of the 80s](https://movies.allwomenstalk.com/tv-shows-that-make-you-laugh-out-loud/)
 - [loreal paris le stylo shadow hollywood](https://movies.allwomenstalk.com/cartoons-made-for-adults/)
 - [best bond villain](https://movies.allwomenstalk.com/best-bond-villains/)
-- [fictional president movies](https://movies.allwomenstalk.com/of-the-best-fictional-presidents/)
 - [funny bone movie](https://movies.allwomenstalk.com/shows-to-tickle-your-funny-bone/)
-- [8 Best TV Shows of All Time ...](https://7fun.net/8-best-tv-shows-of-all-time/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [currencies no longer in circulation](https://money.allwomenstalk.com/currencies-that-have-disappeared/)
+- [prime suspect cancelled](https://movies.allwomenstalk.com/shows-cancelled-before-their-time/)
+- [fictional president movies](https://movies.allwomenstalk.com/of-the-best-fictional-presidents/)
+- [the 60s tv series](https://movies.allwomenstalk.com/enjoyable-60s-tv-series/)
+- [sitcoms set in nyc](https://movies.allwomenstalk.com/ways-life-in-nyc-is-different-from-tv-shows/)
+- [8 Best TV Shows of All Time](https://7fun.net/8-best-tv-shows-of-all-time/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

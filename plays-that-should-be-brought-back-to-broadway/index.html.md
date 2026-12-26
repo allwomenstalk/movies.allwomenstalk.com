@@ -1,12 +1,12 @@
 ---
-title: "7 Plays That Should Be Brought Back to Broadway ..."
-description: "The Little Mermaid; Doubt; Little Shop of Horrors; Chicago; Gypsy: a Musical Fable"
+title: "7 Plays That Should Be Brought Back to Broadway"
+description: "Regardless of successful runs or less-than-stellar performances, there are certain plays that should be brought back to Broadway."
 url: "https://movies.allwomenstalk.com/plays-that-should-be-brought-back-to-broadway/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Plays That Should Be Brought Back to Broadway ...
+# 7 Plays That Should Be Brought Back to Broadway
 
 Regardless of successful runs or less-than-stellar performances, there are certain plays that should be brought back to Broadway. Broadway theatre has been a part of New York's culture since the mid-1700's. Attracting tourists from around the world, the Broadway theatre district is always bustling with life. This list of plays that should be brought back to Broadway explores plays and musicals that were too recherche to remain in the dark.
 
@@ -42,18 +42,18 @@ Whether you are a mathematician or artist, at least one of these plays that shou
 
 ## Related Posts
 
-- [15 of the Weirdest Crushes You'll Ever Read ...](https://love.allwomenstalk.com/of-the-weirdest-crushes-youll-ever-read/)
-- [7 Classic British Comedy Box Sets That Are Guarant...](https://bilbr.com/classic-british-comedy-box-sets-that-are-guaranteed-to-brighten-your-day/)
-- [7 Television Series for Nerds That You Can't Affor...](https://7fun.net/television-series-for-nerds-that-you-cant-afford-to-miss/)
-- [7 of the Best Doctor Who Episodes That I Can't Hel...](https://movies.allwomenstalk.com/of-the-best-doctor-who-episodes-that-i-cant-help-but-love/)
-- [7 Seriously Hilarious Sitcoms That We Can't Stop W...](https://7fun.net/seriously-hilarious-sitcoms-that-we-cant-stop-watching/)
-- [11 New Fall Show Premiers You'll Want to Be Sure Y...](https://movies.allwomenstalk.com/new-fall-show-premiers-youll-want-to-be-sure-you-watch-this-season/)
-- [11 Awesome College Football Games to Watch in 2013...](https://lifestyle.allwomenstalk.com/awesome-college-football-games-to-watch-in/)
-- [7 Modern Day Exorcisms to Make Your Spine Tingle ....](https://paranormal.allwomenstalk.com/modern-day-exorcisms-to-make-your-spine-tingle/)
-- [7 Great Animated TV Series for Adults That Won't D...](https://movies.allwomenstalk.com/great-animated-tv-series-for-adults-that-wont-disappoint/)
-- [7 Guests I Want at My after-life Dinner Party ...](https://paranormal.allwomenstalk.com/guests-i-want-at-my-after-life-dinner-party/)
-- [7 Movies That Shouldn't Be Remade ...](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
-- [7 Books That Should Be Movies ...](https://movies.allwomenstalk.com/books-that-should-be-movies/)
+- [7 Great Animated TV Series for Adults That Won't Disappoint](https://movies.allwomenstalk.com/great-animated-tv-series-for-adults-that-wont-disappoint/)
+- [7 Seriously Hilarious Sitcoms That We Can't Stop Watching](https://7fun.net/seriously-hilarious-sitcoms-that-we-cant-stop-watching/)
+- [15 of the Weirdest Crushes You'll Ever Read](https://love.allwomenstalk.com/of-the-weirdest-crushes-youll-ever-read/)
+- [7 Classic British Comedy Box Sets That Are Guaranteed to Brighten Your Day](https://bilbr.com/classic-british-comedy-box-sets-that-are-guaranteed-to-brighten-your-day/)
+- [7 Guests I Want at My after-life Dinner Party](https://paranormal.allwomenstalk.com/guests-i-want-at-my-after-life-dinner-party/)
+- [11 Awesome College Football Games to Watch in 2013](https://lifestyle.allwomenstalk.com/awesome-college-football-games-to-watch-in/)
+- [7 of the Best Doctor Who Episodes That I Can't Help but Love](https://movies.allwomenstalk.com/of-the-best-doctor-who-episodes-that-i-cant-help-but-love/)
+- [11 New Fall Show Premiers You'll Want to Be Sure You Watch This Season](https://movies.allwomenstalk.com/new-fall-show-premiers-youll-want-to-be-sure-you-watch-this-season/)
+- [7 Modern Day Exorcisms to Make Your Spine Tingle](https://paranormal.allwomenstalk.com/modern-day-exorcisms-to-make-your-spine-tingle/)
+- [7 Television Series for Nerds That You Can't Afford to Miss](https://7fun.net/television-series-for-nerds-that-you-cant-afford-to-miss/)
+- [7 Movies That Shouldn't Be Remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
+- [7 Books That Should Be Movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
 
 ## Site Information
 

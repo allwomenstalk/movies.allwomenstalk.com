@@ -1,12 +1,12 @@
 ---
-title: "New TV Show Trailers You've Got to Add to Your Watch List ASAP ..."
-description: "Life Sentence (premieres Midseason); Dynasty (premieres Fall 2017); Valor (premieres Fall 2017); Black Lightning (premieres Midseason)"
+title: "New TV Show Trailers You've Got to Add to Your Watch List ASAP"
+description: "It's summer, which means all the networks are starting to release trailers for their new shows and shows coming back."
 url: "https://movies.allwomenstalk.com/new-tv-show-trailers-youve-got-to-add-to-your-watch-list-asap/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-31"
 ---
 
-# New TV Show Trailers You've Got to Add to Your Watch List ASAP ...
+# New TV Show Trailers You've Got to Add to Your Watch List ASAP
 
 It's summer, which means all the networks are starting to release trailers for their new shows and shows coming back. There's nothing better than catching a glimpse of your fave show returning and having to get the DVR prepared for all the upcoming recordings. Glamour.com has composed this great list of new TV show trailers you absolutely need to add to your watch list.
 
@@ -178,18 +178,18 @@ We'll be updating this post with new trailers as they come out, so stay tuned.
 
 ## Related Posts
 
-- [A Day in the Life of: Working in the Film Industry...](https://bilbr.com/working-in-the-film-industry/)
-- [The Ultimate List of Summer Blockbusters You've Go...](https://bilbr.com/the-ultimate-list-of-summer-blockbusters-youve-got-to-see/)
-- [10 Movies That Turn 10 Years Old in 2018 ...](https://movies.allwomenstalk.com/movies-that-are-years-old-in/)
+- [The Most Romantic Moviesto Catch on Netflix This Summer](https://bilbr.com/the-most-romantic-movies-to-catch-on-netflix-this-summer/)
+- [The Ultimate List of Summer Blockbusters You've Got to See](https://bilbr.com/the-ultimate-list-of-summer-blockbusters-youve-got-to-see/)
+- [A Day in the Life of: Working in the Film Industry](https://bilbr.com/working-in-the-film-industry/)
+- [12 Feminist Movies Every Girl Should See at Least Once](https://movies.allwomenstalk.com/feminist-movies/)
+- [Top 7 Movies That Woman Must See at Least Once](https://bilbr.com/movies-every-woman-must-see/)
+- [Christmas Movies the Whole Family ‍‍‍ Will Enjoy 🤗](https://movies.allwomenstalk.com/christmas-movies-for-the-whole-family/)
+- [15 Must See Christmas Movies This Season](https://movies.allwomenstalk.com/what-to-watch-in-a-christmas-movie-marathon/)
+- [Best Romantic Movies for Valentine's Day (Part 1 of 2)](https://movies.allwomenstalk.com/best-romantic-movies-for-valentines-day/)
+- [10 Movies That Turn 10 Years Old in 2018](https://movies.allwomenstalk.com/movies-that-are-years-old-in/)
 - [classic movies musicals](https://movies.allwomenstalk.com/classic-film-musicals-you-must-watch/)
-- [Christmas Movies the Whole Family ‍‍‍ Will Enjoy �...](https://movies.allwomenstalk.com/christmas-movies-for-the-whole-family/)
-- [Best Romantic Movies for Valentine's Day (Part 1 o...](https://movies.allwomenstalk.com/best-romantic-movies-for-valentines-day/)
-- [Top 7 Movies That Woman Must See at Least Once ...](https://bilbr.com/movies-every-woman-must-see/)
-- [12 Feminist Movies Every Girl Should See at Least ...](https://movies.allwomenstalk.com/feminist-movies/)
-- [15 Must See Christmas Movies This Season ...](https://movies.allwomenstalk.com/what-to-watch-in-a-christmas-movie-marathon/)
-- [The Most Romantic Moviesto Catch on Netflix This S...](https://bilbr.com/the-most-romantic-movies-to-catch-on-netflix-this-summer/)
-- [8 Absolutely Awesome Trailers for New Movies I Can...](https://movies.allwomenstalk.com/absolutely-awesome-trailers-for-new-movies-i-cant-wait-to-see/)
-- [10 Fall TV Shows I Can't Wait to See ...](https://lifestyle.allwomenstalk.com/fall-tv-shows-i-cant-wait-to-see/)
+- [8 Absolutely Awesome Trailers for New Movies I Can't Wait to See](https://movies.allwomenstalk.com/absolutely-awesome-trailers-for-new-movies-i-cant-wait-to-see/)
+- [10 Fall TV Shows I Can't Wait to See](https://lifestyle.allwomenstalk.com/fall-tv-shows-i-cant-wait-to-see/)
 
 ## Site Information
 

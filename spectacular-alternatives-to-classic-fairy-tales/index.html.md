@@ -1,12 +1,12 @@
 ---
-title: "7 Spectacular Alternatives to Classic Fairy Tales ..."
-description: "Red Riding Hood; Tangled; Pretty Woman; Splash; Beastly"
+title: "7 Spectacular Alternatives to Classic Fairy Tales"
+description: "Alternatives to classic fairy tales are fun to watch on many levels."
 url: "https://movies.allwomenstalk.com/spectacular-alternatives-to-classic-fairy-tales/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Spectacular Alternatives to Classic Fairy Tales ...
+# 7 Spectacular Alternatives to Classic Fairy Tales
 
 Alternatives to classic fairy tales are fun to watch on many levels. Some of these films are a little campy, making fun of the damsel in distress aspect, while others emphasizes all the morals and truths we love most about classic fairy tale stories. Within this list, some of these classic fairy tale alternatives are literal retellings, while others present a more modern take on some of the most popular stories. Take a look at these spectacular fairy tale movies to see what you think – and don't forget to share your favorites as well!
 
@@ -40,22 +40,20 @@ I had to include one more Cinderella retelling, because this is one of the prett
 
 Alternatives to classic fairy tales make fantastic movies – most of the time, anyway. Even when the films themselves aren't that great, it's always cool to see a retelling of your favorite fairy stories. Disney is famous for its interpretations, but as you can see, there are lots of really interesting live action movies as well. For instance, I can't wait to see the two new Snow White movies – which, I promise, aren't on here only because I can't vouch for them yet! What are your favorite fairy tale movies?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/17087818)
-
 ## Related Posts
 
+- [make coffee table book](https://lifestyle.allwomenstalk.com/creative-coffee-table-books-to-own/)
 - [kindle better than book](https://lifestyle.allwomenstalk.com/good-reasons-why-books-are-better-than-kindles/)
-- [children's books adults should read](https://lifestyle.allwomenstalk.com/childrens-books-to-read-as-an-adult/)
 - [summer fantasy reads](https://lifestyle.allwomenstalk.com/awesome-fantasy-novels-to-read-over-summer/)
-- [sci fi coffee table books](https://lifestyle.allwomenstalk.com/must-have-coffee-table-books/)
-- [book series matched](https://movies.allwomenstalk.com/book-series-to-read-if-you-loved-the-hunger-games/)
+- [children's books adults should read](https://lifestyle.allwomenstalk.com/childrens-books-to-read-as-an-adult/)
 - [rhoda janzen husband](https://lifestyle.allwomenstalk.com/funny-memoir-books-to-lighten-your-mood/)
 - [ray bradbury books](https://lifestyle.allwomenstalk.com/unmissable-ray-bradbury-novels/)
-- [kay scarpetta movies](https://lifestyle.allwomenstalk.com/reasons-to-read-the-kay-scarpetta-book-series/)
-- [make coffee table book](https://lifestyle.allwomenstalk.com/creative-coffee-table-books-to-own/)
+- [book series matched](https://movies.allwomenstalk.com/book-series-to-read-if-you-loved-the-hunger-games/)
 - [non-fiction lgbt](https://lifestyle.allwomenstalk.com/interesting-non-fiction-lgbt-reads/)
-- [7 Best from Rags to Riches Stories ...](https://celebs.allwomenstalk.com/best-from-rags-to-riches-stories/)
-- [7 of My Favorite Fairy Tales ...](https://allwomenstalk.com/7-of-my-favorite-fairy-tales/)
+- [kay scarpetta movies](https://lifestyle.allwomenstalk.com/reasons-to-read-the-kay-scarpetta-book-series/)
+- [sci fi coffee table books](https://lifestyle.allwomenstalk.com/must-have-coffee-table-books/)
+- [7 Best from Rags to Riches Stories](https://celebs.allwomenstalk.com/best-from-rags-to-riches-stories/)
+- [7 of My Favorite Fairy Tales](https://allwomenstalk.com/7-of-my-favorite-fairy-tales/)
 
 ## Site Information
 

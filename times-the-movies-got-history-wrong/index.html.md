@@ -1,12 +1,12 @@
 ---
-title: "7 Times the Movies Got History Wrong ..."
-description: "Braveheart; Enigma; Pocahontas; 300; Pearl Harbor"
+title: "7 Times the Movies Got History Wrong"
+description: "If there's one thing history buffs hate, it's when movies get their favorite subject wrong!"
 url: "https://movies.allwomenstalk.com/times-the-movies-got-history-wrong/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Times the Movies Got History Wrong ...
+# 7 Times the Movies Got History Wrong
 
 If there's one thing history buffs hate, it's when movies get their favorite subject wrong! Often the changes are made for dramatic purposes; after all, a movie is meant to be entertainment, not an accurate and educational portrayal of events. If you want to know more facts, watch a documentary. But sometimes filmmakers get it really, really wrong - like in these 7 movies …
 
@@ -42,18 +42,18 @@ If you watch a movie based on historical events, never take it as gospel that an
 
 ## Related Posts
 
+- [Favorite Couples in the Movies](https://bilbr.com/favorite-couples-in-the-movies/)
+- [Must-Watch Netflix Movies in the Fall](https://movies.allwomenstalk.com/must-watch-netflix-movies-in-the-fall/)
+- [17 Movies from 2015 to Put on Your Watch List](https://movies.allwomenstalk.com/movies-from-to-put-on-your-watch-list/)
 - [riche stylo smoky hollywood](https://movies.allwomenstalk.com/this-is-when-one-word-in-the-movies-becomes-iconic/)
-- [Favorite Couples in the Movies ...](https://bilbr.com/favorite-couples-in-the-movies/)
-- [the Movies That Will Get You into the Holiday Spir...](https://movies.allwomenstalk.com/the-movies-that-will-get-you-into-the-holiday-spirit/)
-- [35 Movie Sequels to Be Excited about in 2016 ...](https://bilbr.com/movie-sequels-to-be-excited-about-in/)
-- [Must-Watch Netflix Movies in the Fall ...](https://movies.allwomenstalk.com/must-watch-netflix-movies-in-the-fall/)
-- [17 Movies from 2015 to Put on Your Watch List ...](https://movies.allwomenstalk.com/movies-from-to-put-on-your-watch-list/)
-- [24 Movies We All Want Made into TV Shows ...](https://movies.allwomenstalk.com/movies-we-all-want-made-into-tv-shows/)
-- [loreal paris eyeshadow mega blinged and](https://food.allwomenstalk.com/the-best-wines-to-go-with-your-favorite-netflix-shows/)
-- [The 25 2016 Movies That You Should Be Excited to S...](https://bilbr.com/the-movies-that-you-should-be-excited-to-see/)
+- [24 Movies We All Want Made into TV Shows](https://movies.allwomenstalk.com/movies-we-all-want-made-into-tv-shows/)
+- [the Movies That Will Get You into the Holiday Spirit](https://movies.allwomenstalk.com/the-movies-that-will-get-you-into-the-holiday-spirit/)
 - [best comedy holiday movies](https://movies.allwomenstalk.com/funniest-holiday-movies-for-christmas-chuckles/)
-- [19 Common Misconceptions from Movies ...](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
-- [7 Awesome Hollywood Remakes ...](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [The 25 2016 Movies That You Should Be Excited to See](https://bilbr.com/the-movies-that-you-should-be-excited-to-see/)
+- [35 Movie Sequels to Be Excited about in 2016](https://bilbr.com/movie-sequels-to-be-excited-about-in/)
+- [loreal paris eyeshadow mega blinged and](https://food.allwomenstalk.com/the-best-wines-to-go-with-your-favorite-netflix-shows/)
+- [19 Common Misconceptions from Movies](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
+- [7 Awesome Hollywood Remakes](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Great Oldies Movies That You Have to See ..."
-description: "Wuthering Heights, 1939; Arsenic and Old Lace, 1944; The Uninvited, 1944; All about Eve, 1950; Whatever Happened to Baby Jane, 1962"
+title: "7 Great Oldies Movies That You Have to See"
+description: "One of my absolute favorite ways to spend a weekend afternoon is snuggling up on the couch to watch great oldies movies."
 url: "https://movies.allwomenstalk.com/great-oldies-movies-that-you-have-to-see/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Great Oldies Movies That You Have to See ...
+# 7 Great Oldies Movies That You Have to See
 
 One of my absolute favorite ways to spend a weekend afternoon is snuggling up on the couch to watch great oldies movies. Turner Classic Movies is always available on cable or satellite. Netflix has a great selection, too. I know everyone is into the computer-enhanced special effects, super action films, fantasy, or blood and gore, but take a step back into the past when there were real people in movies and not animated images. Wouldn’t it be nice to live in a world where people used their manners, dressed nicely, and where men swept women off their feet? Yes, just a dream world, I know, but for one afternoon, it’s nice to imagine. This list of great oldies movies is my own personal list of favorites, so let me hear your list.
 
@@ -70,18 +70,18 @@ I hope you’ll watch these great oldies movies and enjoy them as much as I have
 
 ## Related Posts
 
-- [9 of the Greatest Ever Movie Love Stories ...](https://bilbr.com/of-the-greatest-ever-movie-love-stories/)
-- [7 Items of Movie News You're Going to Love ...](https://movies.allwomenstalk.com/items-of-movie-news-youre-going-to-love/)
-- [this cool guy my gardener met yesterday tries to a...](https://movies.allwomenstalk.com/food-documentaries-everyone-should-make-time-to-watch/)
-- [7 Terrifying Independent Horror FIlms You Might No...](https://movies.allwomenstalk.com/terrifying-independent-horror-films-you-might-not-have-heard-of/)
-- [7 Marvelous Ed Norton Movies That Make Us Love Him...](https://movies.allwomenstalk.com/marvelous-ed-norton-movies-that-make-us-love-him/)
-- [7 Ways Macho Action Movies Can Help Your Writing ....](https://bilbr.com/ways-macho-action-movies-can-help-your-writing/)
-- [9 British Costume Dramas to Try if You Love Downto...](https://movies.allwomenstalk.com/british-costume-dramas-to-try-if-you-love-downton-abbey/)
-- [7 Feel-good Flicks to Watch when You're Feeling Lo...](https://movies.allwomenstalk.com/feel-good-flicks-to-watch-when-youre-feeling-low/)
+- [this cool guy my gardener met yesterday tries to automate this cool guy my gardener met yesterday to be able to make toast explode.](https://movies.allwomenstalk.com/food-documentaries-everyone-should-make-time-to-watch/)
+- [7 Ways Macho Action Movies Can Help Your Writing](https://bilbr.com/ways-macho-action-movies-can-help-your-writing/)
+- [7 Feel-good Flicks to Watch when You're Feeling Low](https://movies.allwomenstalk.com/feel-good-flicks-to-watch-when-youre-feeling-low/)
+- [9 British Costume Dramas to Try if You Love Downton Abbey](https://movies.allwomenstalk.com/british-costume-dramas-to-try-if-you-love-downton-abbey/)
+- [7 Terrifying Independent Horror FIlms You Might Not Have Heard of](https://movies.allwomenstalk.com/terrifying-independent-horror-films-you-might-not-have-heard-of/)
 - [movies to watch on vacation](https://movies.allwomenstalk.com/movies-not-to-watch-before-your-vacation/)
-- [7 True Crime Documentaries to Add to Your Must-Wat...](https://movies.allwomenstalk.com/true-crime-documentaries-to-add-to-your-must-watch-list/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [7 Items of Movie News You're Going to Love](https://movies.allwomenstalk.com/items-of-movie-news-youre-going-to-love/)
+- [9 of the Greatest Ever Movie Love Stories](https://bilbr.com/of-the-greatest-ever-movie-love-stories/)
+- [7 Marvelous Ed Norton Movies That Make Us Love Him](https://movies.allwomenstalk.com/marvelous-ed-norton-movies-that-make-us-love-him/)
+- [7 True Crime Documentaries to Add to Your Must-Watch List](https://movies.allwomenstalk.com/true-crime-documentaries-to-add-to-your-must-watch-list/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Watch These Movies when You're Feeling Lonely ..."
-description: "I Am Legend; Cast Away; Frozen; Thelma & Louise; Steel Magnolias"
+title: "Watch These Movies when You're Feeling Lonely"
+description: "There’s a movie to fit all the emotions of being lonely. Sometimes you want the empathy of someone else feeling alone."
 url: "https://movies.allwomenstalk.com/watch-these-movies-when-youre-feeling-lonely/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# Watch These Movies when You're Feeling Lonely ...
+# Watch These Movies when You're Feeling Lonely
 
 There’s a movie to fit all the emotions of being lonely. Sometimes you want the empathy of someone else feeling alone. Sometimes you want to see the joy of people in company. There are times you want loneliness to be cured and others where you revel in someone that stays as lonely as you’re feeling right now.
 Here’s a selection of movies for when you’re feeling lonely:
@@ -129,18 +129,18 @@ What sort of movies do you like to watch when you’re lonely? A feel good story
 
 ## Related Posts
 
-- [good movies to watch when sick](https://movies.allwomenstalk.com/the-best-movies-to-watch-on-a-sick-day/)
-- [movie that motivates you](https://movies.allwomenstalk.com/movies-thatll-motivate-you-to-be-a-better-person/)
-- [cutest couples in movies](https://movies.allwomenstalk.com/the-cutest-movie-couples-to-watch-on-valentines-day/)
-- [seduces movie](https://movies.allwomenstalk.com/the-sexiest-seduction-scenes-from-movies/)
-- [horror movies you shouldn't watch alone](https://movies.allwomenstalk.com/dont-watch-these-scary-movies-while-youre-alone/)
-- [most secual movies](https://movies.allwomenstalk.com/the-most-sexually-charged-movies-of-all-time/)
-- [remakes of tv shows](https://movies.allwomenstalk.com/tv-shows-and-movies-that-definitely-deserve-a-reboot/)
-- [boss tattoo rocky horror](https://beauty.allwomenstalk.com/these-tattoos-will-impress-any-movie-buff/)
 - [disney movie old](https://movies.allwomenstalk.com/old-disney-movies-you-should-watch-before-you-die/)
+- [most secual movies](https://movies.allwomenstalk.com/the-most-sexually-charged-movies-of-all-time/)
+- [good movies to watch when sick](https://movies.allwomenstalk.com/the-best-movies-to-watch-on-a-sick-day/)
+- [horror movies you shouldn't watch alone](https://movies.allwomenstalk.com/dont-watch-these-scary-movies-while-youre-alone/)
+- [remakes of tv shows](https://movies.allwomenstalk.com/tv-shows-and-movies-that-definitely-deserve-a-reboot/)
+- [cutest couples in movies](https://movies.allwomenstalk.com/the-cutest-movie-couples-to-watch-on-valentines-day/)
 - [films about being single](https://love.allwomenstalk.com/the-best-movies-about-being-single/)
-- [15 Inspiring Movies That Will Lift Your Spirits .....](https://movies.allwomenstalk.com/inspiring-movies-to-watch-when-youre-feeling-down/)
-- [30 Best Movies to Watch after a Breakup ...](https://movies.allwomenstalk.com/best-movies-to-watch-after-a-breakup/)
+- [seduces movie](https://movies.allwomenstalk.com/the-sexiest-seduction-scenes-from-movies/)
+- [movie that motivates you](https://movies.allwomenstalk.com/movies-thatll-motivate-you-to-be-a-better-person/)
+- [boss tattoo rocky horror](https://beauty.allwomenstalk.com/these-tattoos-will-impress-any-movie-buff/)
+- [15 Inspiring Movies That Will Lift Your Spirits](https://movies.allwomenstalk.com/inspiring-movies-to-watch-when-youre-feeling-down/)
+- [30 Best Movies to Watch after a Breakup](https://movies.allwomenstalk.com/best-movies-to-watch-after-a-breakup/)
 
 ## Site Information
 

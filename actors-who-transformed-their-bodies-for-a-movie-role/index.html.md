@@ -1,12 +1,12 @@
 ---
-title: "Unbelievable Movie Transformations and the Actors Who Pulled Them off ..."
-description: "Christian Bale; Matthew McConaughey; Tom Hanks; Charlize Theron; Natalie Portman"
+title: "Unbelievable Movie Transformations and the Actors Who Pulled Them off"
+description: "We get it--actors need to take on a new persona for their specific roles, but there are those stand-out actors who transformed their bodies that we truly…"
 url: "https://movies.allwomenstalk.com/actors-who-transformed-their-bodies-for-a-movie-role/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Unbelievable Movie Transformations and the Actors Who Pulled Them off ...
+# Unbelievable Movie Transformations and the Actors Who Pulled Them off
 
 We get it--actors need to take on a new persona for their specific roles, but there are those stand-out actors who transformed their bodies that we truly can't believe. Whether it was a significant weight gain or loss, or complete hair transformation, it's pretty crazy to think what some actors will do to really nail a role. Some transformations have even been downright unhealthy and scary. Check out this list of actors who transformed their bodies and see if you can recognize them in their role:
 
@@ -56,18 +56,18 @@ It's really impressive and also a bit scary to consider the things that actors w
 
 ## Related Posts
 
-- [celebs on off](https://celebs.allwomenstalk.com/celebrity-on-and-off-again-couples/)
 - [celebrities nyc apartments](https://celebs.allwomenstalk.com/amazing-celebrity-apartments-you-need-to-see/)
-- [sexiest challenges](https://celebs.allwomenstalk.com/sexiest-ice-bucket-challenges-with-the-hottest-guys-in-hollywood/)
-- [is ricco barrino related to fantasia](https://celebs.allwomenstalk.com/celebrities-who-are-related-to-someone-famous/)
-- [best cameos for each character](https://movies.allwomenstalk.com/best-cameos-from-a-list-celebrities/)
 - [njbc gossip girl](https://movies.allwomenstalk.com/most-adorable-on-screen-couples/)
-- [mr rogers sniper](https://celebs.allwomenstalk.com/celebrity-urban-legends-and-the-truth-behind-them/)
-- [jessica szohr taylor swift 22](https://celebs.allwomenstalk.com/gossip-girl-celebs-to-follow-on-twitter/)
-- [ice bucket challenge celebrity](https://celebs.allwomenstalk.com/celebrities-who-have-completed-the-ice-bucket-challenge/)
 - [celebrities who abandoned their child](https://celebs.allwomenstalk.com/celebrities-who-abandoned-fame/)
-- [9 Iconic Roles in the Movies ...](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
-- [10 Amazing British Movie Stars ...](https://movies.allwomenstalk.com/amazing-british-movie-stars/)
+- [is ricco barrino related to fantasia](https://celebs.allwomenstalk.com/celebrities-who-are-related-to-someone-famous/)
+- [jessica szohr taylor swift 22](https://celebs.allwomenstalk.com/gossip-girl-celebs-to-follow-on-twitter/)
+- [celebs on off](https://celebs.allwomenstalk.com/celebrity-on-and-off-again-couples/)
+- [ice bucket challenge celebrity](https://celebs.allwomenstalk.com/celebrities-who-have-completed-the-ice-bucket-challenge/)
+- [sexiest challenges](https://celebs.allwomenstalk.com/sexiest-ice-bucket-challenges-with-the-hottest-guys-in-hollywood/)
+- [best cameos for each character](https://movies.allwomenstalk.com/best-cameos-from-a-list-celebrities/)
+- [mr rogers sniper](https://celebs.allwomenstalk.com/celebrity-urban-legends-and-the-truth-behind-them/)
+- [9 Iconic Roles in the Movies](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
+- [10 Amazing British Movie Stars](https://movies.allwomenstalk.com/amazing-british-movie-stars/)
 
 ## Site Information
 

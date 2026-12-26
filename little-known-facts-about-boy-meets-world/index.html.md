@@ -1,12 +1,12 @@
 ---
-title: "7 Little Known Facts about Boy Meets World ..."
-description: "Rider Had a Fantastic Audition; Origin of Topanga's Name; Willie Garson's Guest Roles; Rider Almost Quit; Banned Episodes"
+title: "7 Little Known Facts about Boy Meets World"
+description: "Since Girl Meets World premiered to an overwhelmingly positive response from fans, I figured I'd share some fun facts about Boy Meets World, the prequel…"
 url: "https://movies.allwomenstalk.com/little-known-facts-about-boy-meets-world/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Little Known Facts about Boy Meets World ...
+# 7 Little Known Facts about Boy Meets World
 
 Since Girl Meets World premiered to an overwhelmingly positive response from fans, I figured I'd share some fun facts about Boy Meets World, the prequel to the show. If you were a '90s kid, you grew up with this show. Personally, I still can't get enough of it! I recently purchased the entire series on DVD and let me tell you, it was a great decision. Check out some of these little known facts about Boy Meets World and then let me know which ones surprised you the most.
 
@@ -42,18 +42,18 @@ Well, there you have it. These are just seven out of many awesome fun facts abou
 
 ## Related Posts
 
-- [does coke clean corrosion](https://diy.allwomenstalk.com/shocking-uses-for-coca-cola/)
-- [peter capaldi wedding ring](https://movies.allwomenstalk.com/facts-and-things-to-know-about-the-new-doctor-who/)
-- [5 facts about penguin](https://lifestyle.allwomenstalk.com/fun-facts-about-penguins/)
-- [the history of eyebrows](https://beauty.allwomenstalk.com/interesting-things-about-eyebrows-through-the-ages/)
-- [chinese moon festival facts](https://travel.allwomenstalk.com/interesting-facts-about-the-chinese-mid-autumn-festival/)
-- [mccormick fleur de sel](https://food.allwomenstalk.com/things-to-know-about-fleur-de-sel/)
 - [facts about smiling](https://health.allwomenstalk.com/interesting-facts-about-smiling/)
-- [about scandal](https://movies.allwomenstalk.com/surprising-fun-facts-about-scandal/)
+- [mccormick fleur de sel](https://food.allwomenstalk.com/things-to-know-about-fleur-de-sel/)
 - [victoria secret facts](https://celebs.allwomenstalk.com/surprising-facts-about-victorias-secret-models-you-wouldnt-believe/)
+- [does coke clean corrosion](https://diy.allwomenstalk.com/shocking-uses-for-coca-cola/)
+- [the history of eyebrows](https://beauty.allwomenstalk.com/interesting-things-about-eyebrows-through-the-ages/)
+- [peter capaldi wedding ring](https://movies.allwomenstalk.com/facts-and-things-to-know-about-the-new-doctor-who/)
 - [chocolate myth](https://food.allwomenstalk.com/myths-about-chocolate-exposed/)
-- [7 Most Popular Television Shows ...](https://allwomenstalk.com/7-most-popular-television-shows/)
-- [7 Best Shows on the Disney Channel ...](https://allwomenstalk.com/7-best-shows-on-the-disney-channel/)
+- [5 facts about penguin](https://lifestyle.allwomenstalk.com/fun-facts-about-penguins/)
+- [chinese moon festival facts](https://travel.allwomenstalk.com/interesting-facts-about-the-chinese-mid-autumn-festival/)
+- [about scandal](https://movies.allwomenstalk.com/surprising-fun-facts-about-scandal/)
+- [7 Most Popular Television Shows](https://allwomenstalk.com/7-most-popular-television-shows/)
+- [7 Best Shows on the Disney Channel](https://allwomenstalk.com/7-best-shows-on-the-disney-channel/)
 
 ## Site Information
 

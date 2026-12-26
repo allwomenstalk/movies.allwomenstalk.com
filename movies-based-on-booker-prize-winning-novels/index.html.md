@@ -1,9 +1,9 @@
 ---
 title: "Best Movies Based on Booker Prize Winning Novels"
-description: "Schindler’s List; The Remains of the Day; Life of Pi; Heat and Dust; Disgrace"
+description: "Many countries have a major recognition accolade for literature, and in the UK it is the prestigious Booker Prize."
 url: "https://movies.allwomenstalk.com/movies-based-on-booker-prize-winning-novels/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-08-07"
 ---
 
 # Best Movies Based on Booker Prize Winning Novels
@@ -48,6 +48,7 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/disgrace/id36343944
 
 ## 6. The English Patient
 
+_
 In my opinion, The English Patient is one of those rare cases when the film adaptation is even better than the already amazing novel. The book was written in 1992 by Michael Ondaatje, and they could only wait until 1996 to bring it to the big screen. It really is an amazing movie.
 
 Key elements that make movies based on english novels stand out on screen:
@@ -56,13 +57,14 @@ Key elements that make movies based on english novels stand out on screen:
 - Rich character depth transferred from award-winning prose
 - Unforgettable performances and direction
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 7. Midnight’s Children
 
+_
 The book was written by Salman Rushdie. Two children, born within moments of India gaining independence from Britain, grow up in the country that is nothing like their parent's generation. It remains a fascinating booker prize shortlisted novel made into a movie.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 8. Oscar and Lucinda
 
@@ -80,7 +82,7 @@ Which of these have you seen? Midnight’s Children is the only one I haven’t 
 
 ## Related Posts
 
-- [Watch These 10 Hilarious Sex Scenes from Famous Mo...](https://movies.allwomenstalk.com/watch-these-hilarious-sex-scenes-from-famous-movies/)
+- [Watch These 10 Hilarious Sex Scenes from Famous Movies](https://movies.allwomenstalk.com/watch-these-hilarious-sex-scenes-from-famous-movies/)
 - [movies to watch on netflix when you feel lonely](https://movies.allwomenstalk.com/watch-these-movies-when-youre-feeling-lonely/)
 - [disney movie old](https://movies.allwomenstalk.com/old-disney-movies-you-should-watch-before-you-die/)
 - [most secual movies](https://movies.allwomenstalk.com/the-most-sexually-charged-movies-of-all-time/)
@@ -90,8 +92,8 @@ Which of these have you seen? Midnight’s Children is the only one I haven’t 
 - [cutest couples in movies](https://movies.allwomenstalk.com/the-cutest-movie-couples-to-watch-on-valentines-day/)
 - [films about being single](https://love.allwomenstalk.com/the-best-movies-about-being-single/)
 - [seduces movie](https://movies.allwomenstalk.com/the-sexiest-seduction-scenes-from-movies/)
-- [10 Romantic Movies of 2010 ...](https://bilbr.com/romantic-movies-of/)
-- [10 Romantic Movies of 2011 ...](https://7fun.net/romantic-movies-of-2011/)
+- [10 Romantic Movies of 2010](https://bilbr.com/romantic-movies-of/)
+- [10 Romantic Movies of 2011](https://7fun.net/romantic-movies-of-2011/)
 
 ## Site Information
 

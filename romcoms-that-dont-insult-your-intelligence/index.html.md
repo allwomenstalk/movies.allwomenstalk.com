@@ -1,12 +1,12 @@
 ---
-title: "Romcoms That Don't Insult Your Intelligence ..."
-description: "The 40-Year-Old Virgin; (500) Days of Summer; Bridget Jones’s Diary; Bull Durham; Eternal Sunshine of the Spotless Mind"
+title: "Romcoms That Don't Insult Your Intelligence"
+description: "I love romcoms as much as the next girl but sometimes they just are too contrived."
 url: "https://movies.allwomenstalk.com/romcoms-that-dont-insult-your-intelligence/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Romcoms That Don't Insult Your Intelligence ...
+# Romcoms That Don't Insult Your Intelligence
 
 I love romcoms as much as the next girl but sometimes they just are too contrived. As smart women we want to be stimulated by romance in lots of different ways. We don’t always need fluff and fairy tales. When you want a romcom that more grounded in reality than fiction these are the movies that deliver.
 
@@ -24,9 +24,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/500-days-of-summer/
 
 ## 3. Bridget Jones’s Diary
 
+_
 Bridget Jones’ secret weapon is its razor sharp British humo; sarcastic to the core and so effective for combating the soppy romance genre.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 4. Bull Durham
 
@@ -120,9 +121,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/sideways/id27019967
 
 ## 19. Silver Linings Playbook
 
+_
 Jennifer Lawrence and Bradley Cooper really shine in this romantic comedy about people who have gone through some real problems in their lives.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 20. There’s Something about Mary
 
@@ -138,9 +140,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/the-upside-of-anger
 
 ## 22. Vicky Christina Barcelona
 
+_
 Another mature Woody Allen movie that tells the story of the tense and bizarre relationship between two women and the same man.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 23. Wall-E
 
@@ -174,18 +177,18 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/love-actually/id292
 
 ## Related Posts
 
-- [Movies for Girls Who Just Need a Good Cry Fest ...](https://bilbr.com/movies-that-will-jerk-more-tears-than-cutting-an-onion/)
-- [10 Films Guaranteed to Help You Survive PMS Outbur...](https://movies.allwomenstalk.com/films-guaranteed-to-help-you-survive-pms-outburts/)
+- [Movies for Girls Who Just Need a Good Cry Fest](https://bilbr.com/movies-that-will-jerk-more-tears-than-cutting-an-onion/)
 - [elise rainier and lorraine warren](https://movies.allwomenstalk.com/horror-fanatics-will-love-these-movies/)
-- [7 Quintessential Summer Movies That Celebrate the ...](https://movies.allwomenstalk.com/quintessential-summer-movies-that-celebrate-the-season/)
-- [Movies That Comic Book Lovers Cannot Miss in 2016/...](https://bilbr.com/movies-that-comic-book-lovers-cannot-miss-in-20162017/)
-- [10 Great Movies Any Young Adult Can Relate to in L...](https://bilbr.com/great-movies-young-adults-can-relate-to/)
-- [Wonderful Movies That Will Satisfy the Girl with a...](https://movies.allwomenstalk.com/wonderful-movies-that-will-satisfy-the-girl-with-an-intellectual-soul/)
-- [7 Movies Made by Women That You Should See This Su...](https://movies.allwomenstalk.com/movies-made-by-women-that-you-should-see-this-summer/)
-- [11 Silly Mistakes in Our Favorite Romantic Movies ...](https://movies.allwomenstalk.com/silly-mistakes-in-our-favorite-romantic-movies/)
+- [7 Movies Made by Women That You Should See This Summer](https://movies.allwomenstalk.com/movies-made-by-women-that-you-should-see-this-summer/)
+- [10 Great Movies Any Young Adult Can Relate to in Life](https://bilbr.com/great-movies-young-adults-can-relate-to/)
+- [Movies That Comic Book Lovers Cannot Miss in 2016/2017](https://bilbr.com/movies-that-comic-book-lovers-cannot-miss-in-20162017/)
+- [7 Quintessential Summer Movies That Celebrate the Season](https://movies.allwomenstalk.com/quintessential-summer-movies-that-celebrate-the-season/)
+- [11 Silly Mistakes in Our Favorite Romantic Movies](https://movies.allwomenstalk.com/silly-mistakes-in-our-favorite-romantic-movies/)
+- [Wonderful Movies That Will Satisfy the Girl with an Intellectual Soul 🤓](https://movies.allwomenstalk.com/wonderful-movies-that-will-satisfy-the-girl-with-an-intellectual-soul/)
 - [movies to sleep to on netflix](https://bilbr.com/spooky-netflix-movies-thatll-have-you-sleeping-with-the-lights-on/)
-- [7 Romantic Movies Guys Dig ...](https://bilbr.com/7-romantic-movies-guys-dig/)
-- [8 Classic Romantic Comedies ...](https://movies.allwomenstalk.com/classic-romantic-comedies/)
+- [10 Films Guaranteed to Help You Survive PMS Outbursts](https://movies.allwomenstalk.com/films-guaranteed-to-help-you-survive-pms-outburts/)
+- [7 Romantic Movies Guys Dig](https://bilbr.com/7-romantic-movies-guys-dig/)
+- [8 Classic Romantic Comedies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
 
 ## Site Information
 

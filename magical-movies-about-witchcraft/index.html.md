@@ -1,12 +1,12 @@
 ---
-title: "9 Magical Movies about Witchcraft ..."
-description: "Hocus Pocus; The Witches of Eastwick; The Craft; The Crucible; Practical Magic"
+title: "9 Magical Movies about Witchcraft"
+description: "Movies about witchcraft are amazing and magical."
 url: "https://movies.allwomenstalk.com/magical-movies-about-witchcraft/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Magical Movies about Witchcraft ...
+# 9 Magical Movies about Witchcraft
 
 Movies about witchcraft are amazing and magical. Some of them are whimsical, some are scary, and some are appropriately true to life, but whether they're outlandish or realistic, films about witchcraft are fun and exciting to watch. It's finally October, my favorite month out of the year, so I wanted to share some really incredible films with you. Now, by no means is this list complete – there are tons of movies revolving around witchcraft and magic floating around out there, after all! These are just some of my favorites, so take a look, have a good time, and then share which magical witchcraft movies you watch over and over again!
 
@@ -48,22 +48,20 @@ I couldn't possibly resist including the tales of Hogwarts, you know. And since 
 
 There are many different movies about witchcraft; they span almost every genre imaginable. The history of witchcraft has always been fascinating to me, and since I live a mere 15 minutes outside of Salem, my interest has substantially increased. Like say, not all of these movies are true to life, but sometimes you have to enjoy something for the sake of itself, you know? Let me know about your very favorite magical witchcraft movies! Do you love these, or do you have other films to share?
 
-Top Image Source: _sky.com_
-
 ## Related Posts
 
-- [the best sports movies of all time](https://movies.allwomenstalk.com/best-sports-movies-of-all-time/)
-- [movie about breakup](https://movies.allwomenstalk.com/best-movies-to-watch-after-a-breakup/)
-- [classic movie remakes](https://movies.allwomenstalk.com/upcoming-movie-remakes-that-might-be-really-great/)
-- [brad pitt gypsy boxer movie](https://movies.allwomenstalk.com/top-8-brad-pitt-movies/)
-- [top 10 broadway musicals](https://lifestyle.allwomenstalk.com/of-my-favorite-broadway-musicals/)
-- [nice movies to watch with your boyfriend](https://movies.allwomenstalk.com/love-movies-to-watch-with-your-boyfriend/)
-- [movies with unexpected endings](https://movies.allwomenstalk.com/movies-with-endings-that-leave-you-speechless/)
-- [top silent movies](https://movies.allwomenstalk.com/unmissable-silent-movies/)
-- [the mature girl is back again.. the new movie is i...](https://movies.allwomenstalk.com/movies-sure-to-make-you-cry/)
 - [comedy movie british](https://movies.allwomenstalk.com/top-british-crime-comedy-movies/)
-- [5 Cool Werewolf Movies ...](https://twilight.allwomenstalk.com/5-cool-werewolf-movies/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [brad pitt gypsy boxer movie](https://movies.allwomenstalk.com/top-8-brad-pitt-movies/)
+- [movie about breakup](https://movies.allwomenstalk.com/best-movies-to-watch-after-a-breakup/)
+- [nice movies to watch with your boyfriend](https://movies.allwomenstalk.com/love-movies-to-watch-with-your-boyfriend/)
+- [the mature girl is back again.. the new movie is in the first comment 🔥👇👇👇](https://movies.allwomenstalk.com/movies-sure-to-make-you-cry/)
+- [movies with unexpected endings](https://movies.allwomenstalk.com/movies-with-endings-that-leave-you-speechless/)
+- [classic movie remakes](https://movies.allwomenstalk.com/upcoming-movie-remakes-that-might-be-really-great/)
+- [the best sports movies of all time](https://movies.allwomenstalk.com/best-sports-movies-of-all-time/)
+- [top silent movies](https://movies.allwomenstalk.com/unmissable-silent-movies/)
+- [top 10 broadway musicals](https://lifestyle.allwomenstalk.com/of-my-favorite-broadway-musicals/)
+- [5 Cool Werewolf Movies](https://twilight.allwomenstalk.com/5-cool-werewolf-movies/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
 
 ## Site Information
 

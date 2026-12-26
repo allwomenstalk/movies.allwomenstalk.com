@@ -1,12 +1,12 @@
 ---
-title: "9 Must-See Movies of 2013 ..."
-description: "Movie 43 (January); Warm Bodies (February); Oz: the Great and Powerful (March); Caesar Must Die (March); Carrie (April)"
+title: "9 Must-See Movies of 2013"
+description: "Next year looks set to be a big one for film – and there are loads of must-see movies for 2013."
 url: "https://movies.allwomenstalk.com/must-see-movies-of/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Must\-See Movies of 2013 ...
+# 9 Must\-See Movies of 2013
 
 Next year looks set to be a big one for film – and there are loads of must-see movies for 2013. A quick glance at the up-coming schedule for movie releases shows that 2013 is heavy on special effects-heavy sci-fi epics, no-expenses spared rebooted blockbusters and more tween franchises. Whatever floats your boat, there’s bound to be something for you – and these are my must-see movies of 2013.
 
@@ -50,18 +50,18 @@ With so many marvelous movies coming this year, I can hardly wait! Which of thes
 
 ## Related Posts
 
-- [netflix caught out](https://movies.allwomenstalk.com/tv-shows-on-netflix-to-catch-up-on/)
-- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
-- [walker hayes jawline](https://movies.allwomenstalk.com/top-superhero-movies/)
-- [movies related to international relations](https://movies.allwomenstalk.com/movies-about-international-politics/)
-- [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
 - [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
-- [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
-- [best musical autobiographies](https://lifestyle.allwomenstalk.com/interesting-musical-biographies/)
 - [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
 - [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
-- [10 Romantic Movies of 2010 ...](https://bilbr.com/romantic-movies-of/)
-- [10 Romantic Movies of 2011 ...](https://7fun.net/romantic-movies-of-2011/)
+- [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
+- [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
+- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
+- [netflix caught out](https://movies.allwomenstalk.com/tv-shows-on-netflix-to-catch-up-on/)
+- [best musical autobiographies](https://lifestyle.allwomenstalk.com/interesting-musical-biographies/)
+- [walker hayes jawline](https://movies.allwomenstalk.com/top-superhero-movies/)
+- [movies related to international relations](https://movies.allwomenstalk.com/movies-about-international-politics/)
+- [10 Romantic Movies of 2010](https://bilbr.com/romantic-movies-of/)
+- [10 Romantic Movies of 2011](https://7fun.net/romantic-movies-of-2011/)
 
 ## Site Information
 

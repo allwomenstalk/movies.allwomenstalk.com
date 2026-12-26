@@ -1,12 +1,12 @@
 ---
-title: "7 Pirate Movies to Make You Say Arrrgh Me Hearties ..."
-description: "Blackbeard’s Ghost; Pirates of the Caribbean: the Curse of the Black Pearl; Treasure Island; The Crimson Pirate; Disney’s Peter Pan"
+title: "7 Pirate Movies to Make You Say Arrrgh Me Hearties"
+description: "If you enjoy a rollicking good adventure, pirate movies should be high on your list for a huge dose of escapism."
 url: "https://movies.allwomenstalk.com/pirate-movies-to-make-you-say-arrrgh-me-hearties/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Pirate Movies to Make You Say Arrrgh Me Hearties ...
+# 7 Pirate Movies to Make You Say Arrrgh Me Hearties
 
 If you enjoy a rollicking good adventure, pirate movies should be high on your list for a huge dose of escapism. Presenting many variations of a similar theme – lost treasure, shipwrecks, rum soaked cutthroats, and rescues of fair maidens – the stories enthrall, enchant, and engender laughter. Here are my favorite pirate movies.
 
@@ -58,16 +58,16 @@ I think there’s something for everyone in pirate movies – all members of the
 
 - [top 10 movie mistakes](https://funny.allwomenstalk.com/funniest-movie-mistakes-you-didnt-pick-up-on/)
 - [marathon tv series](https://movies.allwomenstalk.com/awesome-shows-to-marathon-watch/)
-- [international movies to watch](https://movies.allwomenstalk.com/reasons-to-watch-foreign-films/)
-- [movie the dragon](https://movies.allwomenstalk.com/best-talking-dragons-in-the-movies/)
 - [victoria rickman](https://movies.allwomenstalk.com/alan-rickman-movies-that-show-how-great-he-is/)
 - [challenging movies](https://movies.allwomenstalk.com/most-mentally-challenging-tv-shows-and-movies/)
 - [funny teen girl movies](https://funny.allwomenstalk.com/funny-college-movies-all-students-should-watch/)
-- [movies about d-day](https://movies.allwomenstalk.com/movies-about-d-day-6th-june/)
 - [terrible movies that are fun to watch](https://funny.allwomenstalk.com/terrible-movies-that-you-have-to-watch/)
 - [twilight zone plastic surgery episode](https://movies.allwomenstalk.com/twilight-zone-episodes-for-a-nostalgic-movie-night/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [movies about d-day](https://movies.allwomenstalk.com/movies-about-d-day-6th-june/)
+- [movie the dragon](https://movies.allwomenstalk.com/best-talking-dragons-in-the-movies/)
+- [international movies to watch](https://movies.allwomenstalk.com/reasons-to-watch-foreign-films/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

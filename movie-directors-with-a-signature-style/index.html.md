@@ -1,12 +1,12 @@
 ---
-title: "7 Movie Directors with a Signature Style ..."
-description: "David Lynch; Quentin Tarantino; Alfred Hitchcock; Wes Craven; Tony Kaye"
+title: "7 Movie Directors with a Signature Style"
+description: "Can you name 7 movie directors with a signature style?"
 url: "https://movies.allwomenstalk.com/movie-directors-with-a-signature-style/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Movie Directors with a Signature Style ...
+# 7 Movie Directors with a Signature Style
 
 Can you name 7 movie directors with a signature style? Do you know a director with the ability to transform an ordinary script into something extraordinary? Directors with a signature style use actors, distinct camera angles, sounds and props to produce a moving canvas. When we think of artists with signature style, names like Dali, Van Gogh and Monet come to mind. Let’s take a look at movie directors with signature style.
 
@@ -57,17 +57,17 @@ I intentionally excluded well-known blockbuster directors like Martin Scorsese, 
 ## Related Posts
 
 - [mother day movie](https://movies.allwomenstalk.com/best-movies-for-mothers-day/)
-- [film with nicole kidman](https://movies.allwomenstalk.com/great-movies-featuring-nicole-kidman-that-youre-gonna-love/)
-- [top 10 movie mistakes](https://funny.allwomenstalk.com/funniest-movie-mistakes-you-didnt-pick-up-on/)
-- [must see indie movies](https://movies.allwomenstalk.com/must-watch-indie-films-for-the-weekend/)
-- [classic pirate movies](https://movies.allwomenstalk.com/pirate-movies-to-make-you-say-arrrgh-me-hearties/)
 - [top alien invasion movies](https://movies.allwomenstalk.com/awesome-alien-invasion-movies/)
-- [marathon tv series](https://movies.allwomenstalk.com/awesome-shows-to-marathon-watch/)
 - [goldie hawn 90's](https://movies.allwomenstalk.com/goldie-hawn-movies-that-are-pure-comedy-gold/)
 - [2014 summer movies](https://movies.allwomenstalk.com/summer-movies-of-we-cant-wait-to-watch/)
+- [film with nicole kidman](https://movies.allwomenstalk.com/great-movies-featuring-nicole-kidman-that-youre-gonna-love/)
+- [must see indie movies](https://movies.allwomenstalk.com/must-watch-indie-films-for-the-weekend/)
 - [7movies](https://movies.allwomenstalk.com/movies-set-in-africa/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [The 7 Best Movie Trilogies Ever ...](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
+- [classic pirate movies](https://movies.allwomenstalk.com/pirate-movies-to-make-you-say-arrrgh-me-hearties/)
+- [top 10 movie mistakes](https://funny.allwomenstalk.com/funniest-movie-mistakes-you-didnt-pick-up-on/)
+- [marathon tv series](https://movies.allwomenstalk.com/awesome-shows-to-marathon-watch/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [The 7 Best Movie Trilogies Ever](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
 
 ## Site Information
 

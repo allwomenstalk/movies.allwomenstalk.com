@@ -1,9 +1,9 @@
 ---
 title: "7 Disturbing True Crime Documentaries You Need to Watch (Including Wanda Jean Allen)"
-description: "The Paradise Lost Trilogy; Capturing the Friedmans; The Thin Blue Line; The Trials of Darryl Hunt; Cocaine Cowboys"
+description: "True crime documentaries tell different sides of different stories; they uncover facets of crimes you might not have otherwise known existed."
 url: "https://movies.allwomenstalk.com/shockingly-true-crime-documentaries/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-06-16"
 ---
 
 # 7 Disturbing True Crime Documentaries You Need to Watch \(Including Wanda Jean Allen\)
@@ -59,18 +59,18 @@ Some **crime documentaries** show the flaws in the justice system, while others 
 
 ## Related Posts
 
-- [hunger games bread scene](https://movies.allwomenstalk.com/hunger-games-highlights/)
-- [celebs with ms](https://celebs.allwomenstalk.com/17th-annual-race-to-erase-ms/)
-- [Leslie Nielsen Passes Away at 84 ...](https://celebs.allwomenstalk.com/leslie-nielsen-passes-away-at-84/)
-- [8 Pretty Weekenders ...](https://bags.allwomenstalk.com/8-pretty-weekenders/)
+- [8 Pretty Weekenders](https://bags.allwomenstalk.com/8-pretty-weekenders/)
+- [Top 10 TV Dramas](https://movies.allwomenstalk.com/top-tv-dramas/)
 - [old tv shows worth watching](https://movies.allwomenstalk.com/old-tv-shows-worth-watching-again/)
+- [celebs with ms](https://celebs.allwomenstalk.com/17th-annual-race-to-erase-ms/)
+- [hunger games bread scene](https://movies.allwomenstalk.com/hunger-games-highlights/)
 - [stella rose gahan height](https://celebs.allwomenstalk.com/gahan-has-a-laugh/)
-- [Justin and Jesse's Social Network Woes ...](https://celebs.allwomenstalk.com/justin-and-jesses-social-network-woes/)
-- [Top 10 TV Dramas ...](https://movies.allwomenstalk.com/top-tv-dramas/)
-- [42 Photos of 21st Annual "a Time for Heroes" ...](https://celebs.allwomenstalk.com/21st-annual-a-time-for-heroes/)
-- [The Magical Journey across Middle Earth Continues ...](https://celebs.allwomenstalk.com/the-magical-journey-across-middle-earth-continues/)
-- [7 Must See Alien Documentaries ...](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
-- [8 Documentaries You Must See ...](https://allwomenstalk.com/8-documentaries-you-must-see/)
+- [42 Photos of 21st Annual "a Time for Heroes"](https://celebs.allwomenstalk.com/21st-annual-a-time-for-heroes/)
+- [Justin and Jesse's Social Network Woes](https://celebs.allwomenstalk.com/justin-and-jesses-social-network-woes/)
+- [The Magical Journey across Middle Earth Continues](https://celebs.allwomenstalk.com/the-magical-journey-across-middle-earth-continues/)
+- [Leslie Nielsen Passes Away at 84](https://celebs.allwomenstalk.com/leslie-nielsen-passes-away-at-84/)
+- [7 Must See Alien Documentaries](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
+- [8 Documentaries You Must See](https://allwomenstalk.com/8-documentaries-you-must-see/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Brits That Are Hits in US TV Shows ..."
-description: "Hugh Laurie – House; Helen Baxendale – Friends; Damian Lewis – Homeland; David McCallum – NCIS; Anthony Head – Buffy the Vampire Slayer"
+title: "Brits That Are Hits in US TV Shows"
+description: "As a proud Brit, I love to see British actors in my favorite US TV shows. And there are actually more of them than I thought."
 url: "https://movies.allwomenstalk.com/brits-that-are-hits-in-us-tv-shows/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Brits That Are Hits in US TV Shows ...
+# Brits That Are Hits in US TV Shows
 
 As a proud Brit, I love to see British actors in my favorite US TV shows. And there are actually more of them than I thought. It’s like a mini British invasion. Let’s see who they are!
 
@@ -258,16 +258,16 @@ Who’s your current (or past) favorite Brit in a US TV show?
 
 - [dick van patten net worth](https://celebs.allwomenstalk.com/the-celebs-we-said-a-sad-farewell-to-in/)
 - [sexiest celebrities](https://celebs.allwomenstalk.com/sexy-male-celebrities-who-arent-white/)
-- [high school musical audition](https://movies.allwomenstalk.com/high-school-musical-reunion-see-the-actors-audition-tapes/)
-- [rowan blanchard pixie](https://fashion.allwomenstalk.com/these-teen-stars-have-some-serious-style/)
 - [who is the most hated celebrity in the world](https://celebs.allwomenstalk.com/haters-gonna-hate-of-the-most-controversial-celebrities/)
 - [celebrities imitating other celebrities](https://celebs.allwomenstalk.com/youve-got-to-see-these-celebrities-imitating-other-celebrities/)
-- [famous women who wear glasses](https://celebs.allwomenstalk.com/how-to-wear-glasses-as-told-by-celebrities/)
-- [emma stone lip filler](https://celebs.allwomenstalk.com/see-how-celebs-responded-perfectly-to-sexism/)
-- [disney recognize now](https://celebs.allwomenstalk.com/female-disney-stars-who-you-wont-even-recognize-now/)
 - [new artists 2016](https://music.allwomenstalk.com/artists-that-are-going-to-hit-it-big-in/)
-- [10 Amazing British Movie Stars ...](https://movies.allwomenstalk.com/amazing-british-movie-stars/)
-- [12 Hottest Actors from TV Shows ...](https://celebs.allwomenstalk.com/hottest-actors-from-tv-shows/)
+- [disney recognize now](https://celebs.allwomenstalk.com/female-disney-stars-who-you-wont-even-recognize-now/)
+- [high school musical audition](https://movies.allwomenstalk.com/high-school-musical-reunion-see-the-actors-audition-tapes/)
+- [famous women who wear glasses](https://celebs.allwomenstalk.com/how-to-wear-glasses-as-told-by-celebrities/)
+- [rowan blanchard pixie](https://fashion.allwomenstalk.com/these-teen-stars-have-some-serious-style/)
+- [emma stone lip filler](https://celebs.allwomenstalk.com/see-how-celebs-responded-perfectly-to-sexism/)
+- [10 Amazing British Movie Stars](https://movies.allwomenstalk.com/amazing-british-movie-stars/)
+- [12 Hottest Actors from TV Shows](https://celebs.allwomenstalk.com/hottest-actors-from-tv-shows/)
 
 ## Site Information
 

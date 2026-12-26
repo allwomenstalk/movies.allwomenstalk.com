@@ -1,12 +1,12 @@
 ---
-title: "8 Tear-Worthy Movie Weddings ..."
-description: "My Big Fat Greek Wedding: Tula and Ian; Gone with the Wind: Scarlett and Rhett; Pride and Prejudice: Miss Bennet and Mr. Darcy"
+title: "8 Tear-Worthy Movie Weddings"
+description: "The only thing I love better than a book that makes me cry is a movie that does, and so often the movies that make me cry the most are the ones with…"
 url: "https://movies.allwomenstalk.com/tear-worthy-movie-weddings/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 8 Tear\-Worthy Movie Weddings ...
+# 8 Tear\-Worthy Movie Weddings
 
 The only thing I love better than a book that makes me cry is a movie that does, and so often the movies that make me cry the most are the ones with weddings in them. It doesn't have to be a sad movie or even a drama – plenty of the wedding scenes found in romantic comedies and the like can make me cry, too. I'm just ridiculously sentimental that way! In light of the recently passed royal wedding, I decided to make a list of the most tear-worthy movie weddings. Feel free to add to it!
 
@@ -48,18 +48,18 @@ Top Photo Credit: [lillian30](https://www.flickr.com/photos/44549151@N03/4751430
 
 ## Related Posts
 
-- [late summer wedding flowers](https://gardening.allwomenstalk.com/flowers-to-use-for-summer-wedding-bouquets/)
-- [kevin and danielle jonas](https://celebs.allwomenstalk.com/25-most-expensive-celebrity-weddings/)
-- [ginnifer goodwin beach](https://celebs.allwomenstalk.com/something-borrowed-on-the-beach/)
-- [So You're Planning a Wedding!](https://allwomenstalk.com/3-2/)
-- [7 Wedding Planning Tips ...](https://love.allwomenstalk.com/wedding-planning-tips/)
 - [funny baby shower themes](https://parenting.allwomenstalk.com/adorable-baby-shower-themes/)
+- [ginnifer goodwin beach](https://celebs.allwomenstalk.com/something-borrowed-on-the-beach/)
+- [kevin and danielle jonas](https://celebs.allwomenstalk.com/25-most-expensive-celebrity-weddings/)
+- [late summer wedding flowers](https://gardening.allwomenstalk.com/flowers-to-use-for-summer-wedding-bouquets/)
 - [bridesmaid duties](https://lifestyle.allwomenstalk.com/bridesmaid-duties-you-should-know-about/)
 - [single girl wedding photos](https://lifestyle.allwomenstalk.com/ways-for-the-single-girl-to-survive-a-wedding/)
-- [Brides against Breat Cancer in Baltimore ...](https://allwomenstalk.com/brides-against-breat-cancer-in-baltimore/)
+- [7 Wedding Planning Tips](https://love.allwomenstalk.com/wedding-planning-tips/)
 - [how to stay calm on wedding day](https://love.allwomenstalk.com/tips-to-stay-calm-on-your-wedding-day/)
-- [8 Weddings and One Bride: a Tribute to Elizabeth T...](https://wedding.allwomenstalk.com/8-weddings-and-one-bride-a-tribute-to-elizabeth-taylor/)
-- [30 Best and Surprisingly Awesome Wedding Movies .....](https://wedding.allwomenstalk.com/best-and-surprisingly-awesome-wedding-movies/)
+- [So You're Planning a Wedding!](https://allwomenstalk.com/3-2/)
+- [Brides against Breat Cancer in Baltimore](https://allwomenstalk.com/brides-against-breat-cancer-in-baltimore/)
+- [8 Weddings and One Bride: a Tribute to Elizabeth Taylor](https://wedding.allwomenstalk.com/8-weddings-and-one-bride-a-tribute-to-elizabeth-taylor/)
+- [30 Best and Surprisingly Awesome Wedding Movies](https://wedding.allwomenstalk.com/best-and-surprisingly-awesome-wedding-movies/)
 
 ## Site Information
 

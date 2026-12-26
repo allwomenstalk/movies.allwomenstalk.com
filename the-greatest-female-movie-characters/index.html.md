@@ -1,12 +1,12 @@
 ---
-title: "50 Greatest Female Movie Characters of All Time ..."
-description: "Baby; Holly Golightly; Hermione Granger; Ellen Ripley; Marge Gunderson"
+title: "50 Greatest Female Movie Characters of All Time"
+description: "Supermoms and warriors, vamps and tramps, bitches and witches, we can’t but help love it more when there’s a female character we just can’t get enough…"
 url: "https://movies.allwomenstalk.com/the-greatest-female-movie-characters/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 50 Greatest Female Movie Characters of All Time ...
+# 50 Greatest Female Movie Characters of All Time
 
 Supermoms and warriors, vamps and tramps, bitches and witches, we can’t but help love it more when there’s a female character we just can’t get enough of, instead of the spotlight being on the man/men of the piece. I’ve made my list of the greatest movie characters (in no particular order). I know you’ll have your own ideas so when you get to the end, please tell me who you think deserves to be included.
 
@@ -517,17 +517,17 @@ A complicated and intriguing villainous boss bitch.
 ## Related Posts
 
 - [literary heroines](https://books.allwomenstalk.com/every-woman-should-look-up-to-these-literary-heroines/)
-- [disney gifs funny](https://funny.allwomenstalk.com/disney-gifs-that-pretty-much-sum-up-every-womans-life/)
+- [best paying jobs for females](https://money.allwomenstalk.com/the-best-paying-jobs-for-women-in/)
+- [dragon tattoos outline](https://beauty.allwomenstalk.com/drop-dead-gorgeous-dragon-tattoos/)
 - [inspirational barbies](https://celebs.allwomenstalk.com/inspirational-dolls-that-beat-barbies/)
+- [best female sitcom characters](https://movies.allwomenstalk.com/the-best-female-buddy-sitcoms-that-make-you-appreciate-your-bff/)
+- [gender revals](https://parenting.allwomenstalk.com/awesome-gender-reveals/)
 - [sarah scribbles boyfriend](https://funny.allwomenstalk.com/what-its-like-to-be-a-woman-in-the-modern-world-in-comics/)
 - [what does nicole riot face tattoo say](https://beauty.allwomenstalk.com/these-feminist-tattoos-will-make-you-proud-to-be-a-woman/)
-- [gender revals](https://parenting.allwomenstalk.com/awesome-gender-reveals/)
-- [best paying jobs for females](https://money.allwomenstalk.com/the-best-paying-jobs-for-women-in/)
 - [site:allwomenstalk.com](https://love.allwomenstalk.com/ridiculous-myths-about-bisexual-women/)
-- [best female sitcom characters](https://movies.allwomenstalk.com/the-best-female-buddy-sitcoms-that-make-you-appreciate-your-bff/)
-- [dragon tattoos outline](https://beauty.allwomenstalk.com/drop-dead-gorgeous-dragon-tattoos/)
-- [10 Best Chick Flicks of All Time ...](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
-- [8 of My Favourite Movie Characters ...](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
+- [disney gifs funny](https://funny.allwomenstalk.com/disney-gifs-that-pretty-much-sum-up-every-womans-life/)
+- [10 Best Chick Flicks of All Time](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
+- [8 of My Favourite Movie Characters](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
 
 ## Site Information
 

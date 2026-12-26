@@ -1,12 +1,12 @@
 ---
-title: "Movies That Will Make You Yearn for the Beach ..."
-description: "Point Break; Blue Crush; Blue Hawaii; Gidget; From Here to Eternity"
+title: "Movies That Will Make You Yearn for the Beach"
+description: "When selecting your summer movie viewing, you'll naturally think of movies with a suitably summery theme. And what could be more summery than the beach?"
 url: "https://movies.allwomenstalk.com/movies-that-will-make-you-yearn-for-the-beach/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-12"
 ---
 
-# Movies That Will Make You Yearn for the Beach ...
+# Movies That Will Make You Yearn for the Beach
 
 When selecting your summer movie viewing, you'll naturally think of movies with a suitably summery theme. And what could be more summery than the beach? It's a popular theme for movies, with its scenic possibilities. So to get in the mood for these sunny days, here's some movies that will make you long to be on the beach …
 
@@ -44,16 +44,16 @@ You don't have to wait for summer to watch these movies though; a movie set on t
 
 - [wes and willy](https://movies.allwomenstalk.com/wes-anderson-movies-that-are-out-of-this-world/)
 - [ww8.123movies](https://movies.allwomenstalk.com/websites-thatll-help-you-decide-what-to-watch-on-netflix/)
-- [movies that feel like autumn](https://movies.allwomenstalk.com/awesome-movies-thatll-get-you-excited-for-autumn/)
 - [7 movie characters](https://movies.allwomenstalk.com/wicked-movie-characters-you-cant-help-but-root-for/)
 - [jaw dropping movie](https://movies.allwomenstalk.com/movies-with-twists-thatll-make-your-jaw-drop/)
 - [thé imitation game](https://movies.allwomenstalk.com/these-movies-are-the-biggest-tearjerkers-youll-ever-see/)
-- [top ten box office movies](https://movies.allwomenstalk.com/the-top-highest-grossing-british-movies/)
 - [must watch comedy movies on netflix](https://movies.allwomenstalk.com/of-the-best-comedy-movies-on-netflix/)
-- [new tv series worth watching](https://movies.allwomenstalk.com/streaming-tv-shows-worth-watching-this-fall/)
 - [funny girls night movies](https://movies.allwomenstalk.com/funniest-comedies-for-a-girls-night-in/)
-- [8 Reasons to Go to the Movies This Year ...](https://7fun.net/8-reasons-to-go-to-the-movies-this-year/)
-- [8 Best Summer Movies ...](https://movies.allwomenstalk.com/best-summer-movies/)
+- [movies that feel like autumn](https://movies.allwomenstalk.com/awesome-movies-thatll-get-you-excited-for-autumn/)
+- [new tv series worth watching](https://movies.allwomenstalk.com/streaming-tv-shows-worth-watching-this-fall/)
+- [top ten box office movies](https://movies.allwomenstalk.com/the-top-highest-grossing-british-movies/)
+- [8 Reasons to Go to the Movies This Year](https://7fun.net/8-reasons-to-go-to-the-movies-this-year/)
+- [8 Best Summer Movies](https://movies.allwomenstalk.com/best-summer-movies/)
 
 ## Site Information
 

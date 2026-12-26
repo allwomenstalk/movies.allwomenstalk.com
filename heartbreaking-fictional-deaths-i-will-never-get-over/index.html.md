@@ -1,12 +1,12 @@
 ---
-title: "9 Heartbreaking Fictional Deaths I Will Never Get over ..."
-description: "Ellie from up; Marley from Marley and Me; Bambi’s Mum from Bambi; Shmuel and Bruno from the Boy in the Striped Pajamas; Mufasa from the Lion King"
+title: "9 Heartbreaking Fictional Deaths I Will Never Get over"
+description: "I love a good story, but great stories are often fraught with heartbreaking fictional deaths that leave us sobbing loudly at the back of the cinema or…"
 url: "https://movies.allwomenstalk.com/heartbreaking-fictional-deaths-i-will-never-get-over/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Heartbreaking Fictional Deaths I Will Never Get over ...
+# 9 Heartbreaking Fictional Deaths I Will Never Get over
 
 I love a good story, but great stories are often fraught with heartbreaking fictional deaths that leave us sobbing loudly at the back of the cinema or trying to dry the sodden pages of our favorite books. There are so many fictional deaths that have readers and viewers close to a state of depression, but here are 9 of the most heartbreaking fictional deaths that I will never get over.
 
@@ -52,16 +52,16 @@ There are far too many heartbreaking fictional deaths to name, but these are jus
 
 - [period piece actors](https://movies.allwomenstalk.com/absolutely-swoon-worthy-period-drama-men-and-the-actors-that-brought-them-to-life/)
 - [things children are afraid of](https://lifestyle.allwomenstalk.com/things-that-scared-us-all-as-kids/)
-- [how to find college parties](https://lifestyle.allwomenstalk.com/of-the-craziest-college-parties-around-the-country/)
-- [characters named sue](https://books.allwomenstalk.com/literary-characters-we-all-would-die-to-meet-in-real-life/)
-- [minions cartoon characters](https://movies.allwomenstalk.com/cutest-cartoon-characters-we-all-tend-to-like/)
 - [guilty pleasure netflix](https://movies.allwomenstalk.com/guilty-pleasure-reality-shows-we-cant-resist/)
-- [tv shows science](https://movies.allwomenstalk.com/mind-boggling-science-fiction-tv-shows-youll-definitely-enjoy/)
-- [famous song](https://music.allwomenstalk.com/phenomenal-performances-featuring-jimmy-fallon-and-the-roots/)
-- [doctors serial](https://health.allwomenstalk.com/seemingly-normal-doctors-who-were-serial-killers/)
 - [once upon a time medusa](https://movies.allwomenstalk.com/awesome-disney-characters-who-should-appear-on-once-upon-a-time/)
-- [7 Tragic Famous Love Stories ...](https://love.allwomenstalk.com/7-tragic-famous-love-stories/)
-- [8 Moments of My Life I'll Never Get Back ...](https://allwomenstalk.com/8-moments-of-my-life-ill-never-get-back/)
+- [how to find college parties](https://lifestyle.allwomenstalk.com/of-the-craziest-college-parties-around-the-country/)
+- [tv shows science](https://movies.allwomenstalk.com/mind-boggling-science-fiction-tv-shows-youll-definitely-enjoy/)
+- [minions cartoon characters](https://movies.allwomenstalk.com/cutest-cartoon-characters-we-all-tend-to-like/)
+- [characters named sue](https://books.allwomenstalk.com/literary-characters-we-all-would-die-to-meet-in-real-life/)
+- [doctors serial](https://health.allwomenstalk.com/seemingly-normal-doctors-who-were-serial-killers/)
+- [famous song](https://music.allwomenstalk.com/phenomenal-performances-featuring-jimmy-fallon-and-the-roots/)
+- [7 Tragic Famous Love Stories](https://love.allwomenstalk.com/7-tragic-famous-love-stories/)
+- [8 Moments of My Life I'll Never Get Back](https://allwomenstalk.com/8-moments-of-my-life-ill-never-get-back/)
 
 ## Site Information
 

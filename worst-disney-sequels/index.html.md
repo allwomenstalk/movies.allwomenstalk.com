@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Disney Sequels ..."
-description: "Lady and the Tramp II: Scamp's Adventure; Aladdin: the Return of Jafar; The Fox and the Hound 2; Beauty and the Beast: the Enchanted Christmas"
+title: "7 Worst Disney Sequels"
+description: "Although it physically pains me to write about the worst Disney sequels, I feel like I have to do it."
 url: "https://movies.allwomenstalk.com/worst-disney-sequels/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 7 Worst Disney Sequels ...
+# 7 Worst Disney Sequels
 
 Although it physically pains me to write about the worst Disney sequels, I feel like I have to do it. I'm a huge Disney fan from back in the day; once upon a time, my entire room was decorated in memorabilia from The Little Mermaid. Lately Disney's sequels are actually pretty awesome because they continue the story. Throughout the 1990s and early 2000s, however, the big brand came up with some of the worst Disney sequels I've ever seen. They did not to enrich the original stories and most went straight to video (deservedly), leading many people to believe that these low-budget impostors were made solely for the money.
 
@@ -42,18 +42,18 @@ Sad to say, I own most of these horrible sequels because, like say, I was a trie
 
 ## Related Posts
 
-- [movies related to international relations](https://movies.allwomenstalk.com/movies-about-international-politics/)
 - [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
-- [romance movies france](https://movies.allwomenstalk.com/french-films-about-love/)
-- [netflix caught out](https://movies.allwomenstalk.com/tv-shows-on-netflix-to-catch-up-on/)
 - [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
-- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
 - [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
-- [walker hayes jawline](https://movies.allwomenstalk.com/top-superhero-movies/)
 - [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
+- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
+- [netflix caught out](https://movies.allwomenstalk.com/tv-shows-on-netflix-to-catch-up-on/)
 - [best musical autobiographies](https://lifestyle.allwomenstalk.com/interesting-musical-biographies/)
-- [7 Awesome Hollywood Remakes ...](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [walker hayes jawline](https://movies.allwomenstalk.com/top-superhero-movies/)
+- [movies related to international relations](https://movies.allwomenstalk.com/movies-about-international-politics/)
+- [romance movies france](https://movies.allwomenstalk.com/french-films-about-love/)
+- [7 Awesome Hollywood Remakes](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 
 ## Site Information
 

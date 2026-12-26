@@ -1,12 +1,12 @@
 ---
-title: "7 Spectacular Wildlife Shows by David Attenborough ..."
-description: "David Attenborough's Rise of Animals: Triumph of the Vertebrates; Planet Earth; Frozen Planet; The Life of Birds; Blue Planet"
+title: "7 Spectacular Wildlife Shows by David Attenborough"
+description: "I don’t know if any of you wildlife lovers outside of the UK get to see any of the David Attenborough shows, but I highly recommend them."
 url: "https://movies.allwomenstalk.com/spectacular-wildlife-shows-by-david-attenborough/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Spectacular Wildlife Shows by David Attenborough ...
+# 7 Spectacular Wildlife Shows by David Attenborough
 
 I don’t know if any of you wildlife lovers outside of the UK get to see any of the David Attenborough shows, but I highly recommend them. He is the wildlife king in the UK and has been considered the very best in his field for 5 decades now. (They raise the boys well in this family; David’s brother is Richard is the Oscar winning actor/director. Both have been honored by the Queen – David is a Sir and Richard a Lord). There’s not a massive number of shows because although he has been broadcasting for a very long time, each series of the David Attenborough shows can take many months in the conception and creation. The results are nothing short of spectacular and if you want to see the natural wonders of our world close up, you can’t’ do any better than the David Attenborough TV programs.
 
@@ -56,18 +56,18 @@ Are you already a fan of David Attenborough shows? If you haven’t seen any I d
 
 ## Related Posts
 
-- [jax and wendy](https://movies.allwomenstalk.com/scenes-from-sons-of-anarchy-that-left-us-breathless/)
-- [villains of history](https://lifestyle.allwomenstalk.com/historical-villains-that-you-couldnt-make-up/)
 - [best dysfunctional family tv shows](https://movies.allwomenstalk.com/of-the-most-dysfunctional-tv-couples/)
 - [bones nigel murray actor](https://movies.allwomenstalk.com/hot-guys-on-bones-who-take-our-breath-away/)
-- [hunger games bird](https://lifestyle.allwomenstalk.com/hunger-games-tattoo-ideas-for-huge-fans/)
 - [lie to me canceled](https://movies.allwomenstalk.com/tv-shows-that-were-canceled-way-before-their-time/)
+- [7 Best Fan Vidders on YouTube](https://celebs.allwomenstalk.com/best-fan-vidders-on-youtube/)
 - [miley cyrus lip sync battle](https://music.allwomenstalk.com/of-the-most-memorable-lip-syncing-fails/)
-- [7 Best Fan Vidders on YouTube ...](https://celebs.allwomenstalk.com/best-fan-vidders-on-youtube/)
-- [what episode does andrew deluca die](https://movies.allwomenstalk.com/of-the-saddest-greys-anatomy-episodes-that-made-me-cry/)
 - [english comediennes](https://funny.allwomenstalk.com/british-comediennes-you-might-like-to-get-to-know/)
-- [7 Best Shows on TV Right Now ...](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [jax and wendy](https://movies.allwomenstalk.com/scenes-from-sons-of-anarchy-that-left-us-breathless/)
+- [villains of history](https://lifestyle.allwomenstalk.com/historical-villains-that-you-couldnt-make-up/)
+- [hunger games bird](https://lifestyle.allwomenstalk.com/hunger-games-tattoo-ideas-for-huge-fans/)
+- [what episode does andrew deluca die](https://movies.allwomenstalk.com/of-the-saddest-greys-anatomy-episodes-that-made-me-cry/)
+- [7 Best Shows on TV Right Now](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

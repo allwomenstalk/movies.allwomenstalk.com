@@ -1,12 +1,12 @@
 ---
-title: "Your Favorite Show Might Be Based on an Awesome Comic Book ..."
-description: "Gotham; Smallville; Arrow; The Walking Dead; The Flash"
+title: "Your Favorite Show Might Be Based on an Awesome Comic Book"
+description: "Those of you who grew up reading comics should be intrigued by comic based television shows."
 url: "https://movies.allwomenstalk.com/intriguing-comic-based-television-shows/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# Your Favorite Show Might Be Based on an Awesome Comic Book ...
+# Your Favorite Show Might Be Based on an Awesome Comic Book
 
 Those of you who grew up reading comics should be intrigued by comic based television shows. While the following is a great collection of choices, you should know that the powers that be are hard at working preparing for further releases. They range from a spin-off of The Walking Dead to Supergirl. Without further delay, let’s discuss some intriguing comic based television shows you may be missing/have missed.
 
@@ -49,18 +49,18 @@ Comic-based movies and television shows have been ever popular with a wide audie
 
 ## Related Posts
 
-- [Watch the Most Viral Videos of 2014 in One Awesome...](https://funny.allwomenstalk.com/watch-the-most-viral-videos-of-in-one-awesome-mashup/)
-- [Objection! Check out the Weirdest Lawsuits the Cou...](https://funny.allwomenstalk.com/of-the-weirdest-lawsuits-the-courts-have-seen/)
-- [7 Organisms with a Surprisingly Long Life Span ...](https://lifestyle.allwomenstalk.com/organisms-with-a-surprisingly-long-life-span/)
-- [11 Things That Made the World a Better Place in 20...](https://lifestyle.allwomenstalk.com/things-that-made-the-world-a-better-place-in/)
-- [Superhero Surprise! Captain America's Chris Evans ...](https://celebs.allwomenstalk.com/superhero-surprise-captain-americas-chris-evans-visits-cancer-patient-in-sweet-vid/)
-- [7 New Species We Were Introduced to in 2014 ...](https://lifestyle.allwomenstalk.com/new-species-we-were-introduced-to-in/)
-- [It's Time to Celebrate a Festivus (for the Rest of...](https://lifestyle.allwomenstalk.com/its-time-to-celebrate-a-festivus-for-the-rest-of-us/)
-- [7 Hotly Anticipated TV Shows to Put on Your Radar ...](https://movies.allwomenstalk.com/hotly-anticipated-tv-shows-to-put-on-your-radar/)
+- [You HAVE to See/Listen to This Epic "Frozen" Christmas Lights Display](https://lifestyle.allwomenstalk.com/you-have-to-seelisten-to-this-epic-frozen-christmas-lights-display/)
+- [Objection! Check out the Weirdest Lawsuits the Courts Have Seen](https://funny.allwomenstalk.com/of-the-weirdest-lawsuits-the-courts-have-seen/)
+- [Superhero Surprise! Captain America's Chris Evans Visits Cancer Patient in Sweet Vid](https://celebs.allwomenstalk.com/superhero-surprise-captain-americas-chris-evans-visits-cancer-patient-in-sweet-vid/)
+- [Watch the Most Viral Videos of 2014 in One Awesome Mashup](https://funny.allwomenstalk.com/watch-the-most-viral-videos-of-in-one-awesome-mashup/)
+- [It's Time to Celebrate a Festivus (for the Rest of Us)](https://lifestyle.allwomenstalk.com/its-time-to-celebrate-a-festivus-for-the-rest-of-us/)
 - [paris stylo smoky shadow golden emerald](https://movies.allwomenstalk.com/this-is-what-home-alone-would-have-looked-like-as-a-horror-film/)
-- [You HAVE to See/Listen to This Epic "Frozen" Chris...](https://lifestyle.allwomenstalk.com/you-have-to-seelisten-to-this-epic-frozen-christmas-lights-display/)
-- [The Green-Eyed Monstress ...](https://allwomenstalk.com/the-green-eyed-monstress/)
-- [Betsey Johnson Goes Geek ...](https://allwomenstalk.com/betsey-johnson-goes-geek/)
+- [7 Organisms with a Surprisingly Long Life Span](https://lifestyle.allwomenstalk.com/organisms-with-a-surprisingly-long-life-span/)
+- [7 New Species We Were Introduced to in 2014](https://lifestyle.allwomenstalk.com/new-species-we-were-introduced-to-in/)
+- [11 Things That Made the World a Better Place in 2014](https://lifestyle.allwomenstalk.com/things-that-made-the-world-a-better-place-in/)
+- [7 Hotly Anticipated TV Shows to Put on Your Radar](https://movies.allwomenstalk.com/hotly-anticipated-tv-shows-to-put-on-your-radar/)
+- [The Green-Eyed Monstress](https://allwomenstalk.com/the-green-eyed-monstress/)
+- [Betsey Johnson Goes Geek](https://allwomenstalk.com/betsey-johnson-goes-geek/)
 
 ## Site Information
 

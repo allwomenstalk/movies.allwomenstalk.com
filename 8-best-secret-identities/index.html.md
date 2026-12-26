@@ -1,12 +1,12 @@
 ---
-title: "8 Best Secret Identities ..."
-description: "Thor; The Flash; The Hulk; Spiderman; Batman"
+title: "8 Best Secret Identities"
+description: "Some super heroes have airtight secret identities, while others are about as transparent as freshly Windexed glass."
 url: "https://movies.allwomenstalk.com/8-best-secret-identities/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 8 Best Secret Identities ...
+# 8 Best Secret Identities
 
 Some super heroes have airtight secret identities, while others are about as transparent as freshly Windexed glass. Clark Kent it a great example of a terrible secret identity; the man just takes off his glass and messes his hair up a little and his identity is supposed to be concealed. It’s a joke that no one in Metropolis, or especially at the Daily Planet, noticed that one of their coworkers was Superman. Here is a list of super heroes that actually put some effort into maintaining their alter egos.
 
@@ -48,18 +48,18 @@ Top Photo Credit: [mistermicronesia](https://www.flickr.com/photos/mistermicrone
 
 ## Related Posts
 
-- [8 Weird Things That Fell from the Sky …](https://paranormal.allwomenstalk.com/8-weird-things-that-fell-from-the-sky/)
-- [greatest cartoons of all time](https://movies.allwomenstalk.com/9-best-cartoons-of-all-time/)
-- [namesilike](https://parenting.allwomenstalk.com/top-10-baby-boy-names-i-like/)
-- [popular hospital tv shows](https://movies.allwomenstalk.com/most-popular-medical-tv-series/)
-- [7 Best Shows on TV Right Now ...](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
 - [fun board games for family](https://parenting.allwomenstalk.com/7-most-interesting-family-board-games/)
+- [8 People I Want to Meet in the Afterlife](https://paranormal.allwomenstalk.com/8-people-i-want-to-meet-in-the-afterlife/)
+- [greatest cartoons of all time](https://movies.allwomenstalk.com/9-best-cartoons-of-all-time/)
+- [popular hospital tv shows](https://movies.allwomenstalk.com/most-popular-medical-tv-series/)
 - [rags to rich movies](https://movies.allwomenstalk.com/best-rags-to-riches-stories/)
-- [Top 7 Scary Creatures …](https://paranormal.allwomenstalk.com/top-7-scary-creatures/)
+- [Top 7 Scary Creatures](https://paranormal.allwomenstalk.com/top-7-scary-creatures/)
+- [8 Weird Things That Fell from the Sky](https://paranormal.allwomenstalk.com/8-weird-things-that-fell-from-the-sky/)
 - [why is the drew carey show not in syndication](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
-- [8 People I Want to Meet in the Afterlife ...](https://paranormal.allwomenstalk.com/8-people-i-want-to-meet-in-the-afterlife/)
-- [8 Notorious Women ...](https://celebs.allwomenstalk.com/8-notorious-women/)
-- [8 of My Favorite Hairstyling Products ...](https://hair.allwomenstalk.com/of-my-favorite-hairstyling-products/)
+- [7 Best Shows on TV Right Now](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
+- [namesilike](https://parenting.allwomenstalk.com/top-10-baby-boy-names-i-like/)
+- [8 Notorious Women](https://celebs.allwomenstalk.com/8-notorious-women/)
+- [8 of My Favorite Hairstyling Products](https://hair.allwomenstalk.com/of-my-favorite-hairstyling-products/)
 
 ## Site Information
 

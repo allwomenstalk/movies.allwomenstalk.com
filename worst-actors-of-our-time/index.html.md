@@ -1,12 +1,12 @@
 ---
-title: "9 Worst Actors of Our Time ..."
-description: "Hayden Christensen; Sylvester Stallone; Paul Walker; Nicolas Cage; Vin Diesel"
+title: "9 Worst Actors of Our Time"
+description: "Worst Actors aren't easy to define. I mean, naming the worst actors is bound to be a hot button topic, because it's so subjective."
 url: "https://movies.allwomenstalk.com/worst-actors-of-our-time/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Worst Actors of Our Time ...
+# 9 Worst Actors of Our Time
 
 **Worst Actors** aren't easy to define. I mean, naming the worst actors is bound to be a hot button topic, because it's so subjective. I might really hate actors that you love, and you might despise the actors I love best. Besides, I myself can usually find something positive about every guy I've ever seen in any movie. Even Pauly Shore – he was inventive in Encino Man, before you saw him play the same character in every. Single. Film. And David Spade? He was fantastic when paired with Chris Farley. Sure, there are some dudes I would consider the worst actors, but instead of basing this around my own opinion, I decided to do research – a lot of research. Do a quick search, and you'll find that most people out in movie land share the same opinions on which guys in Hollywood qualify as the worst actors. I took the number one choices from all the people I asked and all the opinions I found, and compiled them h
 ere – and I'm dying to know what you think!
@@ -49,22 +49,20 @@ I'm torn with this choice, which appears on quite a number of lists. Has Kevin C
 
 Like say, your list of the **worst actors** is no doubt entirely different than mine, or any other internet critic's. Maybe you're like me and can find the good in most actors, even if you only enjoy a single film. You'll have to let me know about what you think concerning the majority opinion about the worst actors on screen. While you're at it, who do you think are the worst actors?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/16758376)
-
 ## Related Posts
 
-- [hot peopel](https://allwomenstalk.com/guess-who-the-sexiest-men-celebrities-are/)
-- [celebrities favorite snacks](https://celebs.allwomenstalk.com/celebrity-snack-cravings/)
-- [7 Sexy Leading Men from Britain ...](https://movies.allwomenstalk.com/sexy-leading-men-from-britain/)
-- [embarrassing moments celebrities](https://celebs.allwomenstalk.com/most-embarrassing-celeb-moments-youve-got-to-hear-about/)
 - [best mugshots ever](https://celebs.allwomenstalk.com/top-celebrity-mug-shots/)
 - [disney fairytale weddings divorce](https://wedding.allwomenstalk.com/celeb-brides-youd-love-to-see-walk-down-the-aisle/)
 - [good hearted celebrities](https://celebs.allwomenstalk.com/nicest-celebrities-who-have-a-heart-of-gold/)
 - [celebrity holiday cards](https://allwomenstalk.com/celebrity-holiday-cards-pick-your-favorite/)
-- [hottest teen](https://allwomenstalk.com/15-hottest-teen-celebrities_/)
 - [what celebrity named their kid pillow](https://celebs.allwomenstalk.com/off-the-wall-celebrity-baby-names/)
-- [7 Best James Bond Actors ...](https://movies.allwomenstalk.com/7-best-james-bond-actors/)
-- [9 Iconic Roles in the Movies ...](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
+- [embarrassing moments celebrities](https://celebs.allwomenstalk.com/most-embarrassing-celeb-moments-youve-got-to-hear-about/)
+- [7 Sexy Leading Men from Britain](https://movies.allwomenstalk.com/sexy-leading-men-from-britain/)
+- [hot peopel](https://allwomenstalk.com/guess-who-the-sexiest-men-celebrities-are/)
+- [hottest teen](https://allwomenstalk.com/15-hottest-teen-celebrities_/)
+- [celebrities favorite snacks](https://celebs.allwomenstalk.com/celebrity-snack-cravings/)
+- [7 Best James Bond Actors](https://movies.allwomenstalk.com/7-best-james-bond-actors/)
+- [9 Iconic Roles in the Movies](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
 
 ## Site Information
 

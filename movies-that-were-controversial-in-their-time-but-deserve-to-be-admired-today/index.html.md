@@ -1,12 +1,12 @@
 ---
-title: "7 Movies That Were Controversial in Their Time but Deserve to Be Admired Today ..."
-description: "A Patch of Blue (1965); Guess Who’s Coming to Dinner? (1967); The Defiant Ones (1958); Imitation of Life (1959); Suddenly, Last Summer (1959)"
+title: "7 Movies That Were Controversial in Their Time but Deserve to Be Admired Today"
+description: "I’ve always been a fan of classic films, especially movies that were controversial in their time."
 url: "https://movies.allwomenstalk.com/movies-that-were-controversial-in-their-time-but-deserve-to-be-admired-today/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 7 Movies That Were Controversial in Their Time but Deserve to Be Admired Today ...
+# 7 Movies That Were Controversial in Their Time but Deserve to Be Admired Today
 
 I’ve always been a fan of classic films, especially movies that were controversial in their time. It fascinates me to see how different the world once was, even as recently as fifty years ago. Culture is constantly evolving, so many of the movies that were controversial in their time are now simply works of art. These are a few of my favorite films that, for varied reasons, received criticism when they were released.
 
@@ -42,18 +42,18 @@ I love any and all classic movies because they portray a certain charm most of o
 
 ## Related Posts
 
-- [best mother and daughter movies](https://movies.allwomenstalk.com/great-movies-about-mother-daughter-relationships-to-enjoy-with-your-mom/)
-- [chick flick actresses](https://movies.allwomenstalk.com/must-see-90s-chick-flicks/)
 - [teenage girl shows](https://movies.allwomenstalk.com/tv-shows-for-teenage-girls-to-binge-watch-on-netflix/)
+- [best movies early 2000s](https://movies.allwomenstalk.com/top-movies-of-the-early-2000s/)
+- [danny masterson roseanne](https://movies.allwomenstalk.com/of-my-favorite-tv-and-movie-cast-reunions/)
+- [chick flick actresses](https://movies.allwomenstalk.com/must-see-90s-chick-flicks/)
+- [edge of seat horror movies](https://movies.allwomenstalk.com/scary-movies-that-will-keep-you-on-the-edge-of-your-seat/)
 - [hardx upcoming](https://movies.allwomenstalk.com/upcoming-sequels-and-prequels-releasing-in/)
+- [best mother and daughter movies](https://movies.allwomenstalk.com/great-movies-about-mother-daughter-relationships-to-enjoy-with-your-mom/)
 - [best chemistry on screen](https://movies.allwomenstalk.com/fabulous-on-screen-couples-with-the-best-chemistry/)
 - [night movies](https://movies.allwomenstalk.com/top-movies-of-the-70s-that-are-perfect-for-retro-movie-night/)
-- [best movies early 2000s](https://movies.allwomenstalk.com/top-movies-of-the-early-2000s/)
 - [best nostalgic 80s movies](https://movies.allwomenstalk.com/top-movies-of-the-80s-for-when-youre-in-a-nostalgic-mood/)
-- [edge of seat horror movies](https://movies.allwomenstalk.com/scary-movies-that-will-keep-you-on-the-edge-of-your-seat/)
-- [danny masterson roseanne](https://movies.allwomenstalk.com/of-my-favorite-tv-and-movie-cast-reunions/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Movies That Shouldn't Be Remade ...](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Movies That Shouldn't Be Remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
 
 ## Site Information
 

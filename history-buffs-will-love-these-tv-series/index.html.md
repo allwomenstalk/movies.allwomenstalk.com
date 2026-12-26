@@ -1,12 +1,12 @@
 ---
-title: "History Buffs Will Love These TV Series ..."
-description: "Poldark; Rome; The Musketeers; The Tudors; Deadwood"
+title: "History Buffs Will Love These TV Series"
+description: "If you're a history buff, you may both love and loathe TV series with historical settings."
 url: "https://movies.allwomenstalk.com/history-buffs-will-love-these-tv-series/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# History Buffs Will Love These TV Series ...
+# History Buffs Will Love These TV Series
 
 If you're a history buff, you may both love and loathe TV series with historical settings. The history may not always be that accurate, as tings are changed for dramatic purposes. But there's something quite fascinating about dramas that are set in the past. So here are some series that you should watch if you're a history buff …
 
@@ -50,18 +50,18 @@ Historical series are fascinating because they give us an insight into the lives
 
 ## Related Posts
 
-- [jk rowling twotter](https://apps.allwomenstalk.com/times-j-k-rowling-owned-twitter/)
 - [tim burton personality type](https://movies.allwomenstalk.com/of-tim-burtons-greatest-characters/)
-- [periods pain image](https://funny.allwomenstalk.com/cartoons-that-portray-what-our-periods-are-really-like/)
-- [deepawali 2015](https://travel.allwomenstalk.com/happy-diwali/)
+- [jk rowling twotter](https://apps.allwomenstalk.com/times-j-k-rowling-owned-twitter/)
 - [best black and white romantic movies](https://movies.allwomenstalk.com/epic-black-and-white-romances/)
-- [kcd elements](https://lifestyle.allwomenstalk.com/get-your-science-on-with-these-sweet-sketches/)
 - [funny logos](https://funny.allwomenstalk.com/funniest-logo-design-fails-ever-who-designed-these/)
 - [romance disney movies](https://love.allwomenstalk.com/shock-here-are-the-lies-that-disney-told-us-about-romance/)
+- [periods pain image](https://funny.allwomenstalk.com/cartoons-that-portray-what-our-periods-are-really-like/)
 - [harry potter book eight](https://books.allwomenstalk.com/things-we-now-know-about-harry-potter-and-the-cursed-child/)
+- [kcd elements](https://lifestyle.allwomenstalk.com/get-your-science-on-with-these-sweet-sketches/)
 - [if the shoe fits trailer rob lowe](https://movies.allwomenstalk.com/cinderella-the-fairytale-told-many-times-over/)
-- [8 Best TV Shows of All Time ...](https://7fun.net/8-best-tv-shows-of-all-time/)
-- [10 Fantastic TV Series Based on Books ...](https://movies.allwomenstalk.com/fantastic-tv-series-based-on-books/)
+- [deepawali 2015](https://travel.allwomenstalk.com/happy-diwali/)
+- [8 Best TV Shows of All Time](https://7fun.net/8-best-tv-shows-of-all-time/)
+- [10 Fantastic TV Series Based on Books](https://movies.allwomenstalk.com/fantastic-tv-series-based-on-books/)
 
 ## Site Information
 

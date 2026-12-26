@@ -1,12 +1,12 @@
 ---
-title: "Kick-Ass Martial Arts Movies ..."
-description: "Crouching Tiger, Hidden Dragon (2000); Enter the Dragon (1973); Shanghai Knights; Hero (2002); Kill Bill Vol I (2003)"
+title: "Kick-Ass Martial Arts Movies"
+description: "Do you love a good fight scene? You may wince as the blows rain home, but in martial arts movies the fighting can be beautiful as well as bruising."
 url: "https://movies.allwomenstalk.com/kick-ass-martial-arts-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Kick\-Ass Martial Arts Movies ...
+# Kick\-Ass Martial Arts Movies
 
 Do you love a good fight scene? You may wince as the blows rain home, but in martial arts movies the fighting can be beautiful as well as bruising. Martial arts in the movies are more a dance than a brawl and when they’re part of a good story, you’ve got the makings for some good entertainment. Here are some kick ass martial arts movies. Take a read and let me know what you think at the end.
 
@@ -27,13 +27,15 @@ Buy at [itunes.apple.com](https://itunes.apple.com/us/movie/shanghai-knights/id2
 
 ## 4. Hero (2002)
 
+_
 This movie is another visual feast. I know that many martial arts fans are kinda disappointed by Jet Li’s movies but not this one (along with Once Upon a Time in China). The movie is beautiful and atmospheric . The fight scenes are stunningly choreographed – especially the scene in the library. Definitely one to watch.
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 5. Kill Bill Vol I (2003)
 
+_
 There’s no denying that Quentin Tarantino knows a thing or two about portraying violence on film. Oft shocking, most times brutal, in Kill Bill he brings us kick-ass beauty. And that beauty isn’t just in the masterful fight scenes but in the gorgeous women he cast too – Uma Thurman, Lucy Liu, Darryl Hanna and Vivica A Fox. There’s also one of the most memorable female costumes too – The Bride’s yellow jumpsuit has become an icon.
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 6. Le Pacte Des Loup (Brotherhood of the Wolf) (2003)
 
@@ -49,18 +51,18 @@ I’m sorry ladies. I’m sure many of you were expecting to see The Matrix on h
 
 ## Related Posts
 
-- [virgin girls movie](https://movies.allwomenstalk.com/movies-about-losing-your-virginity-virgins-probably-shouldnt-watch/)
-- [netnaija romance movies](https://movies.allwomenstalk.com/movies-thatll-encourage-a-make-out-session/)
 - [quincy brown movies and tv shows](https://movies.allwomenstalk.com/the-hottest-movies-and-men-hitting-the-big-screen-this-summer/)
-- [hot men movie](https://movies.allwomenstalk.com/hot-men-with-accents-star-in-these-thrilling-movies/)
-- [acapella movies like pitch perfect](https://movies.allwomenstalk.com/love-pitch-perfect-youll-love-these-movies-too/)
-- [movies about a chef](https://movies.allwomenstalk.com/films-guaranteed-to-make-you-super-hungry/)
-- [best pixar shorts](https://movies.allwomenstalk.com/the-most-adorable-pixar-shorts-ever-created/)
-- [movies for single girls](https://movies.allwomenstalk.com/movies-thatll-make-you-love-the-single-life/)
+- [virgin girls movie](https://movies.allwomenstalk.com/movies-about-losing-your-virginity-virgins-probably-shouldnt-watch/)
 - [breakup blues film](https://movies.allwomenstalk.com/best-movies-to-beat-the-breakup-blues/)
 - [movie with siblings](https://movies.allwomenstalk.com/watch-these-movies-about-sisters-with-your-siblings/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
-- [9 Female Movie Superheroes ...](https://movies.allwomenstalk.com/female-movie-superheroes/)
+- [best pixar shorts](https://movies.allwomenstalk.com/the-most-adorable-pixar-shorts-ever-created/)
+- [acapella movies like pitch perfect](https://movies.allwomenstalk.com/love-pitch-perfect-youll-love-these-movies-too/)
+- [movies about a chef](https://movies.allwomenstalk.com/films-guaranteed-to-make-you-super-hungry/)
+- [netnaija romance movies](https://movies.allwomenstalk.com/movies-thatll-encourage-a-make-out-session/)
+- [hot men movie](https://movies.allwomenstalk.com/hot-men-with-accents-star-in-these-thrilling-movies/)
+- [movies for single girls](https://movies.allwomenstalk.com/movies-thatll-make-you-love-the-single-life/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [9 Female Movie Superheroes](https://movies.allwomenstalk.com/female-movie-superheroes/)
 
 ## Site Information
 

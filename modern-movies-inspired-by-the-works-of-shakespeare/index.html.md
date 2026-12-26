@@ -1,12 +1,12 @@
 ---
-title: "7 Modern Movies Inspired by the Works of Shakespeare ..."
-description: "10 Things I Hate about You; She’s the Man; The Lion King; O; Romeo Must Die"
+title: "7 Modern Movies Inspired by the Works of Shakespeare"
+description: "There are countless movies inspired by the works of Shakespeare."
 url: "https://movies.allwomenstalk.com/modern-movies-inspired-by-the-works-of-shakespeare/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 7 Modern Movies Inspired by the Works of Shakespeare ...
+# 7 Modern Movies Inspired by the Works of Shakespeare
 
 There are countless movies inspired by the works of Shakespeare. Despite his popular plays and literary works being hundreds of years old, William Shakespeare continues to influence modern culture. Time and time again movie producers and screenwriters turn to his works to inspire their modern day tales. Check out these modern movies inspired by the works of Shakespeare; they are worth a watch and they are absolutely beautiful!
 
@@ -42,18 +42,18 @@ These are just a few modern movies that have borrowed from the works of William 
 
 ## Related Posts
 
-- [dognappers from 101 dalmatians](https://movies.allwomenstalk.com/movies-where-the-dog-is-the-star/)
-- [latest chick flicks](https://movies.allwomenstalk.com/things-that-are-oh-so-wrong-with-chick-flicks/)
-- [people at movies](https://lifestyle.allwomenstalk.com/irritating-types-of-people-youll-see-at-the-movie-theater/)
-- [animated comedy movies for adults](https://movies.allwomenstalk.com/animated-movies-that-appeal-to-adults/)
-- [franco brothers movies](https://celebs.allwomenstalk.com/fantastic-franco-films-that-you-should-watch/)
-- [films should watch before die](https://movies.allwomenstalk.com/movies-you-should-watch-before-you-die/)
 - [surprise visit quotes](https://movies.allwomenstalk.com/famously-fumbled-movie-quotes-that-will-surprise-you/)
+- [franco brothers movies](https://celebs.allwomenstalk.com/fantastic-franco-films-that-you-should-watch/)
+- [animated comedy movies for adults](https://movies.allwomenstalk.com/animated-movies-that-appeal-to-adults/)
+- [latest chick flicks](https://movies.allwomenstalk.com/things-that-are-oh-so-wrong-with-chick-flicks/)
+- [dognappers from 101 dalmatians](https://movies.allwomenstalk.com/movies-where-the-dog-is-the-star/)
+- [films should watch before die](https://movies.allwomenstalk.com/movies-you-should-watch-before-you-die/)
+- [summer camp the movie](https://movies.allwomenstalk.com/summer-camp-movies/)
+- [people at movies](https://lifestyle.allwomenstalk.com/irritating-types-of-people-youll-see-at-the-movie-theater/)
 - [comedy musical movies](https://movies.allwomenstalk.com/funny-musical-movies-that-will-keep-you-laughing/)
 - [braveheart father and son](https://movies.allwomenstalk.com/movies-featuring-real-life-father-and-son/)
-- [summer camp the movie](https://movies.allwomenstalk.com/summer-camp-movies/)
-- [7 Books That Should Be Movies ...](https://movies.allwomenstalk.com/books-that-should-be-movies/)
-- [7 of My Favorite Jane Austen Movies ...](https://lifestyle.allwomenstalk.com/of-my-favorite-jane-austen-movies/)
+- [7 Books That Should Be Movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
+- [7 of My Favorite Jane Austen Movies](https://lifestyle.allwomenstalk.com/of-my-favorite-jane-austen-movies/)
 
 ## Site Information
 

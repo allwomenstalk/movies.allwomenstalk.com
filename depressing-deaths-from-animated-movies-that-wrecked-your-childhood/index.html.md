@@ -1,12 +1,12 @@
 ---
-title: "9 Depressing Deaths from Animated Movies That Wrecked Your Childhood ..."
-description: "Bambi's Mom Bite's the Dust; The Iron Giant Sacrifices Himself; Scar Murders Mufasa; Nemo's Mom Gets Eaten; Charlotte Passes on"
+title: "9 Depressing Deaths from Animated Movies That Wrecked Your Childhood"
+description: "There are certain deaths from animated movies that can really wreck your childhood."
 url: "https://movies.allwomenstalk.com/depressing-deaths-from-animated-movies-that-wrecked-your-childhood/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-02-23"
 ---
 
-# 9 Depressing Deaths from Animated Movies That Wrecked Your Childhood ...
+# 9 Depressing Deaths from Animated Movies That Wrecked Your Childhood
 
 There are certain deaths from animated movies that can really wreck your childhood. You see a movie when you're nine years old and it's still making you cry decades later. That's some powerful cinema, don't you think? Some of the most depressing deaths from animated movies come at the hands of Disney, which knows how to break a heart, but not all of them. They don't all involve particularly beloved characters, either, they were just so nightmarish that they scarred you for life. Take a look at these tragic deaths and let me know if they just wrecked you too.
 
@@ -50,18 +50,18 @@ For me, the only thing that beats the death of Bambi's mom is the ending of The 
 
 ## Related Posts
 
-- [to make you feel my love movie](https://movies.allwomenstalk.com/romantic-films-thatll-make-you-feel-the-love/)
-- [michael caine accent](https://movies.allwomenstalk.com/michael-caine-movies-everyone-should-see/)
-- [wanderlust bloopers](https://movies.allwomenstalk.com/movies-with-hilarious-blooper-reels-i-cant-get-enough-of/)
-- [movies to watch when you feel low](https://movies.allwomenstalk.com/movies-to-boost-your-mood-when-youre-feeling-low/)
+- [movies to watch for teenagers](https://movies.allwomenstalk.com/teen-movies-every-girl-should-see-at-least-once/)
 - [audrey hepburn casablanca](https://movies.allwomenstalk.com/classic-movie-actors-that-youve-got-to-check-out/)
+- [wanderlust bloopers](https://movies.allwomenstalk.com/movies-with-hilarious-blooper-reels-i-cant-get-enough-of/)
+- [to make you feel my love movie](https://movies.allwomenstalk.com/romantic-films-thatll-make-you-feel-the-love/)
 - [movies directed by nora ephron](https://movies.allwomenstalk.com/amazing-nora-ephron-movies-to-watch-this-weekend/)
-- [best steampunk movie](https://movies.allwomenstalk.com/fantastic-steampunk-themed-movies-to-enjoy-on-movie-night/)
+- [movies to watch when you feel low](https://movies.allwomenstalk.com/movies-to-boost-your-mood-when-youre-feeling-low/)
 - [upcoming sequels](https://movies.allwomenstalk.com/upcoming-sequels-that-deserve-your-excitement/)
 - [best tv proposals](https://movies.allwomenstalk.com/more-sweet-tv-and-movie-proposals/)
-- [movies to watch for teenagers](https://movies.allwomenstalk.com/teen-movies-every-girl-should-see-at-least-once/)
-- [9 Great Disaster Movies ...](https://movies.allwomenstalk.com/great-disaster-movies/)
-- [9 Comedies to Watch before You Die ...](https://7fun.net/comedies-to-watch-before-you-die/)
+- [michael caine accent](https://movies.allwomenstalk.com/michael-caine-movies-everyone-should-see/)
+- [best steampunk movie](https://movies.allwomenstalk.com/fantastic-steampunk-themed-movies-to-enjoy-on-movie-night/)
+- [9 Great Disaster Movies](https://movies.allwomenstalk.com/great-disaster-movies/)
+- [9 Comedies to Watch before You Die](https://7fun.net/comedies-to-watch-before-you-die/)
 
 ## Site Information
 

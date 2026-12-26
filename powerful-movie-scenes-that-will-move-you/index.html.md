@@ -1,12 +1,12 @@
 ---
-title: "8 Powerful Movie Scenes That Will Move You ..."
-description: "The Hunger Games; Brokeback Mountain; Harry Potter & the Deathly Hollows Part 2; Lion King; American Beauty"
+title: "8 Powerful Movie Scenes That Will Move You"
+description: "There are some powerful movie scenes out there that can not only make you think but that can actually move you and change you."
 url: "https://movies.allwomenstalk.com/powerful-movie-scenes-that-will-move-you/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 8 Powerful Movie Scenes That Will Move You ...
+# 8 Powerful Movie Scenes That Will Move You
 
 There are some powerful movie scenes out there that can not only make you think but that can actually move you and change you. These are just a few of the top powerful movie scenes that are absolutely amazing and could make you cry at the same time. So, take a look at my top 8 movie scenes that will move you in the best possible way!
 
@@ -62,18 +62,18 @@ These are just a couple of my top powerful movie scenes that I could watch over 
 
 ## Related Posts
 
-- [natalie.portman movies](https://movies.allwomenstalk.com/great-natalie-portman-movies/)
-- [the horrid husband movie](https://movies.allwomenstalk.com/terrible-movie-husbands-were-glad-we-didnt-marry/)
 - [mean girls musical movie trailor](https://movies.allwomenstalk.com/movies-that-should-be-broadway-musicals/)
 - [best movies to motivate you to workout](https://movies.allwomenstalk.com/movies-to-inspire-you-to-get-fit/)
+- [funny movies to watch with mom](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
+- [natalie.portman movies](https://movies.allwomenstalk.com/great-natalie-portman-movies/)
+- [tv shows with hugo weaving](https://movies.allwomenstalk.com/thrilling-hugo-weaving-characters/)
+- [best action trilogies](https://movies.allwomenstalk.com/popular-film-trilogies/)
+- [the horrid husband movie](https://movies.allwomenstalk.com/terrible-movie-husbands-were-glad-we-didnt-marry/)
 - [sad indie films](https://movies.allwomenstalk.com/lovely-indie-tearjerker-flicks-you-need-to-watch/)
 - [best movie props of all time](https://movies.allwomenstalk.com/great-movie-props-anyone-would-love-to-own/)
-- [best action trilogies](https://movies.allwomenstalk.com/popular-film-trilogies/)
-- [funny movies to watch with mom](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
-- [tv shows with hugo weaving](https://movies.allwomenstalk.com/thrilling-hugo-weaving-characters/)
 - [romantic movies](https://movies.allwomenstalk.com/sexy-movie-kisses-you-have-to-see/)
-- [5 Must See Scenes from the Movie ...](https://twilight.allwomenstalk.com/5-must-see-scenes-from-the-movie/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [5 Must See Scenes from the Movie](https://twilight.allwomenstalk.com/5-must-see-scenes-from-the-movie/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
 
 ## Site Information
 

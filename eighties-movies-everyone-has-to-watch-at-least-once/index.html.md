@@ -1,12 +1,12 @@
 ---
-title: "11 Eighties Movies Everyone Has to Watch at Least Once ..."
-description: "The Breakfast Club; Ferris Bueller’s Day off; Dirty Dancing; Heathers; Footloose"
+title: "11 Eighties Movies Everyone Has to Watch at Least Once"
+description: "There are some eighties movies that have become the ultimate pop culture icons."
 url: "https://movies.allwomenstalk.com/eighties-movies-everyone-has-to-watch-at-least-once/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 11 Eighties Movies Everyone Has to Watch at Least Once ...
+# 11 Eighties Movies Everyone Has to Watch at Least Once
 
 There are some eighties movies that have become the ultimate pop culture icons. While the fashions and soundtracks might seem dated, some movies just seem to be oddly timeless. Maybe it’s the universal themes or the unique storylines, but there are some eighties movies that are age old favourites. Check out our list of eighties movies you should watch at least once in your lifetime.
 
@@ -80,18 +80,18 @@ Of course, these are just a few classic eighties movies. How many of these movie
 
 ## Related Posts
 
-- [7 Broadway Shows That Should Be Movies ...](https://movies.allwomenstalk.com/broadway-shows-that-should-be-movies/)
+- [7 Broadway Shows That Should Be Movies](https://movies.allwomenstalk.com/broadway-shows-that-should-be-movies/)
+- [9 Brilliant Bad-but-Good Movies That Are Perfect for Movie Night](https://movies.allwomenstalk.com/brilliant-bad-but-good-movies-that-are-perfect-for-movie-night/)
+- [7 Movies Based on Historic Events We Should All Watch](https://movies.allwomenstalk.com/movies-based-on-historic-events-we-should-all-watch/)
 - [loreal paris le stylo eye amour](https://movies.allwomenstalk.com/movies-with-the-best-new-years-scenes/)
-- [9 Brilliant Bad-but-Good Movies That Are Perfect f...](https://movies.allwomenstalk.com/brilliant-bad-but-good-movies-that-are-perfect-for-movie-night/)
-- [7 Movies Based on Historic Events We Should All Wa...](https://movies.allwomenstalk.com/movies-based-on-historic-events-we-should-all-watch/)
-- [7 Great Movies That Almost Didn't Make It to the B...](https://movies.allwomenstalk.com/great-movies-that-almost-didnt-make-it-to-the-big-screen/)
+- [7 Great Movies That Almost Didn't Make It to the Big Screen](https://movies.allwomenstalk.com/great-movies-that-almost-didnt-make-it-to-the-big-screen/)
 - [amanda seyfried musicals](https://movies.allwomenstalk.com/amazing-musicals-i-wouldnt-mind-watching-over-and-over-again/)
-- [9 Movies That Are Just as Good as the Book ...](https://bilbr.com/movies-that-are-just-as-good-as-the-book/)
-- [7 Classic Black-and-White Films You Should Check o...](https://movies.allwomenstalk.com/classic-black-and-white-films-you-should-check-out/)
-- [7 Superhero Movies You Must Watch if You Haven't A...](https://movies.allwomenstalk.com/superhero-movies-you-must-watch-if-you-havent-already/)
-- [7 High Action Movies to Enjoy with Your Guy ...](https://movies.allwomenstalk.com/high-action-movies-to-enjoy-with-your-guy/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
-- [8 Top Historical Movies ...](https://movies.allwomenstalk.com/top-historical-movies/)
+- [9 Movies That Are Just as Good as the Book](https://bilbr.com/movies-that-are-just-as-good-as-the-book/)
+- [7 Superhero Movies You Must Watch if You Haven't Already](https://movies.allwomenstalk.com/superhero-movies-you-must-watch-if-you-havent-already/)
+- [7 High Action Movies to Enjoy with Your Guy](https://movies.allwomenstalk.com/high-action-movies-to-enjoy-with-your-guy/)
+- [7 Classic Black-and-White Films You Should Check out](https://movies.allwomenstalk.com/classic-black-and-white-films-you-should-check-out/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [8 Top Historical Movies](https://movies.allwomenstalk.com/top-historical-movies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Excellent Movies and TV Shows about Witches ..."
-description: "Charmed; Bewitched; Practical Magic; The Craft; Witches of East End"
+title: "7 Excellent Movies and TV Shows about Witches"
+description: "If you love stories about the supernatural, you must learn more about some excellent movies and TV shows about witches."
 url: "https://movies.allwomenstalk.com/excellent-movies-and-tv-shows-about-witches/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Excellent Movies and TV Shows about Witches ...
+# 7 Excellent Movies and TV Shows about Witches
 
 If you love stories about the supernatural, you must learn more about some excellent movies and TV shows about witches. This collection of favorites will present you with unique insight into folklore and the interconnecting weaving of the craft. As you explore these options, you'll find sisters, timeless favorites, and the battle between good and evil. Without further ado, let's explore seven excellent movies and TV shows about witches.
 
@@ -51,16 +51,16 @@ Whether it is a television show or movie, this collection of options is fantasti
 
 - [inspirational teacher movies](https://movies.allwomenstalk.com/inspiring-teachers-from-movies/)
 - [disney movie pictures](https://movies.allwomenstalk.com/great-images-from-some-of-the-best-disney-movies-of-all-time/)
-- [movie night essentials snacks](https://movies.allwomenstalk.com/movie-night-essentials-that-will-make-you-a-blockbuster-host/)
-- [pp2 movie](https://movies.allwomenstalk.com/things-you-need-to-know-about-pitch-perfect-2/)
 - [movie unwind](https://movies.allwomenstalk.com/best-movies-to-unwind-to/)
-- [movies for the soul](https://movies.allwomenstalk.com/best-films-to-awaken-the-human-spirit/)
 - [best romantic high school series](https://movies.allwomenstalk.com/tv-series-about-high-school-that-you-will-love/)
-- [best romcoms on netflix](https://movies.allwomenstalk.com/romantic-comedies-to-check-out-on-netflix-this-month/)
+- [movie night essentials snacks](https://movies.allwomenstalk.com/movie-night-essentials-that-will-make-you-a-blockbuster-host/)
 - [benedict cumberbatch hobbies](https://movies.allwomenstalk.com/benedict-cumberbatch-performances-you-have-to-see/)
+- [movies for the soul](https://movies.allwomenstalk.com/best-films-to-awaken-the-human-spirit/)
+- [best romcoms on netflix](https://movies.allwomenstalk.com/romantic-comedies-to-check-out-on-netflix-this-month/)
 - [bathrooms in movies](https://movies.allwomenstalk.com/iconic-bathroom-scenes-in-the-movies/)
-- [7 Best Monster Movies ...](https://movies.allwomenstalk.com/7-best-monster-movies/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [pp2 movie](https://movies.allwomenstalk.com/things-you-need-to-know-about-pitch-perfect-2/)
+- [7 Best Monster Movies](https://movies.allwomenstalk.com/7-best-monster-movies/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

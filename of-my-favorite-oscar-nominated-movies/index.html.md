@@ -1,12 +1,12 @@
 ---
-title: "9 of My Favorite Oscar Nominated Movies ..."
-description: "12 Years a Slave; The Wolf of Wall Street; Despicable Me 2; The Great Gatsby; The Hobbit: Desolation of Smaug"
+title: "9 of My Favorite Oscar Nominated Movies"
+description: "Now that Academy Award season is almost in full swing, I can't help but be excited at the thought of my favorite Oscar nominated movies taking home the…"
 url: "https://movies.allwomenstalk.com/of-my-favorite-oscar-nominated-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 of My Favorite Oscar Nominated Movies ...
+# 9 of My Favorite Oscar Nominated Movies
 
 Now that Academy Award season is almost in full swing, I can't help but be excited at the thought of my favorite Oscar nominated movies taking home the most coveted awards. From Best Picture to Directing, each category features tough competition, making the stakes even higher. While I feel that many films have been unjustly looked over (i.e. "The Butler" and "Saving Mr. Banks"), I must admit that there are a few choices that I am fully behind. Fellow film aficionados, there's a chance that your interest will be just as piqued by these acclaimed Oscar nominated movies.
 
@@ -50,18 +50,18 @@ I can't wait to see which films will win these spectacular honors; I wish the be
 
 ## Related Posts
 
-- [7 Hugh Grant Movies His Biggest Fans Will Love ...](https://movies.allwomenstalk.com/hugh-grant-movies-his-biggest-fans-will-love/)
-- [paris color riche le stylo eye blinged brilliant](https://movies.allwomenstalk.com/oscar-nominated-films-you-should-be-seeing-now/)
-- [7 Amazing Movies Based on Classic Novels ...](https://movies.allwomenstalk.com/amazing-movies-based-on-classic-novels/)
-- [kids movies adults like](https://movies.allwomenstalk.com/kids-movies-that-adults-love-just-as-much/)
-- [most beloved movies of all time](https://movies.allwomenstalk.com/of-the-most-beloved-classic-movies-of-all-time/)
-- [9 Noughties Films That Will Take You Back to Being...](https://7fun.net/noughties-films-that-will-take-you-back-to-being-a-teenager/)
-- [color le shadow hollywood](https://movies.allwomenstalk.com/oscar-nominated-movies-the-world-has-fallen-in-love-with/)
-- [7 2014 BAFTA Winning Movies That Have Stolen Our H...](https://movies.allwomenstalk.com/bafta-winning-movies-that-have-stolen-our-hearts/)
-- [7 Adam Sandler Movies You Must Watch ASAP!](https://7fun.net/adam-sandler-movies-you-must-watch-asap/)
 - [riche le stylo eye unforgettable](https://movies.allwomenstalk.com/movies-starring-real-life-couples-that-we-love/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [7 Amazing Movies Based on Classic Novels](https://movies.allwomenstalk.com/amazing-movies-based-on-classic-novels/)
+- [kids movies adults like](https://movies.allwomenstalk.com/kids-movies-that-adults-love-just-as-much/)
+- [7 Adam Sandler Movies You Must Watch ASAP!](https://7fun.net/adam-sandler-movies-you-must-watch-asap/)
+- [color le shadow hollywood](https://movies.allwomenstalk.com/oscar-nominated-movies-the-world-has-fallen-in-love-with/)
+- [most beloved movies of all time](https://movies.allwomenstalk.com/of-the-most-beloved-classic-movies-of-all-time/)
+- [paris color riche le stylo eye blinged brilliant](https://movies.allwomenstalk.com/oscar-nominated-films-you-should-be-seeing-now/)
+- [9 Noughties Films That Will Take You Back to Being a Teenager](https://7fun.net/noughties-films-that-will-take-you-back-to-being-a-teenager/)
+- [7 Hugh Grant Movies His Biggest Fans Will Love](https://movies.allwomenstalk.com/hugh-grant-movies-his-biggest-fans-will-love/)
+- [7 2014 BAFTA Winning Movies That Have Stolen Our Hearts](https://movies.allwomenstalk.com/bafta-winning-movies-that-have-stolen-our-hearts/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [My 7 All-time Favorite Movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
 
 ## Site Information
 

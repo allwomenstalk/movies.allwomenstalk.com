@@ -1,12 +1,12 @@
 ---
-title: "9 Celebrities Who Played Historical Figures Perfectly ..."
-description: "Morgan Freeman as Nelson Mandela; Daniel Day Lewis as Abraham Lincoln; Benicio Del Toro as Che; Salma Hayek as Frida Kahlo; SIR Ben Kingsley as Gandhi"
+title: "9 Celebrities Who Played Historical Figures Perfectly"
+description: "In order to feed Hollywood’s love of history stories, they rely on the celebrities who played historical figures and can tap into someone else’s life."
 url: "https://movies.allwomenstalk.com/celebrities-who-played-historical-figures-perfectly/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 9 Celebrities Who Played Historical Figures Perfectly ...
+# 9 Celebrities Who Played Historical Figures Perfectly
 
 In order to feed Hollywood’s love of history stories, they rely on the celebrities who played historical figures and can tap into someone else’s life. It can be a challenging task to become someone who is recognized (and sometimes loved) by so many, but these celebs were fantastic. While there are many celebrities who played historical figures, these are some stand out roles that are set apart from the rest.
 
@@ -74,14 +74,14 @@ It takes a certain level of talent to become an entirely new person that has alr
 - [coolest celebrity tattoos](https://celebs.allwomenstalk.com/best-celebrity-tattoos-that-youre-sure-to-love/)
 - [celebs with big hair](https://celebs.allwomenstalk.com/celebrities-who-cut-their-long-hair-short/)
 - [bikram yoga celebrities](https://celebs.allwomenstalk.com/celebrities-who-love-yoga/)
-- [people who died too soon](https://celebs.allwomenstalk.com/talented-people-who-died-too-soon-in-the-last-decade/)
-- [disney stars grown up](https://celebs.allwomenstalk.com/child-celebs-who-grew-up-to-be-great-role-models/)
-- [jesse johnson shirtless](https://celebs.allwomenstalk.com/hottest-sons-of-celebrities-that-you-need-to-know-about/)
 - [rainforest cate](https://celebs.allwomenstalk.com/celebrities-who-support-the-rainforest/)
-- [most successful child actor](https://celebs.allwomenstalk.com/most-successful-child-stars-that-we-cant-get-enough-of/)
 - [neon blue hair](https://celebs.allwomenstalk.com/fabulous-celebrities-with-neon-colored-hair/)
-- [7 Iconic Movies Roles That Were Almost Played by O...](https://movies.allwomenstalk.com/7-iconic-movies-roles-that-were-almost-played-by-other-actors/)
-- [8 Celebrities Who Have Aged Beautifully ...](https://celebs.allwomenstalk.com/celebrities-who-have-aged-beautifully/)
+- [jesse johnson shirtless](https://celebs.allwomenstalk.com/hottest-sons-of-celebrities-that-you-need-to-know-about/)
+- [most successful child actor](https://celebs.allwomenstalk.com/most-successful-child-stars-that-we-cant-get-enough-of/)
+- [disney stars grown up](https://celebs.allwomenstalk.com/child-celebs-who-grew-up-to-be-great-role-models/)
+- [people who died too soon](https://celebs.allwomenstalk.com/talented-people-who-died-too-soon-in-the-last-decade/)
+- [7 Iconic Movies Roles That Were Almost Played by Other Actors](https://movies.allwomenstalk.com/7-iconic-movies-roles-that-were-almost-played-by-other-actors/)
+- [8 Celebrities Who Have Aged Beautifully](https://celebs.allwomenstalk.com/celebrities-who-have-aged-beautifully/)
 
 ## Site Information
 

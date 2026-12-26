@@ -1,12 +1,12 @@
 ---
-title: "10 All Time Favorite TV Show Characters You Wish Were Your Best Friends ..."
-description: "Joey Tribbiani from Friends; Robin Scherbatsky from How I Met Your Mother; Barney Stinson from How I Met Your Mother; Jessica Day from New Girl"
+title: "10 All Time Favorite TV Show Characters You Wish Were Your Best Friends"
+description: "When you get into a TV show you often spend years watching its characters go through the ups and downs that their writers have to offer them."
 url: "https://movies.allwomenstalk.com/all-time-favorite-tv-show-characters-you-wish-were-your-best-friends/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 All Time Favorite TV Show Characters You Wish Were Your Best Friends ...
+# 10 All Time Favorite TV Show Characters You Wish Were Your Best Friends
 
 When you get into a TV show you often spend years watching its characters go through the ups and downs that their writers have to offer them. Because you spend so much time watching these characters develop, you often find yourself feeling like you know them to some extent. I usually find someone in my favorite shows that I would love to have as a best friend in real life, and then dwell on the fact that it won't ever happen. In the meantime, why not list my picks for 10 TV Show Characters You Wish Were Your Best Friends to share who I think you should have a friend-crush on, too!
 
@@ -56,22 +56,20 @@ Fine, Mr. Feeny is not your typical best friend... most likely because he's a lo
 
 Sorry if this list is a little biased but I could only really write about characters from shows I've watched. Otherwise I'd have no idea who would make a good or bad best friend! So instead, leave your comments below giving any characters I may have missed that you would love to have as your best friend in real life!
 
-Top Image Source: [hypable.com](https://www.hypable.com/new-girl-photo-shoot/)
-
 ## Related Posts
 
-- [tv show proposals](https://movies.allwomenstalk.com/best-tv-proposals/)
-- [random acts of kindness that cost money](https://lifestyle.allwomenstalk.com/random-acts-of-kindness/)
 - [mischievous disney characters](https://movies.allwomenstalk.com/adorable-disney-characters/)
-- [cult classic tv shows](https://movies.allwomenstalk.com/cult-tv-shows-worth-watching/)
-- [funny bone movie](https://movies.allwomenstalk.com/shows-to-tickle-your-funny-bone/)
+- [random acts of kindness that cost money](https://lifestyle.allwomenstalk.com/random-acts-of-kindness/)
 - [all for good cause](https://lifestyle.allwomenstalk.com/organizations-you-should-know-about/)
-- [popular tv shows of the 80s](https://movies.allwomenstalk.com/tv-shows-that-make-you-laugh-out-loud/)
+- [tv show proposals](https://movies.allwomenstalk.com/best-tv-proposals/)
+- [cult classic tv shows](https://movies.allwomenstalk.com/cult-tv-shows-worth-watching/)
 - [7 oldest african tribes](https://travel.allwomenstalk.com/ancient-tribes-of-africa/)
-- [best bond villain](https://movies.allwomenstalk.com/best-bond-villains/)
+- [popular tv shows of the 80s](https://movies.allwomenstalk.com/tv-shows-that-make-you-laugh-out-loud/)
 - [loreal paris le stylo shadow hollywood](https://movies.allwomenstalk.com/cartoons-made-for-adults/)
-- [10 Fall TV Shows I Can't Wait to See ...](https://lifestyle.allwomenstalk.com/fall-tv-shows-i-cant-wait-to-see/)
-- [7 of My Favorite Fictional Characters ...](https://allwomenstalk.com/7-of-my-favorite-fictional-characters/)
+- [best bond villain](https://movies.allwomenstalk.com/best-bond-villains/)
+- [funny bone movie](https://movies.allwomenstalk.com/shows-to-tickle-your-funny-bone/)
+- [10 Fall TV Shows I Can't Wait to See](https://lifestyle.allwomenstalk.com/fall-tv-shows-i-cant-wait-to-see/)
+- [7 of My Favorite Fictional Characters](https://allwomenstalk.com/7-of-my-favorite-fictional-characters/)
 
 ## Site Information
 

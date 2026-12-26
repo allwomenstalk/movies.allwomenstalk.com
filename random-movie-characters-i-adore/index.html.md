@@ -1,12 +1,12 @@
 ---
-title: "9 Random Movie Characters I Adore ..."
-description: "Hannibal Lecter; The Joker; Dr. Evil; Holly Golightly; Billy Madison"
+title: "9 Random Movie Characters I Adore"
+description: "I love watching movies. There's no set genre I prefer."
 url: "https://movies.allwomenstalk.com/random-movie-characters-i-adore/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 9 Random Movie Characters I Adore ...
+# 9 Random Movie Characters I Adore
 
 I love watching movies. There's no set genre I prefer. I'll watch anything as long as it doesn't bore me to tears or sleep within the first half hour or so. As a result, my tastes are pretty eclectic – and so are my favorite characters from the movies. If an actor is good, I'll even go crazy for a character in a movie I don't even like! To show you what I mean, here are some of the random [movie characters](https://movies.allwomenstalk.com/the-greatest-female-movie-characters/) I adore and why!
 
@@ -52,18 +52,18 @@ Top Photo Credit: [Audrey Culver](https://www.flickr.com/photos/absolutelyaudrey
 
 ## Related Posts
 
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [7 Awesome Animal-Based Movies](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
 - [what food to buy for a movie night](https://movies.allwomenstalk.com/best-snacks-for-movie-night-with-the-girls/)
-- [7 Awesome Animal-Based Movies ...](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
-- [8 Absolutely Awesome Trailers for New Movies I Can...](https://movies.allwomenstalk.com/absolutely-awesome-trailers-for-new-movies-i-cant-wait-to-see/)
-- [dermot mulroony](https://movies.allwomenstalk.com/7-movie-endings-i-would-love-to-change/)
-- [7 Romantic Movies Guys Dig ...](https://bilbr.com/7-romantic-movies-guys-dig/)
 - [list of inspirational movies](https://movies.allwomenstalk.com/truly-inspirational-movies/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
-- [10 Romantic Movies of 2010 ...](https://bilbr.com/romantic-movies-of/)
+- [8 Absolutely Awesome Trailers for New Movies I Can't Wait to See](https://movies.allwomenstalk.com/absolutely-awesome-trailers-for-new-movies-i-cant-wait-to-see/)
+- [7 Romantic Movies Guys Dig](https://bilbr.com/7-romantic-movies-guys-dig/)
 - [movie sequels better than original](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
-- [7 Movie Trailers That Excite Me ...](https://7fun.net/7-movie-trailers-that-excite-me/)
-- [8 of My Favourite Movie Characters ...](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
-- [8 Sexiest Movie Characters ...](https://movies.allwomenstalk.com/sexiest-movie-characters/)
+- [dermot mulroony](https://movies.allwomenstalk.com/7-movie-endings-i-would-love-to-change/)
+- [7 Movie Trailers That Excite Me](https://7fun.net/7-movie-trailers-that-excite-me/)
+- [10 Romantic Movies of 2010](https://bilbr.com/romantic-movies-of/)
+- [8 of My Favourite Movie Characters](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
+- [8 Sexiest Movie Characters](https://movies.allwomenstalk.com/sexiest-movie-characters/)
 
 ## Site Information
 

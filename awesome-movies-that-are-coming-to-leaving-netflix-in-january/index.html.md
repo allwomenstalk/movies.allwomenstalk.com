@@ -1,9 +1,9 @@
 ---
 title: "10 Movies Leaving Netflix (And Coming!) Including Cast Away Streaming"
-description: "101 Dalmatians; Mean Girls; Cast Away; Shall We Dance?; Bad Boys 2"
+description: "Isn't it just the best when Netflix adds new movies to their streaming service?!"
 url: "https://movies.allwomenstalk.com/awesome-movies-that-are-coming-to-leaving-netflix-in-january/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-06-06"
 ---
 
 # 10 Movies Leaving Netflix \(And Coming!\) Including Cast Away Streaming
@@ -96,18 +96,18 @@ Which movies are you happy to see as new additions to Netflix? Which movies are 
 
 ## Related Posts
 
-- [books that became musicals](https://music.allwomenstalk.com/musicals-based-on-novels/)
-- [harry potter map easter egg](https://movies.allwomenstalk.com/easter-eggs-you-never-noticed-in-your-favorite-movies/)
-- [movies with confusing endings](https://movies.allwomenstalk.com/movies-ruined-by-uncanny-endings/)
+- [family tradition movie](https://movies.allwomenstalk.com/holiday-movies-about-family-to-make-a-tradition-every-year/)
+- [classic christmas claymation movies](https://movies.allwomenstalk.com/classic-christmas-movies-to-watch-this-season/)
 - [films by john hughes](https://movies.allwomenstalk.com/of-the-best-john-hughes-movies/)
+- [harry potter map easter egg](https://movies.allwomenstalk.com/easter-eggs-you-never-noticed-in-your-favorite-movies/)
+- [books that became musicals](https://music.allwomenstalk.com/musicals-based-on-novels/)
+- [highlander rotten tomatoes](https://movies.allwomenstalk.com/movies-that-became-a-tv-series/)
+- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
 - [most iconic movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-i/)
 - [great movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-ii/)
-- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
-- [highlander rotten tomatoes](https://movies.allwomenstalk.com/movies-that-became-a-tv-series/)
-- [classic christmas claymation movies](https://movies.allwomenstalk.com/classic-christmas-movies-to-watch-this-season/)
-- [family tradition movie](https://movies.allwomenstalk.com/holiday-movies-about-family-to-make-a-tradition-every-year/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [10 Best Movies of 2011 ...](https://7fun.net/best-movies-of-2011/)
+- [movies with confusing endings](https://movies.allwomenstalk.com/movies-ruined-by-uncanny-endings/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [10 Best Movies of 2011](https://7fun.net/best-movies-of-2011/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Scandal-Inspired Items You Need to Buy Now ..."
-description: "Fitz Phone Case; Olivia's Wine Glass; WWOPD? Tote Bag; Team Fitz Sweater; It's Handled Mug"
+title: "7 Awesome Scandal-Inspired Items You Need to Buy Now"
+description: "These Scandal-inspired items are a must-have for fans of ABC's hit show. m."
 url: "https://movies.allwomenstalk.com/awesome-scandal-inspired-items-you-need-to-buy-now/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Awesome Scandal\-Inspired Items You Need to Buy Now ...
+# 7 Awesome Scandal\-Inspired Items You Need to Buy Now
 
 These Scandal-inspired items are a must-have for fans of ABC's hit show. If you're like me, every Thursday night, you're glued to the TV from 10-11 p.m. That's when Olivia Pope and associates take charge! Like all good shows, there are tons of awesome merch that comes with it. There are so many awesome Scandal-inspired items that you need to buy like, NOW! Check out these cool items and then let me know which ones your favorites are!
 
@@ -50,16 +50,16 @@ Well, there you have it! Who knew there were so many awesome scandal-inspired it
 
 - [spy gadgets on the go](https://travel.allwomenstalk.com/gadgets-you-need-for-a-secret-agents-vacation/)
 - [vera bradley outfit](https://fashion.allwomenstalk.com/vera-bradley-items-that-you-should-own/)
-- [millennium electronics](https://lifestyle.allwomenstalk.com/pre-millennium-electronic-devices-you-should-hold-on-to/)
-- [starbucks red velvet cupcake](https://lifestyle.allwomenstalk.com/all-things-red-velvet-you-need-to-get-your-hands-on/)
-- [cocoze shoes](https://lifestyle.allwomenstalk.com/eco-friendly-beach-essentials/)
 - [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/ironic-things-about-technology/)
-- [cool things from the 90s](https://lifestyle.allwomenstalk.com/things-from-the-90s-that-need-to-come-back/)
 - [sell used gadgets](https://money.allwomenstalk.com/websites-to-sell-or-donate-your-old-gadgets/)
+- [starbucks red velvet cupcake](https://lifestyle.allwomenstalk.com/all-things-red-velvet-you-need-to-get-your-hands-on/)
 - [best daily news](https://lifestyle.allwomenstalk.com/news-outlets-you-should-be-checking-daily/)
+- [millennium electronics](https://lifestyle.allwomenstalk.com/pre-millennium-electronic-devices-you-should-hold-on-to/)
 - [websites for free stuff](https://money.allwomenstalk.com/fabulous-freebie-and-discount-shopping-sites-to-bookmark-now/)
-- [7 Vintage Must-Haves ...](https://fashion.allwomenstalk.com/vintage-must-haves/)
-- [7 Super Awesome Moschino Products You'll Love ...](https://fashion.allwomenstalk.com/super-awesome-moschino-products-youll-love/)
+- [cool things from the 90s](https://lifestyle.allwomenstalk.com/things-from-the-90s-that-need-to-come-back/)
+- [cocoze shoes](https://lifestyle.allwomenstalk.com/eco-friendly-beach-essentials/)
+- [7 Vintage Must-Haves](https://fashion.allwomenstalk.com/vintage-must-haves/)
+- [7 Super Awesome Moschino Products You'll Love](https://fashion.allwomenstalk.com/super-awesome-moschino-products-youll-love/)
 
 ## Site Information
 

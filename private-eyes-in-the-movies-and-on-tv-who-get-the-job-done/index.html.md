@@ -1,12 +1,12 @@
 ---
-title: "7 Private Eyes in the Movies and on TV Who Get the Job Done ..."
-description: "Sherlock Holmes; Thomas Magnum; Philip Marlowe; Nancy Drew; Angel"
+title: "7 Private Eyes in the Movies and on TV Who Get the Job Done"
+description: "There are cops, secret agents, and government agents and then there are private eyes in the movies that we have come to rely on always getting the job…"
 url: "https://movies.allwomenstalk.com/private-eyes-in-the-movies-and-on-tv-who-get-the-job-done/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Private Eyes in the Movies and on TV Who Get the Job Done ...
+# 7 Private Eyes in the Movies and on TV Who Get the Job Done
 
 There are cops, secret agents, and government agents and then there are private eyes in the movies that we have come to rely on always getting the job done. Not confined by the bounds of ethical or legislated behavior, private eyes in the movies can take liberties with the “system” to get their man or solve the mystery of the moment. Down the years there have been some great private eyes in the movies, so let’s get more closely acquainted with a few.
 
@@ -42,18 +42,18 @@ There have been hundreds, maybe thousands of one-off TV and movie private eyes, 
 
 ## Related Posts
 
-- [We Wish These Cult Classics Were Still on TV ...](https://movies.allwomenstalk.com/cult-classic-tv-shows-we-wish-were-still-on-tv/)
-- [Whoa! "the Hunger Games" is Set to Come to Life on...](https://movies.allwomenstalk.com/whoa-the-hunger-games-is-set-to-come-to-life-on-stage/)
-- [The "Jurassic World" Trailer is Everything You Cou...](https://movies.allwomenstalk.com/the-jurassic-world-trailer-is-everything-you-couldve-hoped-for/)
-- [Twins Separated at Birth Reunite Thanks to Social ...](https://lifestyle.allwomenstalk.com/twins-separated-at-birth-reunite-thanks-to-social-media/)
-- [dan in real life thanksgiving](https://movies.allwomenstalk.com/portrayals-of-thanksgiving-in-the-movies-and-on-tv/)
-- [LOL - Watch Benedict Cumberbatch Impersonate 11 Ce...](https://funny.allwomenstalk.com/lol-watch-benedict-cumberbatch-impersonate-celebs-in-just-one-minute/)
+- [Whoa! "the Hunger Games" is Set to Come to Life on Stage](https://movies.allwomenstalk.com/whoa-the-hunger-games-is-set-to-come-to-life-on-stage/)
+- [Netflix Needs to Add These Shows Pronto](https://movies.allwomenstalk.com/awesome-tv-shows-netflix-needs-to-add-to-their-site/)
 - [age of summer trailer](https://movies.allwomenstalk.com/the-avengers-age-of-ultrons-extended-trailer-includes-awesome-bonus-footage/)
-- [Netflix Needs to Add These Shows Pronto ...](https://movies.allwomenstalk.com/awesome-tv-shows-netflix-needs-to-add-to-their-site/)
-- [THIS is How You Break the Internet - Watch Beyonce...](https://music.allwomenstalk.com/this-is-how-you-break-the-internet-watch-beyonces-new-homemade-music-video/)
+- [We Wish These Cult Classics Were Still on TV](https://movies.allwomenstalk.com/cult-classic-tv-shows-we-wish-were-still-on-tv/)
+- [LOL - Watch Benedict Cumberbatch Impersonate 11 Celebs in Just One Minute](https://funny.allwomenstalk.com/lol-watch-benedict-cumberbatch-impersonate-celebs-in-just-one-minute/)
+- [Twins Separated at Birth Reunite Thanks to Social Media](https://lifestyle.allwomenstalk.com/twins-separated-at-birth-reunite-thanks-to-social-media/)
 - [female baby cartoon characters](https://parenting.allwomenstalk.com/adorable-baby-girl-gets-really-emotional-while-watching-a-cartoon/)
-- [7 Jobs That Look Cooler in Movies and on TV than T...](https://allwomenstalk.com/7-jobs-that-look-cooler-in-movies-and-on-tv-than-they-actually-are/)
-- [7 Best Movie Spies ...](https://allwomenstalk.com/7-best-movie-spies/)
+- [THIS is How You Break the Internet - Watch Beyonce's New Homemade Music Video](https://music.allwomenstalk.com/this-is-how-you-break-the-internet-watch-beyonces-new-homemade-music-video/)
+- [dan in real life thanksgiving](https://movies.allwomenstalk.com/portrayals-of-thanksgiving-in-the-movies-and-on-tv/)
+- [The "Jurassic World" Trailer is Everything You Could've Hoped for](https://movies.allwomenstalk.com/the-jurassic-world-trailer-is-everything-you-couldve-hoped-for/)
+- [7 Jobs That Look Cooler in Movies and on TV than They Actually Are](https://allwomenstalk.com/7-jobs-that-look-cooler-in-movies-and-on-tv-than-they-actually-are/)
+- [7 Best Movie Spies](https://allwomenstalk.com/7-best-movie-spies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Baz Luhrmann Movie Moments That Are Beautifully Romantic ..."
-description: "Satine and Christian’s Elephant Moment; Romeo & Juliet Eyeing Each Other up through the Fish Tank"
+title: "9 Baz Luhrmann Movie Moments That Are Beautifully Romantic"
+description: "He doesn’t do movies often, but when he does those Baz Luhrmann movie moments hit you minute after minute."
 url: "https://movies.allwomenstalk.com/baz-luhrmann-movie-moments-that-are-beautifully-romantic/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Baz Luhrmann Movie Moments That Are Beautifully Romantic ...
+# 9 Baz Luhrmann Movie Moments That Are Beautifully Romantic
 
 He doesn’t do movies often, but when he does those Baz Luhrmann movie moments hit you minute after minute. While I haven’t seen the first movie he made as a director, I have watched the last three over and over. Baz Luhrmann movie moments from Moulin Rouge, Romeo & Juliet, and The Great Gatsby always make me smile. They are probably some of the most romantic in Hollywood’s history!
 
@@ -50,18 +50,18 @@ Nobody does a bit of romance or death quite like Baz Luhrmann. In fact, nobody d
 
 ## Related Posts
 
+- [killer birds movie](https://movies.allwomenstalk.com/terrifying-movies-where-the-killers-arent-human/)
+- [shindlers list movie](https://movies.allwomenstalk.com/greatest-movie-scenes-the-world-will-never-tire-of/)
+- [the best movie musicals](https://movies.allwomenstalk.com/best-movie-musicals-to-boost-your-mood/)
+- [film depardieu](https://movies.allwomenstalk.com/gerard-depardieu-movies-to-make-you-go-oh-la-la/)
+- [seven cringe movie](https://movies.allwomenstalk.com/of-the-worst-movies-of-that-will-make-you-cringe/)
+- [marilyn monroe movies about](https://movies.allwomenstalk.com/marilyn-monroe-movies-that-you-must-see/)
 - [musicals based on films](https://movies.allwomenstalk.com/movies-that-turned-into-musicals/)
 - [the originals fmovies](https://movies.allwomenstalk.com/movie-remakes-that-absolutely-overshadowed-the-originals/)
-- [film depardieu](https://movies.allwomenstalk.com/gerard-depardieu-movies-to-make-you-go-oh-la-la/)
-- [the best movie musicals](https://movies.allwomenstalk.com/best-movie-musicals-to-boost-your-mood/)
-- [seven cringe movie](https://movies.allwomenstalk.com/of-the-worst-movies-of-that-will-make-you-cringe/)
-- [shindlers list movie](https://movies.allwomenstalk.com/greatest-movie-scenes-the-world-will-never-tire-of/)
-- [killer birds movie](https://movies.allwomenstalk.com/terrifying-movies-where-the-killers-arent-human/)
-- [movies with heart](https://movies.allwomenstalk.com/tragic-movies-that-will-break-your-heart/)
-- [marilyn monroe movies about](https://movies.allwomenstalk.com/marilyn-monroe-movies-that-you-must-see/)
 - [drop dead diva netflix](https://movies.allwomenstalk.com/exciting-shows-to-watch-on-netflix/)
-- [Top 9 Movie Kisses ...](https://7fun.net/my-top-9-movie-kisses/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [movies with heart](https://movies.allwomenstalk.com/tragic-movies-that-will-break-your-heart/)
+- [Top 9 Movie Kisses](https://7fun.net/my-top-9-movie-kisses/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
 
 ## Site Information
 

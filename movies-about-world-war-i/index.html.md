@@ -1,12 +1,12 @@
 ---
-title: "7 Heart-Wrenching Movies about World War 1 Everyone Should See ..."
-description: "War Horse (2011); Regeneration (1997); Flyboys (2006); Gallipoli (1981); Paths of Glory (1957)"
+title: "7 Heart-Wrenching Movies about World War 1 Everyone Should See"
+description: "I hope you consider watching movies about World War I on August 4th."
 url: "https://movies.allwomenstalk.com/movies-about-world-war-i/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Heart\-Wrenching Movies about World War 1 Everyone Should See ...
+# 7 Heart\-Wrenching Movies about World War 1 Everyone Should See
 
 I hope you consider watching movies about World War I on August 4th. This is the anniversary of the start of the so-called Great War - the war to end all wars. I think many of us are fairly ignorant about the First World War mainly because we have grown up with veterans of World War II, and there are many more movies about World War II than about World War I. Watching movies about World War I to commemorate the outbreak is an easy but worthy way to observe the occasion and remember those who made great sacrifice. 2016 is especially poignant as it is the centenary of the Battle of the Somme - the single bloodiest battle of the war.
 
@@ -24,7 +24,8 @@ Based on the 1991 novel by Pat Barker, Regeneration is a film that gives us an i
 
 ## 3. Flyboys (2006)
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 James Franco stars as the leader of a gang of new and fresh American flying recruits who volunteer for the French army just before the beginning of World War I. Full of bravado and Yankee swagger, the men become the country’s first fighter pilots and end up fighting a war that isn’t even theirs. Lots of impressive battle scenes and a sweeping score make you feel every single moment of emotion.
 
@@ -48,7 +49,8 @@ Directed by Richard Attenborough, Oh! What a Lovely War is a musical film that t
 
 ## 7. Lawrence of Arabia (1962)
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 Widely regarded as one of the greatest films of all time of any genre, Lawrence of Arabia stars Peter O’Toole as T.E. Lawrence and depicts his experiences on the Arabian Peninsula during World War I. It is interesting to see a film about the First World War that has scenery and locations different to the muddy trenches and French fields we are so used to, and the truly epic and sweeping feel of the film simply takes your breath away. An absolute classic.
 
@@ -56,18 +58,18 @@ Movies about the First World War are disturbing yet educational, emotional yet a
 
 ## Related Posts
 
-- [films made in canada](https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/)
-- [movies with one syllable titles](https://movies.allwomenstalk.com/movies-with-one-word-titles/)
 - [movies where actors really did it](https://movies.allwomenstalk.com/movies-featuring-real-life-related-actors/)
-- [movies about reporters](https://movies.allwomenstalk.com/insightful-movies-for-aspiring-journalists/)
-- [minimalist movie](https://movies.allwomenstalk.com/refashioned-re-envisaged-and-minimalist-movie-posters/)
-- [glamorous homes](https://movies.allwomenstalk.com/gorgeous-homes-in-movies-worth-envying/)
 - [are nick nolte and robert redford friends](https://movies.allwomenstalk.com/robert-redford-movies-that-prove-he-is-a-masterful-actor/)
-- [comedian movie on netflix](https://movies.allwomenstalk.com/quirky-comedies-on-netflix-for-movie-night/)
-- [robin williams height](https://movies.allwomenstalk.com/looking-forward-to-robin-williams-future-films/)
 - [popcorn fun facts](https://food.allwomenstalk.com/fun-popcorn-facts-for-your-next-movie-night/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
-- [7 Scintillating Civil War Movies ...](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
+- [glamorous homes](https://movies.allwomenstalk.com/gorgeous-homes-in-movies-worth-envying/)
+- [movies with one syllable titles](https://movies.allwomenstalk.com/movies-with-one-word-titles/)
+- [minimalist movie](https://movies.allwomenstalk.com/refashioned-re-envisaged-and-minimalist-movie-posters/)
+- [comedian movie on netflix](https://movies.allwomenstalk.com/quirky-comedies-on-netflix-for-movie-night/)
+- [movies about reporters](https://movies.allwomenstalk.com/insightful-movies-for-aspiring-journalists/)
+- [robin williams height](https://movies.allwomenstalk.com/looking-forward-to-robin-williams-future-films/)
+- [films made in canada](https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [7 Scintillating Civil War Movies](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
 
 ## Site Information
 

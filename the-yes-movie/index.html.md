@@ -1,9 +1,9 @@
 ---
 title: "The Yes Movie"
-description: "The Yes Movie Outrageous Conversions!!! 80 minute Dvd Interviews with 35 Millionaire Entrepreneurs Teaching you How to Become the Next Millionaire. Cast…"
+description: "The Yes Movie Outrageous Conversions!!! 80 minute Dvd Interviews with 35 Millionaire Entrepreneurs Teaching you How to Become the Next Millionaire."
 url: "https://movies.allwomenstalk.com/the-yes-movie/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
 # The Yes Movie
@@ -19,7 +19,7 @@ Check our great products that converse like crazy - A how to guide to make movie
 ## Related Posts
 
 - [5 Celebrity Couples Who Recently Said Yes!](https://wedding.allwomenstalk.com/5-celebrity-couples-who-recently-said-yes/)
-- [Finally a Chance to Be Discovered with Make'n Movi...](https://movies.allwomenstalk.com/finally-a-chance-to-be-discovered-with-maken-movies/)
+- [Finally a Chance to Be Discovered with Make'n Movies](https://movies.allwomenstalk.com/finally-a-chance-to-be-discovered-with-maken-movies/)
 - [YAY or NAY WEDNESDAY](https://allwomenstalk.com/yay-or-nay-wednesday-14/)
 - [My Life as a B-Movie](https://allwomenstalk.com/my-life-as-a-b-movie-2/)
 - [The B Movie Life, Part 2](https://allwomenstalk.com/the-b-movie-life-part-2/)

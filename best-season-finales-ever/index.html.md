@@ -1,12 +1,12 @@
 ---
-title: "8 Best Season Finales Ever ..."
-description: "Sons of Anarchy S2: “Na Trioblóidí”; Six Feet under, S5: “Everyone's Waiting”; Buffy the Vampire Slayer, S5: “the Gift”; Grey's Anatomy, S5: “Now or Never”"
+title: "8 Best Season Finales Ever"
+description: "For me, the best season finales leave you either happy as a clam, absolutely devastated, or horrified beyond all belief."
 url: "https://movies.allwomenstalk.com/best-season-finales-ever/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Best Season Finales Ever ...
+# 8 Best Season Finales Ever
 
 For me, the best season finales leave you either happy as a clam, absolutely devastated, or horrified beyond all belief. If they end the series in general (yes, I'm including those, but just a couple; sorry!), then you're not left wondering, you get closure. If it's a huge cliffhanger, then you're still on the edge of your seat when the show finally resumes and lets you know what happened. The point is, you're somehow emotionally involved – that's what makes a good finale. Now, bearing in mind that these are just my opinions of the best season finales ever aired, take a look and then give me your opinions in the comments! I'd love to hear what moves you!
 
@@ -46,18 +46,18 @@ These are the finales I still talk about, even though the shows are over or the 
 
 ## Related Posts
 
-- [7 Seriously Hilarious Sitcoms That We Can't Stop W...](https://7fun.net/seriously-hilarious-sitcoms-that-we-cant-stop-watching/)
-- [7 Plays That Should Be Brought Back to Broadway .....](https://movies.allwomenstalk.com/plays-that-should-be-brought-back-to-broadway/)
-- [7 Guests I Want at My after-life Dinner Party ...](https://paranormal.allwomenstalk.com/guests-i-want-at-my-after-life-dinner-party/)
+- [9 Cory Monteith Glee Moments We'll Never Forget](https://celebs.allwomenstalk.com/cory-monteith-glee-moments-well-never-forget/)
+- [7 Addictive TV Shows That Are Worth Watching](https://celebs.allwomenstalk.com/addictive-tv-shows-that-are-worth-watching/)
+- [7 Worst Throwbacks I Pray Never Come Back](https://fashion.allwomenstalk.com/worst-throwbacks-i-pray-never-come-back/)
 - [loreal paris color le stylo bottomless](https://movies.allwomenstalk.com/shows-that-i-could-watch-over-and-over-again/)
-- [7 Classic British Comedy Box Sets That Are Guarant...](https://bilbr.com/classic-british-comedy-box-sets-that-are-guaranteed-to-brighten-your-day/)
-- [7 Worst Throwbacks I Pray Never Come Back ...](https://fashion.allwomenstalk.com/worst-throwbacks-i-pray-never-come-back/)
-- [15 of the Weirdest Crushes You'll Ever Read ...](https://love.allwomenstalk.com/of-the-weirdest-crushes-youll-ever-read/)
-- [7 Addictive TV Shows That Are Worth Watching ...](https://celebs.allwomenstalk.com/addictive-tv-shows-that-are-worth-watching/)
-- [9 Cory Monteith Glee Moments We'll Never Forget .....](https://celebs.allwomenstalk.com/cory-monteith-glee-moments-well-never-forget/)
-- [7 Great Animated TV Series for Adults That Won't D...](https://movies.allwomenstalk.com/great-animated-tv-series-for-adults-that-wont-disappoint/)
-- [8 Best TV Shows of All Time ...](https://7fun.net/8-best-tv-shows-of-all-time/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [7 Plays That Should Be Brought Back to Broadway](https://movies.allwomenstalk.com/plays-that-should-be-brought-back-to-broadway/)
+- [7 Great Animated TV Series for Adults That Won't Disappoint](https://movies.allwomenstalk.com/great-animated-tv-series-for-adults-that-wont-disappoint/)
+- [7 Seriously Hilarious Sitcoms That We Can't Stop Watching](https://7fun.net/seriously-hilarious-sitcoms-that-we-cant-stop-watching/)
+- [15 of the Weirdest Crushes You'll Ever Read](https://love.allwomenstalk.com/of-the-weirdest-crushes-youll-ever-read/)
+- [7 Classic British Comedy Box Sets That Are Guaranteed to Brighten Your Day](https://bilbr.com/classic-british-comedy-box-sets-that-are-guaranteed-to-brighten-your-day/)
+- [7 Guests I Want at My after-life Dinner Party](https://paranormal.allwomenstalk.com/guests-i-want-at-my-after-life-dinner-party/)
+- [8 Best TV Shows of All Time](https://7fun.net/8-best-tv-shows-of-all-time/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Best Reruns to Watch when You Get Home from School ..."
-description: "Boy Meets World; The Fresh Prince of Bel-Air; Full House; Saved by the Bell; Sabrina, the Teenage Witch"
+title: "7 Best Reruns to Watch when You Get Home from School"
+description: "Everybody has their own list of best reruns to watch when they get home from a long day at school."
 url: "https://movies.allwomenstalk.com/best-reruns-to-watch-when-you-get-home-from-school/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Best Reruns to Watch when You Get Home from School ...
+# 7 Best Reruns to Watch when You Get Home from School
 
 Everybody has their own list of best reruns to watch when they get home from a long day at school. When you get home from school, who doesn’t like to kick back and relax with some good reruns before they start their homework? Everyone may have different TV shows on their rerun list, but there are some shows people can agree on. Here are seven of the best reruns to watch after school.
 
@@ -45,15 +45,15 @@ I don’t go to school anymore, but now I want to watch all of these shows anywa
 - [top chef: just desserts scandal](https://movies.allwomenstalk.com/fab-competition-tv-shows-that-are-amazing-to-watch/)
 - [shows that went on too long](https://money.allwomenstalk.com/shows-that-lasted-way-too-long/)
 - [anonymous acts of kindness](https://lifestyle.allwomenstalk.com/random-acts-of-kindness-2/)
-- [videos of funny pranks](https://lifestyle.allwomenstalk.com/funny-youtube-pranks-thatll-surely-make-you-smile/)
-- [mysteries of the mayans](https://travel.allwomenstalk.com/mysteries-of-the-mayans-revealed/)
 - [most annoying characters](https://celebs.allwomenstalk.com/most-annoying-tv-characters/)
-- [felicia day chris hardwick](https://lifestyle.allwomenstalk.com/great-youtube-shows/)
 - [childhood tv programmes](https://movies.allwomenstalk.com/childhood-tv-shows-they-should-bring-back/)
 - [sudden dance in public](https://lifestyle.allwomenstalk.com/spectacular-dancing-flash-mobs/)
+- [mysteries of the mayans](https://travel.allwomenstalk.com/mysteries-of-the-mayans-revealed/)
+- [felicia day chris hardwick](https://lifestyle.allwomenstalk.com/great-youtube-shows/)
+- [videos of funny pranks](https://lifestyle.allwomenstalk.com/funny-youtube-pranks-thatll-surely-make-you-smile/)
 - [top 10 worst series finales](https://movies.allwomenstalk.com/worst-tv-series-finales-that-should-be-changed/)
-- [My 7 Favourite Cartoons ...](https://movies.allwomenstalk.com/my-favourite-cartoons/)
-- [Top 7 after School Activities to Take Part in ...](https://allwomenstalk.com/top-7-after-school-activities-to-take-part-in/)
+- [My 7 Favourite Cartoons](https://movies.allwomenstalk.com/my-favourite-cartoons/)
+- [Top 7 after School Activities to Take Part in](https://allwomenstalk.com/top-7-after-school-activities-to-take-part-in/)
 
 ## Site Information
 

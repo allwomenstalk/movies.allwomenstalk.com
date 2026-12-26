@@ -1,12 +1,12 @@
 ---
-title: "9 Great Disaster Movies ..."
-description: "Titanic; Deep Impact; Jurassic Park; Backdraft; War of the Worlds"
+title: "9 Great Disaster Movies"
+description: "Whether you are a sucker for romance or love to embrace a horror movie, everybody can appreciate a good disaster movie when they see one: from hunky…"
 url: "https://movies.allwomenstalk.com/great-disaster-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 9 Great Disaster Movies ...
+# 9 Great Disaster Movies
 
 Whether you are a sucker for romance or love to embrace a horror movie, everybody can appreciate a good disaster movie when they see one: from hunky Bruce Willis in yet another sweaty vest, to delicate Kate Winslet’s love for her Romeo, there is something in the blood of girls that makes us love to snuggle down into a blanket with some popcorn and watch a good disaster movie. Here, especially for you ladies, are my top 9 great disaster movies of all time…
 
@@ -53,17 +53,17 @@ Top Photo Credit: [data.whicdn.com](http://data.whicdn.com/images/10779350/cold-
 ## Related Posts
 
 - [film word](https://movies.allwomenstalk.com/favourite-four-word-film-reviews/)
-- [9 Comedies to Watch before You Die ...](https://7fun.net/comedies-to-watch-before-you-die/)
+- [9 Comedies to Watch before You Die](https://7fun.net/comedies-to-watch-before-you-die/)
 - [harry potter food scenes](https://movies.allwomenstalk.com/memorable-and-tasty-food-scenes-in-a-movie/)
-- [my all time favorite movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
-- [romantic movie ever](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
-- [7 Scintillating Civil War Movies ...](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
 - [good movie trilogies](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
-- [9 Iconic Roles in the Movies ...](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
+- [romantic movie ever](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [my all time favorite movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [7 Scintillating Civil War Movies](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [9 Iconic Roles in the Movies](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
 
 ## Site Information
 

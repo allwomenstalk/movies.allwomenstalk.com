@@ -1,12 +1,12 @@
 ---
-title: "9 Sensational Queen Latifah Movies Worth Watching over and over ..."
-description: "Bringing down the House; The Secret Life of Bees; Beauty Shop; Last Holiday; Hairspray"
+title: "9 Sensational Queen Latifah Movies Worth Watching over and over"
+description: "Queen Latifah movies are among my favorites, because this woman really is royalty. She is a goddess."
 url: "https://movies.allwomenstalk.com/sensational-queen-latifah-movies-worth-watching-over-and-over/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 9 Sensational Queen Latifah Movies Worth Watching over and over ...
+# 9 Sensational Queen Latifah Movies Worth Watching over and over
 
 Queen Latifah movies are among my favorites, because this woman really is royalty. She is a goddess. Gorgeous, funny, able to move seamlessly between drama and comedy, perfectly skilled at finding the balance between family-friendly laughs and risque humor … I kind of aspire to be like the Queen. Most of her movies are comedies, true, but that doesn't matter – she's a funny lady! If you haven't yet seen these Queen Latifah movies, I bet you'll soon be watching them over and over again.
 
@@ -48,13 +48,15 @@ I did not expect to like the remake of Steel Magnolias either, because I believe
 
 ## 7. Chicago
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 There is not a thing I don't love about this decadent, gorgeous film, from the cast to the costumes to the soundtrack. Catherine Zeta-Jones and Renee Zellweger were both highlights for me, but the Queen as Matron Mama Morton was it. She made the movie for me, just because she steals every scene she's in, without fail. And again, that exuberance – you just can't love a movie where she's determined to shine!
 
 ## 8. Scary Movie 3
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 I know, I know, I know. This is an awful movie – but Queen Latifah is excellent in it. Aunt ShaNeequa is a play on The Oracle, which is hilarious; married to Morpheus, played by the fabulous Eddie Griffin, she's even better. It's the mockery of that video tape in The Ring that leaves me laughing my ass off, though – she beats that woman down! “I – I saw that comin'!”
 
@@ -68,18 +70,18 @@ Queen Latifah is sort of just the bee's knees. She makes me laugh so much that e
 
 ## Related Posts
 
-- [best chemistry on screen](https://movies.allwomenstalk.com/fabulous-on-screen-couples-with-the-best-chemistry/)
+- [best audrey hepburn film](https://movies.allwomenstalk.com/of-audrey-hepburns-greatest-films/)
 - [controversial movies of all time](https://movies.allwomenstalk.com/movies-that-were-controversial-in-their-time-but-deserve-to-be-admired-today/)
+- [teenage girl shows](https://movies.allwomenstalk.com/tv-shows-for-teenage-girls-to-binge-watch-on-netflix/)
 - [best movies early 2000s](https://movies.allwomenstalk.com/top-movies-of-the-early-2000s/)
-- [hardx upcoming](https://movies.allwomenstalk.com/upcoming-sequels-and-prequels-releasing-in/)
 - [danny masterson roseanne](https://movies.allwomenstalk.com/of-my-favorite-tv-and-movie-cast-reunions/)
 - [chick flick actresses](https://movies.allwomenstalk.com/must-see-90s-chick-flicks/)
 - [edge of seat horror movies](https://movies.allwomenstalk.com/scary-movies-that-will-keep-you-on-the-edge-of-your-seat/)
+- [hardx upcoming](https://movies.allwomenstalk.com/upcoming-sequels-and-prequels-releasing-in/)
 - [best mother and daughter movies](https://movies.allwomenstalk.com/great-movies-about-mother-daughter-relationships-to-enjoy-with-your-mom/)
-- [teenage girl shows](https://movies.allwomenstalk.com/tv-shows-for-teenage-girls-to-binge-watch-on-netflix/)
-- [best audrey hepburn film](https://movies.allwomenstalk.com/of-audrey-hepburns-greatest-films/)
-- [9 Female Movie Superheroes ...](https://movies.allwomenstalk.com/female-movie-superheroes/)
-- [9 Iconic Roles in the Movies ...](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
+- [best chemistry on screen](https://movies.allwomenstalk.com/fabulous-on-screen-couples-with-the-best-chemistry/)
+- [9 Female Movie Superheroes](https://movies.allwomenstalk.com/female-movie-superheroes/)
+- [9 Iconic Roles in the Movies](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
 
 ## Site Information
 

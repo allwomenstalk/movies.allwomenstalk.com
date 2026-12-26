@@ -1,12 +1,12 @@
 ---
-title: "History Buffs Need to See These Netflix Period Pieces ..."
-description: "Miss Fisher's Murder Mysteries; Grand Hotel; The Paradise; Land Girls; The Bletchley Circle"
+title: "History Buffs Need to See These Netflix Period Pieces"
+description: "There's something amazing about historical dramas."
 url: "https://movies.allwomenstalk.com/history-buffs-need-to-see-these-netflix-period-pieces/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# History Buffs Need to See These Netflix Period Pieces ...
+# History Buffs Need to See These Netflix Period Pieces
 
 There's something amazing about historical dramas. They whisk you away to a different world-which is exactly what you want your binge Netflix days to do for you, right? But not all period pieces are created equal. Here's a list of the best ones to add to your Netflix queue!
 
@@ -42,18 +42,18 @@ I love finding new period pieces to obsess over, so if you have any more recomme
 
 ## Related Posts
 
-- [Hilarious Explanations of Your Favorite Films ...](https://movies.allwomenstalk.com/hilarious-explanations-of-your-favorite-films/)
-- [Movies Based on True Stories Hitting Theaters in 2...](https://movies.allwomenstalk.com/movies-based-on-true-stories-hitting-theatres-in/)
-- [7 Movies Made by Women That You Should See This Su...](https://movies.allwomenstalk.com/movies-made-by-women-that-you-should-see-this-summer/)
-- [7 Quintessential Summer Movies That Celebrate the ...](https://movies.allwomenstalk.com/quintessential-summer-movies-that-celebrate-the-season/)
+- [Hilarious Explanations of Your Favorite Films](https://movies.allwomenstalk.com/hilarious-explanations-of-your-favorite-films/)
+- [Movies Based on True Stories Hitting Theaters in 2017](https://movies.allwomenstalk.com/movies-based-on-true-stories-hitting-theatres-in/)
+- [Movies You and Your BFF Need to Watch This Weekend](https://7fun.net/movies-to-watch-with-your-bffs-this-weekend/)
+- [loreal paris color riche le stylo shadow eternal sunshine](https://movies.allwomenstalk.com/romcoms-that-dont-insult-your-intelligence/)
+- [Movies for Girls Who Just Need a Good Cry Fest](https://bilbr.com/movies-that-will-jerk-more-tears-than-cutting-an-onion/)
 - [elise rainier and lorraine warren](https://movies.allwomenstalk.com/horror-fanatics-will-love-these-movies/)
-- [Movies That Comic Book Lovers Cannot Miss in 2016/...](https://bilbr.com/movies-that-comic-book-lovers-cannot-miss-in-20162017/)
-- [Movies You and Your BFF Need to Watch This Weekend...](https://7fun.net/movies-to-watch-with-your-bffs-this-weekend/)
-- [Movies for Girls Who Just Need a Good Cry Fest ...](https://bilbr.com/movies-that-will-jerk-more-tears-than-cutting-an-onion/)
-- [10 Great Movies Any Young Adult Can Relate to in L...](https://bilbr.com/great-movies-young-adults-can-relate-to/)
-- [loreal paris color riche le stylo shadow eternal s...](https://movies.allwomenstalk.com/romcoms-that-dont-insult-your-intelligence/)
-- [9 Black and White Flicks You Should See ...](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
-- [8 Top Historical Movies ...](https://movies.allwomenstalk.com/top-historical-movies/)
+- [7 Movies Made by Women That You Should See This Summer](https://movies.allwomenstalk.com/movies-made-by-women-that-you-should-see-this-summer/)
+- [10 Great Movies Any Young Adult Can Relate to in Life](https://bilbr.com/great-movies-young-adults-can-relate-to/)
+- [Movies That Comic Book Lovers Cannot Miss in 2016/2017](https://bilbr.com/movies-that-comic-book-lovers-cannot-miss-in-20162017/)
+- [7 Quintessential Summer Movies That Celebrate the Season](https://movies.allwomenstalk.com/quintessential-summer-movies-that-celebrate-the-season/)
+- [9 Black and White Flicks You Should See](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
+- [8 Top Historical Movies](https://movies.allwomenstalk.com/top-historical-movies/)
 
 ## Site Information
 

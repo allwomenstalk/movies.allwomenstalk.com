@@ -1,12 +1,12 @@
 ---
-title: "My 7 Favourite Cartoons ..."
-description: "Wile E Coyote; Hong Kong Phooey; Batfink; Roobarb; Dangermouse"
+title: "My 7 Favourite Cartoons"
+description: "I love cartoons and some of my favourite cartoons that I watched when I was younger have stuck so well in my memory."
 url: "https://movies.allwomenstalk.com/my-favourite-cartoons/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# My 7 Favourite Cartoons ...
+# My 7 Favourite Cartoons
 
 I love cartoons and some of my favourite cartoons that I watched when I was younger have stuck so well in my memory. In fact, to this day I can still even sing the theme tunes. That may make me sad but can anyone really complain about something designed to make the world laugh? Here are my 7 favourite cartoons; I hope you enjoy them as well!.
 
@@ -36,26 +36,28 @@ The vegetarian Vampire Duck -- who came up with these ideas? He lived in Transyl
 
 ## 7. Bagpuss
 
+_
+
 Bagpuss was a fat saggy cloth cat who lived in a curiosity shop window. When he woke up the shop came to life, including the iconic mice from the marvellous mechanical mouse organ. Sublime! Ok, not really a cartoon in the strictest sense but I just couldn't leave him off my list.
 
 I really struggled to choose my 7 favourite cartoons, but I enjoyed checking out all the kids’ channels on satellite. Talk about a trip down memory lane! What’s your favourite?
 
-Top Photo Credit: _unconfirmedbreakingnews.com_
+Top Photo Credit: unconfirmedbreakingnews.com_
 
 ## Related Posts
 
-- [8 Best TV Shows of All Time ...](https://7fun.net/8-best-tv-shows-of-all-time/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
-- [7 Ghost Stories Supposedly Proven ...](https://paranormal.allwomenstalk.com/ghost-stories-supposedly-proven/)
-- [7 Reasons the Batman Franchise is Disappointing .....](https://movies.allwomenstalk.com/reasons-the-batman-franchise-is-disappointing/)
-- [7 of My Favorite on-Screen Villains ...](https://bilbr.com/7-of-my-favorite-on-screen-villains/)
-- [7 Non-English TV Series That Used to Be Popular .....](https://movies.allwomenstalk.com/non-english-tv-series-that-used-to-be-popular/)
+- [7 of My Favorite on-Screen Villains](https://bilbr.com/7-of-my-favorite-on-screen-villains/)
+- [7 Ghost Stories Supposedly Proven](https://paranormal.allwomenstalk.com/ghost-stories-supposedly-proven/)
 - [psychological thrillers movies](https://movies.allwomenstalk.com/pulsating-psychological-thrillers/)
-- [7 Hauntings in Salem, MA ...](https://paranormal.allwomenstalk.com/hauntings-in-salem-ma/)
-- [characters with glasses in harry potter](https://movies.allwomenstalk.com/minor-harry-potter-characters/)
+- [8 Best TV Shows of All Time](https://7fun.net/8-best-tv-shows-of-all-time/)
 - [iconic superheroes](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
-- [7 Clean Cartoons That Your 5 Year Old Can Watch .....](https://parenting.allwomenstalk.com/7-clean-cartoons-that-your-5-year-old-can-watch/)
-- [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [7 Hauntings in Salem, MA](https://paranormal.allwomenstalk.com/hauntings-in-salem-ma/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [characters with glasses in harry potter](https://movies.allwomenstalk.com/minor-harry-potter-characters/)
+- [7 Non-English TV Series That Used to Be Popular](https://movies.allwomenstalk.com/non-english-tv-series-that-used-to-be-popular/)
+- [7 Reasons the Batman Franchise is Disappointing](https://movies.allwomenstalk.com/reasons-the-batman-franchise-is-disappointing/)
+- [7 Clean Cartoons That Your 5 Year Old Can Watch](https://parenting.allwomenstalk.com/7-clean-cartoons-that-your-5-year-old-can-watch/)
+- [My 7 All-time Favorite Movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Holiday Movies about Family to Make a Tradition to Watch Every Year ..."
-description: "The Family Stone; Happy Christmas; A Merry Friggin’ Christmas; The Godfather; Love, Actually"
+title: "Holiday Movies about Family to Make a Tradition to Watch Every Year"
+description: "Holiday movies about family are not exactly few and far between."
 url: "https://movies.allwomenstalk.com/holiday-movies-about-family-to-make-a-tradition-every-year/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Holiday Movies about Family to Make a Tradition to Watch Every Year ...
+# Holiday Movies about Family to Make a Tradition to Watch Every Year
 
 Holiday movies about family are not exactly few and far between. The holidays are all about family, making holiday movies about family a basic essential during the Christmas season. Whether you’re looking for movies to watch with your adult siblings, or movies to watch with kids, there is something on this list that you can watch with every member of your family, and you may just find yourself relating to all of them a little more than you expected!
 
@@ -42,18 +42,18 @@ What’s your favorite holiday movie about family? Let me know in the comments w
 
 ## Related Posts
 
+- [classic christmas claymation movies](https://movies.allwomenstalk.com/classic-christmas-movies-to-watch-this-season/)
+- [films by john hughes](https://movies.allwomenstalk.com/of-the-best-john-hughes-movies/)
+- [harry potter map easter egg](https://movies.allwomenstalk.com/easter-eggs-you-never-noticed-in-your-favorite-movies/)
+- [books that became musicals](https://music.allwomenstalk.com/musicals-based-on-novels/)
+- [highlander rotten tomatoes](https://movies.allwomenstalk.com/movies-that-became-a-tv-series/)
+- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
 - [most iconic movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-i/)
 - [great movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-ii/)
-- [classic christmas claymation movies](https://movies.allwomenstalk.com/classic-christmas-movies-to-watch-this-season/)
-- [ravenous rotten tomatoes](https://movies.allwomenstalk.com/worst-comic-book-movies-of-all-time/)
-- [films by john hughes](https://movies.allwomenstalk.com/of-the-best-john-hughes-movies/)
-- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
-- [books that became musicals](https://music.allwomenstalk.com/musicals-based-on-novels/)
-- [harry potter map easter egg](https://movies.allwomenstalk.com/easter-eggs-you-never-noticed-in-your-favorite-movies/)
 - [movies with confusing endings](https://movies.allwomenstalk.com/movies-ruined-by-uncanny-endings/)
-- [highlander rotten tomatoes](https://movies.allwomenstalk.com/movies-that-became-a-tv-series/)
-- [5 Must See Movies This Thanksgiving Weekend ...](https://allwomenstalk.com/5-must-see-movies-this-thanksgiving-weekend/)
-- [8 Great Movies to Watch with Your Mom ...](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
+- [ravenous rotten tomatoes](https://movies.allwomenstalk.com/worst-comic-book-movies-of-all-time/)
+- [5 Must See Movies This Thanksgiving Weekend](https://allwomenstalk.com/5-must-see-movies-this-thanksgiving-weekend/)
+- [8 Great Movies to Watch with Your Mom](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
 
 ## Site Information
 

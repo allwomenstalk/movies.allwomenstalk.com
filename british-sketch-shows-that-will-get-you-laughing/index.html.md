@@ -1,12 +1,12 @@
 ---
-title: "7 British Sketch Shows That Will Get You Laughing ..."
-description: "Little Britain; Smack the Pony; Goodness Gracious Me; French and Saunders; Not the Nine O Clock News"
+title: "7 British Sketch Shows That Will Get You Laughing"
+description: "Thanks to UK Gold and Dave TV channels, I’ve been able to watch British sketch shows that were made before I was even born!"
 url: "https://movies.allwomenstalk.com/british-sketch-shows-that-will-get-you-laughing/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 British Sketch Shows That Will Get You Laughing ...
+# 7 British Sketch Shows That Will Get You Laughing
 
 Thanks to UK Gold and Dave TV channels, I’ve been able to watch British sketch shows that were made before I was even born! Good comedy should be timeless but I have definitely found that some comedy is actually of its time and can give someone who didn’t live in the era it was made some insight into those times. At least, studying history is my excuse for binge watching some of these British sketch shows.
 
@@ -42,18 +42,18 @@ There are so many British sketch shows you can catch on YK TV, American cable, N
 
 ## Related Posts
 
-- [17 cartoons not for children](https://movies.allwomenstalk.com/great-cartoons-that-are-not-for-kids/)
-- [girl meets world free online](https://movies.allwomenstalk.com/ways-girl-meets-world-is-living-up-to-boy-meets-world/)
-- [shonda rhimes how to get away](https://movies.allwomenstalk.com/shonda-rhimes-hot-cast-teaches-us-how-to-get-away-with-murder/)
-- [robin williams sad movies](https://movies.allwomenstalk.com/most-memorable-characters-played-by-robin-williams/)
-- [which of celestina's biggest hits speaks to you th...](https://lifestyle.allwomenstalk.com/fresh-harry-potter-news-finally/)
 - [funny french commercials](https://movies.allwomenstalk.com/strangest-tv-commercials-to-ever-exist/)
-- [andrew davies: rewriting the classics](https://movies.allwomenstalk.com/excellent-adaptations-by-andrew-davies/)
-- [improv everywhere](https://funny.allwomenstalk.com/improv-everywhere-missions-that-caused-scenes/)
 - [old disney cartoons shows](https://movies.allwomenstalk.com/old-disney-tv-shows-that-i-wish-came-back/)
+- [girl meets world free online](https://movies.allwomenstalk.com/ways-girl-meets-world-is-living-up-to-boy-meets-world/)
+- [andrew davies: rewriting the classics](https://movies.allwomenstalk.com/excellent-adaptations-by-andrew-davies/)
+- [17 cartoons not for children](https://movies.allwomenstalk.com/great-cartoons-that-are-not-for-kids/)
 - [high iq tv series](https://movies.allwomenstalk.com/tv-shows-that-will-make-you-smarter/)
-- [7 Funny Jokes ...](https://allwomenstalk.com/7-funny-jokes/)
-- [7 Amazing Satirists ...](https://allwomenstalk.com/7-amazing-satirists/)
+- [robin williams sad movies](https://movies.allwomenstalk.com/most-memorable-characters-played-by-robin-williams/)
+- [which of celestina's biggest hits speaks to you the most](https://lifestyle.allwomenstalk.com/fresh-harry-potter-news-finally/)
+- [shonda rhimes how to get away](https://movies.allwomenstalk.com/shonda-rhimes-hot-cast-teaches-us-how-to-get-away-with-murder/)
+- [improv everywhere](https://funny.allwomenstalk.com/improv-everywhere-missions-that-caused-scenes/)
+- [7 Funny Jokes](https://allwomenstalk.com/7-funny-jokes/)
+- [7 Amazing Satirists](https://allwomenstalk.com/7-amazing-satirists/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Most Awesome John Waters Movies ..."
-description: "Serial Mom; Polyester; A Dirty Shame; Female Trouble; Cecil B Demented"
+title: "7 Most Awesome John Waters Movies"
+description: "Have you ever caught any of John Waters movies? For four decades, he's been producing shockingly hilarious movies that no other filmmaker can equal."
 url: "https://movies.allwomenstalk.com/most-awesome-john-waters-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Most Awesome John Waters Movies ...
+# 7 Most Awesome John Waters Movies
 
 Have you ever caught any of John Waters movies? For four decades, he's been producing shockingly hilarious movies that no other filmmaker can equal. Although his later movies have been more mainstream, there's still a gleefully subversive streak in them. And we should thank him for introducing the wonderful Divine to the world. Here are some of the most awesome John Waters movies you should see: …
 
@@ -43,17 +43,17 @@ So whether your tastes run to gross-out movies or something that pokes fun at ma
 ## Related Posts
 
 - [watch mr krueger's christmas](https://movies.allwomenstalk.com/christmas-movies-to-watch-with-your-children/)
-- [Last Call! These 65 Movies & Shows Will Disappear ...](https://movies.allwomenstalk.com/last-call-these-movies-shows-will-disappear-from-netflix-on-new-years-day/)
-- [7 Movies to Satisfy Your Wanderlust ...](https://movies.allwomenstalk.com/movies-to-satisfy-your-wanderlust/)
-- [The Best Movies to Watch after a Breakup ...](https://movies.allwomenstalk.com/best-movies-to-watch-after-a-breakup-2/)
-- [7 Fantastic Movies about Dance ...](https://movies.allwomenstalk.com/fantastic-movies-about-dance/)
-- [7 Recent Movies to Rent to Prevent Boredom ...](https://movies.allwomenstalk.com/recent-movies-to-rent-this-winter-to-prevent-boredom/)
-- [15 Movies to Look Forward to in 2015 ...](https://bilbr.com/movies-to-look-forward-to-in/)
+- [Last Call! These 65 Movies & Shows Will Disappear from Netflix on New Year's Day!](https://movies.allwomenstalk.com/last-call-these-movies-shows-will-disappear-from-netflix-on-new-years-day/)
+- [7 Movies to Satisfy Your Wanderlust](https://movies.allwomenstalk.com/movies-to-satisfy-your-wanderlust/)
+- [The Best Movies to Watch after a Breakup](https://movies.allwomenstalk.com/best-movies-to-watch-after-a-breakup-2/)
+- [7 Fantastic Movies about Dance](https://movies.allwomenstalk.com/fantastic-movies-about-dance/)
+- [7 Recent Movies to Rent to Prevent Boredom](https://movies.allwomenstalk.com/recent-movies-to-rent-this-winter-to-prevent-boredom/)
+- [15 Movies to Look Forward to in 2015](https://bilbr.com/movies-to-look-forward-to-in/)
+- [7 Classic Movies to Pull Style Inspiration from](https://movies.allwomenstalk.com/classic-movies-to-pull-style-inspiration-from/)
+- [7 Horror Films You Should Not Watch Alone](https://7fun.net/horror-films-you-should-not-watch-alone/)
 - [honest trailers](https://movies.allwomenstalk.com/honest-movie-trailers-thatll-have-you-on-the-ground-laughing/)
-- [7 Horror Films You Should Not Watch Alone ...](https://7fun.net/horror-films-you-should-not-watch-alone/)
-- [7 Classic Movies to Pull Style Inspiration from .....](https://movies.allwomenstalk.com/classic-movies-to-pull-style-inspiration-from/)
-- [7 Best Monster Movies ...](https://movies.allwomenstalk.com/7-best-monster-movies/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [7 Best Monster Movies](https://movies.allwomenstalk.com/7-best-monster-movies/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

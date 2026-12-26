@@ -1,12 +1,12 @@
 ---
-title: "Foodies Will Find These Food Documentaries Fascinating ..."
-description: "Food Inc; Jiru Dreams of Sushi; Cooked; The French Chef; Supersize Me"
+title: "Foodies Will Find These Food Documentaries Fascinating"
+description: "I won't lie-I'm a bit obsessed with food. I love learning about food history, science, and culture."
 url: "https://movies.allwomenstalk.com/foodies-will-find-these-food-documentaries-fascinating/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Foodies Will Find These Food Documentaries Fascinating ...
+# Foodies Will Find These Food Documentaries Fascinating
 
 I won't lie-I'm a bit obsessed with food. I love learning about food history, science, and culture. I love art and literature about food. So, naturally, I also love watching food documentaries! If you're a foodie like me, I'm sure you'll eat these films right up!
 
@@ -42,18 +42,18 @@ Did any of these delectable documentaries whet your appetite? Or do you have som
 
 ## Related Posts
 
-- [Awesome Benefits of Meal Subscription Boxes for Gi...](https://diet.allwomenstalk.com/reasons-meal-subscription-plans-may-work-for-you/)
-- [lettuce wraps carbs](https://diet.allwomenstalk.com/delicious-lettuce-wraps-for-girls-who-are-skipping-the-carbs/)
-- [grilled cheese comedian](https://food.allwomenstalk.com/mouthwatering-recipes-that-will-make-your-grilled-cheese-legendary/)
-- [Stupid Proof 🧀 Hacks for Girls Who Are on a Diet ...](https://weightloss.allwomenstalk.com/stupid-proof-hacks-for-girls-who-are-on-a-diet-but-cant-cook/)
-- [133 Food-spirations to Jumpstart Your Taste Buds ....](https://food.allwomenstalk.com/food-spirations-to-jumpstart-your-taste-buds/)
-- [Foil-Wrapped Recipes All Campers Will Love ...](https://food.allwomenstalk.com/foil-wrapped-recipes-all-campers-will-love/)
-- [intricate pictures](https://food.allwomenstalk.com/intricate-pictures-to-show-food-art-exists/)
-- [Easy Tricks That Will Make Your Food Taste beyond ...](https://food.allwomenstalk.com/easy-tricks-that-will-make-your-food-taste-beyond-heaven-every-time/)
-- [pan seared chicken pasta sci fi](https://food.allwomenstalk.com/one-pot-meals-for-fall-for-girls-who-hate-doing-the-dishes/)
 - [palate-pleasing meaning](https://food.allwomenstalk.com/palate-pleasing-recipes-that-pbj-lovers-will-love/)
-- [Food: Broaden Your Culinary Experience ...](https://allwomenstalk.com/food-broaden-your-culinary-experience/)
-- [20 Delectable Cuisines of the World to Tickle Your...](https://food.allwomenstalk.com/cuisines-of-the-world/)
+- [lettuce wraps carbs](https://diet.allwomenstalk.com/delicious-lettuce-wraps-for-girls-who-are-skipping-the-carbs/)
+- [Awesome Benefits of Meal Subscription Boxes for Girls Who Hate Cooking](https://diet.allwomenstalk.com/reasons-meal-subscription-plans-may-work-for-you/)
+- [Foil-Wrapped Recipes All Campers Will Love](https://food.allwomenstalk.com/foil-wrapped-recipes-all-campers-will-love/)
+- [grilled cheese comedian](https://food.allwomenstalk.com/mouthwatering-recipes-that-will-make-your-grilled-cheese-legendary/)
+- [pan seared chicken pasta sci fi](https://food.allwomenstalk.com/one-pot-meals-for-fall-for-girls-who-hate-doing-the-dishes/)
+- [intricate pictures](https://food.allwomenstalk.com/intricate-pictures-to-show-food-art-exists/)
+- [Easy Tricks That Will Make Your Food Taste beyond Heaven Every Time](https://food.allwomenstalk.com/easy-tricks-that-will-make-your-food-taste-beyond-heaven-every-time/)
+- [Stupid Proof 🧀 Hacks for Girls Who Are on a Diet but Can't Cook](https://weightloss.allwomenstalk.com/stupid-proof-hacks-for-girls-who-are-on-a-diet-but-cant-cook/)
+- [133 Food-spirations to Jumpstart Your Taste Buds](https://food.allwomenstalk.com/food-spirations-to-jumpstart-your-taste-buds/)
+- [Food: Broaden Your Culinary Experience](https://allwomenstalk.com/food-broaden-your-culinary-experience/)
+- [20 Delectable Cuisines of the World to Tickle Your Taste Buds](https://food.allwomenstalk.com/cuisines-of-the-world/)
 
 ## Site Information
 

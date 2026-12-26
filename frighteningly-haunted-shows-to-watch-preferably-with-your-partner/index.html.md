@@ -1,12 +1,12 @@
 ---
-title: "7 Frighteningly Haunted Shows to Watch Preferably with Your Partner ..."
-description: "American Horror Story; The Walking Dead; American Gothic; A Haunting; Masters of Horror"
+title: "7 Frighteningly Haunted Shows to Watch Preferably with Your Partner"
+description: "It's almost Halloween and with Halloween comes some of the best haunted shows to watch right now."
 url: "https://movies.allwomenstalk.com/frighteningly-haunted-shows-to-watch-preferably-with-your-partner/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Frighteningly Haunted Shows to Watch Preferably with Your Partner ...
+# 7 Frighteningly Haunted Shows to Watch Preferably with Your Partner
 
 It's almost Halloween and with Halloween comes some of the best haunted shows to watch right now. If you've been dying to be a little scared, to grab onto your partner's arm and hide your eyes – this is the list for you! I've got the top 7 haunted shows to watch right now! While some of them might not be around anymore, that's okay – Netflix is there for a reason. So, you ready to see what you should be watching for Halloween?
 
@@ -42,18 +42,18 @@ Now that you know all about some of the best haunted TV shows out there, which o
 
 ## Related Posts
 
-- [7 Ways to Decorate Pumpkins for a Creative Hallowe...](https://diy.allwomenstalk.com/ways-to-decorate-pumpkins-for-a-creative-halloween/)
-- [7 Best Supernatural Episodes to Get Your Spook on ...](https://movies.allwomenstalk.com/best-supernatural-episodes-to-get-your-spook-on/)
-- [7 Crazy Scary Urban Legends That Are Perfect for H...](https://paranormal.allwomenstalk.com/crazy-scary-urban-legends-that-are-perfect-for-halloween/)
-- [7 Halloween Festivals to Attend Instead of Celebra...](https://travel.allwomenstalk.com/halloween-festivals-to-attend-instead-of-celebrating-at-home/)
-- [7 Most Exciting Things about Halloween ...](https://paranormal.allwomenstalk.com/most-exciting-things-about-halloween/)
-- [7 Interesting Facts about Halloween That Will Blow...](https://lifestyle.allwomenstalk.com/interesting-facts-about-halloween-that-will-blow-your-mind/)
-- [7 Fun and Healthy Halloween Recipes to Make for Yo...](https://eatial.com/fun-and-healthy-halloween-recipes-to-make-for-yourself-and-your-guests/)
+- [7 Halloween Festivals to Attend Instead of Celebrating at Home](https://travel.allwomenstalk.com/halloween-festivals-to-attend-instead-of-celebrating-at-home/)
+- [7 Crazy Scary Urban Legends That Are Perfect for Halloween](https://paranormal.allwomenstalk.com/crazy-scary-urban-legends-that-are-perfect-for-halloween/)
+- [7 Fun and Healthy Halloween Recipes to Make for Yourself and Your Guests](https://eatial.com/fun-and-healthy-halloween-recipes-to-make-for-yourself-and-your-guests/)
+- [7 Interesting Facts about Halloween That Will Blow Your Mind](https://lifestyle.allwomenstalk.com/interesting-facts-about-halloween-that-will-blow-your-mind/)
+- [7 Most Exciting Things about Halloween](https://paranormal.allwomenstalk.com/most-exciting-things-about-halloween/)
+- [7 Best Halloween Movies from Your Childhood You Miss](https://movies.allwomenstalk.com/best-halloween-movies-from-your-childhood-you-miss/)
+- [9 Ways to Decorate for Halloween That You'll Have so Much Fun with](https://lifestyle.allwomenstalk.com/cute-and-simple-ways-to-decorate-for-halloween-that-youll-have-so-much-fun-with/)
+- [7 Ways to Decorate Pumpkins for a Creative Halloween](https://diy.allwomenstalk.com/ways-to-decorate-pumpkins-for-a-creative-halloween/)
 - [delmont hotel las vegas murders](https://paranormal.allwomenstalk.com/horrifying-halloween-attractions-to-go-through-this-year/)
-- [7 Best Halloween Movies from Your Childhood You Mi...](https://movies.allwomenstalk.com/best-halloween-movies-from-your-childhood-you-miss/)
-- [9 Ways to Decorate for Halloween That You'll Have ...](https://lifestyle.allwomenstalk.com/cute-and-simple-ways-to-decorate-for-halloween-that-youll-have-so-much-fun-with/)
-- [7 TV Shows to Watch with Your Boyfriend ...](https://movies.allwomenstalk.com/tv-shows-to-watch-with-your-boyfriend/)
-- [7 Shows to Watch with Your Family ...](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
+- [7 Best Supernatural Episodes to Get Your Spook on](https://movies.allwomenstalk.com/best-supernatural-episodes-to-get-your-spook-on/)
+- [7 TV Shows to Watch with Your Boyfriend](https://movies.allwomenstalk.com/tv-shows-to-watch-with-your-boyfriend/)
+- [7 Shows to Watch with Your Family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
 
 ## Site Information
 

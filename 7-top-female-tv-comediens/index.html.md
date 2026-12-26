@@ -1,12 +1,12 @@
 ---
-title: "7 Top Favorite Female Comedians of TV History ..."
-description: "& 2. Lucille Ball & Vivian Vance; Gilda Radner; Carol Burnett; Doris Roberts; Alyson Hannigan"
+title: "7 Top Favorite Female Comedians of TV History"
+description: "Who are the 7 top Female TV comedians ?"
 url: "https://movies.allwomenstalk.com/7-top-female-tv-comediens/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 7 Top Favorite Female Comedians of TV History ...
+# 7 Top Favorite Female Comedians of TV History
 
 Who are the **7 top Female TV comedians**? In comedy, women comedians thrive more in television than they do in Hollywood, which mostly consists of romantic comedies. Because of this, the best funny women can be found on our favorite television comedies, whether sitcoms or variety shows. There are so many awesome female comedians. However, for this article, I will only list my personal favorites and please share yours in the comments. Here are the **7 top Female TV comedians**.
 
@@ -38,18 +38,18 @@ So that is my list. If you have never heard of some of them, please check out th
 
 ## Related Posts
 
-- [modern pin up models](https://beauty.allwomenstalk.com/ways-the-pin-up-girl-influences-modern-women/)
-- [female cartoon characters with long hair](https://movies.allwomenstalk.com/best-female-cartoon-characters-from-cartoon-network/)
 - [manic pixie dream girl by olivia](https://books.allwomenstalk.com/manic-pixie-dream-girl-by-olivia-gatwood/)
 - [cartoon characters from nickelodeon](https://movies.allwomenstalk.com/best-nickelodeon-female-cartoon-characters/)
-- [what is a pullow princess](https://lifestyle.allwomenstalk.com/lesbian-stereotypes/)
-- [myrcella game of thrones actress](https://movies.allwomenstalk.com/females-in-game-of-thrones-we-love-or-hate/)
 - [best female villains in movies](https://movies.allwomenstalk.com/badass-female-movie-villians/)
 - [ladies singers](https://music.allwomenstalk.com/empowering-female-singers/)
+- [modern pin up models](https://beauty.allwomenstalk.com/ways-the-pin-up-girl-influences-modern-women/)
+- [female cartoon characters with long hair](https://movies.allwomenstalk.com/best-female-cartoon-characters-from-cartoon-network/)
 - [fenale disney characters](https://movies.allwomenstalk.com/best-female-disney-characters/)
 - [sibel kekilli game of thrones character](https://movies.allwomenstalk.com/females-in-game-of-thrones-we-love-or-hate-2/)
-- [7 Most Popular Television Shows ...](https://allwomenstalk.com/7-most-popular-television-shows/)
-- [8 Favorite TV Moms ...](https://allwomenstalk.com/top-8-favorite-tv-moms/)
+- [myrcella game of thrones actress](https://movies.allwomenstalk.com/females-in-game-of-thrones-we-love-or-hate/)
+- [what is a pullow princess](https://lifestyle.allwomenstalk.com/lesbian-stereotypes/)
+- [7 Most Popular Television Shows](https://allwomenstalk.com/7-most-popular-television-shows/)
+- [8 Favorite TV Moms](https://allwomenstalk.com/top-8-favorite-tv-moms/)
 
 ## Site Information
 

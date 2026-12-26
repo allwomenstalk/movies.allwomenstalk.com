@@ -1,12 +1,12 @@
 ---
-title: "10 TV Shows That Started 10 Years Ago in 2008 ..."
-description: "Breaking Bad (2008-2013); Sons of Anarchy (2008-2014); True Blood (2008-2014); The Mentalist (2008-2015); Fringe (2008-2013)"
+title: "10 TV Shows That Started 10 Years Ago in 2008"
+description: "There are so many TV shows turning 10 in 2018 !"
 url: "https://movies.allwomenstalk.com/tv-shows-turning-in/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 10 TV Shows That Started 10 Years Ago in 2008 ...
+# 10 TV Shows That Started 10 Years Ago in 2008
 
 There are so many **TV shows turning 10 in 2018**! As I’ve posted movies that are turning ten this year as well as films turning twenty, I am continuing this theme by sharing television shows that are turning ten this year in 2018. For a show to be considered, it must have started in 2008 whether it has ended or it is still ongoing right now. Also, the show must be well-known and possibly seen by most. It may be surprising to realize some of these shows are a decade old, as some of them still feel recent. Please read on and continue your trip down memory lane with some great **TV shows turning 10 in 2018**.
 
@@ -54,18 +54,18 @@ With the list done, it is expected that a list of shows that are turning twenty 
 
 ## Related Posts
 
-- [tug of war relationship](https://love.allwomenstalk.com/love-tug-of-war/)
 - [loreal le stylo eye hollywood icon](https://lifestyle.allwomenstalk.com/weird-things-humans-do/)
-- [why was toby fired](https://movies.allwomenstalk.com/times-the-offices-michael-scott-should-have-gone-to-jail/)
 - [phobia of disney](https://movies.allwomenstalk.com/fears-that-develop-from-watching-disney-movies/)
-- [bath and body works mockingbird](https://books.allwomenstalk.com/why-to-kill-a-mockingbird-is-relevant-today/)
-- [social media movies](https://movies.allwomenstalk.com/why-anyone-who-uses-social-media-should-watch-ingrid-goes-west/)
-- [thinking by walter d wintle pdf](https://inspiration.allwomenstalk.com/thinking-by-walter-d-wintle/)
-- [trapped in the tower](https://inspiration.allwomenstalk.com/trapped-by-erin-hanson/)
 - [we live in a world](https://lifestyle.allwomenstalk.com/we-live-in-a-fucked-up-world/)
 - [fable forest](https://inspiration.allwomenstalk.com/the-fable-in-the-forest-by-erin-hanson/)
-- [8 Best TV Shows of All Time ...](https://7fun.net/8-best-tv-shows-of-all-time/)
-- [Top 10 TV Dramas ...](https://movies.allwomenstalk.com/top-tv-dramas/)
+- [thinking by walter d wintle pdf](https://inspiration.allwomenstalk.com/thinking-by-walter-d-wintle/)
+- [social media movies](https://movies.allwomenstalk.com/why-anyone-who-uses-social-media-should-watch-ingrid-goes-west/)
+- [trapped in the tower](https://inspiration.allwomenstalk.com/trapped-by-erin-hanson/)
+- [tug of war relationship](https://love.allwomenstalk.com/love-tug-of-war/)
+- [why was toby fired](https://movies.allwomenstalk.com/times-the-offices-michael-scott-should-have-gone-to-jail/)
+- [bath and body works mockingbird](https://books.allwomenstalk.com/why-to-kill-a-mockingbird-is-relevant-today/)
+- [8 Best TV Shows of All Time](https://7fun.net/8-best-tv-shows-of-all-time/)
+- [Top 10 TV Dramas](https://movies.allwomenstalk.com/top-tv-dramas/)
 
 ## Site Information
 

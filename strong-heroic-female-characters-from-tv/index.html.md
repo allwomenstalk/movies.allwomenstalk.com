@@ -1,12 +1,12 @@
 ---
-title: "8 Strong & Heroic Female Characters from TV ..."
-description: "Buffy - Buffy the Vampire Slayer; Amy Pond - Doctor Who; Emily Thorne - Revenge; Lorelai Gilmore - Gilmore Girls; Zoe Washburne - Firefly"
+title: "8 Strong & Heroic Female Characters from TV"
+description: "I always tend to gravitate towards shows that feature strong heroic female TV characters."
 url: "https://movies.allwomenstalk.com/strong-heroic-female-characters-from-tv/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 8 Strong & Heroic Female Characters from TV ...
+# 8 Strong & Heroic Female Characters from TV
 
 I always tend to gravitate towards shows that feature strong heroic female TV characters. Something about watching a woman be shown in a stronger role than just a damsel in distress appeals to me. Females don’t always have to be waiting for their Prince Charming and trying on frilly dresses. And these women certainly don’t. These heroic female TV characters will take charge of their own life, get what they want, and show undying heroism in everything they do.
 
@@ -46,18 +46,18 @@ Although many of these characters are from sci-fi or action TV shows, you don’
 
 ## Related Posts
 
-- [punk rock singers female](https://music.allwomenstalk.com/rocking-female-fronted-bands/)
-- [carrie bradshaw 80s outfit](https://fashion.allwomenstalk.com/fashionable-female-characters-on-tv-today/)
-- [ditzy female tv characters](https://movies.allwomenstalk.com/awesome-female-tv-characters-id-love-to-be-friends-with/)
 - [down to earth celebrities](https://celebs.allwomenstalk.com/female-celebrities-i-find-incredibly-sweet-and-down-to-earth/)
+- [ditzy female tv characters](https://movies.allwomenstalk.com/awesome-female-tv-characters-id-love-to-be-friends-with/)
+- [abc talk shows](https://lifestyle.allwomenstalk.com/hot-shows-for-women-on-abc/)
+- [shakespeare characters by lines](https://lifestyle.allwomenstalk.com/of-shakespeares-great-women/)
 - [heroes blonde girl](https://movies.allwomenstalk.com/female-superheroes-to-look-up-to/)
 - [female celebrities in the 90s](https://celebs.allwomenstalk.com/female-celebrities-who-were-my-role-models-when-i-was-younger/)
-- [shakespeare characters by lines](https://lifestyle.allwomenstalk.com/of-shakespeares-great-women/)
-- [abc talk shows](https://lifestyle.allwomenstalk.com/hot-shows-for-women-on-abc/)
-- [girl role models](https://parenting.allwomenstalk.com/female-role-models-for-your-daughter/)
 - [lena dunham marilyn monroe](https://celebs.allwomenstalk.com/influential-women-from-tv-film/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
-- [8 Female Bond Villains ...](https://movies.allwomenstalk.com/female-bond-villains/)
+- [punk rock singers female](https://music.allwomenstalk.com/rocking-female-fronted-bands/)
+- [carrie bradshaw 80s outfit](https://fashion.allwomenstalk.com/fashionable-female-characters-on-tv-today/)
+- [girl role models](https://parenting.allwomenstalk.com/female-role-models-for-your-daughter/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [8 Female Bond Villains](https://movies.allwomenstalk.com/female-bond-villains/)
 
 ## Site Information
 

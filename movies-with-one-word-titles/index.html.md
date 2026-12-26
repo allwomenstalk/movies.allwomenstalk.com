@@ -1,12 +1,12 @@
 ---
-title: "7 Movies with One Word Titles ..."
-description: "Grease (1978); Jaws (1975); Fargo (1996); Goodfellas (1990); Monster (2003)"
+title: "7 Movies with One Word Titles"
+description: "Movies with one word titles tell it like it is. And actually, these one word titles fall in two camps."
 url: "https://movies.allwomenstalk.com/movies-with-one-word-titles/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Movies with One Word Titles ...
+# 7 Movies with One Word Titles
 
 Movies with one word titles tell it like it is. And actually, these one word titles fall in two camps. Either they are so lacking in ambiguity you’re in no doubt as to what the film is about, or they are enigmatic and leave you guessing. Here’s a mix of movies with one word titles young and old.
 
@@ -30,13 +30,15 @@ Fargo is a witty and unusual dark comedy by the acclaimed directing duo of the C
 
 ## 4. Goodfellas (1990)
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 One of the quintessential movies that gives an insight into the fascinating and dangerous world of the American mafia, Goodfellas tells the true story of mobster turned informant Henry Hill. The film is effortlessly stylish and really immerses the audience into the Mafioso universe, boasting a cast full to the brim with charisma, including Ray Liotta, Robert De Niro and Joe Pesci. For a film with only a one word title, Goodfellas packs one hell of a punch!
 
 ## 5. Monster (2003)
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 A gritty, hard hitting but excellent film from 2003 starring an almost unrecognizable Charlize Theron, who gives an Academy Award winning performance as real life serial killer Aileen Wuornos. Wuornos was convicted for killing seven men in the 1980s and 1990s, and was eventually executed in 2002. Monster gives the audience an insight into the life and motivations behind the story the press liked to tell.
 
@@ -56,18 +58,18 @@ What other movies with one word titles left their impression on you? Was its tit
 
 ## Related Posts
 
-- [veggietales kids](https://movies.allwomenstalk.com/great-veggie-tales-movies-for-kids/)
-- [movies about reporters](https://movies.allwomenstalk.com/insightful-movies-for-aspiring-journalists/)
+- [minimalist movie](https://movies.allwomenstalk.com/refashioned-re-envisaged-and-minimalist-movie-posters/)
 - [comedian movie on netflix](https://movies.allwomenstalk.com/quirky-comedies-on-netflix-for-movie-night/)
-- [witches tv series list](https://movies.allwomenstalk.com/excellent-movies-and-tv-shows-about-witches/)
+- [movies about reporters](https://movies.allwomenstalk.com/insightful-movies-for-aspiring-journalists/)
+- [robin williams height](https://movies.allwomenstalk.com/looking-forward-to-robin-williams-future-films/)
+- [films made in canada](https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/)
+- [veggietales kids](https://movies.allwomenstalk.com/great-veggie-tales-movies-for-kids/)
+- [jack black rock](https://movies.allwomenstalk.com/reasons-why-school-of-rock-is-the-best-jack-black-film-ever/)
 - [film about a nanny](https://movies.allwomenstalk.com/movies-about-nannies/)
 - [films on disney plus uk](https://movies.allwomenstalk.com/disney-movies-set-in-the-uk/)
-- [robin williams height](https://movies.allwomenstalk.com/looking-forward-to-robin-williams-future-films/)
-- [jack black rock](https://movies.allwomenstalk.com/reasons-why-school-of-rock-is-the-best-jack-black-film-ever/)
-- [films made in canada](https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/)
-- [minimalist movie](https://movies.allwomenstalk.com/refashioned-re-envisaged-and-minimalist-movie-posters/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [witches tv series list](https://movies.allwomenstalk.com/excellent-movies-and-tv-shows-about-witches/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

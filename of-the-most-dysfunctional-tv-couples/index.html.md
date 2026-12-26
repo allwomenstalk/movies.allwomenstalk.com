@@ -1,12 +1,12 @@
 ---
-title: "7 of the Most Dysfunctional TV Couples ..."
-description: "Walter & Skyler White; Carrie Bradshaw and Mr. Big; Robin Shwerbatsky and Barney Stinson; Rachel & Ross; Don & Betty Draper"
+title: "7 of the Most Dysfunctional TV Couples"
+description: "It seems that the many dysfunctional TV couples have taken over the pitch perfect family that used to dominate television."
 url: "https://movies.allwomenstalk.com/of-the-most-dysfunctional-tv-couples/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 7 of the Most Dysfunctional TV Couples ...
+# 7 of the Most Dysfunctional TV Couples
 
 It seems that the many dysfunctional TV couples have taken over the pitch perfect family that used to dominate television. TV shows are getting more and more comfortable with showing the real and darker side of some relationships. While some of the dysfunctional TV couples ended up resolving their issues and living happily ever after, they still had some great struggles along the way to some relationship professionals might classify as unhealthy.
 
@@ -58,18 +58,18 @@ While we wouldn’t want their relationships, they sure are fun to watch.Which d
 
 ## Related Posts
 
+- [bones nigel murray actor](https://movies.allwomenstalk.com/hot-guys-on-bones-who-take-our-breath-away/)
+- [lie to me canceled](https://movies.allwomenstalk.com/tv-shows-that-were-canceled-way-before-their-time/)
+- [7 Best Fan Vidders on YouTube](https://celebs.allwomenstalk.com/best-fan-vidders-on-youtube/)
+- [miley cyrus lip sync battle](https://music.allwomenstalk.com/of-the-most-memorable-lip-syncing-fails/)
+- [english comediennes](https://funny.allwomenstalk.com/british-comediennes-you-might-like-to-get-to-know/)
+- [jax and wendy](https://movies.allwomenstalk.com/scenes-from-sons-of-anarchy-that-left-us-breathless/)
 - [villains of history](https://lifestyle.allwomenstalk.com/historical-villains-that-you-couldnt-make-up/)
-- [7 Best Fan Vidders on YouTube ...](https://celebs.allwomenstalk.com/best-fan-vidders-on-youtube/)
-- [underrated shows](https://movies.allwomenstalk.com/extremely-underrated-television-shows-to-start-watching-now/)
 - [hunger games bird](https://lifestyle.allwomenstalk.com/hunger-games-tattoo-ideas-for-huge-fans/)
 - [what episode does andrew deluca die](https://movies.allwomenstalk.com/of-the-saddest-greys-anatomy-episodes-that-made-me-cry/)
-- [miley cyrus lip sync battle](https://music.allwomenstalk.com/of-the-most-memorable-lip-syncing-fails/)
-- [lie to me canceled](https://movies.allwomenstalk.com/tv-shows-that-were-canceled-way-before-their-time/)
-- [jax and wendy](https://movies.allwomenstalk.com/scenes-from-sons-of-anarchy-that-left-us-breathless/)
-- [bones nigel murray actor](https://movies.allwomenstalk.com/hot-guys-on-bones-who-take-our-breath-away/)
-- [english comediennes](https://funny.allwomenstalk.com/british-comediennes-you-might-like-to-get-to-know/)
-- [7 of My Favorite Bridezillas from TV ...](https://wedding.allwomenstalk.com/7-of-my-favorite-bridezillas-from-tv/)
-- [7 Celebrity Dream Couples ...](https://allwomenstalk.com/7-celebrity-dream-couples/)
+- [underrated shows](https://movies.allwomenstalk.com/extremely-underrated-television-shows-to-start-watching-now/)
+- [7 of My Favorite Bridezillas from TV](https://wedding.allwomenstalk.com/7-of-my-favorite-bridezillas-from-tv/)
+- [7 Celebrity Dream Couples](https://allwomenstalk.com/7-celebrity-dream-couples/)
 
 ## Site Information
 

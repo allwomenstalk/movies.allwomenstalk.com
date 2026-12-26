@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Watch the Last Leg ..."
-description: "What is It?; It’s Groundbreaking; Adam Hills; Alex Brooker; Josh Widdicombe"
+title: "7 Reasons to Watch the Last Leg"
+description: "I fully appreciate that non-UK readers may have no idea of the reasons to watch The Last Leg but, please, if you want to see something totally…"
 url: "https://movies.allwomenstalk.com/reasons-to-watch-the-last-leg/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Reasons to Watch the Last Leg ...
+# 7 Reasons to Watch the Last Leg
 
 I fully appreciate that non-UK readers may have no idea of the reasons to watch The Last Leg but, please, if you want to see something totally refreshing, with an attitude you probably never imagined to be aired in such a fashion, please give it a try. Channel 4 has always been regarded as the forerunner of avant-garde television in the UK, and the Paralympics and The Last Leg has a natural home on this channel. It’s funny, it’s informative, it's sometimes controversial, it's offbeat and in my opinion, it can change attitudes. Here are the reasons to watch The Last Leg.
 
@@ -42,18 +42,18 @@ If there is humor to be found in self-deprecation, The Last Leg has nailed it. I
 
 ## Related Posts
 
-- [is kerry washington in a sorority](https://celebs.allwomenstalk.com/reasons-to-be-totally-obsessed-with-kerry-washington/)
-- [tina fey height and weight](https://celebs.allwomenstalk.com/awesome-reasons-to-love-tina-fey/)
-- [tv shows like orphan black](https://movies.allwomenstalk.com/reasons-why-orphan-black-is-a-show-you-should-be-watching/)
 - [house of cards 7](https://movies.allwomenstalk.com/reasons-to-watch-house-of-cards/)
-- [demi lovato neon lights tour](https://music.allwomenstalk.com/reasons-i-loved-demis-neon-lights-tour/)
-- [demi lovato voice type](https://music.allwomenstalk.com/reasons-you-should-see-demi-lovato-in-concert/)
+- [is kerry washington in a sorority](https://celebs.allwomenstalk.com/reasons-to-be-totally-obsessed-with-kerry-washington/)
 - [geeks are cool](https://lifestyle.allwomenstalk.com/reasons-why-its-awesome-to-be-a-geek/)
+- [demi lovato neon lights tour](https://music.allwomenstalk.com/reasons-i-loved-demis-neon-lights-tour/)
+- [tv shows like orphan black](https://movies.allwomenstalk.com/reasons-why-orphan-black-is-a-show-you-should-be-watching/)
+- [tina fey height and weight](https://celebs.allwomenstalk.com/awesome-reasons-to-love-tina-fey/)
+- [demi lovato voice type](https://music.allwomenstalk.com/reasons-you-should-see-demi-lovato-in-concert/)
 - [emo adam lambert](https://celebs.allwomenstalk.com/reasons-im-obsessed-with-adam-lambert/)
-- [is ghost adventures fake](https://movies.allwomenstalk.com/reasons-i-love-watching-ghost-adventures/)
 - [francofest](https://movies.allwomenstalk.com/reasons-why-franco-fest-was-the-best-thing-to-have-happened-in-a-while/)
-- [5 Reasons to Watch New Moon ...](https://twilight.allwomenstalk.com/5-reasons-to-watch-new-moon/)
-- [7 Reasons to Watch Commercials ...](https://movies.allwomenstalk.com/7-reasons-to-watch-commercials/)
+- [is ghost adventures fake](https://movies.allwomenstalk.com/reasons-i-love-watching-ghost-adventures/)
+- [5 Reasons to Watch New Moon](https://twilight.allwomenstalk.com/5-reasons-to-watch-new-moon/)
+- [7 Reasons to Watch Commercials](https://movies.allwomenstalk.com/7-reasons-to-watch-commercials/)
 
 ## Site Information
 

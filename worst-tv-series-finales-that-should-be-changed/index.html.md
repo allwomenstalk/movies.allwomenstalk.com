@@ -1,12 +1,12 @@
 ---
-title: "13 Worst TV Series Finales That Should Be Changed ..."
-description: "Gilmore Girls; United States of Tara; Roseanne; Entourage; Lost"
+title: "13 Worst TV Series Finales That Should Be Changed"
+description: "There are tons of worst TV series finales out there, it was tough to narrow it down to just my top 13!"
 url: "https://movies.allwomenstalk.com/worst-tv-series-finales-that-should-be-changed/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-09-29"
 ---
 
-# 13 Worst TV Series Finales That Should Be Changed ...
+# 13 Worst TV Series Finales That Should Be Changed
 
 There are tons of worst TV series finales out there, it was tough to narrow it down to just my top 13! Now, I watch a lot of TV and there have been a lot of moments after a TV series ends that I've had the 'WTF' moment. Have you had that? Well, let's take a look at my top 13 worst TV series finales that totally should be changed up!
 
@@ -93,17 +93,17 @@ So, while these are my 'WTF,' worst series finales, do you have any more that yo
 ## Related Posts
 
 - [regular show acid trip episode](https://movies.allwomenstalk.com/kids-cartoons-that-adults-watch-too/)
-- [supervillains](https://celebs.allwomenstalk.com/sexiest-supervillains/)
-- [shows similar to dateline](https://lifestyle.allwomenstalk.com/best-true-crime-tv-shows/)
-- [if i could have a super power what would it be](https://lifestyle.allwomenstalk.com/superpowers-that-i-would-love-to-have/)
-- [types of art movement](https://lifestyle.allwomenstalk.com/art-movements-explained/)
 - [taken miniseries streaming](https://movies.allwomenstalk.com/completed-tv-series-to-stream-instantly-on-netflix/)
-- [tv show from the 80s](https://movies.allwomenstalk.com/awesome-tv-shows-from-the-80s/)
+- [supervillains](https://celebs.allwomenstalk.com/sexiest-supervillains/)
+- [types of art movement](https://lifestyle.allwomenstalk.com/art-movements-explained/)
+- [shows similar to dateline](https://lifestyle.allwomenstalk.com/best-true-crime-tv-shows/)
 - [ways to get news](https://lifestyle.allwomenstalk.com/unconventional-ways-to-get-the-news/)
+- [if i could have a super power what would it be](https://lifestyle.allwomenstalk.com/superpowers-that-i-would-love-to-have/)
 - [jr ward book order](https://books.allwomenstalk.com/fatal-flaws-of-j-r-wards-black-dagger-brotherhood-series/)
+- [tv show from the 80s](https://movies.allwomenstalk.com/awesome-tv-shows-from-the-80s/)
 - [hottest asoiaf characters](https://books.allwomenstalk.com/of-my-favorite-asoiaf-characters/)
-- [7 Movie Endings I Would Love to Change ...](https://movies.allwomenstalk.com/7-movie-endings-i-would-love-to-change/)
-- [7 Movies That Shouldn't Be Remade ...](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
+- [7 Movie Endings I Would Love to Change](https://movies.allwomenstalk.com/7-movie-endings-i-would-love-to-change/)
+- [7 Movies That Shouldn't Be Remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "17 Romance Films That He Will like Too ..."
-description: "Legends of the Fall; Frozen (honestly); True Romance; There’s Something about Mary; Groundhog Day"
+title: "17 Romance Films That He Will like Too"
+description: "At the mere mention of a romcom men roll their eyes and sigh deeply. Say chick-flick and you get pretty much the same reaction."
 url: "https://movies.allwomenstalk.com/romance-films-that-he-will-like-too/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 17 Romance Films That He Will like Too ...
+# 17 Romance Films That He Will like Too
 
 At the mere mention of a romcom men roll their eyes and sigh deeply. Say chick-flick and you get pretty much the same reaction. But there’s no reason why every movie night in you have to give in to watching an action movie, or you compromise and chose something bland neither you really want to see. Why? Because there are romance films he will like too!
 
@@ -118,18 +118,18 @@ I’d love to hear your recommendations!
 
 ## Related Posts
 
-- [lgbt movies romance](https://movies.allwomenstalk.com/lgbt-movies-with-the-best-love-stories-youve-ever-seen/)
-- [disney jokes funny](https://funny.allwomenstalk.com/disney-jokes-about-all-your-favorite-films/)
-- [food fight film](https://movies.allwomenstalk.com/of-the-best-movie-food-fights-ever/)
-- [saddest rom coms](https://movies.allwomenstalk.com/need-a-good-cry-romcoms-youll-need-tissues-to-get-through/)
-- [films for kids and adults](https://movies.allwomenstalk.com/kids-movies-you-need-to-rewatch-as-an-adult/)
 - [best tv shows you haven't seen](https://movies.allwomenstalk.com/tv-shows-you-shouldve-binge-watched-but-havent-yet/)
-- [films like house bunny](https://movies.allwomenstalk.com/amazing-movies-to-watch-if-you-loved-mean-girls/)
-- [movie theaters in eureka](https://travel.allwomenstalk.com/you-will-not-believe-how-old-these-movie-theaters-are/)
-- [movies everyone needs to see](https://movies.allwomenstalk.com/movies-everyone-should-watch-before-graduation/)
+- [food fight film](https://movies.allwomenstalk.com/of-the-best-movie-food-fights-ever/)
 - [tim roth game of thrones](https://movies.allwomenstalk.com/calling-all-game-of-thrones-fans-peter-dinklage-movies-you-need-to-see/)
-- [7 Romantic Movies Guys Dig ...](https://bilbr.com/7-romantic-movies-guys-dig/)
-- [7 Romantic Lines from Movies ...](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
+- [films for kids and adults](https://movies.allwomenstalk.com/kids-movies-you-need-to-rewatch-as-an-adult/)
+- [movies everyone needs to see](https://movies.allwomenstalk.com/movies-everyone-should-watch-before-graduation/)
+- [lgbt movies romance](https://movies.allwomenstalk.com/lgbt-movies-with-the-best-love-stories-youve-ever-seen/)
+- [movie theaters in eureka](https://travel.allwomenstalk.com/you-will-not-believe-how-old-these-movie-theaters-are/)
+- [films like house bunny](https://movies.allwomenstalk.com/amazing-movies-to-watch-if-you-loved-mean-girls/)
+- [disney jokes funny](https://funny.allwomenstalk.com/disney-jokes-about-all-your-favorite-films/)
+- [saddest rom coms](https://movies.allwomenstalk.com/need-a-good-cry-romcoms-youll-need-tissues-to-get-through/)
+- [7 Romantic Movies Guys Dig](https://bilbr.com/7-romantic-movies-guys-dig/)
+- [7 Romantic Lines from Movies](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
 
 ## Site Information
 

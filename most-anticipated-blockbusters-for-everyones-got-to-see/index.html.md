@@ -1,12 +1,12 @@
 ---
-title: "8 Most Anticipated Blockbusters for 2012 Everyone's Got to See ..."
-description: "Abraham Lincoln: Vampire Hunter; The Hobbit: an Unexpected Journey; Brave; The Amazing Spider-Man; The Avengers"
+title: "8 Most Anticipated Blockbusters for 2012 Everyone's Got to See"
+description: "The blockbusters for 2012 incorporate almost every genre you could ever imagine, so don’t judge this list as the end-all, be-all."
 url: "https://movies.allwomenstalk.com/most-anticipated-blockbusters-for-everyones-got-to-see/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Most Anticipated Blockbusters for 2012 Everyone's Got to See ...
+# 8 Most Anticipated Blockbusters for 2012 Everyone's Got to See
 
 The **blockbusters for 2012 incorporate almost** every genre you could ever imagine, so don’t judge this list as the end-all, be-all. Every list of the year’s biggest blockbuster films will be different, but if I do say so myself, I’ve got some pretty awesome flicks on my list. I want to hear about all the movies you’re most anticipating, too; take a look at these popular movies for 2012 and then tell me what you can’t wait to see!
 
@@ -44,22 +44,20 @@ Okay, I confess; I’m probably not going to see this. However, I won’t deny t
 
 As you can see, there are upcoming blockbusters for 2012 to suit just about every movie preference – and these are just a few of them! I’m also looking forward to seeing Baz Luhrman’s take on The Great Gatsby (Tobey Maguire as Nick, yay!), Cloud Atlas, Dark Shadows, and Frankenweenie. What blockbuster movie are you most looking forward to seeing?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/23530350)
-
 ## Related Posts
 
+- [summer movies 2012](https://movies.allwomenstalk.com/top-summer-movies-to-definitely-go-see/)
+- [movies to watch with group of friends](https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/)
+- [audrey hepburn film list](https://movies.allwomenstalk.com/classic-audrey-hepburn-movies/)
 - [movies about the old south](https://movies.allwomenstalk.com/marvelous-movies-about-the-south/)
 - [richmond va theater](https://travel.allwomenstalk.com/great-american-movie-theaters/)
 - [funny detective movie](https://movies.allwomenstalk.com/smart-and-funny-movie-detectives-we-love/)
-- [movies to watch with group of friends](https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/)
+- [best chick flick of all time](https://movies.allwomenstalk.com/fabulous-chick-flicks-to-watch-during-sleepovers/)
 - [will ferrell ricky bobby quotes](https://movies.allwomenstalk.com/best-movie-quotes-from-will-ferrell/)
 - [movies with witchcraft and magic](https://movies.allwomenstalk.com/magical-movies-about-witchcraft/)
-- [best chick flick of all time](https://movies.allwomenstalk.com/fabulous-chick-flicks-to-watch-during-sleepovers/)
-- [audrey hepburn film list](https://movies.allwomenstalk.com/classic-audrey-hepburn-movies/)
-- [summer movies 2012](https://movies.allwomenstalk.com/top-summer-movies-to-definitely-go-see/)
 - [comedy movie british](https://movies.allwomenstalk.com/top-british-crime-comedy-movies/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
-- [8 Absolutely Awesome Trailers for New Movies I Can...](https://movies.allwomenstalk.com/absolutely-awesome-trailers-for-new-movies-i-cant-wait-to-see/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [8 Absolutely Awesome Trailers for New Movies I Can't Wait to See](https://movies.allwomenstalk.com/absolutely-awesome-trailers-for-new-movies-i-cant-wait-to-see/)
 
 ## Site Information
 

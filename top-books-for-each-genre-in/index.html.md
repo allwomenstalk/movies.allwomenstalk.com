@@ -1,12 +1,12 @@
 ---
-title: "10 Top Books for Each Genre in 2012 ..."
-description: "Fiction - the Casual Vacancy; Non Fiction - Quiet; Mystery/Thriller - Gone Girl; Young Adult - Insurgent; Humor - Let's Pretend This Never Happened"
+title: "10 Top Books for Each Genre in 2012"
+description: "With the year finally coming to an end, it's time to look back at the Top Books in 2012!"
 url: "https://movies.allwomenstalk.com/top-books-for-each-genre-in/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 10 Top Books for Each Genre in 2012 ...
+# 10 Top Books for Each Genre in 2012
 
 With the year finally coming to an end, it's time to look back at the Top Books in 2012! There were so many amazing books that came out this year, which makes having to pick only a few so difficult. In order to make this process a little easier, I'm going to pick only one book for each genre that topped the charts this year, while it also gained rave reviews! My fellow bookworms, let's venture back to recount our Top Books in 2012!
 
@@ -54,18 +54,18 @@ There were tons of amazing books this year and I feel terrible for not getting t
 
 ## Related Posts
 
-- [7 Dating Books That'll Rejuvenate Your Dates ...](https://love.allwomenstalk.com/dating-books-thatll-rejuvenate-your-dates/)
-- [7 TV Shows Made from Books ...](https://movies.allwomenstalk.com/tv-shows-made-from-books/)
-- [7 Best Biography Books You've Got to Read ...](https://lifestyle.allwomenstalk.com/best-biography-books-youve-got-to-read/)
-- [10 Young Adult Books to Read ...](https://lifestyle.allwomenstalk.com/young-adult-books-to-read/)
+- [7 Books to Read This Fall](https://lifestyle.allwomenstalk.com/books-to-read-this-fall/)
 - [a prayer for owen meany quotes](https://lifestyle.allwomenstalk.com/ultimate-books-you-must-read/)
+- [9 Best Books of 2012](https://lifestyle.allwomenstalk.com/best-books-of/)
 - [self help books that actually help](https://health.allwomenstalk.com/best-self-help-books-that-actually-help/)
-- [9 Best Book Series That I Love ...](https://lifestyle.allwomenstalk.com/best-book-series-that-i-love/)
-- [7 Books to Read This Fall ...](https://lifestyle.allwomenstalk.com/books-to-read-this-fall/)
-- [9 Best Books of 2012 ...](https://lifestyle.allwomenstalk.com/best-books-of/)
+- [9 Best Book Series That I Love](https://lifestyle.allwomenstalk.com/best-book-series-that-i-love/)
 - [loreal paris color riche le smoky avant azure](https://lifestyle.allwomenstalk.com/types-of-books-to-read-next/)
-- [10 Best Books for a Winter Read ...](https://allwomenstalk.com/10-best-books-for-a-winter-read/)
-- [10 Best Children's Books ...](https://allwomenstalk.com/10-best-childrens-books/)
+- [7 TV Shows Made from Books](https://movies.allwomenstalk.com/tv-shows-made-from-books/)
+- [7 Best Biography Books You've Got to Read](https://lifestyle.allwomenstalk.com/best-biography-books-youve-got-to-read/)
+- [10 Young Adult Books to Read](https://lifestyle.allwomenstalk.com/young-adult-books-to-read/)
+- [7 Dating Books That'll Rejuvenate Your Dates](https://love.allwomenstalk.com/dating-books-thatll-rejuvenate-your-dates/)
+- [10 Best Books for a Winter Read](https://allwomenstalk.com/10-best-books-for-a-winter-read/)
+- [10 Best Children's Books](https://allwomenstalk.com/10-best-childrens-books/)
 
 ## Site Information
 

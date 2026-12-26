@@ -1,12 +1,12 @@
 ---
-title: "9 Words Invented by TV Shows ..."
-description: "Omnishambles; Muppet; Khaleesi; Platonish; Cromulent"
+title: "9 Words Invented by TV Shows"
+description: "These words invented by TV shows continue to shoot to popularity, with some of them now even appearing in the Oxford English Dictionary!"
 url: "https://movies.allwomenstalk.com/words-invented-by-tv-shows/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Words Invented by TV Shows ...
+# 9 Words Invented by TV Shows
 
 These words invented by TV shows continue to shoot to popularity, with some of them now even appearing in the Oxford English Dictionary! TV shows are a part of so many people’s lives, and it is really interesting to see how our language has adapted and changed due to them. How many of these words invented by TV shows did you know of?
 
@@ -68,18 +68,18 @@ Because of their overwhelming popularity, TV shows can easily influence the lang
 
 ## Related Posts
 
-- [words teenagers use](https://teen.allwomenstalk.com/words-teenagers-love-to-use/)
-- [latin motos](https://funny.allwomenstalk.com/funny-latin-phrases-youll-benefit-from-learning/)
-- [hermit the frog drawing](https://inspiration.allwomenstalk.com/quotes-from-kermit-the-frog-the-puppet-with-a-lot-to-say/)
-- [old timer sayings funny](https://funny.allwomenstalk.com/silly-old-time-phrases-that-youll-love-using/)
-- [funny words like shenanigans](https://funny.allwomenstalk.com/silly-sounding-words-that-you-should-use-more-often/)
 - [when something means something else](https://lifestyle.allwomenstalk.com/colloquial-words-that-used-to-mean-something-else/)
 - [peter pan puns](https://funny.allwomenstalk.com/of-the-wittiest-puns-you-must-hear/)
-- [anti jokes list](https://funny.allwomenstalk.com/anti-jokes-that-will-make-you-burst-out-in-laughter/)
 - [funny signs to make](https://funny.allwomenstalk.com/funny-signs-to-make-you-chuckle-and-scratch-your-head/)
+- [latin motos](https://funny.allwomenstalk.com/funny-latin-phrases-youll-benefit-from-learning/)
+- [words teenagers use](https://teen.allwomenstalk.com/words-teenagers-love-to-use/)
+- [old timer sayings funny](https://funny.allwomenstalk.com/silly-old-time-phrases-that-youll-love-using/)
+- [hermit the frog drawing](https://inspiration.allwomenstalk.com/quotes-from-kermit-the-frog-the-puppet-with-a-lot-to-say/)
+- [anti jokes list](https://funny.allwomenstalk.com/anti-jokes-that-will-make-you-burst-out-in-laughter/)
 - [pickup line español](https://funny.allwomenstalk.com/silly-pick-up-lines-in-latin/)
-- [9 Foods Named after People ...](https://celebs.allwomenstalk.com/9-foods-named-after-people/)
-- [9 Interesting Facts about Mythology ...](https://lifestyle.allwomenstalk.com/interesting-facts-about-mythology/)
+- [funny words like shenanigans](https://funny.allwomenstalk.com/silly-sounding-words-that-you-should-use-more-often/)
+- [9 Foods Named after People](https://celebs.allwomenstalk.com/9-foods-named-after-people/)
+- [9 Interesting Facts about Mythology](https://lifestyle.allwomenstalk.com/interesting-facts-about-mythology/)
 
 ## Site Information
 

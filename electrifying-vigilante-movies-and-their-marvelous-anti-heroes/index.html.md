@@ -1,24 +1,26 @@
 ---
-title: "7 Electrifying Vigilante Movies and Their Marvelous anti-Heroes ..."
-description: "V for Vendetta; Kill Bill; Taxi Driver; The Professional; Death Wish"
+title: "7 Electrifying Vigilante Movies and Their Marvelous anti-Heroes"
+description: "Vigilante movies are a special breed. I love a good anti-hero – or an anti-heroine."
 url: "https://movies.allwomenstalk.com/electrifying-vigilante-movies-and-their-marvelous-anti-heroes/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Electrifying Vigilante Movies and Their Marvelous anti\-Heroes ...
+# 7 Electrifying Vigilante Movies and Their Marvelous anti\-Heroes
 
 Vigilante movies are a special breed. I love a good anti-hero – or an anti-heroine. To me, a story is more realistic when the “good guy” isn't necessarily all the way good. The world isn't just black and white, after all; it's all in shades of grey. Vigilantes have checkered pasts, sketchy motives, and maybe even serious imbalances, but all of those things make for intriguing story lines and action-packed films. Don't believe me? Take a look at some of these electrifying vigilante movies and their absolutely marvelous anti-heroes.
 
 ## 1. V for Vendetta
 
-**On iTunes:** _itunes.apple.com_
+_
+**On iTunes:** itunes.apple.com_
 
 I don't think you can even talk about vigilante movies without discussing V for Vendetta. In addition to featuring a wonderfully dark, rather eloquent vigilante, it's also a damn good movie. He stands up against the elite, those who have become corrupted by power, and truth be told, with each passing year, the film becomes more relevant, so much so that watching it feels like foreshadowing. V for Vigilante, that's what I say.
 
 ## 2. Kill Bill
 
-**On iTunes:** _itunes.apple.com_
+_
+**On iTunes:** itunes.apple.com_
 
 This includes both volumes, pretty much. There are far too few female vigilantes in the movies, but the Bride is one of the best anti-heroes I've ever seen. Though once a cold hearted assassin herself, her single-minded deliberation in taking down Vernita is stunning, but between me and thee, the sequences involving O-Ren Ishii are my favorites. Tell me that choreography wasn't gorgeous, and that Lucy Liu's finally death scene wasn't breathtaking.
 
@@ -48,7 +50,8 @@ Jodie Foster brings us another female vigilante, in a character that epitomizes 
 
 ## 7. The Boondock Saints
 
-**On iTunes:** _itunes.apple.com_
+_
+**On iTunes:** itunes.apple.com_
 
 This is purely for me. I love this Boston-based flick, and I'm a wicked big fan of the sequel as well. Fans of The Walking Dead, if you haven't seen this, go do it now – at least if you're a fan of Daryl. Seeing baby-faced, badass Norman Reedus with a charming Irish brogue as blue-collar Murphy MacManus is a cinematic thrill. He and brother Connor do their best to clean up Boston's mean streets. There are several particularly marvelous scenes featuring Willem Dafoe as well. In case you're wondering, he does not make an attractive woman.
 
@@ -56,18 +59,18 @@ I very much wanted to include Hannibal, with his affinity for eating rude people
 
 ## Related Posts
 
-- [characters in harry potter movies](https://movies.allwomenstalk.com/harry-potter-characters-that-should-have-been-in-the-movies/)
-- [movies that jennifer lawrence played in](https://movies.allwomenstalk.com/interesting-movies-featuring-jennifer-lawrence/)
 - [billy madiso](https://movies.allwomenstalk.com/movies-to-get-you-in-the-back-to-school-mood/)
-- [julia roberts hot movies](https://movies.allwomenstalk.com/fabulous-julia-roberts-movies/)
-- [witty characters](https://movies.allwomenstalk.com/funniest-movie-characters-we-all-adore-and-love/)
+- [movies that jennifer lawrence played in](https://movies.allwomenstalk.com/interesting-movies-featuring-jennifer-lawrence/)
 - [scary movie window scene](https://movies.allwomenstalk.com/creepiest-windows-in-film-that-will-scare-the-daylights-out-of-you/)
-- [movies for ladies night](https://movies.allwomenstalk.com/movies-to-watch-for-a-girls-night-in/)
-- [lifetime movies about cheerleaders](https://movies.allwomenstalk.com/classic-lifetime-movies-that-every-girl-should-see-at-least-once-in-her-life/)
+- [julia roberts hot movies](https://movies.allwomenstalk.com/fabulous-julia-roberts-movies/)
 - [jean reno medieval movie](https://movies.allwomenstalk.com/of-my-favorite-movies-starring-jean-reno/)
+- [lifetime movies about cheerleaders](https://movies.allwomenstalk.com/classic-lifetime-movies-that-every-girl-should-see-at-least-once-in-her-life/)
+- [witty characters](https://movies.allwomenstalk.com/funniest-movie-characters-we-all-adore-and-love/)
+- [movies for ladies night](https://movies.allwomenstalk.com/movies-to-watch-for-a-girls-night-in/)
+- [characters in harry potter movies](https://movies.allwomenstalk.com/harry-potter-characters-that-should-have-been-in-the-movies/)
 - [best movies set in england](https://movies.allwomenstalk.com/brilliant-movies-set-in-new-england/)
-- [7 Top Action Heros ...](https://movies.allwomenstalk.com/7-top-action-heros/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
+- [7 Top Action Heros](https://movies.allwomenstalk.com/7-top-action-heros/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
 
 ## Site Information
 

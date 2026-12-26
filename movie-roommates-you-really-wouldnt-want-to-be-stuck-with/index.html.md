@@ -1,12 +1,12 @@
 ---
-title: "Totally Crazy Roommates from Films That Will Make You Appriciate Yours ..."
-description: "Brynn – Bridesmaids (2011); Nomi Malone – Showgirls (1995); Lara Holleran – the Rules of Attraction (2002); Hedra Carlson – Single White Female (1992)"
+title: "Totally Crazy Roommates from Films That Will Make You Appriciate Yours"
+description: "Sharing a room, an apartment or a house with one or more people can be brilliant fun or hell on earth."
 url: "https://movies.allwomenstalk.com/movie-roommates-you-really-wouldnt-want-to-be-stuck-with/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Totally Crazy Roommates from Films That Will Make You Appriciate Yours ...
+# Totally Crazy Roommates from Films That Will Make You Appriciate Yours
 
 Sharing a room, an apartment or a house with one or more people can be brilliant fun or hell on earth. The movies have brought us some truly obnoxious, irritating, malicious, deceitful, dysfunctional, psychotic and murderous roommates. Here’s a clutch of female roommates from the movies you really would want to avoid.
 
@@ -18,9 +18,10 @@ Buy at [itunes.apple.com](https://itunes.apple.com/us/movie/bridesmaids-unrated/
 
 ## 2. Nomi Malone – Showgirls (1995)
 
+_
 Elizabeth Berkley’s character in Showgirls may have some talent on the pole, but as a roommate she isn’t top of the list. She clearly put the hard work in at night, but during the day in her trailer, her existence seemed to revolve around lying on the couch, watching the TV and eating potato chips. Sorry Nomi, but I need my roommates to have a bit more about them!
 
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 3. Lara Holleran – the Rules of Attraction (2002)
 
@@ -68,18 +69,18 @@ I’m pretty sure none of you have ever had to deal with roommates this bad but 
 
 ## Related Posts
 
-- [things to do with your boyfriend at his house](https://love.allwomenstalk.com/necessities-to-leave-in-your-boyfriends-bathroom/)
-- [what to bring to sleepover at boyfriend's](https://love.allwomenstalk.com/dont-forget-these-essentials-when-you-sleep-over-his-house/)
-- [when you fall asleep first at the sleepover](https://love.allwomenstalk.com/etiquette-for-sleeping-at-your-boyfriends-house/)
-- [how to celebrate moving in together](https://love.allwomenstalk.com/know-the-pros-and-cons-of-moving-in-together-before-you-take-that-leap/)
-- [i want to live alone but can't afford it](https://lifestyle.allwomenstalk.com/sharing-tips-for-ladies-who-cant-afford-to-live-alone/)
-- [how to get an apartment](https://money.allwomenstalk.com/how-to-turn-your-apartment-into-a-money-making-machine/)
-- [decorating first apartment](https://diy.allwomenstalk.com/real-world-101-how-to-decorate-your-first-apartment/)
-- [get off on the right foot](https://teen.allwomenstalk.com/how-to-get-off-on-the-right-foot-with-your-roommate/)
-- [dark secrets.com](https://lifestyle.allwomenstalk.com/deep-dark-secrets-you-share-with-your-roommate/)
 - [roommate with benefits choices](https://teen.allwomenstalk.com/ways-to-get-off-to-a-good-start-with-your-roommate/)
-- [7 Hilarious Comedies to Rent ...](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
-- [9 Amazing Quotes from Movies That I Can Relate to ...](https://movies.allwomenstalk.com/amazing-quotes-from-movies-that-i-can-relate-to/)
+- [get off on the right foot](https://teen.allwomenstalk.com/how-to-get-off-on-the-right-foot-with-your-roommate/)
+- [how to get an apartment](https://money.allwomenstalk.com/how-to-turn-your-apartment-into-a-money-making-machine/)
+- [i want to live alone but can't afford it](https://lifestyle.allwomenstalk.com/sharing-tips-for-ladies-who-cant-afford-to-live-alone/)
+- [when you fall asleep first at the sleepover](https://love.allwomenstalk.com/etiquette-for-sleeping-at-your-boyfriends-house/)
+- [what to bring to sleepover at boyfriend's](https://love.allwomenstalk.com/dont-forget-these-essentials-when-you-sleep-over-his-house/)
+- [things to do with your boyfriend at his house](https://love.allwomenstalk.com/necessities-to-leave-in-your-boyfriends-bathroom/)
+- [how to celebrate moving in together](https://love.allwomenstalk.com/know-the-pros-and-cons-of-moving-in-together-before-you-take-that-leap/)
+- [decorating first apartment](https://diy.allwomenstalk.com/real-world-101-how-to-decorate-your-first-apartment/)
+- [dark secrets.com](https://lifestyle.allwomenstalk.com/deep-dark-secrets-you-share-with-your-roommate/)
+- [7 Hilarious Comedies to Rent](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
+- [9 Amazing Quotes from Movies That I Can Relate to](https://movies.allwomenstalk.com/amazing-quotes-from-movies-that-i-can-relate-to/)
 
 ## Site Information
 

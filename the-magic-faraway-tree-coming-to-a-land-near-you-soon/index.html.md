@@ -1,12 +1,12 @@
 ---
-title: "The Magic Faraway Tree Coming to a Land near You - Soon! ..."
-description: "Neal Street Productions have announced they are to bring Enid Blyton's Magic Faraway Tree to the big screen. The production company of Sam Mendes (American…"
+title: "The Magic Faraway Tree Coming to a Land near You - Soon!"
+description: "Neal Street Productions have announced they are to bring Enid Blyton's Magic Faraway Tree to the big screen."
 url: "https://movies.allwomenstalk.com/the-magic-faraway-tree-coming-to-a-land-near-you-soon/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# The Magic Faraway Tree Coming to a Land near You \- Soon! ...
+# The Magic Faraway Tree Coming to a Land near You \- Soon!
 
 Neal Street Productions have announced they are to bring Enid Blyton's Magic Faraway Tree to the big screen.
 
@@ -24,18 +24,18 @@ Are you as excited as me? Tempted to acquaint or reacquaint yourself with the ma
 
 ## Related Posts
 
-- [the grey movie trailer](https://movies.allwomenstalk.com/mr-grey-will-see-you-now-the-first-fifty-shades-trailer-is-finally-here/)
-- [furious love trailer](https://movies.allwomenstalk.com/watch-paul-walker-in-his-final-movie-trailer-for-furious/)
-- [ashley qualls net worth](https://teen.allwomenstalk.com/inspiring-teenage-entrepreneurs-who-made-millions/)
-- [whens fall.](https://movies.allwomenstalk.com/fall-finale-dates-have-been-revealed-whens-your-fave-show-ending/)
-- [grumpy cats movie](https://movies.allwomenstalk.com/the-trailer-for-grumpy-cats-worst-christmas-will-make-you-lol/)
-- [simpsons chronological order](https://movies.allwomenstalk.com/biggest-simpsons-family-milestones-in-chronological-order/)
-- [quest](https://books.allwomenstalk.com/quest-objects-that-are-subject-of-fantastic-tales/)
-- [funniest sketches of all time](https://funny.allwomenstalk.com/most-hilarious-sketches-on-youtube/)
-- [how to become a homocide detective](https://movies.allwomenstalk.com/new-tv-shows-to-get-hooked-on-this-season/)
 - [of mice and men broadway](https://movies.allwomenstalk.com/broadways-of-mice-and-men-is-hitting-theaters-next-month/)
-- [7 Places to Visit before They Disappear ...](https://travel.allwomenstalk.com/places-to-visit-before-they-disappear/)
-- [14 Christmas Trees from around the World ...](https://allwomenstalk.com/christmas-trees-from-around-the-world/)
+- [how to become a homocide detective](https://movies.allwomenstalk.com/new-tv-shows-to-get-hooked-on-this-season/)
+- [simpsons chronological order](https://movies.allwomenstalk.com/biggest-simpsons-family-milestones-in-chronological-order/)
+- [whens fall.](https://movies.allwomenstalk.com/fall-finale-dates-have-been-revealed-whens-your-fave-show-ending/)
+- [furious love trailer](https://movies.allwomenstalk.com/watch-paul-walker-in-his-final-movie-trailer-for-furious/)
+- [grumpy cats movie](https://movies.allwomenstalk.com/the-trailer-for-grumpy-cats-worst-christmas-will-make-you-lol/)
+- [funniest sketches of all time](https://funny.allwomenstalk.com/most-hilarious-sketches-on-youtube/)
+- [ashley qualls net worth](https://teen.allwomenstalk.com/inspiring-teenage-entrepreneurs-who-made-millions/)
+- [quest](https://books.allwomenstalk.com/quest-objects-that-are-subject-of-fantastic-tales/)
+- [the grey movie trailer](https://movies.allwomenstalk.com/mr-grey-will-see-you-now-the-first-fifty-shades-trailer-is-finally-here/)
+- [7 Places to Visit before They Disappear](https://travel.allwomenstalk.com/places-to-visit-before-they-disappear/)
+- [14 Christmas Trees from around the World](https://allwomenstalk.com/christmas-trees-from-around-the-world/)
 
 ## Site Information
 

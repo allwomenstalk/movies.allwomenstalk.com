@@ -1,12 +1,12 @@
 ---
-title: "10 Famous TV Families ..."
-description: "The Cosbys; The Simpsons; The Bradys; The Jeffersons; The Sopranos"
+title: "10 Famous TV Families"
+description: "Everyone knows a few famous TV families, or else they wouldn’t be famous."
 url: "https://movies.allwomenstalk.com/famous-tv-families/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2013-03-04"
 ---
 
-# 10 Famous TV Families ...
+# 10 Famous TV Families
 
 Everyone knows a few famous TV families, or else they wouldn’t be famous. Some TV families just stand out among the rest, whether it is show popularity or something special that makes them different. No matter the reasoning, there are definitely some families that deserve recognition above others. Here are ten famous TV families.
 
@@ -56,16 +56,16 @@ Not every family is the same, but as long as they care about each other that’s
 
 - [celebrity overexposure](https://celebs.allwomenstalk.com/overexposed-celebrities-im-sick-of/)
 - [teen role model](https://celebs.allwomenstalk.com/good-celebrity-teen-role-models/)
-- [best celebrity marriages](https://celebs.allwomenstalk.com/long-lasting-celebrity-marriages/)
-- [male british actors in their 40s](https://celebs.allwomenstalk.com/sexiest-male-british-actors/)
-- [when love crossed over](https://movies.allwomenstalk.com/movie-stars-that-crossed-over-to-tv/)
-- [taurus celebrities male rappers](https://movies.allwomenstalk.com/rappers-turned-actors/)
 - [who looks like cillian murphy](https://lifestyle.allwomenstalk.com/famous-introverts/)
 - [engaged celebrities](https://wedding.allwomenstalk.com/recently-engaged-celebrities/)
 - [worst relationship advice](https://celebs.allwomenstalk.com/celebrities-whod-give-you-the-worst-relationship-advice-ever/)
+- [when love crossed over](https://movies.allwomenstalk.com/movie-stars-that-crossed-over-to-tv/)
+- [best celebrity marriages](https://celebs.allwomenstalk.com/long-lasting-celebrity-marriages/)
+- [taurus celebrities male rappers](https://movies.allwomenstalk.com/rappers-turned-actors/)
+- [male british actors in their 40s](https://celebs.allwomenstalk.com/sexiest-male-british-actors/)
 - [trends started by celebrities](https://celebs.allwomenstalk.com/trends-started-by-celebrities/)
-- [7 Most Popular Television Shows ...](https://allwomenstalk.com/7-most-popular-television-shows/)
-- [8 Favorite TV Moms ...](https://allwomenstalk.com/top-8-favorite-tv-moms/)
+- [7 Most Popular Television Shows](https://allwomenstalk.com/7-most-popular-television-shows/)
+- [8 Favorite TV Moms](https://allwomenstalk.com/top-8-favorite-tv-moms/)
 
 ## Site Information
 

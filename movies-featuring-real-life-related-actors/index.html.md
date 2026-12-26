@@ -1,18 +1,19 @@
 ---
-title: "7 Movies Featuring Real-Life Related Actors ..."
-description: "On Golden Pond (1981); The Pursuit of Happyness (2006); Maleficent (2014); Donnie Darko (2001); Say Anything… (1989)"
+title: "7 Movies Featuring Real-Life Related Actors"
+description: "In some movies featuring real-life related actors, it just makes sense that roles are played by people connected by blood."
 url: "https://movies.allwomenstalk.com/movies-featuring-real-life-related-actors/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Movies Featuring Real\-Life Related Actors ...
+# 7 Movies Featuring Real\-Life Related Actors
 
 In some movies featuring real-life related actors, it just makes sense that roles are played by people connected by blood. Although actors are exceedingly skilled at portraying any relationship, when they are related in real life, it just adds a certain something. Here are some excellent movies featuring real-life related actors – have you seen them?
 
 ## 1. On Golden Pond (1981)
 
-On iTunes at _itunes.apple.com_
+_
+On iTunes at itunes.apple.com_
 
 Perhaps the most famous of all movies featuring real-life related actors, On Golden Pond became the surprise box office hit of 1981 when Henry and Jane Fonda teamed up on screen to portray an estranged and difficult father-daughter relationship that was not a million miles away from their situation in reality. The film examines the problems of a dysfunctional family and went on to receive a whopping ten Academy Award nominations, winning three.
 
@@ -30,7 +31,8 @@ In one of the year’s biggest and most successful movies so far and easily the 
 
 ## 4. Donnie Darko (2001)
 
-On iTunes at _itunes.apple.com_
+_
+On iTunes at itunes.apple.com_
 
 Siblings Jake and Maggie Gyllenhaal play on screen brother and sister in Donnie Darko, one of the biggest cult films of the last fifteen years. The movie tells the bizarre and intriguing story of Donnie Darko, a smart and sensitive high school student whose life is consumed by a vision of a man in a rabbit costume who informs him that the world is going to end within a month. A weird and wonderful film that is filled with symbolism and hidden messages.
 
@@ -56,18 +58,18 @@ What other movies featuring real-life related actors do you enjoy/recommend?
 
 ## Related Posts
 
-- [popcorn fun facts](https://food.allwomenstalk.com/fun-popcorn-facts-for-your-next-movie-night/)
-- [movies about reporters](https://movies.allwomenstalk.com/insightful-movies-for-aspiring-journalists/)
-- [films made in canada](https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/)
-- [movies with one syllable titles](https://movies.allwomenstalk.com/movies-with-one-word-titles/)
-- [comedian movie on netflix](https://movies.allwomenstalk.com/quirky-comedies-on-netflix-for-movie-night/)
-- [glamorous homes](https://movies.allwomenstalk.com/gorgeous-homes-in-movies-worth-envying/)
-- [minimalist movie](https://movies.allwomenstalk.com/refashioned-re-envisaged-and-minimalist-movie-posters/)
-- [veggietales kids](https://movies.allwomenstalk.com/great-veggie-tales-movies-for-kids/)
 - [are nick nolte and robert redford friends](https://movies.allwomenstalk.com/robert-redford-movies-that-prove-he-is-a-masterful-actor/)
+- [popcorn fun facts](https://food.allwomenstalk.com/fun-popcorn-facts-for-your-next-movie-night/)
+- [glamorous homes](https://movies.allwomenstalk.com/gorgeous-homes-in-movies-worth-envying/)
+- [movies with one syllable titles](https://movies.allwomenstalk.com/movies-with-one-word-titles/)
+- [minimalist movie](https://movies.allwomenstalk.com/refashioned-re-envisaged-and-minimalist-movie-posters/)
+- [comedian movie on netflix](https://movies.allwomenstalk.com/quirky-comedies-on-netflix-for-movie-night/)
+- [movies about reporters](https://movies.allwomenstalk.com/insightful-movies-for-aspiring-journalists/)
 - [robin williams height](https://movies.allwomenstalk.com/looking-forward-to-robin-williams-future-films/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Iconic Movies Roles That Were Almost Played by O...](https://movies.allwomenstalk.com/7-iconic-movies-roles-that-were-almost-played-by-other-actors/)
+- [films made in canada](https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/)
+- [veggietales kids](https://movies.allwomenstalk.com/great-veggie-tales-movies-for-kids/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Iconic Movies Roles That Were Almost Played by Other Actors](https://movies.allwomenstalk.com/7-iconic-movies-roles-that-were-almost-played-by-other-actors/)
 
 ## Site Information
 

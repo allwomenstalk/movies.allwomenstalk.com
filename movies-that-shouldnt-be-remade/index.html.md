@@ -1,12 +1,12 @@
 ---
-title: "7 Movies That Shouldn't Be Remade ..."
-description: "An American Werewolf in London; Dune; Fright Night; Short Circuit; Godzilla"
+title: "7 Movies That Shouldn't Be Remade"
+description: "I can’t do anything about movies that are already being remade and shouldn’t be, ever, but boy have I got a bone to pick with some movies that shouldn’t…"
 url: "https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Movies That Shouldn't Be Remade ...
+# 7 Movies That Shouldn't Be Remade
 
 I can’t do anything about movies that are already being remade and shouldn’t be, ever, but boy have I got a bone to pick with some movies that shouldn’t be remade, and aren’t completely legit yet. It’s bad enough that so many classics get ruined with a revamp, but now, there are remakes being made about movies that shouldn’t have been made in the first place. Why? Why?
 
@@ -64,17 +64,17 @@ There are tons of movies that shouldn’t be remade, or shouldn’t have been re
 ## Related Posts
 
 - [best old british films](https://movies.allwomenstalk.com/classic-british-movies/)
-- [barbara kingsolver movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
-- [movies for girls nights](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
-- [common movie](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
 - [treason movies](https://movies.allwomenstalk.com/movies-about-betrayal-2/)
-- [select the correct answer. identify the place show...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
 - [kevin soacey films](https://movies.allwomenstalk.com/great-kevin-spacey-movies/)
-- [action movies in 2010](https://movies.allwomenstalk.com/best-action-movies-of/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [barbara kingsolver movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
 - [funny movies 2011](https://movies.allwomenstalk.com/top-romantic-comedies-of-2011/)
-- [7 Sequels That Were Better than the Original ...](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
-- [7 Awesome Hollywood Remakes ...](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [action movies in 2010](https://movies.allwomenstalk.com/best-action-movies-of/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [common movie](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
+- [select the correct answer. identify the place shown in the picture. a. machu picchu b. copán c. teotihuacán d. la sagrada familia](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
+- [movies for girls nights](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
+- [7 Sequels That Were Better than the Original](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
+- [7 Awesome Hollywood Remakes](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
 
 ## Site Information
 

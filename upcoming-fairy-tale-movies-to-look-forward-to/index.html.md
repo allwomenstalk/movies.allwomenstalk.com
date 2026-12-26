@@ -1,12 +1,12 @@
 ---
-title: "7 Upcoming Fairy Tale Movies to Look Forward to ..."
-description: "Maleficent; Jupiter Ascending; Into the Woods; Cinderella; Pan"
+title: "7 Upcoming Fairy Tale Movies to Look Forward to"
+description: "If you love \"Frozen\" and \"Once Upon a Time,\" you'll be thrilled to learn that there are a slew of upcoming fairy tale movies to look forward to."
 url: "https://movies.allwomenstalk.com/upcoming-fairy-tale-movies-to-look-forward-to/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Upcoming Fairy Tale Movies to Look Forward to ...
+# 7 Upcoming Fairy Tale Movies to Look Forward to
 
 If you love "Frozen" and "Once Upon a Time," you'll be thrilled to learn that there are a slew of upcoming fairy tale movies to look forward to. However, animated movie fans will have to settle for live-action movies for now, since Disney isn't currently working on another CGI flick starring a spunky, saucer-eyed princess. It's hard to have too much faith in live-action fairy tale movies after bombs like "Red Riding Hood" and "Beastly," but many of these upcoming fairy tale movies sound rather promising:
 
@@ -44,18 +44,18 @@ I'm having a hard time deciding what I'm looking forward to most: a fairy tale m
 
 ## Related Posts
 
-- [movie related to psychology](https://movies.allwomenstalk.com/psychology-related-films-that-i-recommend/)
+- [best of tyler perry movies](https://movies.allwomenstalk.com/tyler-perry-movies-that-teach-us-valuable-lessons/)
 - [movies starring drew barrymore](https://movies.allwomenstalk.com/amazing-films-featuring-drew-barrymore-that-youre-gonna-love/)
 - [what movies is anne hathaway in](https://movies.allwomenstalk.com/great-anne-hathaway-movies-that-i-enjoyed/)
+- [life is beautiful joshua](https://movies.allwomenstalk.com/great-moments-from-the-award-winning-film-life-is-beautiful/)
 - [movies about female friendship](https://movies.allwomenstalk.com/movies-about-friendship-to-watch-with-your-girls/)
 - [comedy specials netflix](https://funny.allwomenstalk.com/hilarious-stand-up-specials-available-on-netflix/)
+- [movie related to psychology](https://movies.allwomenstalk.com/psychology-related-films-that-i-recommend/)
 - [lights out like movies](https://movies.allwomenstalk.com/scary-movies-that-will-have-you-turning-on-the-lights/)
-- [life is beautiful joshua](https://movies.allwomenstalk.com/great-moments-from-the-award-winning-film-life-is-beautiful/)
 - [john candy films list](https://movies.allwomenstalk.com/john-candy-films-that-make-me-miss-the-comedy-great/)
 - [directors signature styles](https://movies.allwomenstalk.com/movie-directors-with-a-signature-style/)
-- [best of tyler perry movies](https://movies.allwomenstalk.com/tyler-perry-movies-that-teach-us-valuable-lessons/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Upcoming Romantic Movies You Will Love ...](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Upcoming Romantic Movies You Will Love](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
 
 ## Site Information
 

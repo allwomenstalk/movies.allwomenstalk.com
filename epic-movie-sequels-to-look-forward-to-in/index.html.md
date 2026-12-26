@@ -1,12 +1,12 @@
 ---
-title: "7 Epic Movie Sequels to Look Forward to in 2014 ..."
-description: "Captain America: the Winter Soldier; Mockingjay; 22 Jump Street; The Amazing Spiderman 2; X-Men: Days of Future past"
+title: "7 Epic Movie Sequels to Look Forward to in 2014"
+description: "2014 seems to be the year of awesome movie sequels to look forward to! Ultimately, I love it when movie have sequels."
 url: "https://movies.allwomenstalk.com/epic-movie-sequels-to-look-forward-to-in/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Epic Movie Sequels to Look Forward to in 2014 ...
+# 7 Epic Movie Sequels to Look Forward to in 2014
 
 2014 seems to be the year of awesome movie sequels to look forward to! Ultimately, I love it when movie have sequels. The only thing I don't like is having to wait for them! But, luckily for us all, there are so many movie sequels to look forward to this year. Check out the seven sequels that I'm most excited about!
 
@@ -42,18 +42,18 @@ There you have it! I'm super excited for this movie sequels this year. Which one
 
 ## Related Posts
 
-- [chick flick actresses](https://movies.allwomenstalk.com/must-see-90s-chick-flicks/)
 - [recent movies with maggie smith](https://movies.allwomenstalk.com/maggie-smith-films-that-you-will-love/)
 - [underated disney movies](https://movies.allwomenstalk.com/underrated-disney-movies-to-watch-right-now/)
-- [best movies early 2000s](https://movies.allwomenstalk.com/top-movies-of-the-early-2000s/)
 - [watch room in rome movie](https://movies.allwomenstalk.com/best-movies-to-watch-before-you-go-to-italy/)
 - [movie with ice cube and queen latifah](https://movies.allwomenstalk.com/sensational-queen-latifah-movies-worth-watching-over-and-over/)
 - [best audrey hepburn film](https://movies.allwomenstalk.com/of-audrey-hepburns-greatest-films/)
-- [danny masterson roseanne](https://movies.allwomenstalk.com/of-my-favorite-tv-and-movie-cast-reunions/)
-- [teenage girl shows](https://movies.allwomenstalk.com/tv-shows-for-teenage-girls-to-binge-watch-on-netflix/)
 - [controversial movies of all time](https://movies.allwomenstalk.com/movies-that-were-controversial-in-their-time-but-deserve-to-be-admired-today/)
-- [7 Awesome New Movies I Can't Wait to Come out ...](https://lifestyle.allwomenstalk.com/awesome-new-movies-i-cant-wait-to-come-out/)
-- [8 Awesome Movies I Can't Wait to See in 2013 ...](https://movies.allwomenstalk.com/awesome-movies-i-cant-wait-to-see-in/)
+- [teenage girl shows](https://movies.allwomenstalk.com/tv-shows-for-teenage-girls-to-binge-watch-on-netflix/)
+- [best movies early 2000s](https://movies.allwomenstalk.com/top-movies-of-the-early-2000s/)
+- [danny masterson roseanne](https://movies.allwomenstalk.com/of-my-favorite-tv-and-movie-cast-reunions/)
+- [chick flick actresses](https://movies.allwomenstalk.com/must-see-90s-chick-flicks/)
+- [7 Awesome New Movies I Can't Wait to Come out](https://lifestyle.allwomenstalk.com/awesome-new-movies-i-cant-wait-to-come-out/)
+- [8 Awesome Movies I Can't Wait to See in 2013](https://movies.allwomenstalk.com/awesome-movies-i-cant-wait-to-see-in/)
 
 ## Site Information
 

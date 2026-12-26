@@ -1,12 +1,12 @@
 ---
-title: "Fantastic Films Featuring Women in Sports ..."
-description: "Million Dollar Baby (2004); Bend It like Beckham (2002); Love & Basketball (2000); National Velvet (1944); Whip It (2009)"
+title: "Fantastic Films Featuring Women in Sports"
+description: "Sports movies about women are exciting and emotional. They are thus because in order for there to be a movie to be made, there must be a great story."
 url: "https://movies.allwomenstalk.com/sports-movies-about-women/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Fantastic Films Featuring Women in Sports ...
+# Fantastic Films Featuring Women in Sports
 
 Sports movies about women are exciting and emotional. They are thus because in order for there to be a movie to be made, there must be a great story. Sometimes the story is one of struggling against personal adversity, sometimes it’s a battle against a male dominated system and sometimes it’s just for the sheer love of the sport and a jolly good tale. Here’s some romping good sports movies about women.
 
@@ -48,7 +48,8 @@ One of the many films that brought together real life lovers Katharine Hepburn a
 
 ## 7. A League of Their Own (1992)
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 Undoubtedly my personal favorite when it comes to sports movies about women, 1992’s A League of Their Own tells the story of a professional women’s baseball league that was set up during the absence of male players in World War II. A star studded cast featuring Geena Davis, Madonna, Rosie O’Donnell and Tom Hanks help to make A League of Their Own a genuinely heartfelt and endearing movie with endless memorable quotes. “There’s no crying in baseball!”
 
@@ -56,18 +57,18 @@ Did any of these sports movies motivate you? What sports do you participate in?
 
 ## Related Posts
 
-- [7 Wonderful Movies about Food You Need to See ...](https://movies.allwomenstalk.com/wonderful-movies-about-food-you-need-to-see/)
-- [7 Movies of 2015 That Are Already Stirring up Exci...](https://movies.allwomenstalk.com/movies-of-that-are-already-stirring-up-excitement/)
-- [Epic Fail: Sin City Sequel Flops at the Box Office...](https://movies.allwomenstalk.com/epic-fail-sin-city-sequel-flops-at-the-box-office/)
-- [First Trailer for One of Robin Williams' Final Fil...](https://movies.allwomenstalk.com/first-trailer-for-one-of-robin-williams-final-films-revealed/)
-- [8 Horror Flicks Based on True Stories ...](https://movies.allwomenstalk.com/horror-flicks-based-on-true-stories/)
-- [7 Shows to Check out on Amazon Instant Video ...](https://movies.allwomenstalk.com/shows-to-check-out-on-amazon-instant-video/)
-- [Fun Flicks for Your Next Girls' Night in ...](https://movies.allwomenstalk.com/awesome-movies-for-a-girls-night-in/)
-- [7 Romantic Movies to Look Forward to ...](https://movies.allwomenstalk.com/romantic-movies-to-look-forward-to/)
-- [7 Amazing Movies to Get You Excited for Fall ...](https://movies.allwomenstalk.com/amazing-movies-to-get-you-excited-for-fall/)
-- [7 Exciting Movies to Watch out for in 2015 ...](https://movies.allwomenstalk.com/exciting-movies-to-watch-out-for-in/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
-- [9 Female Movie Superheroes ...](https://movies.allwomenstalk.com/female-movie-superheroes/)
+- [7 Wonderful Movies about Food You Need to See](https://movies.allwomenstalk.com/wonderful-movies-about-food-you-need-to-see/)
+- [Epic Fail: Sin City Sequel Flops at the Box Office](https://movies.allwomenstalk.com/epic-fail-sin-city-sequel-flops-at-the-box-office/)
+- [7 Shows to Check out on Amazon Instant Video](https://movies.allwomenstalk.com/shows-to-check-out-on-amazon-instant-video/)
+- [7 Movies of 2015 That Are Already Stirring up Excitement](https://movies.allwomenstalk.com/movies-of-that-are-already-stirring-up-excitement/)
+- [Fun Flicks for Your Next Girls' Night in](https://movies.allwomenstalk.com/awesome-movies-for-a-girls-night-in/)
+- [7 Amazing Movies to Get You Excited for Fall](https://movies.allwomenstalk.com/amazing-movies-to-get-you-excited-for-fall/)
+- [7 Exciting Movies to Watch out for in 2015](https://movies.allwomenstalk.com/exciting-movies-to-watch-out-for-in/)
+- [First Trailer for One of Robin Williams' Final Films Revealed](https://movies.allwomenstalk.com/first-trailer-for-one-of-robin-williams-final-films-revealed/)
+- [8 Horror Flicks Based on True Stories](https://movies.allwomenstalk.com/horror-flicks-based-on-true-stories/)
+- [7 Romantic Movies to Look Forward to](https://movies.allwomenstalk.com/romantic-movies-to-look-forward-to/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [9 Female Movie Superheroes](https://movies.allwomenstalk.com/female-movie-superheroes/)
 
 ## Site Information
 

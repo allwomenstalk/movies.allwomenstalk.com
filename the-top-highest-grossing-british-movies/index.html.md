@@ -1,12 +1,12 @@
 ---
-title: "The Top 25 Highest Grossing British Movies ..."
-description: "Star Wars : the Force Awakens (2015); Skyfall (2012); Spectre; Harry Potter and the Deathly Hallows – Part II (2011); Mamma Mia (2008)"
+title: "The Top 25 Highest Grossing British Movies"
+description: "British talent in film-making is a double-edged sword."
 url: "https://movies.allwomenstalk.com/the-top-highest-grossing-british-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-27"
 ---
 
-# The Top 25 Highest Grossing British Movies ...
+# The Top 25 Highest Grossing British Movies
 
 British talent in film-making is a double-edged sword. So much of the home-grown talent gets sucked up by Hollywood – in acting and the technical crafts – which means the British industry lacks funds to make what it wants to make. However, there are still plenty of blockbusters that rock the box office both sides of the Atlantic and around the world. Here are the top 21 highest grossing British productions according to box office sales (not adjusted for inflation.)
 
@@ -118,18 +118,18 @@ Which is your favorite?
 
 ## Related Posts
 
-- [movies to watch when you're in love](https://movies.allwomenstalk.com/movies-thatll-change-your-negative-view-on-love/)
-- [films to cheer you up](https://movies.allwomenstalk.com/these-movies-will-cheer-you-up-when-love-has-you-down/)
-- [good movies to watch with bae](https://movies.allwomenstalk.com/classics-to-watch-on-netflix-with-your-bae/)
-- [thanksgiving veggietales movie](https://movies.allwomenstalk.com/thanksgiving-movies-to-watch-before-your-big-feast/)
-- [bridget jones diary netflix](https://movies.allwomenstalk.com/add-these-exciting-movies-to-your-netflix-queue/)
-- [solo movie night](https://movies.allwomenstalk.com/the-best-movies-for-a-night-home-alone/)
-- [movies about dystopias](https://movies.allwomenstalk.com/movie-dystopias-we-wouldnt-want-to-live-in/)
 - [halloween movies with cats](https://movies.allwomenstalk.com/cinema-for-scaredy-cats-cheesy-charming-halloween-flicks/)
+- [movies about dystopias](https://movies.allwomenstalk.com/movie-dystopias-we-wouldnt-want-to-live-in/)
+- [solo movie night](https://movies.allwomenstalk.com/the-best-movies-for-a-night-home-alone/)
+- [films to cheer you up](https://movies.allwomenstalk.com/these-movies-will-cheer-you-up-when-love-has-you-down/)
 - [ferris bueller's day off izle](https://movies.allwomenstalk.com/best-movies-set-in-high-school/)
+- [movies to watch when you're in love](https://movies.allwomenstalk.com/movies-thatll-change-your-negative-view-on-love/)
+- [bridget jones diary netflix](https://movies.allwomenstalk.com/add-these-exciting-movies-to-your-netflix-queue/)
+- [thanksgiving veggietales movie](https://movies.allwomenstalk.com/thanksgiving-movies-to-watch-before-your-big-feast/)
+- [good movies to watch with bae](https://movies.allwomenstalk.com/classics-to-watch-on-netflix-with-your-bae/)
 - [shakespear movies](https://movies.allwomenstalk.com/modern-movie-adaptations-of-shakespeare-plays/)
-- [7 Highest Grossing Films in History ...](https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/)
-- [8 Classic British Movies ...](https://movies.allwomenstalk.com/classic-british-movies/)
+- [7 Highest Grossing Films in History](https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/)
+- [8 Classic British Movies](https://movies.allwomenstalk.com/classic-british-movies/)
 
 ## Site Information
 

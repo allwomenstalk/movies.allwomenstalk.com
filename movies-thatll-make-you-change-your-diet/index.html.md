@@ -1,12 +1,12 @@
 ---
-title: "Eye-Opening Movies That Will Make You Run out Immediately and Change Your Diet ..."
-description: "How to Make a Sandwich; The Harvest (La Cosecha); Ingredients; Earthlings; More than Honey"
+title: "Eye-Opening Movies That Will Make You Run out Immediately and Change Your Diet"
+description: "When you go shopping for groceries, do you ever think about how your food got there, or the conditions it was produced in?"
 url: "https://movies.allwomenstalk.com/movies-thatll-make-you-change-your-diet/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# Eye\-Opening Movies That Will Make You Run out Immediately and Change Your Diet ...
+# Eye\-Opening Movies That Will Make You Run out Immediately and Change Your Diet
 
 When you go shopping for groceries, do you ever think about how your food got there, or the conditions it was produced in? Do you think about the people who grew it, the way the animals were treated, or the environmental cost? Probably not - most of us only think about what we're going to cook with the food we buy. But there are some pretty eye-opening documentaries about the food industry that will educate you and make you think differently about what you buy, and where you shop …
 
@@ -50,18 +50,18 @@ Watch these documentaries and learn - we all need to think more about what we ea
 
 ## Related Posts
 
-- [Favorite Couples in the Movies ...](https://bilbr.com/favorite-couples-in-the-movies/)
-- [17 Movies from 2015 to Put on Your Watch List ...](https://movies.allwomenstalk.com/movies-from-to-put-on-your-watch-list/)
-- [7 Entertaining Indie Movies to Watch on Netflix .....](https://movies.allwomenstalk.com/entertaining-indie-movies-to-watch-on-netflix/)
-- [riche stylo smoky hollywood](https://movies.allwomenstalk.com/this-is-when-one-word-in-the-movies-becomes-iconic/)
+- [2015 Movies for All of You Adventurers](https://movies.allwomenstalk.com/movies-for-all-of-you-adventurers/)
 - [movies to watch at a girl sleepover](https://movies.allwomenstalk.com/girl-power-movies-that-are-fit-for-a-sleepover/)
-- [2015 Movies for All of You Adventurers ...](https://movies.allwomenstalk.com/movies-for-all-of-you-adventurers/)
-- [7 Times the Movies Got History Wrong ...](https://movies.allwomenstalk.com/times-the-movies-got-history-wrong/)
-- [Fabulous Movies with Life Changing Messages Every ...](https://movies.allwomenstalk.com/movies-with-a-message-every-girl-should-see/)
-- [24 Movies We All Want Made into TV Shows ...](https://movies.allwomenstalk.com/movies-we-all-want-made-into-tv-shows/)
-- [Must-Watch Netflix Movies in the Fall ...](https://movies.allwomenstalk.com/must-watch-netflix-movies-in-the-fall/)
-- [Lose Weight While Watching TV ...](https://allwomenstalk.com/lose-weight-while-watching-tv/)
-- [7 Most Popular Hollywood Diets ...](https://allwomenstalk.com/hollywood-dieting-guide/)
+- [7 Entertaining Indie Movies to Watch on Netflix](https://movies.allwomenstalk.com/entertaining-indie-movies-to-watch-on-netflix/)
+- [Fabulous Movies with Life Changing Messages Every Girl Needs to See](https://movies.allwomenstalk.com/movies-with-a-message-every-girl-should-see/)
+- [7 Times the Movies Got History Wrong](https://movies.allwomenstalk.com/times-the-movies-got-history-wrong/)
+- [Favorite Couples in the Movies](https://bilbr.com/favorite-couples-in-the-movies/)
+- [Must-Watch Netflix Movies in the Fall](https://movies.allwomenstalk.com/must-watch-netflix-movies-in-the-fall/)
+- [17 Movies from 2015 to Put on Your Watch List](https://movies.allwomenstalk.com/movies-from-to-put-on-your-watch-list/)
+- [riche stylo smoky hollywood](https://movies.allwomenstalk.com/this-is-when-one-word-in-the-movies-becomes-iconic/)
+- [24 Movies We All Want Made into TV Shows](https://movies.allwomenstalk.com/movies-we-all-want-made-into-tv-shows/)
+- [Lose Weight While Watching TV](https://allwomenstalk.com/lose-weight-while-watching-tv/)
+- [7 Most Popular Hollywood Diets](https://allwomenstalk.com/hollywood-dieting-guide/)
 
 ## Site Information
 

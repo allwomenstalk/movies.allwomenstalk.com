@@ -1,12 +1,12 @@
 ---
-title: "7 of the Worst Movies of 2013 That Will Make You Cringe ..."
-description: "The Last Exorcism Part II; Diana; 30 Nights of Paranormal Activity with the Devil inside the Girl with the Dragon Tattoo; Scary Movie 5; The Internship"
+title: "7 of the Worst Movies of 2013 That Will Make You Cringe"
+description: "It is fun to reflect on the worst movies of 2013."
 url: "https://movies.allwomenstalk.com/of-the-worst-movies-of-that-will-make-you-cringe/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 of the Worst Movies of 2013 That Will Make You Cringe ...
+# 7 of the Worst Movies of 2013 That Will Make You Cringe
 
 It is fun to reflect on the worst movies of 2013. While this was the year that gave us The Butler, The Great Gatsby, and The Wolf of Wall Street, it also produced some movies we wish would go away. The worst movies of 2013 have featured cheesy storylines, amazing stars, and irritating clichés. You never know, some of you out there may even find that they are so bad, they’re good!
 
@@ -42,18 +42,18 @@ In many cases, a bad movie is bad because it hasn’t even tried. They usually f
 
 ## Related Posts
 
-- [harrison ford romantic movies](https://movies.allwomenstalk.com/harrison-ford-movies-to-rent-for-a-great-movie-night/)
 - [marilyn monroe movies about](https://movies.allwomenstalk.com/marilyn-monroe-movies-that-you-must-see/)
-- [best of tyler perry movies](https://movies.allwomenstalk.com/tyler-perry-movies-that-teach-us-valuable-lessons/)
 - [musicals based on films](https://movies.allwomenstalk.com/movies-that-turned-into-musicals/)
-- [fairy tale movies to watch](https://movies.allwomenstalk.com/upcoming-fairy-tale-movies-to-look-forward-to/)
 - [the originals fmovies](https://movies.allwomenstalk.com/movie-remakes-that-absolutely-overshadowed-the-originals/)
 - [drop dead diva netflix](https://movies.allwomenstalk.com/exciting-shows-to-watch-on-netflix/)
-- [movies starring drew barrymore](https://movies.allwomenstalk.com/amazing-films-featuring-drew-barrymore-that-youre-gonna-love/)
 - [movies with heart](https://movies.allwomenstalk.com/tragic-movies-that-will-break-your-heart/)
+- [harrison ford romantic movies](https://movies.allwomenstalk.com/harrison-ford-movies-to-rent-for-a-great-movie-night/)
+- [fairy tale movies to watch](https://movies.allwomenstalk.com/upcoming-fairy-tale-movies-to-look-forward-to/)
+- [best of tyler perry movies](https://movies.allwomenstalk.com/tyler-perry-movies-that-teach-us-valuable-lessons/)
+- [movies starring drew barrymore](https://movies.allwomenstalk.com/amazing-films-featuring-drew-barrymore-that-youre-gonna-love/)
 - [what movies is anne hathaway in](https://movies.allwomenstalk.com/great-anne-hathaway-movies-that-i-enjoyed/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 
 ## Site Information
 

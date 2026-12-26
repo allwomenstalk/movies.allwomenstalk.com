@@ -1,12 +1,12 @@
 ---
-title: "21 Halloween Movies That Won't Give You Sleepless Nights ..."
-description: "Hocus Pocus; The Nightmare before Christmas; The Rocky Horror Picture Show; Teen Witch; The Addams Family"
+title: "21 Halloween Movies That Won't Give You Sleepless Nights"
+description: "Do you hide behind the cushion when the scary music starts?"
 url: "https://movies.allwomenstalk.com/halloween-movies-that-wont-give-you-sleepless-nights/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 21 Halloween Movies That Won't Give You Sleepless Nights ...
+# 21 Halloween Movies That Won't Give You Sleepless Nights
 
 Do you hide behind the cushion when the scary music starts? Does your heart race when the heroine inches her way in the dark escaping her would-be attacker? Are your boyfriend’s knees bruised from you gripping them so hard? If so, the fright fest of Halloween movies probably isn’t something you enjoy. But there are some fun Halloween movies where the fright factor has been dialed down so even scaredy cats don’t have to jump behind the sofa.
 
@@ -102,15 +102,17 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/practical-magic/id3
 
 ## 16. Coraline
 
+_
 A wonderful animation about a young girl who goes on a life changing adventure in her own home!
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 17. ParaNorman
 
+_
 A really cool animation about a young boy who can talk to ghosts.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 18. Corpse Bride
 
@@ -120,9 +122,10 @@ Buy at: [itunes.apple.com](https://goo.gl/WfXT3d)
 
 ## 19. Twilight
 
+_
 Twilight is the perfect movie to watch on Halloween if you want your vampires to be creepy but absolutely gorgeous at the same time!
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 20. Return to Oz
 
@@ -140,18 +143,18 @@ What’s your favorite scary movie? Something mild or a real scream fest?
 
 ## Related Posts
 
-- [batwoman makeup](https://makeup.allwomenstalk.com/greatest-halloween-makeup-tutorials-to-look-absolutely-awesome/)
-- [history buff meaning](https://lifestyle.allwomenstalk.com/halloween-tradition-meanings-for-the-history-buff-in-you/)
-- [best halloween apps](https://apps.allwomenstalk.com/halloween-apps-for-the-ultimate-fan/)
 - [pumpkin spice pringles](https://lifestyle.allwomenstalk.com/perfectly-ordinary-items-that-have-been-pumpkin-spiced-to-death/)
 - [male cartoon makeup](https://makeup.allwomenstalk.com/halloween-makeup-looks-for-girls-who-love-it/)
 - [pinterest hot halloween costumes](https://lifestyle.allwomenstalk.com/pinterests-most-popular-halloween-costumes-for/)
+- [history buff meaning](https://lifestyle.allwomenstalk.com/halloween-tradition-meanings-for-the-history-buff-in-you/)
+- [best halloween apps](https://apps.allwomenstalk.com/halloween-apps-for-the-ultimate-fan/)
+- [mermaid makeup pink](https://makeup.allwomenstalk.com/the-absolute-best-halloween-mermaid-makeup-tutorial-ever/)
+- [batwoman makeup](https://makeup.allwomenstalk.com/greatest-halloween-makeup-tutorials-to-look-absolutely-awesome/)
+- [spirit halloween bogo](https://lifestyle.allwomenstalk.com/easy-and-super-fun-ways-to-get-into-the-halloween-spirit/)
 - [nore zodiac sign](https://travel.allwomenstalk.com/real-places-featured-in-your-fave-halloween-movies/)
 - [non alcoholic halloween drink](https://food.allwomenstalk.com/deliciously-spooky-halloween-punch-to-bring-fun-to-your-party/)
-- [spirit halloween bogo](https://lifestyle.allwomenstalk.com/easy-and-super-fun-ways-to-get-into-the-halloween-spirit/)
-- [mermaid makeup pink](https://makeup.allwomenstalk.com/the-absolute-best-halloween-mermaid-makeup-tutorial-ever/)
-- [8 Touching Holiday Movies You Can't Miss ...](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
-- [8 Beautiful Movies You'll Enjoy ...](https://movies.allwomenstalk.com/beautiful-movies-youll-enjoy/)
+- [8 Touching Holiday Movies You Can't Miss](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
+- [8 Beautiful Movies You'll Enjoy](https://movies.allwomenstalk.com/beautiful-movies-youll-enjoy/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Mini Series to Put on Your Watch List ASAP ..."
-description: "BIG LITTLE LIES; GIRL BOSS; 13 REASONS WHY; FRIENDS from COLLEGE; GYPSY"
+title: "7 Mini Series to Put on Your Watch List ASAP"
+description: "I think I have too many many mini series to binge watch on my to do list. Except, it IS one of my favorite things to do , so can you ever have too many?"
 url: "https://movies.allwomenstalk.com/mini-series-to-binge-watch/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 7 Mini Series to Put on Your Watch List ASAP ...
+# 7 Mini Series to Put on Your Watch List ASAP
 
 I think I have too many many **mini series to binge watch** on my to do list. Except, it IS one of my [favorite things to do](https://lifestyle.allwomenstalk.com/of-my-favorite-things-to-do-in-summer/), so can you ever have too many? With long shows, you lose interest or forget about it by the time the last episode is released - I get so impatient waiting to know how the story ends. Miniseries, on the other hand, keep you captivated and interested in the story and the best part is you don’t have to wait for years or even months to know how it ends! Here are the **mini series to binge watch** that should be on your radar.
 
@@ -56,18 +56,18 @@ Have you ever watched any of these miniseries? If you have, what did you think?
 
 ## Related Posts
 
-- [asmr magic](https://inspiration.allwomenstalk.com/best-asmrtists-to-follow-on-youtube/)
-- [duplass brothers](https://celebs.allwomenstalk.com/the-time-i-met-the-duplass-brothers/)
-- [titus andromedon gif](https://movies.allwomenstalk.com/of-the-best-moments-of-titus-andromedon-from-the-unbreakable-kimmy-schmidt/)
-- [throwback shows](https://movies.allwomenstalk.com/old-tv-shows-you-can-stream-online/)
-- [something about love that drives me crazy](https://love.allwomenstalk.com/ways-men-drive-us-crazy/)
-- [barbie styling head 2000s](https://lifestyle.allwomenstalk.com/barbie-through-the-ages/)
-- [martial arts fighting moves](https://lifestyle.allwomenstalk.com/self-defense-moves-from-a-professional-martial-artist/)
 - [shelly knotek movie where to watch](https://lifestyle.allwomenstalk.com/podcasts-about-true-crimes/)
-- [gabriel iglesias memes](https://celebs.allwomenstalk.com/comedians-that-will-make-you-pee-your-pants/)
+- [duplass brothers](https://celebs.allwomenstalk.com/the-time-i-met-the-duplass-brothers/)
 - [american horror story hh holmes](https://movies.allwomenstalk.com/real-american-horror-stories/)
-- [7 Best Shows on TV Right Now ...](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
-- [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [asmr magic](https://inspiration.allwomenstalk.com/best-asmrtists-to-follow-on-youtube/)
+- [titus andromedon gif](https://movies.allwomenstalk.com/of-the-best-moments-of-titus-andromedon-from-the-unbreakable-kimmy-schmidt/)
+- [something about love that drives me crazy](https://love.allwomenstalk.com/ways-men-drive-us-crazy/)
+- [gabriel iglesias memes](https://celebs.allwomenstalk.com/comedians-that-will-make-you-pee-your-pants/)
+- [martial arts fighting moves](https://lifestyle.allwomenstalk.com/self-defense-moves-from-a-professional-martial-artist/)
+- [throwback shows](https://movies.allwomenstalk.com/old-tv-shows-you-can-stream-online/)
+- [barbie styling head 2000s](https://lifestyle.allwomenstalk.com/barbie-through-the-ages/)
+- [7 Best Shows on TV Right Now](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
+- [7 War Movies That You Can't Miss](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 
 ## Site Information
 

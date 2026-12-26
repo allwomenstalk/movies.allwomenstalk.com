@@ -1,12 +1,12 @@
 ---
-title: "7 Food Documentaries Everyone Should Make Time to Watch ..."
-description: "Food Inc; Forks over Knives; Vegucated; Hungry for a Change; Food Matters"
+title: "7 Food Documentaries Everyone Should Make Time to Watch"
+description: "As someone who is passionate about health, I can tell you that I am avid about staying as educated I can, and food documentaries have been an integral…"
 url: "https://movies.allwomenstalk.com/food-documentaries-everyone-should-make-time-to-watch/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Food Documentaries Everyone Should Make Time to Watch ...
+# 7 Food Documentaries Everyone Should Make Time to Watch
 
 As someone who is passionate about health, I can tell you that I am avid about staying as educated I can, and food documentaries have been an integral part of my success with health. Food documentaries that have been made over the last few years have changed the way I eat, think, and see the society that we live in. I personally feel we live in a society that tells us it is normal to eat junk food, too many animal sources of protein, and live on fast food and prescription drugs for survival. At the core of it, nutrition is becoming a trend instead of a priority. Food documentaries changed the way I think about the way I treat my body as well. These films are anything but boring, and in my opinion, extremely interesting and revolutionary. Check a few of them out if you can from your local library, or view them online. They’are also available on Amazon for just a few dollars if you’re interested. I hope you love them as much as I do.
 
@@ -36,26 +36,27 @@ I love this inspiring food documentary! You’ll love it too if you want to see 
 
 ## 7. Fresh the Movie
 
+_
 Lastly, one of the best movie to watch of the most [popular food](https://food.allwomenstalk.com/cuisines-of-the-world/) documentaries is Fresh, The Movie. A book was written titled “Fresh” as well, and makes for a good accompaniment to the film, if you’re interested. Fresh, The Movie, is a film I would recommend to anyone looking to eat healthy on a budget and who is interested in growing local food. It is perfect for anyone who might feel intimidated by undergoing a plant-based diet, and perfect for someone new to this type of lifestyle change.
 
 If I could get everyone I know to just watch one of these films, I’d feel like I had accomplished something. I enjoy learning things so much, and enjoy spreading my passion for knowledge with others, only because health and wellness have changed my life in too many ways to count. Your body is more than an empty tank to fill with something to get it through the day. It is the vessel that serves you, your mind, and provides your body with vibrant energy! These food documentaries are a great way to get inspired and give yourself the best nutrition has to offer. Have you ever seen one of these films?
 
-**Sources:** _takepart.com_, [imdb.com](https://www.imdb.com/title/tt1814930/) [foodmatters.tv](https://www.foodmatters.com/our-food-matters-store-is-now-closed), [thechinastudy.com](https://goo.gl/e0hy4D)
+**Sources:** takepart.com_, [imdb.com](https://www.imdb.com/title/tt1814930/) [foodmatters.tv](https://www.foodmatters.com/our-food-matters-store-is-now-closed), [thechinastudy.com](https://goo.gl/e0hy4D)
 
 ## Related Posts
 
-- [7 Marvelous Ed Norton Movies That Make Us Love Him...](https://movies.allwomenstalk.com/marvelous-ed-norton-movies-that-make-us-love-him/)
-- [7 Feel-good Flicks to Watch when You're Feeling Lo...](https://movies.allwomenstalk.com/feel-good-flicks-to-watch-when-youre-feeling-low/)
+- [7 Ways Macho Action Movies Can Help Your Writing](https://bilbr.com/ways-macho-action-movies-can-help-your-writing/)
+- [7 Feel-good Flicks to Watch when You're Feeling Low](https://movies.allwomenstalk.com/feel-good-flicks-to-watch-when-youre-feeling-low/)
+- [9 British Costume Dramas to Try if You Love Downton Abbey](https://movies.allwomenstalk.com/british-costume-dramas-to-try-if-you-love-downton-abbey/)
+- [7 Terrifying Independent Horror FIlms You Might Not Have Heard of](https://movies.allwomenstalk.com/terrifying-independent-horror-films-you-might-not-have-heard-of/)
 - [movies to watch on vacation](https://movies.allwomenstalk.com/movies-not-to-watch-before-your-vacation/)
-- [7 True Crime Documentaries to Add to Your Must-Wat...](https://movies.allwomenstalk.com/true-crime-documentaries-to-add-to-your-must-watch-list/)
-- [7 Ways Macho Action Movies Can Help Your Writing ....](https://bilbr.com/ways-macho-action-movies-can-help-your-writing/)
-- [11 Absolutely Classic Movies That Originally Bombe...](https://bilbr.com/absolutely-classic-movies-that-originally-bombed/)
-- [9 of the Greatest Ever Movie Love Stories ...](https://bilbr.com/of-the-greatest-ever-movie-love-stories/)
-- [7 Terrifying Independent Horror FIlms You Might No...](https://movies.allwomenstalk.com/terrifying-independent-horror-films-you-might-not-have-heard-of/)
-- [9 British Costume Dramas to Try if You Love Downto...](https://movies.allwomenstalk.com/british-costume-dramas-to-try-if-you-love-downton-abbey/)
-- [7 Items of Movie News You're Going to Love ...](https://movies.allwomenstalk.com/items-of-movie-news-youre-going-to-love/)
-- [7 Must See Alien Documentaries ...](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
-- [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [7 Items of Movie News You're Going to Love](https://movies.allwomenstalk.com/items-of-movie-news-youre-going-to-love/)
+- [9 of the Greatest Ever Movie Love Stories](https://bilbr.com/of-the-greatest-ever-movie-love-stories/)
+- [7 Marvelous Ed Norton Movies That Make Us Love Him](https://movies.allwomenstalk.com/marvelous-ed-norton-movies-that-make-us-love-him/)
+- [7 True Crime Documentaries to Add to Your Must-Watch List](https://movies.allwomenstalk.com/true-crime-documentaries-to-add-to-your-must-watch-list/)
+- [11 Absolutely Classic Movies That Originally Bombed](https://bilbr.com/absolutely-classic-movies-that-originally-bombed/)
+- [7 Must See Alien Documentaries](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
+- [7 War Movies That You Can't Miss](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 
 ## Site Information
 

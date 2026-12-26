@@ -1,12 +1,12 @@
 ---
-title: "15 Classic Hollywood Stars That Were Original Beauty Goals ..."
-description: "Joan Crawford; Elizabeth Taylor; Marilyn Monroe; Grace Kelly; Lauren Bacall"
+title: "15 Classic Hollywood Stars That Were Original Beauty Goals"
+description: "Open the pages of any gossip or glamour magazine today and you will no doubt be greeted by one, two or all of the Kardashian clan."
 url: "https://movies.allwomenstalk.com/classic-hollywood-stars/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 15 Classic Hollywood Stars That Were Original Beauty Goals ...
+# 15 Classic Hollywood Stars That Were Original Beauty Goals
 
 Open the pages of any gossip or glamour magazine today and you will no doubt be greeted by one, two or all of the Kardashian clan. Beautiful women no doubt, and they certainly evoke their own brand of modern beauty goals, but what about the host of gloriously glamourous women that ruled the world in the eras of Golden Age and Classic Hollywood? Let’s take a journey back in time to marvel at some of the gorgeous movie stars who can all stake a claim boasting the original beauty goals!
 
@@ -104,18 +104,18 @@ Who is your personal favourite classic Hollywood beauty? Let me know who else yo
 
 ## Related Posts
 
-- [2018 coachella headliners](https://music.allwomenstalk.com/coachella-headliners/)
-- [jamie dornan modeling](https://celebs.allwomenstalk.com/little-known-facts-about-jamie-dornan/)
-- [best housewives of all time](https://movies.allwomenstalk.com/the-best-real-housewives-of-beverly-hills/)
 - [lyia liu](https://fitness.allwomenstalk.com/celebrities-who-wear-waist-trainers/)
-- [hot dubai prince](https://love.allwomenstalk.com/hot-princes-who-are-still-eligible/)
 - [male us actors](https://movies.allwomenstalk.com/hottest-male-voice-actors/)
 - [most famous child actors](https://celebs.allwomenstalk.com/child-stars-who-changed-dramatically/)
+- [hot dubai prince](https://love.allwomenstalk.com/hot-princes-who-are-still-eligible/)
+- [jamie dornan modeling](https://celebs.allwomenstalk.com/little-known-facts-about-jamie-dornan/)
+- [2018 coachella headliners](https://music.allwomenstalk.com/coachella-headliners/)
 - [designer valentines day gifts](https://celebs.allwomenstalk.com/most-expensive-valentines-gifts-given-by-celebrities/)
-- [celebrities born on february 4th](https://celebs.allwomenstalk.com/celebrities-born-in-february-4/)
+- [best housewives of all time](https://movies.allwomenstalk.com/the-best-real-housewives-of-beverly-hills/)
 - [celebs born in 1976](https://celebs.allwomenstalk.com/celebrities-born-in-february/)
-- [Top 10 Sexy Women in Hollywood ...](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
-- [8 Celebrities Who Have Aged Beautifully ...](https://celebs.allwomenstalk.com/celebrities-who-have-aged-beautifully/)
+- [celebrities born on february 4th](https://celebs.allwomenstalk.com/celebrities-born-in-february-4/)
+- [Top 10 Sexy Women in Hollywood](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
+- [8 Celebrities Who Have Aged Beautifully](https://celebs.allwomenstalk.com/celebrities-who-have-aged-beautifully/)
 
 ## Site Information
 

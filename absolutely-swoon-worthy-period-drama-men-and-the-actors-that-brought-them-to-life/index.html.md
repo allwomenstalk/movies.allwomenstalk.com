@@ -1,12 +1,12 @@
 ---
-title: "7 Absolutely Swoon-Worthy Period Drama Men and the Actors That Brought Them to Life ..."
-description: "Colin Firth: Mr. Darcy, Pride and Prejudice; JJ Feild: Mr. Tilney, Northanger Abbey; Rupert Penry-Jones: Captain Wentworth, Persuasion"
+title: "7 Absolutely Swoon-Worthy Period Drama Men and the Actors That Brought Them to Life"
+description: "I am a huge sucker for period drama men."
 url: "https://movies.allwomenstalk.com/absolutely-swoon-worthy-period-drama-men-and-the-actors-that-brought-them-to-life/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Absolutely Swoon\-Worthy Period Drama Men and the Actors That Brought Them to Life ...
+# 7 Absolutely Swoon\-Worthy Period Drama Men and the Actors That Brought Them to Life
 
 I am a huge sucker for period drama men. They're so charming and proper, and let me just say that most of them can wear the crap out of a cravat (as you can see, I'm less proper than the period drama men that I'm swooning for.) So, when I'm watching a period drama, I'm really critical of the actors playing my favorite men. These are the men that took their roles to heart and really brought my favorite period drama men to life!
 
@@ -68,18 +68,18 @@ Well ladies, these are the period men and actors that I find absolutely swoon wo
 
 ## Related Posts
 
-- [how to find college parties](https://lifestyle.allwomenstalk.com/of-the-craziest-college-parties-around-the-country/)
-- [doctors serial](https://health.allwomenstalk.com/seemingly-normal-doctors-who-were-serial-killers/)
 - [things children are afraid of](https://lifestyle.allwomenstalk.com/things-that-scared-us-all-as-kids/)
 - [guilty pleasure netflix](https://movies.allwomenstalk.com/guilty-pleasure-reality-shows-we-cant-resist/)
-- [minions cartoon characters](https://movies.allwomenstalk.com/cutest-cartoon-characters-we-all-tend-to-like/)
-- [miley cyrus inappropriate](https://celebs.allwomenstalk.com/craziest-miley-cyrus-moments-that-never-cease-to-amuse-us/)
-- [characters named sue](https://books.allwomenstalk.com/literary-characters-we-all-would-die-to-meet-in-real-life/)
-- [tv shows science](https://movies.allwomenstalk.com/mind-boggling-science-fiction-tv-shows-youll-definitely-enjoy/)
-- [famous song](https://music.allwomenstalk.com/phenomenal-performances-featuring-jimmy-fallon-and-the-roots/)
 - [once upon a time medusa](https://movies.allwomenstalk.com/awesome-disney-characters-who-should-appear-on-once-upon-a-time/)
-- [7 Hottest on-Screen Heroes of All Times ...](https://movies.allwomenstalk.com/7-hottest-on-screen-heroes-of-all-times/)
-- [7 Inspiring Male Characters from Movies ...](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
+- [how to find college parties](https://lifestyle.allwomenstalk.com/of-the-craziest-college-parties-around-the-country/)
+- [tv shows science](https://movies.allwomenstalk.com/mind-boggling-science-fiction-tv-shows-youll-definitely-enjoy/)
+- [minions cartoon characters](https://movies.allwomenstalk.com/cutest-cartoon-characters-we-all-tend-to-like/)
+- [characters named sue](https://books.allwomenstalk.com/literary-characters-we-all-would-die-to-meet-in-real-life/)
+- [doctors serial](https://health.allwomenstalk.com/seemingly-normal-doctors-who-were-serial-killers/)
+- [famous song](https://music.allwomenstalk.com/phenomenal-performances-featuring-jimmy-fallon-and-the-roots/)
+- [miley cyrus inappropriate](https://celebs.allwomenstalk.com/craziest-miley-cyrus-moments-that-never-cease-to-amuse-us/)
+- [7 Hottest on-Screen Heroes of All Times](https://movies.allwomenstalk.com/7-hottest-on-screen-heroes-of-all-times/)
+- [7 Inspiring Male Characters from Movies](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
 
 ## Site Information
 

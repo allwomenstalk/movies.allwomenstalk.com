@@ -1,9 +1,9 @@
 ---
 title: "The Ultimate Animated Fairy Movies List: 7 Non-Disney Classics"
-description: "The Shrek Movies; The Snow Queen; The Swan Princess; Thumbelina; Peter & the Wolf"
+description: "When it comes to movies featuring fairytale characters, Disney definitely wrote the book on how to bring storybook characters to life through animation."
 url: "https://movies.allwomenstalk.com/non-disney-animated-movies-featuring-fairytale-characters/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-06-16"
 ---
 
 # The Ultimate Animated Fairy Movies List: 7 Non\-Disney Classics
@@ -62,18 +62,18 @@ While these movies might not have the same marketing machine as Disney, they are
 
 ## Related Posts
 
-- [2000s movies comedy](https://movies.allwomenstalk.com/comedies-from-the-early-2000s-that-you-should-rewatch/)
-- [underated disney movies](https://movies.allwomenstalk.com/underrated-disney-movies-to-watch-right-now/)
-- [watch this boys life](https://movies.allwomenstalk.com/great-leonardo-dicaprio-films-that-are-addictive/)
-- [recent movies with maggie smith](https://movies.allwomenstalk.com/maggie-smith-films-that-you-will-love/)
-- [films van amanda seyfried](https://movies.allwomenstalk.com/movies-starring-amanda-seyfried-i-cant-get-enough-of/)
-- [watch room in rome movie](https://movies.allwomenstalk.com/best-movies-to-watch-before-you-go-to-italy/)
-- [why did beautiful creatures flop](https://movies.allwomenstalk.com/movies-that-flopped-much-to-everyones-surprise/)
 - [movie writers](https://movies.allwomenstalk.com/fantastic-movies-about-writers-that-will-motivate-you/)
-- [movie with ice cube and queen latifah](https://movies.allwomenstalk.com/sensational-queen-latifah-movies-worth-watching-over-and-over/)
+- [films van amanda seyfried](https://movies.allwomenstalk.com/movies-starring-amanda-seyfried-i-cant-get-enough-of/)
+- [2000s movies comedy](https://movies.allwomenstalk.com/comedies-from-the-early-2000s-that-you-should-rewatch/)
+- [why did beautiful creatures flop](https://movies.allwomenstalk.com/movies-that-flopped-much-to-everyones-surprise/)
+- [watch this boys life](https://movies.allwomenstalk.com/great-leonardo-dicaprio-films-that-are-addictive/)
 - [epic movie sequel](https://movies.allwomenstalk.com/epic-movie-sequels-to-look-forward-to-in/)
-- [Top 7 Amazing Pixar Flicks ...](https://movies.allwomenstalk.com/top-amazing-pixar-flicks/)
-- [Top 10 Disney Animated Films ...](https://bilbr.com/top-disney-animated-films/)
+- [recent movies with maggie smith](https://movies.allwomenstalk.com/maggie-smith-films-that-you-will-love/)
+- [underated disney movies](https://movies.allwomenstalk.com/underrated-disney-movies-to-watch-right-now/)
+- [watch room in rome movie](https://movies.allwomenstalk.com/best-movies-to-watch-before-you-go-to-italy/)
+- [movie with ice cube and queen latifah](https://movies.allwomenstalk.com/sensational-queen-latifah-movies-worth-watching-over-and-over/)
+- [Top 7 Amazing Pixar Flicks](https://movies.allwomenstalk.com/top-amazing-pixar-flicks/)
+- [Top 10 Disney Animated Films](https://bilbr.com/top-disney-animated-films/)
 
 ## Site Information
 

@@ -1,20 +1,21 @@
 ---
-title: "21 Movies Based on Pulitzer Prize Winners ..."
-description: "The Road; The Hours; The Magnificent Ambersons; The Age of Innocence; Gone with the Wind"
+title: "21 Movies Based on Pulitzer Prize Winners"
+description: "There are 13 Pulitzer Prizes awarded annually but it is always the prize for fiction that garners the most attention."
 url: "https://movies.allwomenstalk.com/movies-based-on-pulitzer-prize-winners/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 21 Movies Based on Pulitzer Prize Winners ...
+# 21 Movies Based on Pulitzer Prize Winners
 
 There are 13 Pulitzer Prizes awarded annually but it is always the prize for fiction that garners the most attention. There have been some real tours de force of literature that have been Pulitzer Prize winners so it’s no surprise they have been turned into movies.
 
 ## 1. The Road
 
+_
 Based on the novel by Cormac McCarthy, The Road is a captivating but brutally tragic tale of a father and son who are doing their very best to survive in what was once the United States, but is now a desolate wasteland due to a disastrous apocalypse.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 2. The Hours
 
@@ -78,9 +79,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/the-caine-mutiny/id
 
 ## 12. Doubt
 
+_
 Meryl Streep is a tour de force in this big screen adaptation of the sensational prize winning play written by John Patrick Shanley about a nun’s suspicions of a priest’s wrong doings.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 13. The Old Man and the Sea
 
@@ -108,9 +110,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/you-cant-take-it-wi
 
 ## 17. Glengarry Glen Ross
 
+_
 David Mamet’s award winning play is brought to life with the help of stars like Al Pacino, Alec Baldwin, Jack Lemon, Kevin Spacey and Ed Harris. A great story about a group of salesmen who will do anything to beat the odds.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 18. Alice Adams
 
@@ -138,18 +141,18 @@ How many have you seen? And how many of the books/plays have you read. Are you p
 
 ## Related Posts
 
-- [movies to watch on netflix when you feel lonely](https://movies.allwomenstalk.com/watch-these-movies-when-youre-feeling-lonely/)
-- [most secual movies](https://movies.allwomenstalk.com/the-most-sexually-charged-movies-of-all-time/)
-- [cutest couples in movies](https://movies.allwomenstalk.com/the-cutest-movie-couples-to-watch-on-valentines-day/)
-- [horror movies you shouldn't watch alone](https://movies.allwomenstalk.com/dont-watch-these-scary-movies-while-youre-alone/)
-- [films about being single](https://love.allwomenstalk.com/the-best-movies-about-being-single/)
-- [Watch These 10 Hilarious Sex Scenes from Famous Mo...](https://movies.allwomenstalk.com/watch-these-hilarious-sex-scenes-from-famous-movies/)
-- [disney movie old](https://movies.allwomenstalk.com/old-disney-movies-you-should-watch-before-you-die/)
-- [remakes of tv shows](https://movies.allwomenstalk.com/tv-shows-and-movies-that-definitely-deserve-a-reboot/)
-- [good movies to watch when sick](https://movies.allwomenstalk.com/the-best-movies-to-watch-on-a-sick-day/)
 - [best booker prize winning books](https://movies.allwomenstalk.com/movies-based-on-booker-prize-winning-novels/)
-- [8 Great Movies Based on Comic Books ...](https://movies.allwomenstalk.com/great-movies-based-on-comic-books/)
-- [8 Movies Based on Books ...](https://movies.allwomenstalk.com/movies-based-on-books/)
+- [Watch These 10 Hilarious Sex Scenes from Famous Movies](https://movies.allwomenstalk.com/watch-these-hilarious-sex-scenes-from-famous-movies/)
+- [movies to watch on netflix when you feel lonely](https://movies.allwomenstalk.com/watch-these-movies-when-youre-feeling-lonely/)
+- [disney movie old](https://movies.allwomenstalk.com/old-disney-movies-you-should-watch-before-you-die/)
+- [most secual movies](https://movies.allwomenstalk.com/the-most-sexually-charged-movies-of-all-time/)
+- [good movies to watch when sick](https://movies.allwomenstalk.com/the-best-movies-to-watch-on-a-sick-day/)
+- [horror movies you shouldn't watch alone](https://movies.allwomenstalk.com/dont-watch-these-scary-movies-while-youre-alone/)
+- [remakes of tv shows](https://movies.allwomenstalk.com/tv-shows-and-movies-that-definitely-deserve-a-reboot/)
+- [cutest couples in movies](https://movies.allwomenstalk.com/the-cutest-movie-couples-to-watch-on-valentines-day/)
+- [films about being single](https://love.allwomenstalk.com/the-best-movies-about-being-single/)
+- [8 Great Movies Based on Comic Books](https://movies.allwomenstalk.com/great-movies-based-on-comic-books/)
+- [8 Movies Based on Books](https://movies.allwomenstalk.com/movies-based-on-books/)
 
 ## Site Information
 

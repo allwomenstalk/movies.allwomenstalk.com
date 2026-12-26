@@ -1,12 +1,12 @@
 ---
-title: "7 Michael Caine Movies Everyone Should See ..."
-description: "The Italian Job; The Cider House Rules; Zulu; Get Carter; Educating Rita"
+title: "7 Michael Caine Movies Everyone Should See"
+description: "While you can’t call him one of the greatest ever actors, there are some Michael Caine movies everyone should see. Michael Caine is a very English actor."
 url: "https://movies.allwomenstalk.com/michael-caine-movies-everyone-should-see/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Michael Caine Movies Everyone Should See ...
+# 7 Michael Caine Movies Everyone Should See
 
 While you can’t call him one of the greatest ever actors, there are some Michael Caine movies everyone should see. Michael Caine is a very English actor. With his London accent, he has never aspired to roles that take him outside of characters that he cannot portray naturally, and this is what, in my mind, makes him one of the all time greats. You will not find him trying accents that are alien to his tongue, but you will find him playing anything from a hard-nosed criminal to a pageant stylist to the lead in a Muppet movie. The Michael Caine movies are probably among the most eclectic set you could probably attribute to any one actor and here’s just a few from his more than 100 movies. (No spoilers!)
 
@@ -44,18 +44,18 @@ I could go on with more but I have to stop there. Some of the Michael Caine movi
 
 ## Related Posts
 
-- [top steve carell movies](https://movies.allwomenstalk.com/of-steve-carells-funniest-movietv-roles/)
-- [movie writers](https://movies.allwomenstalk.com/fantastic-movies-about-writers-that-will-motivate-you/)
 - [best steampunk movie](https://movies.allwomenstalk.com/fantastic-steampunk-themed-movies-to-enjoy-on-movie-night/)
-- [zac efron nicholas sparks movie](https://movies.allwomenstalk.com/best-nicholas-sparks-inspired-movies/)
-- [animated fairy tales](https://movies.allwomenstalk.com/non-disney-animated-movies-featuring-fairytale-characters/)
-- [films van amanda seyfried](https://movies.allwomenstalk.com/movies-starring-amanda-seyfried-i-cant-get-enough-of/)
 - [all disney movies in order from oldest to newest](https://movies.allwomenstalk.com/rare-disney-movies-youve-never-heard-of/)
-- [2000s movies comedy](https://movies.allwomenstalk.com/comedies-from-the-early-2000s-that-you-should-rewatch/)
-- [catherine hepburn movies](https://movies.allwomenstalk.com/katharine-hepburn-films-you-must-see/)
 - [must see movies 2013](https://movies.allwomenstalk.com/amazing-movies-of-that-youve-got-to-watch/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [zac efron nicholas sparks movie](https://movies.allwomenstalk.com/best-nicholas-sparks-inspired-movies/)
+- [top steve carell movies](https://movies.allwomenstalk.com/of-steve-carells-funniest-movietv-roles/)
+- [catherine hepburn movies](https://movies.allwomenstalk.com/katharine-hepburn-films-you-must-see/)
+- [animated fairy tales](https://movies.allwomenstalk.com/non-disney-animated-movies-featuring-fairytale-characters/)
+- [movie writers](https://movies.allwomenstalk.com/fantastic-movies-about-writers-that-will-motivate-you/)
+- [films van amanda seyfried](https://movies.allwomenstalk.com/movies-starring-amanda-seyfried-i-cant-get-enough-of/)
+- [2000s movies comedy](https://movies.allwomenstalk.com/comedies-from-the-early-2000s-that-you-should-rewatch/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
 
 ## Site Information
 

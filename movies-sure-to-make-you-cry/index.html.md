@@ -1,12 +1,12 @@
 ---
-title: "30 Movies Sure to Make You Cry ..."
-description: "The Notebook 💑; Titanic 🚣🏽; Ghost 👻; A Walk 👞 to Remember; My Girl 👦 👧"
+title: "30 Movies Sure to Make You Cry"
+description: "Sometimes, there's just nothing like 💙 watching 👀 movies 🎦 make you ugly cry."
 url: "https://movies.allwomenstalk.com/movies-sure-to-make-you-cry/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-01-03"
 ---
 
-# 30 Movies Sure to Make You Cry ...
+# 30 Movies Sure to Make You Cry
 
 Sometimes, there's just nothing like 💙 watching 👀 movies 🎦 make you ugly cry. Movies 🎦 are all about bringing out our emotions and if a film 🎥 is powerful enough to make you shed some tears, then it has done its job! So get your tissues ready as we go through our top 🔝 30 movies 🎥 to make you cry! I ℹ️ will try not to spoil the movie 🎥 endings for anyone, but I ℹ️ can't promise anything!
 
@@ -134,18 +134,18 @@ There's nothing like 😻 a good 👍 cry, especially when you've been feeling l
 
 ## Related Posts
 
-- [musicals about racism](https://lifestyle.allwomenstalk.com/thought-provoking-broadway-musicals/)
-- [top 10 broadway musicals](https://lifestyle.allwomenstalk.com/of-my-favorite-broadway-musicals/)
-- [the best sports movies of all time](https://movies.allwomenstalk.com/best-sports-movies-of-all-time/)
-- [shows family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
-- [top comedy movies last 5 years](https://movies.allwomenstalk.com/best-comedies-of-the-last-decade/)
-- [classic movie remakes](https://movies.allwomenstalk.com/upcoming-movie-remakes-that-might-be-really-great/)
-- [inspirational true story movies](https://movies.allwomenstalk.com/inspiring-films-based-on-true-stories/)
 - [movies with unexpected endings](https://movies.allwomenstalk.com/movies-with-endings-that-leave-you-speechless/)
-- [top 20 romantic movies](https://movies.allwomenstalk.com/best-romantic-comedies-of-the-decade/)
+- [classic movie remakes](https://movies.allwomenstalk.com/upcoming-movie-remakes-that-might-be-really-great/)
+- [the best sports movies of all time](https://movies.allwomenstalk.com/best-sports-movies-of-all-time/)
 - [top silent movies](https://movies.allwomenstalk.com/unmissable-silent-movies/)
-- [30 Best and Surprisingly Awesome Wedding Movies .....](https://wedding.allwomenstalk.com/best-and-surprisingly-awesome-wedding-movies/)
-- [8 Movies to Watch when You Are Sad ...](https://movies.allwomenstalk.com/8-movies-to-watch-when-you-are-sad/)
+- [top 10 broadway musicals](https://lifestyle.allwomenstalk.com/of-my-favorite-broadway-musicals/)
+- [top 20 romantic movies](https://movies.allwomenstalk.com/best-romantic-comedies-of-the-decade/)
+- [inspirational true story movies](https://movies.allwomenstalk.com/inspiring-films-based-on-true-stories/)
+- [musicals about racism](https://lifestyle.allwomenstalk.com/thought-provoking-broadway-musicals/)
+- [top comedy movies last 5 years](https://movies.allwomenstalk.com/best-comedies-of-the-last-decade/)
+- [shows family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
+- [30 Best and Surprisingly Awesome Wedding Movies](https://wedding.allwomenstalk.com/best-and-surprisingly-awesome-wedding-movies/)
+- [8 Movies to Watch when You Are Sad](https://movies.allwomenstalk.com/8-movies-to-watch-when-you-are-sad/)
 
 ## Site Information
 

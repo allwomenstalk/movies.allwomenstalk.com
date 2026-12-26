@@ -1,12 +1,12 @@
 ---
-title: "The Most Romantic Grand Gestures in the Movies ..."
-description: "The Five-Year Engagement; Bridget Jones’ Diary; Never Been Kissed; Sixteen Candles; Pitch Perfect"
+title: "The Most Romantic Grand Gestures in the Movies"
+description: "It doesn’t matter if movies give us unrealistic expectations of romance."
 url: "https://movies.allwomenstalk.com/the-most-romantic-grand-gestures-in-the-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# The Most Romantic Grand Gestures in the Movies ...
+# The Most Romantic Grand Gestures in the Movies
 
 It doesn’t matter if movies give us unrealistic expectations of romance. We love to see over-the-top moments, unrealistic love stories coming true, mis-matched couples coming together against the odds. Movie romance is movie magic and sometimes, the cheesier the better. There’s nothing quite like grand romantic gestures in the movies to give us the feels.
 
@@ -18,9 +18,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/five-year-engagemen
 
 ## 2. Bridget Jones’ Diary
 
+_
 When Bridget thought she had lost her chance of love forever, she never expected that all Colin Firth had done was pop to the store to buy her a brand new diary!
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 3. Never Been Kissed
 
@@ -42,9 +43,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/pitch-perfect/id568
 
 ## 6. 10 Years
 
+_
 The reveal in 10 Years that Oscar Isaac’s famous high school song is actually about Kate Mara is one of the sweetest gestures in recent movies!
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 7. Pretty Woman
 
@@ -126,9 +128,10 @@ Buy at: [itunes.apple.com](https://goo.gl/jEKzO1)
 
 ## 20. Let Me in
 
+_
 A romantic but deadly gesture from Chloe Grace Moretz’s character when she tears apart the bullies who are frightening her best friend!
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 21. Love & Other Drugs
 
@@ -182,18 +185,18 @@ Of course, not all romantic gestures are appreciated or the love remains unrequi
 
 ## Related Posts
 
-- [movies ya](https://movies.allwomenstalk.com/amazing-movies-based-on-ya-novels-for-teen-girls/)
+- [movies with mothers](https://movies.allwomenstalk.com/watch-these-movies-to-bond-with-mom-on-mothers-day/)
+- [breakup movies to watch](https://movies.allwomenstalk.com/the-best-breakup-movies-of-all-time-for-girls-who-love-a-good-cry/)
+- [baddie pick up lines](https://movies.allwomenstalk.com/the-best-pickup-lines-in-the-movies/)
 - [best mother movies](https://movies.allwomenstalk.com/movies-you-should-watch-with-your-mama-on-mothers-day/)
 - [kid romance movies](https://movies.allwomenstalk.com/movies-to-watch-with-your-boyfriend-if-youre-kids-at-heart/)
+- [movies about shopping](https://movies.allwomenstalk.com/the-best-ever-shopping-scenes-in-the-movies-every-shopaholic-will-love/)
+- [movies ya](https://movies.allwomenstalk.com/amazing-movies-based-on-ya-novels-for-teen-girls/)
 - [boring movies on netflix](https://movies.allwomenstalk.com/movies-on-netflix-for-girls-who-are-bored-with-mainstream/)
 - [classic 90s movies](https://movies.allwomenstalk.com/things-we-can-learn-from-classic-90s-films/)
-- [baddie pick up lines](https://movies.allwomenstalk.com/the-best-pickup-lines-in-the-movies/)
-- [breakup movies to watch](https://movies.allwomenstalk.com/the-best-breakup-movies-of-all-time-for-girls-who-love-a-good-cry/)
 - [spicy movues](https://movies.allwomenstalk.com/movies-that-will-get-you-and-your-partner-all-steamed-up/)
-- [movies with mothers](https://movies.allwomenstalk.com/watch-these-movies-to-bond-with-mom-on-mothers-day/)
-- [movies about shopping](https://movies.allwomenstalk.com/the-best-ever-shopping-scenes-in-the-movies-every-shopaholic-will-love/)
-- [7 Romantic Movies Guys Dig ...](https://bilbr.com/7-romantic-movies-guys-dig/)
-- [7 Romantic Lines from Movies ...](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
+- [7 Romantic Movies Guys Dig](https://bilbr.com/7-romantic-movies-guys-dig/)
+- [7 Romantic Lines from Movies](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
 
 ## Site Information
 

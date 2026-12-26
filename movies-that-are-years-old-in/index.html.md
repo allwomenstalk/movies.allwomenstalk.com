@@ -1,12 +1,12 @@
 ---
-title: "10 Movies That Turn 10 Years Old in 2018 ..."
-description: "Cloverfield; Iron Man; Mamma Mia!; Marley & Me; Slumdog Millionaire"
+title: "10 Movies That Turn 10 Years Old in 2018"
+description: "You'll never believe how many movies that are 10 years old in 2018 there are."
 url: "https://movies.allwomenstalk.com/movies-that-are-years-old-in/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 10 Movies That Turn 10 Years Old in 2018 ...
+# 10 Movies That Turn 10 Years Old in 2018
 
 You'll never believe how many **movies that are 10 years old in 2018** there are. Sometimes you don’t realize just how old you are until you hear something precious from your childhood or your adolescence turning out to be a decade old. Being 2018 now, I thought it would be fun to look at what movies came out in 2008. Honestly, 2008 doesn’t feel like that long ago but it is, strangely enough. After looking through the list of films, I chose ones that are well-known for good or bad reasons and have been seen by most of the masses. Here are some **movies that are 10 years old in 2018**. Enjoy!
 
@@ -56,16 +56,16 @@ Feel old yet? If not now, you will with the next article as I will list films th
 
 - [classic movies musicals](https://movies.allwomenstalk.com/classic-film-musicals-you-must-watch/)
 - [zorro sprinkhaan](https://movies.allwomenstalk.com/movies-that-are-20-years-old-in-2018/)
-- [Movies to Look Forward 🤗 to in 2018 Part I ...](https://movies.allwomenstalk.com/movies-to-look-forward-to-in-part-i/)
+- [Top 10 Rom Coms Everyone Needs to See](https://7fun.net/romcoms-everyone-should-see/)
+- [New Movies to Watch in March 2018](https://movies.allwomenstalk.com/new-movies-to-watch-in-march/)
+- [Movies to Look Forward 🤗 to in 2018 Part II](https://movies.allwomenstalk.com/movies-to-look-forward-to-in-part-ii/)
+- [Movies to Look Forward 🤗 to in 2018 Part I](https://movies.allwomenstalk.com/movies-to-look-forward-to-in-part-i/)
+- [Be a Star when You Stay in One of These Hotels from the Movies](https://travel.allwomenstalk.com/be-a-star-when-you-stay-in-one-of-these-hotels-from-the-movies/)
+- [5 Movies That Are Perfect for Girl's Night in](https://movies.allwomenstalk.com/movies-that-are-perfect-for-girls-night-in/)
 - [downton abbey myers briggs](https://movies.allwomenstalk.com/everything-you-need-to-know-about-the-new-downton-abbey-movie/)
-- [The Must See Movies This December ...](https://movies.allwomenstalk.com/the-must-see-movies-this-december/)
-- [Top 10 Rom Coms Everyone Needs to See ...](https://7fun.net/romcoms-everyone-should-see/)
-- [Be a Star when You Stay in One of These Hotels fro...](https://travel.allwomenstalk.com/be-a-star-when-you-stay-in-one-of-these-hotels-from-the-movies/)
-- [5 Movies That Are Perfect for Girl's Night in ...](https://movies.allwomenstalk.com/movies-that-are-perfect-for-girls-night-in/)
-- [Movies to Look Forward 🤗 to in 2018 Part II ...](https://movies.allwomenstalk.com/movies-to-look-forward-to-in-part-ii/)
-- [New Movies to Watch in March 2018 ...](https://movies.allwomenstalk.com/new-movies-to-watch-in-march/)
-- [10 Best Action Movies of 2010 …](https://movies.allwomenstalk.com/best-action-movies-of/)
-- [10 Romantic Movies of 2010 ...](https://bilbr.com/romantic-movies-of/)
+- [The Must See Movies This December](https://movies.allwomenstalk.com/the-must-see-movies-this-december/)
+- [10 Best Action Movies of 2010](https://movies.allwomenstalk.com/best-action-movies-of/)
+- [10 Romantic Movies of 2010](https://bilbr.com/romantic-movies-of/)
 
 ## Site Information
 

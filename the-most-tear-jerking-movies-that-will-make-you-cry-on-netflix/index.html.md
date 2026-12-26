@@ -1,12 +1,12 @@
 ---
-title: "The Most Tear-jerking Movies on Netflix That Will Make You Cry ..."
-description: "An Affair to Remember (1957); A Walk to Remember (2002); The Pursuit of Happyness (2006); The Boy in the Striped Pajamas (2008); Remembrance (2011)"
+title: "The Most Tear-jerking Movies on Netflix That Will Make You Cry"
+description: "A good cry is sometimes all a girl (or guy!) needs to be herself again- and sad movies are the way to go!"
 url: "https://movies.allwomenstalk.com/the-most-tear-jerking-movies-that-will-make-you-cry-on-netflix/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-31"
 ---
 
-# The Most Tear\-jerking Movies on Netflix That Will Make You Cry ...
+# The Most Tear\-jerking Movies on Netflix That Will Make You Cry
 
 A good cry is sometimes all a girl (or guy!) needs to be herself again- and sad movies are the way to go! Romance, drama, hardship and death- there's a category of interest for everyone wishing to dive into a tear-jerking flick. Some of these titles, all available on Netflix, are not for the faint of heart so be prepared! Reach for the box of tissues, because you're going to need it!
 
@@ -17,8 +17,9 @@ Buy at: [itunes.apple.com](https://goo.gl/ygVEI9)
 
 ## 2. A Walk to Remember (2002)
 
+_
 A romantic drama, this movie entails a heartwarming yet tragic love story between two very opposite people. Landon Carter (Shane West) is the rebellious and popular teen who frequently mocks the quiet, religious girl Jamie Sullivan (Mandy Moore). When the two join together for their school play, romance is sparked. As Landon changes his ways and falls more deeply for Jamie, he discovers something devastating and the two cling to each other, despite their tragic future.
-To Buy: _itunes.apple.com_
+To Buy: itunes.apple.com_
 
 ## 3. The Pursuit of Happyness (2006)
 
@@ -27,8 +28,9 @@ To Buy: [itunes.apple.com](https://itunes.apple.com/us/movie/the-pursuit-of-happ
 
 ## 4. The Boy in the Striped Pajamas (2008)
 
+_
 This incredibly sad Holocaust drama is set in Berlin and focuses on the lives of two young boys. Buno (Asa Butterfield), lives with his family on the outside of a German concentration camp where his father works as a commandant. Bruno meets an 8 year old Jewish boy, Schmuel (Jack Scanlon), within the confines of the camp and they become friends. Blinded by the realities of Nazi Germany, we see through their eyes the horrors of WWII.
-To Buy: _itunes.apple.com_
+To Buy: itunes.apple.com_
 
 ## 5. Remembrance (2011)
 
@@ -42,25 +44,26 @@ To Buy: [itunes.apple.com](https://goo.gl/7yHLVw)
 
 ## 7. Fruitvale Station (2013)
 
+_
 Arguably one of the more relevant dramas concerning the Black Lives Matter movement, this biographical film features 22 year old Oscar Grant III (Michael B. Jordan) who was fatally shot by police in Fruitvale BART station, early New Year's Day 2009. The movie depicts his last day, celebrating New Years, before he was detained by police in the midst of a personal fight. He was unarmed. The case sparked protests and the officers involved were fired, however the one who shot Grant only served 11 months for involuntary manslaughter.
-To Buy: _itunes.apple.com_
+To Buy: itunes.apple.com_
 
 Netflix is known for taking away awesome movies and shows, so if one or all of these movies strike your interest, watch them now before they're gone!
 
 ## Related Posts
 
-- [documentaries like the secret](https://movies.allwomenstalk.com/thought-provoking-documentaries-to-check-out-on-netflix/)
 - [movies like wanderlust](https://movies.allwomenstalk.com/the-ultimate-list-of-travel-movies-for-girls-with-wanderlust/)
-- [top ten saddest movies](https://movies.allwomenstalk.com/the-saddest-movies-of/)
 - [crimes inspired by movies](https://movies.allwomenstalk.com/movies-that-inspired-real-life-crimes/)
+- [documentaries like the secret](https://movies.allwomenstalk.com/thought-provoking-documentaries-to-check-out-on-netflix/)
 - [watch funny movie](https://movies.allwomenstalk.com/movies-to-watch-when-youre-looking-to-pee-your-pants-from-laughter/)
-- [movies to make you smile](https://movies.allwomenstalk.com/these-are-the-funniest-movies-to-put-a-smile-on-your-face/)
+- [top ten saddest movies](https://movies.allwomenstalk.com/the-saddest-movies-of/)
 - [romantic obsession movies on netflix](https://movies.allwomenstalk.com/must-watch-movies-for-girls-who-want-dark-ominous-love-stories/)
 - [inspiring romance movies](https://movies.allwomenstalk.com/inspiring-movies-about-love-based-on-true-life-events/)
 - [best thanksgiving.movies](https://movies.allwomenstalk.com/the-best-thanksgiving-movies-for-people-who-need-to-get-in-the-mood/)
+- [movies to make you smile](https://movies.allwomenstalk.com/these-are-the-funniest-movies-to-put-a-smile-on-your-face/)
 - [movies for knowledge](https://movies.allwomenstalk.com/movies-to-watch-if-you-want-to-increase-your-intelligence/)
-- [21 Tearjerking Romantic Movies Perfect for Valenti...](https://allwomenstalk.com/10-romantic-movies-to-cry-over-this-valentines/)
-- [10 Movies That Make Me Cry ...](https://allwomenstalk.com/10-movies-that-make-me-cry/)
+- [21 Tearjerking Romantic Movies Perfect for Valentine's Day](https://allwomenstalk.com/10-romantic-movies-to-cry-over-this-valentines/)
+- [10 Movies That Make Me Cry](https://allwomenstalk.com/10-movies-that-make-me-cry/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Epic Black and White Romances ..."
-description: "The Philadelphia Story (1940); Brief Encounter (1945); Casablanca (1942); Roman Holiday (1953); It Happened One Night (1934)"
+title: "7 Epic Black and White Romances"
+description: "I think the wonderful thing about black and white movies is their innocence."
 url: "https://movies.allwomenstalk.com/epic-black-and-white-romances/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Epic Black and White Romances ...
+# 7 Epic Black and White Romances
 
 I think the wonderful thing about black and white movies is their innocence. You just know when you pick a black and white movie the sex and violence and bad language is practically non-existent. So when you want a sweet, touching romance, a story where love is the center of attention, get lost in an epic black and white movie. Any of these is a good choice.
 
@@ -18,9 +18,10 @@ Buy at [itunes.apple.com](https://itunes.apple.com/us/movie/the-philadelphia-sto
 
 ## 2. Brief Encounter (1945)
 
+_
 Brief Encounter brings to life the intense and heartbreaking story of a married woman who befriends a handsome doctor one day at the train station while returning home, and their budding friendship soon becomes much more than that. Quite thematically brave for its 1945 release, the film examines issues like infidelity and the consequences that it has for many more people than just the two romantically involved protagonists. A real, bona fide classic.
 
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 3. Casablanca (1942)
 
@@ -60,18 +61,18 @@ P.S. Pass the popcorn!
 
 ## Related Posts
 
-- [romance disney movies](https://love.allwomenstalk.com/shock-here-are-the-lies-that-disney-told-us-about-romance/)
-- [deepawali 2015](https://travel.allwomenstalk.com/happy-diwali/)
 - [funny logos](https://funny.allwomenstalk.com/funniest-logo-design-fails-ever-who-designed-these/)
-- [if the shoe fits trailer rob lowe](https://movies.allwomenstalk.com/cinderella-the-fairytale-told-many-times-over/)
-- [the black whopper](https://food.allwomenstalk.com/the-curse-of-the-black-whopper-of-the-most-wtf-fast-food-items/)
-- [kcd elements](https://lifestyle.allwomenstalk.com/get-your-science-on-with-these-sweet-sketches/)
-- [harry potter book eight](https://books.allwomenstalk.com/things-we-now-know-about-harry-potter-and-the-cursed-child/)
+- [romance disney movies](https://love.allwomenstalk.com/shock-here-are-the-lies-that-disney-told-us-about-romance/)
 - [periods pain image](https://funny.allwomenstalk.com/cartoons-that-portray-what-our-periods-are-really-like/)
+- [harry potter book eight](https://books.allwomenstalk.com/things-we-now-know-about-harry-potter-and-the-cursed-child/)
+- [kcd elements](https://lifestyle.allwomenstalk.com/get-your-science-on-with-these-sweet-sketches/)
+- [if the shoe fits trailer rob lowe](https://movies.allwomenstalk.com/cinderella-the-fairytale-told-many-times-over/)
+- [deepawali 2015](https://travel.allwomenstalk.com/happy-diwali/)
 - [saucy story](https://love.allwomenstalk.com/short-story-high-school-reunion/)
+- [the black whopper](https://food.allwomenstalk.com/the-curse-of-the-black-whopper-of-the-most-wtf-fast-food-items/)
 - [south park with apologies to jesse jackson videos](https://movies.allwomenstalk.com/times-south-parks-social-commentary-made-you-horror-laugh/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [10 Romantic Movies of 2010 ...](https://bilbr.com/romantic-movies-of/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [10 Romantic Movies of 2010](https://bilbr.com/romantic-movies-of/)
 
 ## Site Information
 

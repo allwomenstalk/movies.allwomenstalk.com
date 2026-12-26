@@ -1,12 +1,12 @@
 ---
-title: "7 of the Most Ridiculous Movie Villains Ever ..."
-description: "Mr. Freeze (Batman and Robin); Zorg (the Fifth Element); Deacon Frost (Blade); Xerxes (300); Terl Et Al. (Battlefield Earth)"
+title: "7 of the Most Ridiculous Movie Villains Ever"
+description: "Being one of the most ridiculous movie villains isn’t a flattering title, yet there are so many of them, you’d think there’s some kind of a popularity…"
 url: "https://movies.allwomenstalk.com/of-the-most-ridiculous-movie-villains-ever/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 of the Most Ridiculous Movie Villains Ever ...
+# 7 of the Most Ridiculous Movie Villains Ever
 
 Being one of the most ridiculous movie villains isn’t a flattering title, yet there are so many of them, you’d think there’s some kind of a popularity contest going on that we know nothing about. Like, who can come up with the worst plan in under five minutes or pull of the most diva-ish behavior or die in a really stupid way. All villains fail sooner or later but only some get to fail epically, and if they ever decide to start handing out Oscars in the most ridiculous movie villains category, these guys should definitely get one:
 
@@ -58,16 +58,16 @@ Do you have a favorite worst movie villain? Maybe a few? Do tell! I have a feeli
 
 - [most emotional modern family episodes](https://movies.allwomenstalk.com/incredibly-emotional-scenes-from-how-i-met-your-mother/)
 - [adam devine blink 182](https://movies.allwomenstalk.com/of-the-best-workaholics-moments/)
+- [addictive series](https://movies.allwomenstalk.com/addictive-tv-shows-you-simply-must-check-out/)
+- [is extreme cheapskates staged](https://movies.allwomenstalk.com/reality-tv-programs-that-are-my-guilty-pleasures/)
 - [cory topanga first kiss episode](https://movies.allwomenstalk.com/best-boy-meets-world-episodes/)
 - [seth macfarlane characters in family guy](https://movies.allwomenstalk.com/awesome-characters-voiced-by-seth-marfarlane/)
-- [sitcoms from the 1990s](https://movies.allwomenstalk.com/90s-sitcoms-we-need-to-see-make-a-revival/)
 - [doggett orange is the new black](https://movies.allwomenstalk.com/amazing-orange-is-the-new-black-characters/)
-- [tribe in rainforest](https://travel.allwomenstalk.com/tribes-of-the-rainforest/)
-- [addictive series](https://movies.allwomenstalk.com/addictive-tv-shows-you-simply-must-check-out/)
 - [victorian house in england](https://lifestyle.allwomenstalk.com/dangerous-things-in-homes-of-victorian-england/)
-- [is extreme cheapskates staged](https://movies.allwomenstalk.com/reality-tv-programs-that-are-my-guilty-pleasures/)
-- [5 Insane Villains on Video Games ...](https://twilight.allwomenstalk.com/5-insane-villains-on-video-games/)
-- [8 Most Evil Movie Villains of All Time ...](https://movies.allwomenstalk.com/8-most-evil-movie-villains-of-all-time/)
+- [tribe in rainforest](https://travel.allwomenstalk.com/tribes-of-the-rainforest/)
+- [sitcoms from the 1990s](https://movies.allwomenstalk.com/90s-sitcoms-we-need-to-see-make-a-revival/)
+- [5 Insane Villains on Video Games](https://twilight.allwomenstalk.com/5-insane-villains-on-video-games/)
+- [8 Most Evil Movie Villains of All Time](https://movies.allwomenstalk.com/8-most-evil-movie-villains-of-all-time/)
 
 ## Site Information
 

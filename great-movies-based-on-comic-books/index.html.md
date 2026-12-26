@@ -1,12 +1,12 @@
 ---
-title: "8 Great Movies Based on Comic Books ..."
-description: "X-Men; The Dark Knight; Spider-Man; Iron Man; Men in Black"
+title: "8 Great Movies Based on Comic Books"
+description: "I'm a huge fan of comic books – and, more often than not, I'm a huge fan of the movies that come from comic books as well."
 url: "https://movies.allwomenstalk.com/great-movies-based-on-comic-books/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 8 Great Movies Based on Comic Books ...
+# 8 Great Movies Based on Comic Books
 
 I'm a huge fan of comic books – and, more often than not, I'm a huge fan of the movies that come from comic books as well. Not always, of course – there have been some real stinkers out there. Still, I love action and fantasy and lots of butt kicking, so many of my favorite flicks are derived from comic books. In fact, you can see which ones thrill me the most by checking out some great movies based on comic books!
 
@@ -76,18 +76,18 @@ As you can see, I'm crazy about a lot of great movies based on comic books. Of c
 
 ## Related Posts
 
-- [like what you see movie](https://movies.allwomenstalk.com/ways-to-know-if-youll-like-a-movie/)
-- [favorite movie characters](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
-- [color stylo timeless spark](https://movies.allwomenstalk.com/best-movie-bromances/)
-- [iconic role](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
-- [topless scenes in movies](https://movies.allwomenstalk.com/hottest-nude-movie-scenes/)
 - [kevin smith best movies](https://movies.allwomenstalk.com/kevin-smith-movies-i-love/)
+- [like what you see movie](https://movies.allwomenstalk.com/ways-to-know-if-youll-like-a-movie/)
 - [caddyshack party theme](https://movies.allwomenstalk.com/movie-night-party-ideas-that-rock/)
+- [favorite movie characters](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
+- [topless scenes in movies](https://movies.allwomenstalk.com/hottest-nude-movie-scenes/)
+- [color stylo timeless spark](https://movies.allwomenstalk.com/best-movie-bromances/)
+- [7 Must-Have Flicks for Your Collection](https://movies.allwomenstalk.com/must-have-flicks-for-your-collection/)
+- [7 Stellar Summer Camp Movies](https://movies.allwomenstalk.com/stellar-summer-camp-movies/)
+- [iconic role](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
 - [most pirated movie of all time](https://movies.allwomenstalk.com/most-pirated-movies/)
-- [7 Must-Have Flicks for Your Collection ...](https://movies.allwomenstalk.com/must-have-flicks-for-your-collection/)
-- [7 Stellar Summer Camp Movies ...](https://movies.allwomenstalk.com/stellar-summer-camp-movies/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
 
 ## Site Information
 

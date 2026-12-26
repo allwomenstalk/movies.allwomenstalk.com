@@ -1,12 +1,12 @@
 ---
-title: "7 Cancelled TV Shows That Should Definitely Come Back ..."
-description: "Boston Public, 2000-2004 (Fox); The Finder, 2012 (Fox); The 4400, 2004-2007 (USA Network); Firefly, 2002-2003 (FOX); Pushing Daisies, 2007-2009 (ABC)"
+title: "7 Cancelled TV Shows That Should Definitely Come Back"
+description: "Have you ever gotten deep into a show only to find that it's been cancelled?"
 url: "https://movies.allwomenstalk.com/cancelled-tv-shows-that-should-definitely-come-back/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# 7 Cancelled TV Shows That Should Definitely Come Back ...
+# 7 Cancelled TV Shows That Should Definitely Come Back
 
 Have you ever gotten deep into a show only to find that it's been cancelled? When my husband got Netflix with our Playstation, I instantly had access to more TV shows than I could watch in a lifetime. Old sitcoms, shows I grew up with, dramas, documentaries (my personal favorite)-it was all there. My husband and I went through the series of "Lost" within a month's worth of binge-watching sessions. While I couldn't find every cancelled show I used to like, I did find quite a few. I've listed some of my favorite cancelled shows here, but I'm sure you can think of plenty more.
 
@@ -63,18 +63,18 @@ There are a lot of reasons a show gets cancelled - bad time slot, conflicts with
 
 ## Related Posts
 
-- [funny logos](https://funny.allwomenstalk.com/funniest-logo-design-fails-ever-who-designed-these/)
-- [best black and white romantic movies](https://movies.allwomenstalk.com/epic-black-and-white-romances/)
-- [romance disney movies](https://love.allwomenstalk.com/shock-here-are-the-lies-that-disney-told-us-about-romance/)
-- [kcd elements](https://lifestyle.allwomenstalk.com/get-your-science-on-with-these-sweet-sketches/)
-- [periods pain image](https://funny.allwomenstalk.com/cartoons-that-portray-what-our-periods-are-really-like/)
-- [if the shoe fits trailer rob lowe](https://movies.allwomenstalk.com/cinderella-the-fairytale-told-many-times-over/)
-- [harry potter book eight](https://books.allwomenstalk.com/things-we-now-know-about-harry-potter-and-the-cursed-child/)
-- [jk rowling twotter](https://apps.allwomenstalk.com/times-j-k-rowling-owned-twitter/)
-- [tim burton personality type](https://movies.allwomenstalk.com/of-tim-burtons-greatest-characters/)
 - [best shows to learn history](https://movies.allwomenstalk.com/history-buffs-will-love-these-tv-series/)
-- [7 TV Shows That I Miss Dearly ...](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [tim burton personality type](https://movies.allwomenstalk.com/of-tim-burtons-greatest-characters/)
+- [jk rowling twotter](https://apps.allwomenstalk.com/times-j-k-rowling-owned-twitter/)
+- [best black and white romantic movies](https://movies.allwomenstalk.com/epic-black-and-white-romances/)
+- [funny logos](https://funny.allwomenstalk.com/funniest-logo-design-fails-ever-who-designed-these/)
+- [romance disney movies](https://love.allwomenstalk.com/shock-here-are-the-lies-that-disney-told-us-about-romance/)
+- [periods pain image](https://funny.allwomenstalk.com/cartoons-that-portray-what-our-periods-are-really-like/)
+- [harry potter book eight](https://books.allwomenstalk.com/things-we-now-know-about-harry-potter-and-the-cursed-child/)
+- [kcd elements](https://lifestyle.allwomenstalk.com/get-your-science-on-with-these-sweet-sketches/)
+- [if the shoe fits trailer rob lowe](https://movies.allwomenstalk.com/cinderella-the-fairytale-told-many-times-over/)
+- [7 TV Shows That I Miss Dearly](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

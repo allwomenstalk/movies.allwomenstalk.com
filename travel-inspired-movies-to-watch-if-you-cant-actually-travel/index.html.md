@@ -1,12 +1,12 @@
 ---
-title: "7 Travel Inspired Movies to Watch if You Can't Actually Travel ..."
-description: "Eat, Pray, Love; Before Sunrise; Vicky Cristina Barcelona; Out of Africa; Lost in Translation"
+title: "7 Travel Inspired Movies to Watch if You Can't Actually Travel"
+description: "I created a list of travel inspired movies to watch just to hold me over until my next international trip."
 url: "https://movies.allwomenstalk.com/travel-inspired-movies-to-watch-if-you-cant-actually-travel/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Travel Inspired Movies to Watch if You Can't Actually Travel ...
+# 7 Travel Inspired Movies to Watch if You Can't Actually Travel
 
 I created a list of travel inspired movies to watch just to hold me over until my next international trip. If you love to travel I think you will appreciate this list of scenic movies. If you haven't traveled abroad yet, they will give you a taste of different cultures. You may find yourself inspired to plan your own trip after watching these travel inspired movies.
 
@@ -24,7 +24,8 @@ Before Sunrise and the two movies that follow in this romantic trilogy by direct
 
 ## 3. Vicky Cristina Barcelona
 
-On iTunes at _itunes.apple.com_
+_
+On iTunes at itunes.apple.com_
 
 This steamy movie is one of my favorite Woody Allen creations. The cast is pitch perfect and the city of Barcelona will captivate you. I'm sure you have heard stories of women falling for a mysterious Spanish lover while back packing through Europe. In this movie, Javier Bardem is that guy and Scarlett Johansson and Rebecca Hall are those girls. I actually watched this movie again recently even though I'd seen it years ago because I miss Barcelona. By the way, if you make it to Barcelona in real life you should definitely check out the Gaudi House.
 
@@ -48,7 +49,8 @@ Based on the classic book by E.M. Foster, this movie starring Helena Bonham Cart
 
 ## 7. Ladies in Lavender
 
-On iTunes _itunes.apple.com_
+_
+On iTunes itunes.apple.com_
 
 Judie Dench and Maggie Smith are always a perfect foundation for a movie, don't you think? Add the picturesque coastal county of Cornwall to the mix and a handsome young man and you've set yourself up for a lovely visual experience. Ladies In Lavender is the type of movie you'll want to watch when you want to cozy up on a lazy day and rest.
 
@@ -56,18 +58,18 @@ I'm sure there are more inspiring movies out there that spark that place in your
 
 ## Related Posts
 
-- [9 of My Favorite Oscar Nominated Movies ...](https://movies.allwomenstalk.com/of-my-favorite-oscar-nominated-movies/)
-- [7 Amazing Movies Based on Classic Novels ...](https://movies.allwomenstalk.com/amazing-movies-based-on-classic-novels/)
-- [7 Fantastic Films Starring Ice Cube ...](https://7fun.net/fantastic-films-starring-ice-cube/)
+- [7 Fantastic Films Starring Ice Cube](https://7fun.net/fantastic-films-starring-ice-cube/)
+- [7 Movies That Are Turning 10 Years Old in 2014](https://movies.allwomenstalk.com/movies-that-are-turning-years-old-in/)
+- [9 of My Favorite Oscar Nominated Movies](https://movies.allwomenstalk.com/of-my-favorite-oscar-nominated-movies/)
 - [riche le stylo eye unforgettable](https://movies.allwomenstalk.com/movies-starring-real-life-couples-that-we-love/)
-- [paris color riche le stylo eye blinged brilliant](https://movies.allwomenstalk.com/oscar-nominated-films-you-should-be-seeing-now/)
+- [7 Amazing Movies Based on Classic Novels](https://movies.allwomenstalk.com/amazing-movies-based-on-classic-novels/)
 - [kids movies adults like](https://movies.allwomenstalk.com/kids-movies-that-adults-love-just-as-much/)
 - [7 Adam Sandler Movies You Must Watch ASAP!](https://7fun.net/adam-sandler-movies-you-must-watch-asap/)
-- [7 Movies That Are Turning 10 Years Old in 2014 ...](https://movies.allwomenstalk.com/movies-that-are-turning-years-old-in/)
 - [color le shadow hollywood](https://movies.allwomenstalk.com/oscar-nominated-movies-the-world-has-fallen-in-love-with/)
 - [most beloved movies of all time](https://movies.allwomenstalk.com/of-the-most-beloved-classic-movies-of-all-time/)
-- [8 Touching Holiday Movies You Can't Miss ...](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
-- [7 Books That Will Inspire You to Travel ...](https://travel.allwomenstalk.com/books-that-will-inspire-you-to-travel/)
+- [paris color riche le stylo eye blinged brilliant](https://movies.allwomenstalk.com/oscar-nominated-films-you-should-be-seeing-now/)
+- [8 Touching Holiday Movies You Can't Miss](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
+- [7 Books That Will Inspire You to Travel](https://travel.allwomenstalk.com/books-that-will-inspire-you-to-travel/)
 
 ## Site Information
 

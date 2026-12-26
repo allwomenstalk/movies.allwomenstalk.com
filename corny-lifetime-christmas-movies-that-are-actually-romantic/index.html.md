@@ -1,9 +1,9 @@
 ---
 title: "7 Corny Lifetime Christmas Movies That Are Surprisingly Romantic"
-description: "The Christmas Card; Holly's Holiday; A Snow Globe Christmas; Holiday Switch; An Accidental Christmas"
+description: "If you've ever turned on Lifetime during December, you know how deliciously corny their holiday lineup can be."
 url: "https://movies.allwomenstalk.com/corny-lifetime-christmas-movies-that-are-actually-romantic/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-08-07"
 ---
 
 # 7 Corny Lifetime Christmas Movies That Are Surprisingly Romantic
@@ -40,7 +40,9 @@ This festive story serves as a gentle reminder to appreciate your life and true 
 
 ## 5. An Accidental Christmas
 
-Fans of classic family matchmaker stories like _The Parent Trap_ will thoroughly enjoy this charming film. It revolves around an estranged couple separated for nearly a year who find themselves booked in the same beach house during the holidays. Their two clever children orchestrate funny and tender schemes to orchestrate a reconciliation. The kids desperately want their parents back together, but whether their festive plotting succeeds is something you'll have to watch to discover! If you love family-reunion themes similar to [The Christmas Card](#1), you'll adore this one.
+_
+
+Fans of classic family matchmaker stories like The Parent Trap_ will thoroughly enjoy this charming film. It revolves around an estranged couple separated for nearly a year who find themselves booked in the same beach house during the holidays. Their two clever children orchestrate funny and tender schemes to orchestrate a reconciliation. The kids desperately want their parents back together, but whether their festive plotting succeeds is something you'll have to watch to discover! If you love family-reunion themes similar to [The Christmas Card](#1), you'll adore this one.
 
 ## 6. Under the Mistletoe
 
@@ -62,10 +64,10 @@ If you're eager to discover festive films you haven't seen yet, spending an even
 - [one day movies](https://movies.allwomenstalk.com/movies-that-all-happen-in-one-day-or-less/)
 - [pulitzer prize winning](https://movies.allwomenstalk.com/movies-based-on-pulitzer-prize-winners/)
 - [best booker prize winning books](https://movies.allwomenstalk.com/movies-based-on-booker-prize-winning-novels/)
-- [Watch These 10 Hilarious Sex Scenes from Famous Mo...](https://movies.allwomenstalk.com/watch-these-hilarious-sex-scenes-from-famous-movies/)
+- [Watch These 10 Hilarious Sex Scenes from Famous Movies](https://movies.allwomenstalk.com/watch-these-hilarious-sex-scenes-from-famous-movies/)
 - [movies to watch on netflix when you feel lonely](https://movies.allwomenstalk.com/watch-these-movies-when-youre-feeling-lonely/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [8 Classic Romantic Comedies ...](https://movies.allwomenstalk.com/classic-romantic-comedies/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [8 Classic Romantic Comedies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
 
 ## Site Information
 

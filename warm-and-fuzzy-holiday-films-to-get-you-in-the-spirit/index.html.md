@@ -1,12 +1,12 @@
 ---
-title: "7 Warm and Fuzzy Holiday Films to Get You in the Spirit ..."
-description: "Planes, Trains, and Automobiles; Eight Crazy Nights; A Christmas Story; Love Actually; The Holiday"
+title: "7 Warm and Fuzzy Holiday Films to Get You in the Spirit"
+description: "I've got a secret obsession with holiday films."
 url: "https://movies.allwomenstalk.com/warm-and-fuzzy-holiday-films-to-get-you-in-the-spirit/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Warm and Fuzzy Holiday Films to Get You in the Spirit ...
+# 7 Warm and Fuzzy Holiday Films to Get You in the Spirit
 
 I've got a secret obsession with holiday films. For the purposes of this post I am, of course, talking mainly about Thanksgiving and Christmas themed movies. They're mostly sappy, lots of them are predictable, some of them are downright trite, but many of them also create that warm and fuzzy feeling that will help you get into the holiday spirit. I hate seeing Christmas decorations showing up right after Halloween and I'm never in the mood for carols before December 1st, but I've been known to watch some of these holiday films beginning in September. I think I have a problem.
 
@@ -30,7 +30,8 @@ I can't let a holiday season pass without watching this approximately twenty tim
 
 ## 4. Love Actually
 
-**On iTunes:** _itunes.apple.com_
+_
+**On iTunes:** itunes.apple.com_
 
 Love Actually is such a charming film. It manages to highlight so many stars without ever losing its story, unlike some American attempts – think Valentine's Day and New Year's Eve. The vignettes come together so well, and besides that, it has Alan Rickman and Colin Firth. At the same time, in the same movie. Do you need anything else?
 
@@ -56,18 +57,18 @@ Sometimes a good holiday film will get you in the spirit when all else fails. So
 
 ## Related Posts
 
-- [about him film](https://movies.allwomenstalk.com/movies-that-will-make-you-forget-about-him/)
-- [favorite classic movies](https://movies.allwomenstalk.com/of-my-favorite-classic-movies-you-need-to-take-time-to-watch/)
-- [alternative movies to watch](https://movies.allwomenstalk.com/indie-movies-on-netflix-you-need-to-watch-now/)
-- [90s slacker movies](https://movies.allwomenstalk.com/90s-movies-you-must-watch-before-you-die/)
-- [movies about appreciating life](https://movies.allwomenstalk.com/inspiring-movies-that-will-make-you-appreciate-life/)
-- [9 film characters](https://movies.allwomenstalk.com/80s-film-characters-we-would-love-to-be/)
-- [movies that changes your life](https://movies.allwomenstalk.com/wonderful-movies-that-will-change-your-life/)
 - [movies you can watch over and over again](https://movies.allwomenstalk.com/romantic-movies-you-can-watch-over-and-over-again/)
-- [teenage girls movie](https://movies.allwomenstalk.com/movies-all-teenage-girls-should-watch/)
+- [movies that changes your life](https://movies.allwomenstalk.com/wonderful-movies-that-will-change-your-life/)
+- [9 film characters](https://movies.allwomenstalk.com/80s-film-characters-we-would-love-to-be/)
+- [movies about appreciating life](https://movies.allwomenstalk.com/inspiring-movies-that-will-make-you-appreciate-life/)
+- [90s slacker movies](https://movies.allwomenstalk.com/90s-movies-you-must-watch-before-you-die/)
+- [alternative movies to watch](https://movies.allwomenstalk.com/indie-movies-on-netflix-you-need-to-watch-now/)
+- [favorite classic movies](https://movies.allwomenstalk.com/of-my-favorite-classic-movies-you-need-to-take-time-to-watch/)
+- [about him film](https://movies.allwomenstalk.com/movies-that-will-make-you-forget-about-him/)
 - [comedy old movies](https://movies.allwomenstalk.com/classic-comedies-to-crack-you-up/)
-- [8 Touching Holiday Movies You Can't Miss ...](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
-- [10 Fun Christmas Movies You Have to Watch This Hol...](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
+- [teenage girls movie](https://movies.allwomenstalk.com/movies-all-teenage-girls-should-watch/)
+- [8 Touching Holiday Movies You Can't Miss](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
+- [10 Fun Christmas Movies You Have to Watch This Holiday Season](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
 
 ## Site Information
 

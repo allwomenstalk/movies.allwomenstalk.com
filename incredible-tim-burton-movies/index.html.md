@@ -28,7 +28,7 @@ I love the original Willy Wonka & the Chocolate Factory starring Gene Wilder, bu
 
 ## 5. Alice in Wonderland
 
-This is one of the most beautiful **Tim Burton movies** I've ever seen – and, of course, it's another pairing between Burton and Depp. And that is a good thing, because the way he and Johnny worked out the Mad Hatter was genius. The recitation of “Jabberwocky�� remains one of the most chilling things I've ever heard. However, again, the effects, the cinematography, the stills, the art, the costumes – it's all signature Burton, and almost unbearably gorgeous.
+This is one of the most beautiful **Tim Burton movies** I've ever seen – and, of course, it's another pairing between Burton and Depp. And that is a good thing, because the way he and Johnny worked out the Mad Hatter was genius. The recitation of “Jabberwocky” remains one of the most chilling things I've ever heard. However, again, the effects, the cinematography, the stills, the art, the costumes – it's all signature Burton, and almost unbearably gorgeous.
 
 ## 6. Sweeney Todd: the Demon Barber of Fleet Street
 

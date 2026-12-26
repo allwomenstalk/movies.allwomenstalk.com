@@ -1,12 +1,12 @@
 ---
-title: "7 of the Best Partners on TV ..."
-description: "Mulder and Scully; Emily and Nolan; Bones and Booth; Harvey and Donna; Jane and Lisbon"
+title: "7 of the Best Partners on TV"
+description: "There are a lot of different opinions on what makes the best partners on TV."
 url: "https://movies.allwomenstalk.com/of-the-best-partners-on-tv/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 of the Best Partners on TV ...
+# 7 of the Best Partners on TV
 
 There are a lot of different opinions on what makes the best partners on TV. Some people think that partners should be platonic, while others want there to be some sort of romantic interest between partners. Either way there are a lot of partners on TV that I love and I’m sure there are ones that you love too! Let’s take a look at seven of the best partners on TV.
 
@@ -42,18 +42,18 @@ These TV partners are awesome! I’m sure that there are a few on this list that
 
 ## Related Posts
 
-- [saturday night live stuart smalley](https://movies.allwomenstalk.com/priceless-snl-sketches/)
+- [best unexpected kisses](https://movies.allwomenstalk.com/best-tv-show-first-kisses/)
+- [rugs to riches stories](https://celebs.allwomenstalk.com/rags-to-riches-stories/)
+- [classic 7tv](https://movies.allwomenstalk.com/tv-shows-made-from-comic-books/)
 - [minnie mouse high heels](https://shoes.allwomenstalk.com/pretty-disney-pumps/)
+- [denny ducette](https://movies.allwomenstalk.com/tv-moments-that-made-me-cry-like-a-baby/)
+- [why is minkus not in season 2](https://movies.allwomenstalk.com/tv-characters-that-disappeared-without-explination/)
+- [saturday night live stuart smalley](https://movies.allwomenstalk.com/priceless-snl-sketches/)
+- [bill murray funniest movies](https://movies.allwomenstalk.com/brilliant-bill-murray-characters/)
 - [loreal paris riche stylo smoldering](https://movies.allwomenstalk.com/worst-series-finales/)
 - [worst spinoffs](https://movies.allwomenstalk.com/worst-tv-spinoffs-of-all-time/)
-- [denny ducette](https://movies.allwomenstalk.com/tv-moments-that-made-me-cry-like-a-baby/)
-- [best unexpected kisses](https://movies.allwomenstalk.com/best-tv-show-first-kisses/)
-- [why is minkus not in season 2](https://movies.allwomenstalk.com/tv-characters-that-disappeared-without-explination/)
-- [bill murray funniest movies](https://movies.allwomenstalk.com/brilliant-bill-murray-characters/)
-- [classic 7tv](https://movies.allwomenstalk.com/tv-shows-made-from-comic-books/)
-- [rugs to riches stories](https://celebs.allwomenstalk.com/rags-to-riches-stories/)
-- [7 of My Favorite Celebrities ...](https://celebs.allwomenstalk.com/7-of-my-favorite-celebrities/)
-- [7 Most Popular Television Shows ...](https://allwomenstalk.com/7-most-popular-television-shows/)
+- [7 of My Favorite Celebrities](https://celebs.allwomenstalk.com/7-of-my-favorite-celebrities/)
+- [7 Most Popular Television Shows](https://allwomenstalk.com/7-most-popular-television-shows/)
 
 ## Site Information
 

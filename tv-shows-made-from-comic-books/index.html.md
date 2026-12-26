@@ -1,12 +1,12 @@
 ---
-title: "7 TV Shows Made from Comic Books ..."
-description: "The Tick; The Walking Dead; The New Adventures of Wonder Woman; Batman; The Incredible Hulk"
+title: "7 TV Shows Made from Comic Books"
+description: "Many people probably don’t realize how many TV shows from comics there really are."
 url: "https://movies.allwomenstalk.com/tv-shows-made-from-comic-books/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 TV Shows Made from Comic Books ...
+# 7 TV Shows Made from Comic Books
 
 Many people probably don’t realize how many TV shows from comics there really are. Sometimes I forget that they make shows out of comics too and not just movies! Looking back, there seemed to be a lot more comic book or sci-fi shows on TV than there are right now. There are so many of these shows that have made lasting impressions, it was so much fun to take a look! So, here are seven TV shows made from comics!
 
@@ -42,18 +42,18 @@ I’m sure there are more TV shows that were originally comics that I forgot to 
 
 ## Related Posts
 
-- [bill murray funniest movies](https://movies.allwomenstalk.com/brilliant-bill-murray-characters/)
+- [minnie mouse high heels](https://shoes.allwomenstalk.com/pretty-disney-pumps/)
+- [denny ducette](https://movies.allwomenstalk.com/tv-moments-that-made-me-cry-like-a-baby/)
+- [why is minkus not in season 2](https://movies.allwomenstalk.com/tv-characters-that-disappeared-without-explination/)
 - [saturday night live stuart smalley](https://movies.allwomenstalk.com/priceless-snl-sketches/)
-- [fresh pronce of bell air](https://movies.allwomenstalk.com/best-reruns-to-watch-when-you-get-home-from-school/)
+- [bill murray funniest movies](https://movies.allwomenstalk.com/brilliant-bill-murray-characters/)
 - [loreal paris riche stylo smoldering](https://movies.allwomenstalk.com/worst-series-finales/)
 - [worst spinoffs](https://movies.allwomenstalk.com/worst-tv-spinoffs-of-all-time/)
-- [why is minkus not in season 2](https://movies.allwomenstalk.com/tv-characters-that-disappeared-without-explination/)
-- [best tv show friendships](https://movies.allwomenstalk.com/of-the-best-tv-friendships/)
-- [denny ducette](https://movies.allwomenstalk.com/tv-moments-that-made-me-cry-like-a-baby/)
 - [house md character](https://movies.allwomenstalk.com/of-the-most-annoying-tv-characters/)
-- [minnie mouse high heels](https://shoes.allwomenstalk.com/pretty-disney-pumps/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [best tv show friendships](https://movies.allwomenstalk.com/of-the-best-tv-friendships/)
+- [fresh pronce of bell air](https://movies.allwomenstalk.com/best-reruns-to-watch-when-you-get-home-from-school/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

@@ -1,18 +1,20 @@
 ---
-title: "8 Most Unusual Movies of 2012 ..."
-description: "Holy Motors; Cosmopolis; Cloud Atlas; God Bless America; Beasts of the Southern Wild"
+title: "8 Most Unusual Movies of 2012"
+description: "You'll enjoy checking out some of the unusual movies of 2012 if you like to see inventive cinema."
 url: "https://movies.allwomenstalk.com/most-unusual-movies-of/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 8 Most Unusual Movies of 2012 ...
+# 8 Most Unusual Movies of 2012
 
 You'll enjoy checking out some of the unusual movies of 2012 if you like to see inventive cinema. Last year offered us some truly original movies that are worth checking out. Even if your tastes are more mainstream, why not try something different? So here are some of the most unusual movies of 2012 for you to watch …
 
 ## 1. Holy Motors
 
-_itunes.apple.com_
+_
+
+itunes.apple.com_
 
 Holy Motors is without a doubt one of the most unusual movies of 2012! About 20 minutes into the movie, I realised that there was no point trying to make any sense of it. It's completely unclassifiable! So see this as an adventurous piece of film-making, and don't attempt to figure out what's going on.
 
@@ -42,19 +44,25 @@ You may have heard of this movie as the young star was nominated for an Oscar. I
 
 ## 6. Sightseers
 
-_itunes.apple.com_
+_
+
+itunes.apple.com_
 
 Going away on vacation for the first time with your new boyfriend is always an interesting experience, isn't it? But what if he turns out to be a serial killer …? If you like black comedy, check this one out - even if it is set in the UK!
 
 ## 7. Bernie
 
-_itunes.apple.com_
+_
+
+itunes.apple.com_
 
 Perhaps not quite as mainstream as most Jack Black movies, "Bernie" sees him playing a mortician who kills an old lady. He then enacts an elaborate cover-up in order to convince people that she is still alive. However, when the truth emerges, no-one wants to see him charged for the crime. And it's actually based on a true story …
 
 ## 8. Alps
 
-_itunes.apple.com_
+_
+
+itunes.apple.com_
 
 Finally, the Greeks prove that they can produce unusual movies as well. In Alps, a group of people rent themselves out to play the roles of recently deceased people, the idea being that it will help the bereaved families cope with their loss. Definitely different!
 
@@ -62,18 +70,18 @@ So if you want to see something a bit different from last year, check out these 
 
 ## Related Posts
 
-- [best movies to motivate you to workout](https://movies.allwomenstalk.com/movies-to-inspire-you-to-get-fit/)
+- [the mentors movie](https://movies.allwomenstalk.com/top-movie-mentors/)
+- [why are there so many remakes](https://movies.allwomenstalk.com/reasons-why-its-time-to-stop-movie-remakes/)
+- [disney movies with sequels](https://movies.allwomenstalk.com/dreadful-disney-sequels/)
 - [move you die movie](https://movies.allwomenstalk.com/powerful-movie-scenes-that-will-move-you/)
+- [mean girls musical movie trailor](https://movies.allwomenstalk.com/movies-that-should-be-broadway-musicals/)
+- [best movies to motivate you to workout](https://movies.allwomenstalk.com/movies-to-inspire-you-to-get-fit/)
+- [funny movies to watch with mom](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
+- [natalie.portman movies](https://movies.allwomenstalk.com/great-natalie-portman-movies/)
 - [tv shows with hugo weaving](https://movies.allwomenstalk.com/thrilling-hugo-weaving-characters/)
 - [best action trilogies](https://movies.allwomenstalk.com/popular-film-trilogies/)
-- [natalie.portman movies](https://movies.allwomenstalk.com/great-natalie-portman-movies/)
-- [why are there so many remakes](https://movies.allwomenstalk.com/reasons-why-its-time-to-stop-movie-remakes/)
-- [the mentors movie](https://movies.allwomenstalk.com/top-movie-mentors/)
-- [funny movies to watch with mom](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
-- [mean girls musical movie trailor](https://movies.allwomenstalk.com/movies-that-should-be-broadway-musicals/)
-- [disney movies with sequels](https://movies.allwomenstalk.com/dreadful-disney-sequels/)
-- [10 Romantic Movies of 2011 ...](https://7fun.net/romantic-movies-of-2011/)
-- [Top 8 Romantic Comedies of 2012 ...](https://movies.allwomenstalk.com/top-romantic-comedies-of-2012/)
+- [10 Romantic Movies of 2011](https://7fun.net/romantic-movies-of-2011/)
+- [Top 8 Romantic Comedies of 2012](https://movies.allwomenstalk.com/top-romantic-comedies-of-2012/)
 
 ## Site Information
 

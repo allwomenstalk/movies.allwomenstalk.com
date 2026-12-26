@@ -1,9 +1,9 @@
 ---
 title: "In Celebration of Meryl Streep. Happy Birthday!"
-description: "Kramer Vs Kramer (1979); The Devil Wears Prada (2006); Dancing at Lughnasa (1998); Sophie’s Choice (1982); Holocaust (1978)"
+description: "Happy Birthday Meryl Streep. When someone is accredited with the most Oscar nominations in history you know that heralds a very impressive career."
 url: "https://movies.allwomenstalk.com/so-many-choices-the-best-meryl-streep-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
 # In Celebration of Meryl Streep. Happy Birthday!
@@ -29,8 +29,9 @@ Buy at [itunes.apple.com](https://itunes.apple.com/us/movie/dancing-at-lughnasa/
 
 ## 4. Sophie’s Choice (1982)
 
+_
 This movie about a mother’s heartbreaking choice was Meryl’s 4th Academy Award nomination and her second win as Actress in a Lead Role. It poses an incredible challenge for mother’s everywhere.
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 5. Holocaust (1978)
 
@@ -44,8 +45,9 @@ Buy at [itunes.apple.com](https://itunes.apple.com/us/movie/mamma-mia!-the-movie
 
 ## 7. Music of the Heart (1999)
 
+_
 You will be very surprised to learn this movie was directed by Screammeister Wed Craven. It tells the true story of Roberta Guaspari, a music teacher who fought to give music lessons to the children of Harlem.
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 8. She-Devil (1989)
 
@@ -59,8 +61,9 @@ Buy at [itunes.apple.com](https://itunes.apple.com/us/movie/out-of-africa/id3080
 
 ## 10. The Iron Lady (2011)
 
+_
 As a Brit and a fan of Maggie Thatcher I was very interested to see how Meryl would pull off Britain’s only female Prime Minister (to date). I wasn’t disappointed and neither were others because this movie earned her 3rd Oscar.
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 11. Adaptation (2002)
 
@@ -105,16 +108,16 @@ Personally, I'm looking forward to her performance in the new Mary Poppins movie
 
 - [gigi hadid ab workout](https://fitness.allwomenstalk.com/how-gigi-hadid-gets-through-the-dreaded-plank-position/)
 - [kylie cosmetics losing money](https://celebs.allwomenstalk.com/the-rise-and-rise-of-kylie-jenner/)
-- [cast of the backup plan movie](https://celebs.allwomenstalk.com/the-back-up-plan-premiere/)
-- [Breast Cancer Awareness in New Jersey - Tamela Bee...](https://allwomenstalk.com/breast-cancer-awareness-new-jersey-tamela-beene-story/)
+- [Breast Cancer Awareness in New Jersey - Tamela Beene's Story](https://allwomenstalk.com/breast-cancer-awareness-new-jersey-tamela-beene-story/)
+- [38 Photos of CBS Summer Press Tour Party](https://celebs.allwomenstalk.com/cbs-summer-press-tour-party/)
+- [twilight characters powers](https://twilight.allwomenstalk.com/a-biography-on-bella-swan-the-twilight-character-not-kristen-stewert/)
+- [kristen stewart brother cameron](https://twilight.allwomenstalk.com/a-biography-on-kristen-stewart/)
+- [spunk shooting](https://wedding.allwomenstalk.com/a-spunk-filled-engagement-shoot-in-nyc/)
 - [bethenny frankel pregnancy](https://celebs.allwomenstalk.com/bethenny-pregnant-in-the-city/)
 - [6 Photos of Happy Birthday Claire!](https://celebs.allwomenstalk.com/happy-birthday-claire-2/)
-- [kristen stewart brother cameron](https://twilight.allwomenstalk.com/a-biography-on-kristen-stewart/)
-- [38 Photos of CBS Summer Press Tour Party ...](https://celebs.allwomenstalk.com/cbs-summer-press-tour-party/)
-- [twilight characters powers](https://twilight.allwomenstalk.com/a-biography-on-bella-swan-the-twilight-character-not-kristen-stewert/)
-- [spunk shooting](https://wedding.allwomenstalk.com/a-spunk-filled-engagement-shoot-in-nyc/)
+- [cast of the backup plan movie](https://celebs.allwomenstalk.com/the-back-up-plan-premiere/)
 - [Hallows Eve!](https://allwomenstalk.com/hallows-eve/)
-- [Oscar Memories: Silver Screen Beauties ...](https://allwomenstalk.com/oscar-memories-silver-screen-beauties/)
+- [Oscar Memories: Silver Screen Beauties](https://allwomenstalk.com/oscar-memories-silver-screen-beauties/)
 
 ## Site Information
 

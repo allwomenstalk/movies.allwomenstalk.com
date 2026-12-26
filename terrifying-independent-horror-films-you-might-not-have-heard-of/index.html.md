@@ -1,12 +1,12 @@
 ---
-title: "7 Terrifying Independent Horror FIlms You Might Not Have Heard of ..."
-description: "Byzantium (2012); Wake Wood (2010); Citadel (2012); The Loved Ones (2009); Fritt Vilt (Cold Prey – 2006)"
+title: "7 Terrifying Independent Horror FIlms You Might Not Have Heard of"
+description: "I’m a bit of a horror addict, and in recent years there have been a number of independent horror films that I’ve really loved."
 url: "https://movies.allwomenstalk.com/terrifying-independent-horror-films-you-might-not-have-heard-of/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Terrifying Independent Horror FIlms You Might Not Have Heard of ...
+# 7 Terrifying Independent Horror FIlms You Might Not Have Heard of
 
 I’m a bit of a horror addict, and in recent years there have been a number of independent horror films that I’ve really loved. Unfortunately, Hollywood blockbusters don’t often contain the scare factor that you get from independent horror films and world cinema, where the unexpected is waiting around every corner. Low budgets and unknown actors can often have more of an impact than expensive CGI. Here are some of my favorite independent horror films – whether you’ve heard of them or not, these should be on every horror fan’s watch list!
 
@@ -42,18 +42,18 @@ Checking out independent horror films is a great way to get your horror fix if t
 
 ## Related Posts
 
-- [krystal mcmahon](https://food.allwomenstalk.com/popcorn-flavors-to-knock-your-socks-off-on-movie-night/)
-- [7 Top Disney Live Action Movies That I Can Watch o...](https://bilbr.com/top-disney-live-action-movies-that-i-can-watch-over-and-over/)
-- [11 Absolutely Classic Movies That Originally Bombe...](https://bilbr.com/absolutely-classic-movies-that-originally-bombed/)
-- [7 True Crime Documentaries to Add to Your Must-Wat...](https://movies.allwomenstalk.com/true-crime-documentaries-to-add-to-your-must-watch-list/)
-- [7 Marvelous Ed Norton Movies That Make Us Love Him...](https://movies.allwomenstalk.com/marvelous-ed-norton-movies-that-make-us-love-him/)
-- [9 of the Greatest Ever Movie Love Stories ...](https://bilbr.com/of-the-greatest-ever-movie-love-stories/)
-- [7 Upcoming Winter Movies to Look Forward to ...](https://bilbr.com/upcoming-winter-movies-to-look-forward-to/)
-- [13 of the Most Anticipated Movies of 2014 ...](https://bilbr.com/of-the-most-anticipated-movies-of/)
-- [7 Items of Movie News You're Going to Love ...](https://movies.allwomenstalk.com/items-of-movie-news-youre-going-to-love/)
 - [movies to watch on vacation](https://movies.allwomenstalk.com/movies-not-to-watch-before-your-vacation/)
-- [5 Weird Horror Movies to Watch ...](https://twilight.allwomenstalk.com/5-weird-horror-movies-to-watch/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Items of Movie News You're Going to Love](https://movies.allwomenstalk.com/items-of-movie-news-youre-going-to-love/)
+- [9 of the Greatest Ever Movie Love Stories](https://bilbr.com/of-the-greatest-ever-movie-love-stories/)
+- [7 Marvelous Ed Norton Movies That Make Us Love Him](https://movies.allwomenstalk.com/marvelous-ed-norton-movies-that-make-us-love-him/)
+- [7 True Crime Documentaries to Add to Your Must-Watch List](https://movies.allwomenstalk.com/true-crime-documentaries-to-add-to-your-must-watch-list/)
+- [11 Absolutely Classic Movies That Originally Bombed](https://bilbr.com/absolutely-classic-movies-that-originally-bombed/)
+- [krystal mcmahon](https://food.allwomenstalk.com/popcorn-flavors-to-knock-your-socks-off-on-movie-night/)
+- [7 Top Disney Live Action Movies That I Can Watch over and over](https://bilbr.com/top-disney-live-action-movies-that-i-can-watch-over-and-over/)
+- [7 Upcoming Winter Movies to Look Forward to](https://bilbr.com/upcoming-winter-movies-to-look-forward-to/)
+- [13 of the Most Anticipated Movies of 2014](https://bilbr.com/of-the-most-anticipated-movies-of/)
+- [5 Weird Horror Movies to Watch](https://twilight.allwomenstalk.com/5-weird-horror-movies-to-watch/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
 
 ## Site Information
 

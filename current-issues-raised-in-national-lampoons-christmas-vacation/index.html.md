@@ -1,12 +1,12 @@
 ---
-title: "Current Issues Raised in National Lampoon's Christmas Vacation ..."
-description: "Did you know there are some current issues raised in National Lampoon's Christmas Vacation ? It is that time of year again. The same old movies we watch year…"
+title: "Current Issues Raised in National Lampoon's Christmas Vacation"
+description: "Did you know there are some current issues raised in National Lampoon's Christmas Vacation ? It is that time of year again."
 url: "https://movies.allwomenstalk.com/current-issues-raised-in-national-lampoons-christmas-vacation/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-29"
 ---
 
-# Current Issues Raised in National Lampoon's Christmas Vacation ...
+# Current Issues Raised in National Lampoon's Christmas Vacation
 
 Did you know there are some **current issues raised in National Lampoon's Christmas Vacation**? It is that time of year again. The same old movies we watch year in, year out. Chevy Chase's timeless Christmas Vacation movie is an all time favourite and no doubt so popular because it showcases both the good and bad sides of Christmas. The stress, the visitors, the family fights.
 
@@ -20,17 +20,17 @@ Does feminism mean we can't say what our first impressions of someone are anymor
 
 ## Related Posts
 
-- [erin hanson author](https://inspiration.allwomenstalk.com/tied-ship-by-erin-hanson/)
-- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/the-dread-of-christmas/)
-- [shows 2008](https://movies.allwomenstalk.com/tv-shows-turning-in/)
-- [poem about ocd](https://books.allwomenstalk.com/ocd-by-neil-hilborn/)
 - [funny holiday video](https://funny.allwomenstalk.com/mila-stauffers-video-thoughts-on-the-holidays/)
-- [loreal le stylo eye hollywood icon](https://lifestyle.allwomenstalk.com/weird-things-humans-do/)
+- [poem about ocd](https://books.allwomenstalk.com/ocd-by-neil-hilborn/)
+- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/the-dread-of-christmas/)
+- [erin hanson author](https://inspiration.allwomenstalk.com/tied-ship-by-erin-hanson/)
 - [70's tv shows](https://movies.allwomenstalk.com/the-70s-was-the-best-decade-in-television/)
-- [fable forest](https://inspiration.allwomenstalk.com/the-fable-in-the-forest-by-erin-hanson/)
-- [we live in a world](https://lifestyle.allwomenstalk.com/we-live-in-a-fucked-up-world/)
+- [shows 2008](https://movies.allwomenstalk.com/tv-shows-turning-in/)
+- [loreal le stylo eye hollywood icon](https://lifestyle.allwomenstalk.com/weird-things-humans-do/)
 - [phobia of disney](https://movies.allwomenstalk.com/fears-that-develop-from-watching-disney-movies/)
-- [19 Common Misconceptions from Movies ...](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
+- [we live in a world](https://lifestyle.allwomenstalk.com/we-live-in-a-fucked-up-world/)
+- [fable forest](https://inspiration.allwomenstalk.com/the-fable-in-the-forest-by-erin-hanson/)
+- [19 Common Misconceptions from Movies](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
 - [The Holiday](https://allwomenstalk.com/the-holiday/)
 
 ## Site Information

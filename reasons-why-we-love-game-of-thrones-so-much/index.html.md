@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Why We Love Game of Thrones so Much ..."
-description: "Bit of Everything; Visual Effects; Fierce Women; Blood and Sex; Brilliant Acting"
+title: "7 Reasons Why We Love Game of Thrones so Much"
+description: "Have you ever wondered why we love Game of Thrones so much?"
 url: "https://movies.allwomenstalk.com/reasons-why-we-love-game-of-thrones-so-much/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 7 Reasons Why We Love Game of Thrones so Much ...
+# 7 Reasons Why We Love Game of Thrones so Much
 
 Have you ever wondered why we love Game of Thrones so much? It will go down in TV history, alongside shows like Breaking Bad, as a phenomenon - people across the world are obsessed with it and Twitter just about explodes after every weekly episode. But why do we love it as much as we do? The books may have been successful before the show, but on nowhere near the same scale as the TV series. Every week, we're glued to the TV, gluttons for punishment - wondering which of our favourite characters will die horribly this time. This is why we love Game of Thrones so much.
 
@@ -42,18 +42,18 @@ So, really, the TV show appeals to our baser instincts – we don't really admit
 
 ## Related Posts
 
-- [define bibliophile](https://love.allwomenstalk.com/sweet-reasons-to-date-a-bibliophile/)
-- [melissa joan hart and joey lawrence](https://movies.allwomenstalk.com/reasons-to-love-melissa-and-joey/)
-- [bella thorne seventeen magazine](https://celebs.allwomenstalk.com/fantastic-reasons-to-love-bella-thorne/)
-- [where can u watch maleficent](https://movies.allwomenstalk.com/reasons-to-watch-maleficent-right-away/)
-- [hayden panettiere no makeup](https://celebs.allwomenstalk.com/fantastic-reasons-to-love-hayden-panettiere/)
-- [kendall jenner age 18](https://celebs.allwomenstalk.com/reasons-why-kendall-jenner-is-the-next-big-thing/)
 - [alex y sierra](https://celebs.allwomenstalk.com/awesome-reasons-to-love-alex-sierra/)
+- [bella thorne seventeen magazine](https://celebs.allwomenstalk.com/fantastic-reasons-to-love-bella-thorne/)
+- [melissa joan hart and joey lawrence](https://movies.allwomenstalk.com/reasons-to-love-melissa-and-joey/)
+- [kendall jenner age 18](https://celebs.allwomenstalk.com/reasons-why-kendall-jenner-is-the-next-big-thing/)
+- [hayden panettiere no makeup](https://celebs.allwomenstalk.com/fantastic-reasons-to-love-hayden-panettiere/)
+- [where can u watch maleficent](https://movies.allwomenstalk.com/reasons-to-watch-maleficent-right-away/)
 - [rachel bilson shows](https://celebs.allwomenstalk.com/awesome-reasons-to-love-rachel-bilson/)
-- [shah of sunset asa](https://movies.allwomenstalk.com/reasons-to-watch-shahs-of-sunset/)
 - [whitney nicole richie](https://celebs.allwomenstalk.com/awesome-reasons-to-love-nicole-richie/)
-- [5 Reasons Why I Love Twilight ...](https://twilight.allwomenstalk.com/5-reasons-why-i-love-twilight/)
-- [5 Reasons Why I Love Werewolves ...](https://twilight.allwomenstalk.com/5-reasons-why-i-love-werewolves/)
+- [shah of sunset asa](https://movies.allwomenstalk.com/reasons-to-watch-shahs-of-sunset/)
+- [define bibliophile](https://love.allwomenstalk.com/sweet-reasons-to-date-a-bibliophile/)
+- [5 Reasons Why I Love Twilight](https://twilight.allwomenstalk.com/5-reasons-why-i-love-twilight/)
+- [5 Reasons Why I Love Werewolves](https://twilight.allwomenstalk.com/5-reasons-why-i-love-werewolves/)
 
 ## Site Information
 

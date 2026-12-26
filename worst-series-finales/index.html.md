@@ -1,12 +1,12 @@
 ---
-title: "11 Worst Series Finales ..."
-description: "The Sopranos; Rosanne; Dinosaurs; Lost; The X-Files"
+title: "11 Worst Series Finales"
+description: "A lot of the worst series finales come from some of the best TV shows."
 url: "https://movies.allwomenstalk.com/worst-series-finales/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-10-04"
 ---
 
-# 11 Worst Series Finales ...
+# 11 Worst Series Finales
 
 A lot of the worst series finales come from some of the best TV shows. This probably has a lot to do with the fact that they’re so highly anticipated that the viewers tend to get let down or maybe the writers just don’t know how to end something that has been successful in the past. There’s a lot of disagreement between whether a finale is good or bad; it seems that not everyone can agree one way or the other. With that being said, let’s take a look at seven of the worst series finales.
 
@@ -58,18 +58,18 @@ Series finales are always so bittersweet, but the ones listed above are more bit
 
 ## Related Posts
 
-- [top chef: just desserts scandal](https://movies.allwomenstalk.com/fab-competition-tv-shows-that-are-amazing-to-watch/)
 - [worst spinoffs](https://movies.allwomenstalk.com/worst-tv-spinoffs-of-all-time/)
 - [house md character](https://movies.allwomenstalk.com/of-the-most-annoying-tv-characters/)
-- [childhood tv programmes](https://movies.allwomenstalk.com/childhood-tv-shows-they-should-bring-back/)
-- [fresh pronce of bell air](https://movies.allwomenstalk.com/best-reruns-to-watch-when-you-get-home-from-school/)
 - [best tv show friendships](https://movies.allwomenstalk.com/of-the-best-tv-friendships/)
-- [most annoying characters](https://celebs.allwomenstalk.com/most-annoying-tv-characters/)
-- [sudden dance in public](https://lifestyle.allwomenstalk.com/spectacular-dancing-flash-mobs/)
+- [fresh pronce of bell air](https://movies.allwomenstalk.com/best-reruns-to-watch-when-you-get-home-from-school/)
+- [top chef: just desserts scandal](https://movies.allwomenstalk.com/fab-competition-tv-shows-that-are-amazing-to-watch/)
 - [shows that went on too long](https://money.allwomenstalk.com/shows-that-lasted-way-too-long/)
 - [anonymous acts of kindness](https://lifestyle.allwomenstalk.com/random-acts-of-kindness-2/)
-- [8 Best TV Shows of All Time ...](https://7fun.net/8-best-tv-shows-of-all-time/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [most annoying characters](https://celebs.allwomenstalk.com/most-annoying-tv-characters/)
+- [childhood tv programmes](https://movies.allwomenstalk.com/childhood-tv-shows-they-should-bring-back/)
+- [sudden dance in public](https://lifestyle.allwomenstalk.com/spectacular-dancing-flash-mobs/)
+- [8 Best TV Shows of All Time](https://7fun.net/8-best-tv-shows-of-all-time/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

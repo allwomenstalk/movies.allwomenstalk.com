@@ -1,12 +1,12 @@
 ---
-title: "9 British Costume Dramas to Try if You Love Downton Abbey ..."
-description: "Upstairs Downstairs; The House of Eliott; The Pillars of the Earth; The Six Wives of Henry VIII; Middlemarch"
+title: "9 British Costume Dramas to Try if You Love Downton Abbey"
+description: "I just love costume dramas, and as a Brit, can honestly take pride in that British costume dramas rule the genre."
 url: "https://movies.allwomenstalk.com/british-costume-dramas-to-try-if-you-love-downton-abbey/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 British Costume Dramas to Try if You Love Downton Abbey ...
+# 9 British Costume Dramas to Try if You Love Downton Abbey
 
 I just love costume dramas, and as a Brit, can honestly take pride in that British costume dramas rule the genre. I love the social history of period drama and love to lose myself in stories of yesteryear. Downton Abbey has done much to revive the genre and I think if you love DA, that’s great impetus to check out other British costume dramas that you might have missed.
 
@@ -50,18 +50,18 @@ I hope you try some of these. You can find episodes on Netflix, Cable/satellite 
 
 ## Related Posts
 
-- [11 Absolutely Classic Movies That Originally Bombe...](https://bilbr.com/absolutely-classic-movies-that-originally-bombed/)
-- [krystal mcmahon](https://food.allwomenstalk.com/popcorn-flavors-to-knock-your-socks-off-on-movie-night/)
-- [9 of the Greatest Ever Movie Love Stories ...](https://bilbr.com/of-the-greatest-ever-movie-love-stories/)
-- [7 Terrifying Independent Horror FIlms You Might No...](https://movies.allwomenstalk.com/terrifying-independent-horror-films-you-might-not-have-heard-of/)
-- [7 Upcoming Winter Movies to Look Forward to ...](https://bilbr.com/upcoming-winter-movies-to-look-forward-to/)
-- [7 Marvelous Ed Norton Movies That Make Us Love Him...](https://movies.allwomenstalk.com/marvelous-ed-norton-movies-that-make-us-love-him/)
-- [7 Top Disney Live Action Movies That I Can Watch o...](https://bilbr.com/top-disney-live-action-movies-that-i-can-watch-over-and-over/)
+- [7 Terrifying Independent Horror FIlms You Might Not Have Heard of](https://movies.allwomenstalk.com/terrifying-independent-horror-films-you-might-not-have-heard-of/)
 - [movies to watch on vacation](https://movies.allwomenstalk.com/movies-not-to-watch-before-your-vacation/)
-- [7 Items of Movie News You're Going to Love ...](https://movies.allwomenstalk.com/items-of-movie-news-youre-going-to-love/)
-- [7 True Crime Documentaries to Add to Your Must-Wat...](https://movies.allwomenstalk.com/true-crime-documentaries-to-add-to-your-must-watch-list/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [9 Musicals I Never Tire of ...](https://movies.allwomenstalk.com/musicals-i-never-tire-of/)
+- [7 Items of Movie News You're Going to Love](https://movies.allwomenstalk.com/items-of-movie-news-youre-going-to-love/)
+- [9 of the Greatest Ever Movie Love Stories](https://bilbr.com/of-the-greatest-ever-movie-love-stories/)
+- [7 Marvelous Ed Norton Movies That Make Us Love Him](https://movies.allwomenstalk.com/marvelous-ed-norton-movies-that-make-us-love-him/)
+- [7 True Crime Documentaries to Add to Your Must-Watch List](https://movies.allwomenstalk.com/true-crime-documentaries-to-add-to-your-must-watch-list/)
+- [11 Absolutely Classic Movies That Originally Bombed](https://bilbr.com/absolutely-classic-movies-that-originally-bombed/)
+- [krystal mcmahon](https://food.allwomenstalk.com/popcorn-flavors-to-knock-your-socks-off-on-movie-night/)
+- [7 Top Disney Live Action Movies That I Can Watch over and over](https://bilbr.com/top-disney-live-action-movies-that-i-can-watch-over-and-over/)
+- [7 Upcoming Winter Movies to Look Forward to](https://bilbr.com/upcoming-winter-movies-to-look-forward-to/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [9 Musicals I Never Tire of](https://movies.allwomenstalk.com/musicals-i-never-tire-of/)
 
 ## Site Information
 

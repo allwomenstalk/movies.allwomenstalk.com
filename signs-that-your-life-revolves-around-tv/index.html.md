@@ -1,12 +1,12 @@
 ---
-title: "9 Signs That Your Life Revolves around TV ..."
-description: "\"Seasons\" Have Nothing to do with Weather; Holidays Are Exciting but Not Because of Family; Marathons; You Expect Life to Work like Tv"
+title: "9 Signs That Your Life Revolves around TV"
+description: "If you're wondering why your social life has been pretty non-existent, it's time for you to check out the signs your life revolves around TV."
 url: "https://movies.allwomenstalk.com/signs-that-your-life-revolves-around-tv/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Signs That Your Life Revolves around TV ...
+# 9 Signs That Your Life Revolves around TV
 
 If you're wondering why your social life has been pretty non-existent, it's time for you to check out the signs your life revolves around TV. It's nothing to be ashamed of, really. There are days where fictional characters are just easier to be around than real life people. Personally, I'd choose a night with Netflix over a night out. Oops. I know I'm not the only one though! Check out the signs your life revolves around TV.
 
@@ -50,17 +50,17 @@ So, there you have it! These are signs that your life revolves around TV. How ma
 
 ## Related Posts
 
+- [7 Signs Your Child May Have an Eating Disorder](https://parenting.allwomenstalk.com/signs-your-child-may-have-an-eating-disorder/)
+- [Telltale Signs of Chronic Anxiety That You Shouldn't Ignore](https://health.allwomenstalk.com/telltale-signs-of-chronic-anxiety-that-you-shouldnt-ignore/)
 - [signs it's behind](https://funny.allwomenstalk.com/signs-that-youre-behind-the-times/)
-- [7 Signs You Might Be a Chronic Perfectionist ...](https://health.allwomenstalk.com/signs-you-might-be-a-chronic-perfectionist/)
-- [7 Signs of Depression That Mean You Should Get Hel...](https://mindfulness.allwomenstalk.com/signs-of-depression-that-mean-you-should-get-help/)
-- [9 Signs and Symptoms of Fibromyalgia ...](https://health.allwomenstalk.com/signs-and-symptoms-of-fibromyalgia/)
-- [7 SIgns of Dehydration That Shouldn't Be Ignored ....](https://health.allwomenstalk.com/signs-of-dehydration-that-shouldnt-be-ignored/)
-- [7 Side-Splitting Signs You're Suffering from Senio...](https://funny.allwomenstalk.com/signs-youre-suffering-from-senioritis/)
-- [7 Signs Your Child May Have an Eating Disorder ...](https://parenting.allwomenstalk.com/signs-your-child-may-have-an-eating-disorder/)
-- [7 Signs You Need to Let Go More with Your Teenager...](https://parenting.allwomenstalk.com/signs-you-need-to-let-go-more-with-your-teenager/)
-- [7 Signs of Eating Disorders Teens Should Be Aware ...](https://teen.allwomenstalk.com/signs-of-eating-disorders-teens-should-be-aware-of/)
-- [Telltale Signs of Chronic Anxiety That You Shouldn...](https://health.allwomenstalk.com/telltale-signs-of-chronic-anxiety-that-you-shouldnt-ignore/)
-- [7 Ways Reality TV Ruins Relationships ...](https://love.allwomenstalk.com/ways-reality-tv-ruins-relationships/)
+- [7 Signs You Might Be a Chronic Perfectionist](https://health.allwomenstalk.com/signs-you-might-be-a-chronic-perfectionist/)
+- [7 Signs You Need to Let Go More with Your Teenager](https://parenting.allwomenstalk.com/signs-you-need-to-let-go-more-with-your-teenager/)
+- [9 Signs and Symptoms of Fibromyalgia](https://health.allwomenstalk.com/signs-and-symptoms-of-fibromyalgia/)
+- [7 Side-Splitting Signs You're Suffering from Senioritis](https://funny.allwomenstalk.com/signs-youre-suffering-from-senioritis/)
+- [7 SIgns of Dehydration That Shouldn't Be Ignored](https://health.allwomenstalk.com/signs-of-dehydration-that-shouldnt-be-ignored/)
+- [7 Signs of Depression That Mean You Should Get Help](https://mindfulness.allwomenstalk.com/signs-of-depression-that-mean-you-should-get-help/)
+- [7 Signs of Eating Disorders Teens Should Be Aware of](https://teen.allwomenstalk.com/signs-of-eating-disorders-teens-should-be-aware-of/)
+- [7 Ways Reality TV Ruins Relationships](https://love.allwomenstalk.com/ways-reality-tv-ruins-relationships/)
 - [How TV Disrupts Your Life!](https://allwomenstalk.com/how-tv-disrupts-your-life/)
 
 ## Site Information

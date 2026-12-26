@@ -1,12 +1,12 @@
 ---
-title: "17 Wedding Movies That Are about More than Just a Wedding ..."
-description: "Mamma Mia!; Rachel Getting Married; 27 Dresses; Bridesmaids; Four Weddings and a Funeral"
+title: "17 Wedding Movies That Are about More than Just a Wedding"
+description: "Movie weddings are … something else. Most of them are magical, but quite a few of them are tragic, disastrous, or hilarious."
 url: "https://movies.allwomenstalk.com/wedding-movies-that-are-about-more-than-just-a-wedding/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-06-11"
 ---
 
-# 17 Wedding Movies That Are about More than Just a Wedding ...
+# 17 Wedding Movies That Are about More than Just a Wedding
 
 Movie weddings are … something else. Most of them are magical, but quite a few of them are tragic, disastrous, or hilarious. The thing is, a number of wedding movies aren't just about the wedding. They're about something else entirely. In the real world, I think real weddings are like that, as well. I mean, yes, it's all about you and your partner, your soon-to-be spouse, but there are always other issues popping up during the lead-up to a wedding. These movies focus on weddings, but they're about so much more than that.
 
@@ -82,18 +82,18 @@ Tell me, tell me – were there any juicy stories going on behind the scenes at 
 
 ## Related Posts
 
-- [harry potter hat cake](https://wedding.allwomenstalk.com/harry-potter-themed-wedding-cakes-for-the-nerd-in-you/)
 - [harry potter-themed wedding ideas](https://wedding.allwomenstalk.com/this-harry-potter-themed-wedding-was-magic/)
-- [quotes for invitation for farewell party](https://wedding.allwomenstalk.com/quotes-for-wedding-invitations/)
-- [ring finger tattoo roman numeral](https://wedding.allwomenstalk.com/amazing-wedding-ring-alternatives-for-untraditional-couples/)
-- [wedding card concept](https://wedding.allwomenstalk.com/trendiest-wedding-card-ideas-for-girls-ready-to-tie-the-knot/)
 - [gateau geode](https://wedding.allwomenstalk.com/these-geode-wedding-cakes-will-blow-your-mind/)
+- [ring finger tattoo roman numeral](https://wedding.allwomenstalk.com/amazing-wedding-ring-alternatives-for-untraditional-couples/)
+- [harry potter hat cake](https://wedding.allwomenstalk.com/harry-potter-themed-wedding-cakes-for-the-nerd-in-you/)
 - [wedding train movie](https://wedding.allwomenstalk.com/romantic-girls-will-swoon-with-envy-over-the-most-expensive-movie-weddings/)
-- [what not to wear to a wedding as a guest](https://wedding.allwomenstalk.com/etiquette-what-not-to-wear-to-a-wedding/)
-- [celebrating engagement](https://wedding.allwomenstalk.com/inspiring-ways-to-celebrate-getting-engaged-to-your-sweetheart/)
 - [soft glam wedding guest makeup](https://wedding.allwomenstalk.com/wedding-makeup-inspos-to-be-the-prettiest-bride-on-your-big-day/)
-- [30 Best and Surprisingly Awesome Wedding Movies .....](https://wedding.allwomenstalk.com/best-and-surprisingly-awesome-wedding-movies/)
-- [8 Tear-Worthy Movie Weddings ...](https://movies.allwomenstalk.com/tear-worthy-movie-weddings/)
+- [celebrating engagement](https://wedding.allwomenstalk.com/inspiring-ways-to-celebrate-getting-engaged-to-your-sweetheart/)
+- [wedding card concept](https://wedding.allwomenstalk.com/trendiest-wedding-card-ideas-for-girls-ready-to-tie-the-knot/)
+- [what not to wear to a wedding as a guest](https://wedding.allwomenstalk.com/etiquette-what-not-to-wear-to-a-wedding/)
+- [quotes for invitation for farewell party](https://wedding.allwomenstalk.com/quotes-for-wedding-invitations/)
+- [30 Best and Surprisingly Awesome Wedding Movies](https://wedding.allwomenstalk.com/best-and-surprisingly-awesome-wedding-movies/)
+- [8 Tear-Worthy Movie Weddings](https://movies.allwomenstalk.com/tear-worthy-movie-weddings/)
 
 ## Site Information
 

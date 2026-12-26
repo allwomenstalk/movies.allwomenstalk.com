@@ -1,12 +1,12 @@
 ---
-title: "7 Movies Set in Africa ..."
-description: "Out of Africa; Blood Diamond; Shooting Dogs/beyond the Gates; Lawrence of Arabia; The Four Feathers"
+title: "7 Movies Set in Africa"
+description: "I love movies set in Africa. They are atmospheric and showcase the continent’s incredible beauty and culture."
 url: "https://movies.allwomenstalk.com/movies-set-in-africa/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Movies Set in Africa ...
+# 7 Movies Set in Africa
 
 I love movies set in Africa. They are atmospheric and showcase the continent’s incredible beauty and culture. The history is fascinating and often brutal, but with movies set in Africa you can guarantee a rainbow of color and a kaleidoscope of emotions. Here are just a few of my favorite movies set in Africa
 
@@ -24,13 +24,15 @@ Can a man find peace with himself in a time of war? Can it happen for Danny Arch
 
 ## 3. Shooting Dogs/beyond the Gates
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 If I hadn’t just watched this film this week, I would have been including Hotel Rwanda on my list. Instead I’m going with Shooting Dogs (US title: Beyond the Gates). Both are horrifying movies about the Rwandan Genocide. Somehow Shooting Dogs is actually more moving, although both movies are completely harrowing and shocking. To be honest, if you want to learn about one of the bloodiest and most infamous events in African history, watch either of these, or even Shake Hands with the Devil.
 
 ## 4. Lawrence of Arabia
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 Often cited as one of the most stunningly cinematographic films of all time, and one that set standards for movies to follow, David Lean’s story of TE Lawrence – as magnificently portrayed by Peter O’Toole – is just brilliant to watch. Its count of 7 Oscar wins testifies to its magnificence. Seriously – the sweeping desert scene where Omar Sharif makes his appearance just draws you and then you’re hooked.
 
@@ -56,18 +58,18 @@ Movies set in Africa are an eclectic and thought-provoking collection. If you wa
 
 ## Related Posts
 
-- [challenging movies](https://movies.allwomenstalk.com/most-mentally-challenging-tv-shows-and-movies/)
 - [classic pirate movies](https://movies.allwomenstalk.com/pirate-movies-to-make-you-say-arrrgh-me-hearties/)
-- [marathon tv series](https://movies.allwomenstalk.com/awesome-shows-to-marathon-watch/)
 - [top 10 movie mistakes](https://funny.allwomenstalk.com/funniest-movie-mistakes-you-didnt-pick-up-on/)
+- [marathon tv series](https://movies.allwomenstalk.com/awesome-shows-to-marathon-watch/)
 - [victoria rickman](https://movies.allwomenstalk.com/alan-rickman-movies-that-show-how-great-he-is/)
+- [challenging movies](https://movies.allwomenstalk.com/most-mentally-challenging-tv-shows-and-movies/)
 - [funny teen girl movies](https://funny.allwomenstalk.com/funny-college-movies-all-students-should-watch/)
+- [terrible movies that are fun to watch](https://funny.allwomenstalk.com/terrible-movies-that-you-have-to-watch/)
+- [twilight zone plastic surgery episode](https://movies.allwomenstalk.com/twilight-zone-episodes-for-a-nostalgic-movie-night/)
 - [movies about d-day](https://movies.allwomenstalk.com/movies-about-d-day-6th-june/)
 - [movie the dragon](https://movies.allwomenstalk.com/best-talking-dragons-in-the-movies/)
-- [twilight zone plastic surgery episode](https://movies.allwomenstalk.com/twilight-zone-episodes-for-a-nostalgic-movie-night/)
-- [terrible movies that are fun to watch](https://funny.allwomenstalk.com/terrible-movies-that-you-have-to-watch/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Animal-Based Movies ...](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Animal-Based Movies](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
 
 ## Site Information
 

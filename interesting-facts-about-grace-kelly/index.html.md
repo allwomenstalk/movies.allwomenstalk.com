@@ -1,12 +1,12 @@
 ---
-title: "10 Interesting Facts about Grace Kelly ..."
-description: "The Princess Diaries; Hitchcock's Muse; Stamp of Approval; Rooted in Success; Marnie No More"
+title: "10 Interesting Facts about Grace Kelly"
+description: "There are many interesting facts about Grace Kelly, who is still considered an icon both on and off screen."
 url: "https://movies.allwomenstalk.com/interesting-facts-about-grace-kelly/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 10 Interesting Facts about Grace Kelly ...
+# 10 Interesting Facts about Grace Kelly
 
 There are many interesting facts about Grace Kelly, who is still considered an icon both on and off screen. Princess Grace died tragically in 1982; she suffered a stroke while driving back to Monaco with her daughter and drove off the road. She survived the crash, but died in the hospital the next day; her daughter, Stéphanie, was not harmed. Although it is by now well known that her fairy tale marriage wasn't really so storybook perfect, Grace Kelly remains the epitome of grace, style, beauty, and royalty for many people. I've been interested in her for years, so I hope you get just as much pleasure from these truly interesting facts about Grace Kelly as I did.
 
@@ -54,18 +54,18 @@ These are just a few of the most interesting facts about Grace Kelly, star of th
 
 ## Related Posts
 
-- [my freckled beauty](https://skincare.allwomenstalk.com/fun-facts-about-girls-with-freckles/)
-- [things about michigan](https://travel.allwomenstalk.com/cool-facts-about-michigan-you-probably-dont-know/)
-- [what is the flattest continent](https://travel.allwomenstalk.com/geographical-facts-of-australia/)
-- [gouffre mirolda](https://travel.allwomenstalk.com/geographical-facts-about-europe/)
-- [do pearls hurt oysters](https://jewelry.allwomenstalk.com/amazing-facts-about-pearls/)
-- [unique/interesting facts about thanksgiving](https://allwomenstalk.com/7-facts-on-thanksgiving/)
-- [chinese culture customs](https://travel.allwomenstalk.com/interesting-customs-of-chinese-culture/)
 - [american indian custom](https://travel.allwomenstalk.com/fascinating-native-american-customs/)
+- [unique/interesting facts about thanksgiving](https://allwomenstalk.com/7-facts-on-thanksgiving/)
+- [things about michigan](https://travel.allwomenstalk.com/cool-facts-about-michigan-you-probably-dont-know/)
+- [my freckled beauty](https://skincare.allwomenstalk.com/fun-facts-about-girls-with-freckles/)
+- [what is the flattest continent](https://travel.allwomenstalk.com/geographical-facts-of-australia/)
 - [about the uk](https://travel.allwomenstalk.com/geographical-facts-about-the-uk/)
+- [do pearls hurt oysters](https://jewelry.allwomenstalk.com/amazing-facts-about-pearls/)
+- [gouffre mirolda](https://travel.allwomenstalk.com/geographical-facts-about-europe/)
+- [chinese culture customs](https://travel.allwomenstalk.com/interesting-customs-of-chinese-culture/)
 - [highest mountain in brazil](https://travel.allwomenstalk.com/brilliant-facts-about-brazil/)
-- [5 Facts on Bella Swan ...](https://twilight.allwomenstalk.com/5-facts-on-bella-swan/)
-- [5 Ghost Facts ...](https://twilight.allwomenstalk.com/5-ghost-facts/)
+- [5 Facts on Bella Swan](https://twilight.allwomenstalk.com/5-facts-on-bella-swan/)
+- [5 Ghost Facts](https://twilight.allwomenstalk.com/5-ghost-facts/)
 
 ## Site Information
 

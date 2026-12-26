@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Know about Anna and the King ..."
-description: "Not a Romance; Not Just a Teacher; Western King; Anna’s past; Mongkut the Monk"
+title: "7 Things to Know about Anna and the King"
+description: "The 1999 movie Anna and the King was a brilliant movie that starred Jodie Foster and Chow-Yun-Fat."
 url: "https://movies.allwomenstalk.com/things-to-know-about-anna-and-the-king/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Things to Know about Anna and the King ...
+# 7 Things to Know about Anna and the King
 
 The 1999 movie Anna and the King was a brilliant movie that starred Jodie Foster and Chow-Yun-Fat. It was based on the true story of Anna Leonowens’ time spent as a teacher in the Siamese court from 1862 to 1867. While the movie was mostly accurate, it was romanticized. If you are curious about the real story behind Anna and the King, you will want to read the following true facts.
 
@@ -44,18 +44,18 @@ The story of Anna and the King is fascinating. While the movie was wonderful, th
 
 ## Related Posts
 
-- [facts about olives](https://food.allwomenstalk.com/facts-about-olives-for-olive-lovers/)
-- [pacific trash vortex satellite](https://travel.allwomenstalk.com/things-you-should-know-about-the-pacific-trash-vortex/)
-- [interesting facts rabbits](https://lifestyle.allwomenstalk.com/interesting-facts-you-may-not-know-about-rabbits/)
-- [monopoly game facts](https://lifestyle.allwomenstalk.com/fun-facts-about-monopoly/)
-- [moulin rouge facts](https://travel.allwomenstalk.com/interesting-facts-about-paris-moulin-rouge/)
+- [funny facts about wyoming](https://travel.allwomenstalk.com/unique-facts-about-living-in-wyoming/)
 - [medium physics facts](https://lifestyle.allwomenstalk.com/mind-bending-physics-facts/)
+- [interesting facts rabbits](https://lifestyle.allwomenstalk.com/interesting-facts-you-may-not-know-about-rabbits/)
+- [facts about olives](https://food.allwomenstalk.com/facts-about-olives-for-olive-lovers/)
+- [equine therapy facts](https://health.allwomenstalk.com/facts-about-equine-assisted-activities-and-therapies/)
+- [moulin rouge facts](https://travel.allwomenstalk.com/interesting-facts-about-paris-moulin-rouge/)
+- [pacific trash vortex satellite](https://travel.allwomenstalk.com/things-you-should-know-about-the-pacific-trash-vortex/)
 - [strange creatures of the sea](https://lifestyle.allwomenstalk.com/strange-ocean-creatures-youve-never-heard-of/)
 - [belle casting](https://celebs.allwomenstalk.com/things-you-didnt-know-about-the-cast-of-belle/)
-- [funny facts about wyoming](https://travel.allwomenstalk.com/unique-facts-about-living-in-wyoming/)
-- [equine therapy facts](https://health.allwomenstalk.com/facts-about-equine-assisted-activities-and-therapies/)
-- [5 Facts on Bella Swan ...](https://twilight.allwomenstalk.com/5-facts-on-bella-swan/)
-- [5 Facts on Twilight ...](https://twilight.allwomenstalk.com/5-facts-on-twilight/)
+- [monopoly game facts](https://lifestyle.allwomenstalk.com/fun-facts-about-monopoly/)
+- [5 Facts on Bella Swan](https://twilight.allwomenstalk.com/5-facts-on-bella-swan/)
+- [5 Facts on Twilight](https://twilight.allwomenstalk.com/5-facts-on-twilight/)
 
 ## Site Information
 

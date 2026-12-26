@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Watch Downton Abbey and Love It ..."
-description: "The House; The Upstairs; The Downstairs; The Costumes; The Stories"
+title: "7 Reasons to Watch Downton Abbey and Love It"
+description: "Confession time – I knew there would be many good reasons to watch Downton Abbey, but I have only just recently been able to catch up with this most…"
 url: "https://movies.allwomenstalk.com/reasons-to-watch-downton-abbey-and-love-it/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2013-10-09"
 ---
 
-# 7 Reasons to Watch Downton Abbey and Love It ...
+# 7 Reasons to Watch Downton Abbey and Love It
 
 Confession time – I knew there would be many good reasons to watch Downton Abbey, but I have only just recently been able to catch up with this most excellent drama. For some reason, I missed the first few episodes and felt I couldn’t watch it from thereon, but thankfully, UK TV recently re-ran all of the first 3 series back to back, in preparation for series 4 which premiered at the end of September. And I was soooo right. There really are some very good reasons to watch Downton Abbey and if you haven’t seen it, I highly recommend it.
 
@@ -42,18 +42,18 @@ Do you agree with my reasons to watch Downton Abbey? Are you as devoted to it as
 
 ## Related Posts
 
-- [skyler kisses hank](https://movies.allwomenstalk.com/awesome-reasons-to-love-breaking-bad/)
-- [where can i watch the hart of dixie](https://movies.allwomenstalk.com/reasons-why-hart-of-dixie-is-my-favourite-tv-show/)
-- [true red heads](https://hair.allwomenstalk.com/reasons-why-redheads-have-the-most-fun-of-all/)
-- [flirty wine captions](https://food.allwomenstalk.com/excellent-reasons-to-love-red-wine/)
 - [future steampunk](https://fashion.allwomenstalk.com/awesome-reasons-to-love-steampunk/)
+- [true red heads](https://hair.allwomenstalk.com/reasons-why-redheads-have-the-most-fun-of-all/)
+- [skyler kisses hank](https://movies.allwomenstalk.com/awesome-reasons-to-love-breaking-bad/)
 - [cillian murphy naomi harris](https://celebs.allwomenstalk.com/reasons-why-you-should-know-naomie-harris/)
+- [7 Reasons Why Ellen Degeneres is Awesome](https://celebs.allwomenstalk.com/reasons-why-ellen-degeneres-is-awesome/)
 - [ross and joey napping](https://movies.allwomenstalk.com/reasons-why-friends-was-the-best-show-ever-made/)
+- [do you think it is important to read the book before watching the movie version of it?](https://movies.allwomenstalk.com/reasons-to-read-the-book-before-watching-the-movie/)
+- [flirty wine captions](https://food.allwomenstalk.com/excellent-reasons-to-love-red-wine/)
 - [girl meets love](https://movies.allwomenstalk.com/reasons-to-be-excited-for-girl-meets-world/)
-- [do you think it is important to read the book befo...](https://movies.allwomenstalk.com/reasons-to-read-the-book-before-watching-the-movie/)
-- [7 Reasons Why Ellen Degeneres is Awesome ...](https://celebs.allwomenstalk.com/reasons-why-ellen-degeneres-is-awesome/)
-- [10 Reasons to Love Kate Winslet ...](https://allwomenstalk.com/10-reasons-to-love-kate-winslet/)
-- [10 Reasons Why I Love True Blood ...](https://allwomenstalk.com/10-reasons-why-i-love-true-blood/)
+- [where can i watch the hart of dixie](https://movies.allwomenstalk.com/reasons-why-hart-of-dixie-is-my-favourite-tv-show/)
+- [10 Reasons to Love Kate Winslet](https://allwomenstalk.com/10-reasons-to-love-kate-winslet/)
+- [10 Reasons Why I Love True Blood](https://allwomenstalk.com/10-reasons-why-i-love-true-blood/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Orange is the New Black Characters ..."
-description: "Piper Chapman; Suzanne Warren Aka Crazy Eyes; Tiffany DOggett Aka Pennsatucky; Alex Vause; Larry"
+title: "7 Amazing Orange is the New Black Characters"
+description: "I never thought a comedy about incarcerated women would captivate me like it did, but the Orange Is the New Black characters made me fall in love with…"
 url: "https://movies.allwomenstalk.com/amazing-orange-is-the-new-black-characters/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Amazing Orange is the New Black Characters ...
+# 7 Amazing Orange is the New Black Characters
 
 I never thought a comedy about incarcerated women would captivate me like it did, but the Orange Is the New Black characters made me fall in love with this awesome program. Top of my list is Piper Chapman, but I sort of love her fiance Larry too. For those who haven't watched Season 1 yet, this list has a few spoilers. You've been warned! There are many Orange Is the New Black characters, so narrowing them down was quite challenging.
 
@@ -57,17 +57,17 @@ I can't wait for Season 2 to hit Netflix here in the UK! For the time being, I a
 ## Related Posts
 
 - [victorian house in england](https://lifestyle.allwomenstalk.com/dangerous-things-in-homes-of-victorian-england/)
-- [american stereotypes in europe](https://travel.allwomenstalk.com/stereotypes-of-americans-held-by-other-countries/)
 - [tribe in rainforest](https://travel.allwomenstalk.com/tribes-of-the-rainforest/)
-- [asiantv only for love](https://movies.allwomenstalk.com/great-asian-tv-shows-you-should-be-watching/)
 - [sitcoms from the 1990s](https://movies.allwomenstalk.com/90s-sitcoms-we-need-to-see-make-a-revival/)
-- [friends rolling stone cover](https://movies.allwomenstalk.com/best-90s-shows-that-i-miss-dearly/)
-- [wales myths and legends](https://lifestyle.allwomenstalk.com/welsh-myths-and-legends-to-rival-hollywood/)
 - [sarah hughes skater wedding](https://celebs.allwomenstalk.com/great-olympic-ice-skaters-from-past-olympics/)
+- [wales myths and legends](https://lifestyle.allwomenstalk.com/welsh-myths-and-legends-to-rival-hollywood/)
+- [american stereotypes in europe](https://travel.allwomenstalk.com/stereotypes-of-americans-held-by-other-countries/)
+- [friends rolling stone cover](https://movies.allwomenstalk.com/best-90s-shows-that-i-miss-dearly/)
+- [asiantv only for love](https://movies.allwomenstalk.com/great-asian-tv-shows-you-should-be-watching/)
 - [most famous black scientists](https://lifestyle.allwomenstalk.com/brilliant-black-scientists-to-celebrate/)
 - [outstanding scientists](https://lifestyle.allwomenstalk.com/most-outstanding-scientists-who-have-made-lifesaving-discoveries/)
-- [7 Wonderful Black Actresses ...](https://celebs.allwomenstalk.com/7-wonderful-black-actresses/)
-- [8 Celebs That Rock Red Hair ...](https://celebs.allwomenstalk.com/celebs-that-rock-red-hair/)
+- [7 Wonderful Black Actresses](https://celebs.allwomenstalk.com/7-wonderful-black-actresses/)
+- [8 Celebs That Rock Red Hair](https://celebs.allwomenstalk.com/celebs-that-rock-red-hair/)
 
 ## Site Information
 

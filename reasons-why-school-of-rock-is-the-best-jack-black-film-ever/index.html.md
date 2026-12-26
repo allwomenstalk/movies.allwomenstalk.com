@@ -1,12 +1,12 @@
 ---
-title: "School of Rock: the Best Jack Black Movie Ever Made ..."
-description: "Ordinary Plot, Excellent Execution; Dewey Finn is Jack Black; Jack Black and Music; The Child Musicians Met Jack Black; The Child Manager"
+title: "School of Rock: the Best Jack Black Movie Ever Made"
+description: "It’s been 11 years since School of Rock literally rocked the silver screen and gave us a Jack Black who was playing the guitar and head banging to rock…"
 url: "https://movies.allwomenstalk.com/reasons-why-school-of-rock-is-the-best-jack-black-film-ever/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# School of Rock: the Best Jack Black Movie Ever Made ...
+# School of Rock: the Best Jack Black Movie Ever Made
 
 It’s been 11 years since School of Rock literally rocked the silver screen and gave us a Jack Black who was playing the guitar and head banging to rock and roll music. It’s been 11 years since I expected a sequel but none happened and then, last year, the media reported the reunion of Jack Black and the cast of The School of Rock. Looking back, I think that the movie was the best Jack Black film ever. Here are my reasons why I said so:
 
@@ -42,18 +42,18 @@ What do you think about The School of Rock?
 
 ## Related Posts
 
-- [witches tv series list](https://movies.allwomenstalk.com/excellent-movies-and-tv-shows-about-witches/)
 - [film about a nanny](https://movies.allwomenstalk.com/movies-about-nannies/)
-- [benedict cumberbatch hobbies](https://movies.allwomenstalk.com/benedict-cumberbatch-performances-you-have-to-see/)
-- [movie unwind](https://movies.allwomenstalk.com/best-movies-to-unwind-to/)
-- [movies for the soul](https://movies.allwomenstalk.com/best-films-to-awaken-the-human-spirit/)
-- [disney movie pictures](https://movies.allwomenstalk.com/great-images-from-some-of-the-best-disney-movies-of-all-time/)
 - [films on disney plus uk](https://movies.allwomenstalk.com/disney-movies-set-in-the-uk/)
+- [witches tv series list](https://movies.allwomenstalk.com/excellent-movies-and-tv-shows-about-witches/)
 - [inspirational teacher movies](https://movies.allwomenstalk.com/inspiring-teachers-from-movies/)
-- [movie night essentials snacks](https://movies.allwomenstalk.com/movie-night-essentials-that-will-make-you-a-blockbuster-host/)
+- [disney movie pictures](https://movies.allwomenstalk.com/great-images-from-some-of-the-best-disney-movies-of-all-time/)
+- [movie unwind](https://movies.allwomenstalk.com/best-movies-to-unwind-to/)
 - [best romantic high school series](https://movies.allwomenstalk.com/tv-series-about-high-school-that-you-will-love/)
-- [The 7 Best Movie Trilogies Ever ...](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [movie night essentials snacks](https://movies.allwomenstalk.com/movie-night-essentials-that-will-make-you-a-blockbuster-host/)
+- [benedict cumberbatch hobbies](https://movies.allwomenstalk.com/benedict-cumberbatch-performances-you-have-to-see/)
+- [movies for the soul](https://movies.allwomenstalk.com/best-films-to-awaken-the-human-spirit/)
+- [The 7 Best Movie Trilogies Ever](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 
 ## Site Information
 

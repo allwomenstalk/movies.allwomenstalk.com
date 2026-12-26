@@ -1,12 +1,12 @@
 ---
-title: "The Best Movies to Watch when You're Home on a Sick Day ..."
-description: "The Princess Bride; Office Space; Ferris Bueller’s Day off; Harold and Maude; The Royal Tenenbaums"
+title: "The Best Movies to Watch when You're Home on a Sick Day"
+description: "On a sick day I love to crawl into bed, pull the covers up to my nose and get lost in a movie."
 url: "https://movies.allwomenstalk.com/the-best-movies-to-watch-on-a-sick-day/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# The Best Movies to Watch when You're Home on a Sick Day ...
+# The Best Movies to Watch when You're Home on a Sick Day
 
 On a sick day I love to crawl into bed, pull the covers up to my nose and get lost in a movie. Maybe I can cope with one, or maybe it turns into a movie marathon. I usually choose between classic sick day movies, something obscure or something I probably should have watched years ago. Maybe one of these:
 
@@ -60,9 +60,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/high-fidelity/id204
 
 ## 9. The English Patient
 
+_
 If you want something meatier than a rom-com, then why not try the sweeping epic drama that is The English Patient. You’ll be grabbing for tissues for your cold and for your tears!
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 10. So I Married an Axe Murderer
 
@@ -106,9 +107,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/when-harry-met-sall
 
 ## 16. Bridget Jones’s Diary
 
+_
 Bridget Jones is pretty much every woman’s spirit animal, and watching her crazy life on screen is perfect for a sick day.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 17. 13 Going on 30
 
@@ -144,18 +146,18 @@ What’s your favorite sick day movie?
 
 ## Related Posts
 
-- [funny movie scene](https://movies.allwomenstalk.com/the-best-i-quit-moments-from-the-movies/)
-- [country love movies](https://movies.allwomenstalk.com/movies-about-love-that-dont-actually-suck/)
+- [horror movies you shouldn't watch alone](https://movies.allwomenstalk.com/dont-watch-these-scary-movies-while-youre-alone/)
 - [remakes of tv shows](https://movies.allwomenstalk.com/tv-shows-and-movies-that-definitely-deserve-a-reboot/)
-- [movie that motivates you](https://movies.allwomenstalk.com/movies-thatll-motivate-you-to-be-a-better-person/)
-- [boss tattoo rocky horror](https://beauty.allwomenstalk.com/these-tattoos-will-impress-any-movie-buff/)
+- [cutest couples in movies](https://movies.allwomenstalk.com/the-cutest-movie-couples-to-watch-on-valentines-day/)
 - [films about being single](https://love.allwomenstalk.com/the-best-movies-about-being-single/)
 - [seduces movie](https://movies.allwomenstalk.com/the-sexiest-seduction-scenes-from-movies/)
+- [movie that motivates you](https://movies.allwomenstalk.com/movies-thatll-motivate-you-to-be-a-better-person/)
+- [boss tattoo rocky horror](https://beauty.allwomenstalk.com/these-tattoos-will-impress-any-movie-buff/)
+- [country love movies](https://movies.allwomenstalk.com/movies-about-love-that-dont-actually-suck/)
+- [funny movie scene](https://movies.allwomenstalk.com/the-best-i-quit-moments-from-the-movies/)
 - [quarter life crisis movies](https://movies.allwomenstalk.com/your-quarter-life-crisis-as-told-in-the-movies/)
-- [horror movies you shouldn't watch alone](https://movies.allwomenstalk.com/dont-watch-these-scary-movies-while-youre-alone/)
-- [cutest couples in movies](https://movies.allwomenstalk.com/the-cutest-movie-couples-to-watch-on-valentines-day/)
-- [8 Movies to Watch when You Are Sad ...](https://movies.allwomenstalk.com/8-movies-to-watch-when-you-are-sad/)
-- [9 Excellent Movies to Watch This Valentine's Day ....](https://bilbr.com/9-cool-movies-to-watch-this-valentines-day/)
+- [8 Movies to Watch when You Are Sad](https://movies.allwomenstalk.com/8-movies-to-watch-when-you-are-sad/)
+- [9 Excellent Movies to Watch This Valentine's Day](https://bilbr.com/9-cool-movies-to-watch-this-valentines-day/)
 
 ## Site Information
 

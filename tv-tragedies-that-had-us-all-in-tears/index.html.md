@@ -1,12 +1,12 @@
 ---
-title: "7 TV Tragedies That Had Us All in Tears ..."
-description: "Grey's Anatomy - Plane Crash; Game of Thrones - Deaths of Catelyn Stark, Robb Stark and Talisa Maegyr; Downton Abbey - Matthew Crawley's Death"
+title: "7 TV Tragedies That Had Us All in Tears"
+description: "Fictional or not, TV tragedies affect us."
 url: "https://movies.allwomenstalk.com/tv-tragedies-that-had-us-all-in-tears/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 TV Tragedies That Had Us All in Tears ...
+# 7 TV Tragedies That Had Us All in Tears
 
 Fictional or not, TV tragedies affect us. I don't know about you, but sometimes I'll go as far as to make up a character for myself in my favorite TV shows just so I can get involved in what's going on. I know...I'm weird. :) I guess that happens when you don't have a life. Anyway, most good TV shows get us involved enough to where the characters feel like real people. That's what makes TV tragedies, well, tragic. Anyway, here are some of the worst (?) TV tragedies I've seen. I'm sure you can add your own.
 
@@ -42,18 +42,18 @@ I'm sure I've left out a few, but these are the worst TV tragedies I've seen. Wh
 
 ## Related Posts
 
-- [who plays the thumb buddies on henry danger](https://movies.allwomenstalk.com/tv-shows-to-binge-watch-while-theyre-on-hiatus/)
+- [7 Memorable Moments from the Grey's Anatomy Season Finale](https://movies.allwomenstalk.com/memorable-moments-from-the-greys-anatomy-season-finale/)
 - [american gothic someone's at the door](https://movies.allwomenstalk.com/super-scary-tv-series-you-will-love/)
-- [7 TV Shows to Unwind to after a Long Day ...](https://7fun.net/tv-shows-to-unwind-to-after-a-long-day/)
-- [7 Hilarious Lesser-Known Television Shows Worth Gi...](https://movies.allwomenstalk.com/hilarious-lesser-known-television-shows-worth-giving-a-chance/)
-- [7 Bizarre Phenomena We May Never Be Able to Explai...](https://lifestyle.allwomenstalk.com/bizarre-phenomena-we-may-never-be-able-to-explain/)
-- [7 Memorable Moments from the Grey's Anatomy Season...](https://movies.allwomenstalk.com/memorable-moments-from-the-greys-anatomy-season-finale/)
-- [If I Stay Divides Audiences Big Time ...](https://movies.allwomenstalk.com/if-i-stay-divides-audiences-big-time/)
-- [7 Awesome 90's Television Shows We Wish Would Come...](https://movies.allwomenstalk.com/90s-television-shows-we-still-cant-get-over/)
-- [Entertaining Tags to Watch  on YouTube ...](https://apps.allwomenstalk.com/most-exciting-tags-to-watch-on-youtube/)
-- [7 Television Relationships Everyone Wants to Emula...](https://movies.allwomenstalk.com/television-relationships-everyone-wants-to-emulate/)
-- [7 TV Shows That I Miss Dearly ...](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [who plays the thumb buddies on henry danger](https://movies.allwomenstalk.com/tv-shows-to-binge-watch-while-theyre-on-hiatus/)
+- [7 Bizarre Phenomena We May Never Be Able to Explain](https://lifestyle.allwomenstalk.com/bizarre-phenomena-we-may-never-be-able-to-explain/)
+- [7 TV Shows to Unwind to after a Long Day](https://7fun.net/tv-shows-to-unwind-to-after-a-long-day/)
+- [7 Awesome 90's Television Shows We Wish Would Come Back Now](https://movies.allwomenstalk.com/90s-television-shows-we-still-cant-get-over/)
+- [7 Hilarious Lesser-Known Television Shows Worth Giving a Chance](https://movies.allwomenstalk.com/hilarious-lesser-known-television-shows-worth-giving-a-chance/)
+- [7 Television Relationships Everyone Wants to Emulate](https://movies.allwomenstalk.com/television-relationships-everyone-wants-to-emulate/)
+- [Entertaining Tags to Watch  on YouTube](https://apps.allwomenstalk.com/most-exciting-tags-to-watch-on-youtube/)
+- [If I Stay Divides Audiences Big Time](https://movies.allwomenstalk.com/if-i-stay-divides-audiences-big-time/)
+- [7 TV Shows That I Miss Dearly](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

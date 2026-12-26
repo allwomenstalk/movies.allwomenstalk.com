@@ -1,12 +1,12 @@
 ---
-title: "7 anti-Love Movies for Singles to Watch on Valentine's Day ..."
-description: "Becoming Jane; The Stepford Wives; Fatal Attraction; Revolutionary Road; The Other Woman"
+title: "7 anti-Love Movies for Singles to Watch on Valentine's Day"
+description: "You can still celebrate Valentine's Day, even if you're single. You're just going to do it a little bit differently than all of your couple friends."
 url: "https://movies.allwomenstalk.com/anti-love-movies-for-singles-to-watch-on-valentines-day/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 anti\-Love Movies for Singles to Watch on Valentine's Day ...
+# 7 anti\-Love Movies for Singles to Watch on Valentine's Day
 
 You can still celebrate Valentine's Day, even if you're single. You're just going to do it a little bit differently than all of your couple friends. Instead of giving someone chocolate and watching romantic movies, you should be eating chocolate and watching cynical movies. They'll help you remember that being in a relationship isn't always a party. Sometimes, it's just plain torturous. Here are some of the best anti-love movies to watch this Valentine's Day if you're feeling extra gloomy:
 
@@ -42,18 +42,18 @@ Valentine's Day shouldn't be a miserable time for all of you single ladies. It's
 
 ## Related Posts
 
-- [tim roth game of thrones](https://movies.allwomenstalk.com/calling-all-game-of-thrones-fans-peter-dinklage-movies-you-need-to-see/)
-- [food fight film](https://movies.allwomenstalk.com/of-the-best-movie-food-fights-ever/)
-- [films for kids and adults](https://movies.allwomenstalk.com/kids-movies-you-need-to-rewatch-as-an-adult/)
-- [lgbt movies romance](https://movies.allwomenstalk.com/lgbt-movies-with-the-best-love-stories-youve-ever-seen/)
-- [disney jokes funny](https://funny.allwomenstalk.com/disney-jokes-about-all-your-favorite-films/)
-- [best tv shows you haven't seen](https://movies.allwomenstalk.com/tv-shows-you-shouldve-binge-watched-but-havent-yet/)
-- [movie theaters in eureka](https://travel.allwomenstalk.com/you-will-not-believe-how-old-these-movie-theaters-are/)
 - [50 first dates movies like](https://movies.allwomenstalk.com/romance-films-that-he-will-like-too/)
+- [best tv shows you haven't seen](https://movies.allwomenstalk.com/tv-shows-you-shouldve-binge-watched-but-havent-yet/)
+- [food fight film](https://movies.allwomenstalk.com/of-the-best-movie-food-fights-ever/)
+- [tim roth game of thrones](https://movies.allwomenstalk.com/calling-all-game-of-thrones-fans-peter-dinklage-movies-you-need-to-see/)
+- [films for kids and adults](https://movies.allwomenstalk.com/kids-movies-you-need-to-rewatch-as-an-adult/)
 - [movies everyone needs to see](https://movies.allwomenstalk.com/movies-everyone-should-watch-before-graduation/)
+- [lgbt movies romance](https://movies.allwomenstalk.com/lgbt-movies-with-the-best-love-stories-youve-ever-seen/)
+- [movie theaters in eureka](https://travel.allwomenstalk.com/you-will-not-believe-how-old-these-movie-theaters-are/)
 - [films like house bunny](https://movies.allwomenstalk.com/amazing-movies-to-watch-if-you-loved-mean-girls/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [Top 7 Romantic Comedies ...](https://movies.allwomenstalk.com/top-romantic-comedies/)
+- [disney jokes funny](https://funny.allwomenstalk.com/disney-jokes-about-all-your-favorite-films/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [Top 7 Romantic Comedies](https://movies.allwomenstalk.com/top-romantic-comedies/)
 
 ## Site Information
 

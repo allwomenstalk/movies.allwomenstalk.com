@@ -1,12 +1,12 @@
 ---
-title: "9 Real Stories behind Our Favorite Disney Classics ..."
-description: "Cinderella; Snow White and the Seven Dwarfs; The Little Mermaid; Little Red Riding Hood; Hansel and Gretel"
+title: "9 Real Stories behind Our Favorite Disney Classics"
+description: "Not a lot of people know the real stories behind the Disney classics."
 url: "https://movies.allwomenstalk.com/real-stories-behind-our-favorite-disney-classics/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Real Stories behind Our Favorite Disney Classics ...
+# 9 Real Stories behind Our Favorite Disney Classics
 
 Not a lot of people know the real stories behind the Disney classics. We are all familiar with the animated Disney movies that happy little children love and enjoy on daily basis, but their horrific real origins are unknown. Most of the classics are rewritten based on the Grimm Brother’s stories which are often dark and cruel. I want to warn you in advance that some of these real stories behind the Disney classics will absolutely shock you!
 
@@ -50,18 +50,18 @@ I don’t know about you, but I definitely didn't expect such gruesome and distu
 
 ## Related Posts
 
+- [horror genre elements](https://movies.allwomenstalk.com/standard-characters-in-almost-every-horror-movie/)
+- [weird talents](https://lifestyle.allwomenstalk.com/creative-talents-that-are-underrated-and-underappreciated/)
+- [inventions that were a mistake](https://lifestyle.allwomenstalk.com/amazing-inventions-that-were-mistakes-come-good/)
+- [good luck rabbit foot](https://lifestyle.allwomenstalk.com/common-good-luck-charms-and-their-origins/)
 - [did robin hood exist](https://celebs.allwomenstalk.com/amazingly-influential-figures-who-never-actually-existed/)
 - [i wish it was real](https://lifestyle.allwomenstalk.com/fictitious-things-we-wish-existed-in-real-life/)
 - [best vsauce videos](https://lifestyle.allwomenstalk.com/most-fascinating-and-educational-youtube-channels-you-cant-miss/)
-- [good luck rabbit foot](https://lifestyle.allwomenstalk.com/common-good-luck-charms-and-their-origins/)
-- [inventions that were a mistake](https://lifestyle.allwomenstalk.com/amazing-inventions-that-were-mistakes-come-good/)
-- [weird talents](https://lifestyle.allwomenstalk.com/creative-talents-that-are-underrated-and-underappreciated/)
 - [tv shows that make you think](https://movies.allwomenstalk.com/brilliant-tv-shows-that-will-make-you-smarter/)
-- [moving commercials](https://lifestyle.allwomenstalk.com/sad-tv-commercials-guaranteed-to-make-you-cry/)
-- [horror genre elements](https://movies.allwomenstalk.com/standard-characters-in-almost-every-horror-movie/)
 - [cope 7tv](https://movies.allwomenstalk.com/tv-show-techniques-that-have-been-overused-and-abused/)
-- [Top 10 Disney Animated Films ...](https://bilbr.com/top-disney-animated-films/)
-- [7 Most Loved Disney Characters ...](https://allwomenstalk.com/7-most-loved-disney-characters/)
+- [moving commercials](https://lifestyle.allwomenstalk.com/sad-tv-commercials-guaranteed-to-make-you-cry/)
+- [Top 10 Disney Animated Films](https://bilbr.com/top-disney-animated-films/)
+- [7 Most Loved Disney Characters](https://allwomenstalk.com/7-most-loved-disney-characters/)
 
 ## Site Information
 

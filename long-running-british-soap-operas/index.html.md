@@ -1,12 +1,12 @@
 ---
-title: "7 Long Running British Soap Operas ..."
-description: "Coronation Street; Eastenders; Emmerdale; Hollyoaks; Doctors"
+title: "7 Long Running British Soap Operas"
+description: "The number of British soap operas pales in comparison to the American offering, but some of them have been around for an incredibly long time and have…"
 url: "https://movies.allwomenstalk.com/long-running-british-soap-operas/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 7 Long Running British Soap Operas ...
+# 7 Long Running British Soap Operas
 
 The number of British soap operas pales in comparison to the American offering, but some of them have been around for an incredibly long time and have armies of loyal fans. Some long running shows are no longer being aired so I’m not including them. Here are the current long running British soap operas.
 
@@ -42,18 +42,18 @@ As I am not a soap fan – I have dabbled with a few over the years and dip in a
 
 ## Related Posts
 
-- [who was a in pll books](https://books.allwomenstalk.com/pretty-little-liars-characters-and-how-they-differ-between-the-show-and-books/)
 - [bloopers pitch perfect](https://funny.allwomenstalk.com/blooper-reels-to-watch-right-here-and-now/)
-- [daniel howell shirtless](https://funny.allwomenstalk.com/funniest-dan-and-phil-videos-on-youtube/)
 - [best sitcom finales](https://movies.allwomenstalk.com/series-finales-ranked-from-worst-to-best/)
 - [neil patrick harris videos](https://funny.allwomenstalk.com/hysterical-neil-patrick-harris-videos-youll-love/)
+- [daniel howell shirtless](https://funny.allwomenstalk.com/funniest-dan-and-phil-videos-on-youtube/)
 - [dante 9 circles of hell](https://books.allwomenstalk.com/circles-of-hell-from-dantes-inferno/)
 - [greek cyclopes](https://books.allwomenstalk.com/creatures-from-greek-mythology/)
-- [monica frizzy hair meme](https://movies.allwomenstalk.com/times-weve-all-been-one-of-the-f-r-i-e-n-d-s-characters/)
 - [i wish fictional characters were real](https://movies.allwomenstalk.com/fictional-characters-we-wish-were-real/)
 - [ps4 games list 2014](https://lifestyle.allwomenstalk.com/ps4-games-we-cant-wait-for-this-year/)
-- [7 TV Shows That I Miss Dearly ...](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [who was a in pll books](https://books.allwomenstalk.com/pretty-little-liars-characters-and-how-they-differ-between-the-show-and-books/)
+- [monica frizzy hair meme](https://movies.allwomenstalk.com/times-weve-all-been-one-of-the-f-r-i-e-n-d-s-characters/)
+- [7 TV Shows That I Miss Dearly](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Movies Featuring Real Life Fathers and Sons ..."
-description: "After Earth...; Blown Away…; The Heartbreak Kid...; Harry Potter and the Deathly Hallows Part 1...; The Great Buck Howard..."
+title: "8 Movies Featuring Real Life Fathers and Sons"
+description: "There are many celebrities in Hollywood who are related, but not many movies with real life fathers and sons starring in them."
 url: "https://movies.allwomenstalk.com/movies-featuring-real-life-father-and-son/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 8 Movies Featuring Real Life Fathers and Sons ...
+# 8 Movies Featuring Real Life Fathers and Sons
 
 There are many celebrities in Hollywood who are related, but not many movies with real life fathers and sons starring in them. As I searched, I was surprised to discover a few titles I was unaware of. Most of these movies with real life father and son stars can be rented online. Continue reading to see if your favorite father and son duo made my list...
 
@@ -61,14 +61,14 @@ This article was written in collaboration with editor Neecey Beresford.
 - [did jenny cheat on forrest](https://movies.allwomenstalk.com/terrible-movie-wives-who-give-marriage-a-bad-name/)
 - [make you think movies](https://movies.allwomenstalk.com/incredible-movies-about-war-that-make-you-think/)
 - [family road trip movie](https://travel.allwomenstalk.com/movie-road-trips-you-can-take-in-real-life/)
-- [films with joseph gordon-levitt](https://movies.allwomenstalk.com/great-and-intriguing-movies-featuring-joseph-gordon-levitt/)
-- [movie zac efron](https://movies.allwomenstalk.com/awesome-movies-starring-zac-efron/)
-- [movie night names](https://movies.allwomenstalk.com/awesome-movie-night-ideas-to-liven-up-your-night/)
-- [old hollywood movies name](https://movies.allwomenstalk.com/old-school-hollywood-movies-i-adore/)
 - [movie with orange car](https://movies.allwomenstalk.com/awesome-movie-cars-wed-all-love-to-drive/)
 - [moviegeeks](https://movies.allwomenstalk.com/movie-geeks-you-just-have-to-love/)
-- [8 Inspiring Family Films ...](https://movies.allwomenstalk.com/inspiring-family-films/)
-- [8 Mean Siblings in Movies ...](https://allwomenstalk.com/8-mean-siblings-in-movies/)
+- [movie night names](https://movies.allwomenstalk.com/awesome-movie-night-ideas-to-liven-up-your-night/)
+- [movie zac efron](https://movies.allwomenstalk.com/awesome-movies-starring-zac-efron/)
+- [old hollywood movies name](https://movies.allwomenstalk.com/old-school-hollywood-movies-i-adore/)
+- [films with joseph gordon-levitt](https://movies.allwomenstalk.com/great-and-intriguing-movies-featuring-joseph-gordon-levitt/)
+- [8 Inspiring Family Films](https://movies.allwomenstalk.com/inspiring-family-films/)
+- [8 Mean Siblings in Movies](https://allwomenstalk.com/8-mean-siblings-in-movies/)
 
 ## Site Information
 

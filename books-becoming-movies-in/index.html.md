@@ -1,12 +1,12 @@
 ---
-title: "10 Great Books Becoming Movies in 2018 ..."
-description: "Peter Rabbit; Every Day; Red Sparrow; A Wrinkle in Time; Love, Simon"
+title: "10 Great Books Becoming Movies in 2018"
+description: "There are so many books becoming movies in 2018 ."
 url: "https://movies.allwomenstalk.com/books-becoming-movies-in/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 10 Great Books Becoming Movies in 2018 ...
+# 10 Great Books Becoming Movies in 2018
 
 There are so many **books becoming movies in 2018**. At this time of the year in the world of movies, all the articles tend to be about who and what is leading the race to nab all of the important awards that are due to be given out over the course of the next few months. However, if you aren’t so concerned with the Golden Globes and the Oscars and want instead to look ahead to what you can expect to see on the big screens in 2018, then this is the list for you! Movie adaptations of books have become one of the most common forms of movies in today’s cinematic landscape, with hardly an original thought being commissioned in Hollywood of late. However, books have the most amazing stories, so why wouldn’t we want to see them in movie form? Here are some of the **books becoming movies in 2018** to look out for.
 
@@ -52,18 +52,18 @@ That’s right, another version of "The Jungle Book" is coming out! In compariso
 
 ## Related Posts
 
-- [charles bukowski movies](https://inspiration.allwomenstalk.com/the-laughing-heart-by-charles-bukowski/)
-- [erin hanson author](https://inspiration.allwomenstalk.com/bookshelf-in-her-heart-by-erin-hanson/)
-- [no less than the trees and the stars](https://books.allwomenstalk.com/desiderata-by-max-ehrmann/)
-- [erin hanson poems book](https://inspiration.allwomenstalk.com/her-books-and-stories-by-erin-hanson/)
 - [outlander like books](https://books.allwomenstalk.com/books-to-read-if-you-love-the-outlander-series/)
+- [no less than the trees and the stars](https://books.allwomenstalk.com/desiderata-by-max-ehrmann/)
+- [erin hanson quotes](https://inspiration.allwomenstalk.com/finding-hope-in-the-broken-by-erin-hanson/)
 - [poets like rupi kaur](https://books.allwomenstalk.com/current-poets-you-should-be-reading/)
+- [best graphic novels to start with](https://books.allwomenstalk.com/best-graphic-novels-or-comic-books-for-newbies-to-the-genre/)
+- [erin hanson author](https://inspiration.allwomenstalk.com/bookshelf-in-her-heart-by-erin-hanson/)
 - [subscription book services](https://books.allwomenstalk.com/benefits-of-a-book-subscription-service/)
 - [best books about toxic relationships](https://books.allwomenstalk.com/the-most-toxic-relationships-in-literature/)
-- [best graphic novels to start with](https://books.allwomenstalk.com/best-graphic-novels-or-comic-books-for-newbies-to-the-genre/)
-- [erin hanson quotes](https://inspiration.allwomenstalk.com/finding-hope-in-the-broken-by-erin-hanson/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
-- [8 Movies Based on Books ...](https://movies.allwomenstalk.com/movies-based-on-books/)
+- [charles bukowski movies](https://inspiration.allwomenstalk.com/the-laughing-heart-by-charles-bukowski/)
+- [erin hanson poems book](https://inspiration.allwomenstalk.com/her-books-and-stories-by-erin-hanson/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [8 Movies Based on Books](https://movies.allwomenstalk.com/movies-based-on-books/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Horror Flicks Based on True Stories ..."
-description: "The Exorcist (1973); The Exorcism of Emily Rose (2005); The Texas Chainsaw Massacre (1974); Jaws (1975); Borderland (2007)"
+title: "8 Horror Flicks Based on True Stories"
+description: "There are many horror movies based on true stories -- more than you may realize!"
 url: "https://movies.allwomenstalk.com/horror-flicks-based-on-true-stories/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 8 Horror Flicks Based on True Stories ...
+# 8 Horror Flicks Based on True Stories
 
 There are many horror movies based on true stories -- more than you may realize! While some movies that are based on (or inspired by) true stories very loosely follow the original account of an incident, others may be more realistic than you care to know! Here are a few horror movies based on true stories that you may want to think twice about before watching!
 
@@ -40,6 +40,7 @@ If you've ever seen Child's Play, you are probably wondering why it is on this l
 
 ## 8. A Nightmare on Elm Street (1984)
 
+_
 I thought this one was bizarre when I heard it was inspired by a true story. I mean, Freddie Krueger killed people in their dreams, which doesn't seem plausible at all! But apparently, the director, Wes Craven, got the idea for this movie from a series of deaths of Cambodian immigrants that occurred while they were sleeping. Strange, huh?
 
 I think it's so creepy that these movies are based on or inspired by true stories! After I heard this and re-watched some of these movies, I found them to be even more terrifying because of it! What other scary movies do you know of that are based on true stories?
@@ -47,22 +48,22 @@ I think it's so creepy that these movies are based on or inspired by true storie
 **Sources:** [totalfilm.com](https://goo.gl/Z9oN9d)
 [horror.about.com](https://www.liveabout.com/horror-movies-based-on-a-true-story-1873250)
 [chillertv.com](https://www.syfy.com/syfy-wire/topic/horror)
-_moviesdrop.com_
+moviesdrop.com_
 
 ## Related Posts
 
-- [7 Romantic Movies to Look Forward to ...](https://movies.allwomenstalk.com/romantic-movies-to-look-forward-to/)
-- [7 Fantastic Movies about Dance ...](https://movies.allwomenstalk.com/fantastic-movies-about-dance/)
-- [Last Call! These 65 Movies & Shows Will Disappear ...](https://movies.allwomenstalk.com/last-call-these-movies-shows-will-disappear-from-netflix-on-new-years-day/)
-- [7 Movies to Satisfy Your Wanderlust ...](https://movies.allwomenstalk.com/movies-to-satisfy-your-wanderlust/)
-- [7 Recent Movies to Rent to Prevent Boredom ...](https://movies.allwomenstalk.com/recent-movies-to-rent-this-winter-to-prevent-boredom/)
-- [7 Things You Need to Know about the "Paper Towns" ...](https://movies.allwomenstalk.com/things-you-need-to-know-about-the-paper-towns-movie/)
-- [7 Most Awesome John Waters Movies ...](https://movies.allwomenstalk.com/most-awesome-john-waters-movies/)
+- [7 Romantic Movies to Look Forward to](https://movies.allwomenstalk.com/romantic-movies-to-look-forward-to/)
+- [7 Things You Need to Know about the "Paper Towns" Movie](https://movies.allwomenstalk.com/things-you-need-to-know-about-the-paper-towns-movie/)
+- [7 Most Awesome John Waters Movies](https://movies.allwomenstalk.com/most-awesome-john-waters-movies/)
 - [watch mr krueger's christmas](https://movies.allwomenstalk.com/christmas-movies-to-watch-with-your-children/)
-- [The Best Movies to Watch after a Breakup ...](https://movies.allwomenstalk.com/best-movies-to-watch-after-a-breakup-2/)
-- [15 Movies to Look Forward to in 2015 ...](https://bilbr.com/movies-to-look-forward-to-in/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
-- [8 Great Movies Based on Comic Books ...](https://movies.allwomenstalk.com/great-movies-based-on-comic-books/)
+- [Last Call! These 65 Movies & Shows Will Disappear from Netflix on New Year's Day!](https://movies.allwomenstalk.com/last-call-these-movies-shows-will-disappear-from-netflix-on-new-years-day/)
+- [7 Movies to Satisfy Your Wanderlust](https://movies.allwomenstalk.com/movies-to-satisfy-your-wanderlust/)
+- [The Best Movies to Watch after a Breakup](https://movies.allwomenstalk.com/best-movies-to-watch-after-a-breakup-2/)
+- [7 Fantastic Movies about Dance](https://movies.allwomenstalk.com/fantastic-movies-about-dance/)
+- [7 Recent Movies to Rent to Prevent Boredom](https://movies.allwomenstalk.com/recent-movies-to-rent-this-winter-to-prevent-boredom/)
+- [15 Movies to Look Forward to in 2015](https://bilbr.com/movies-to-look-forward-to-in/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [8 Great Movies Based on Comic Books](https://movies.allwomenstalk.com/great-movies-based-on-comic-books/)
 
 ## Site Information
 

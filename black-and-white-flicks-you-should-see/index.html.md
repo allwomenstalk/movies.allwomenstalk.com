@@ -1,12 +1,12 @@
 ---
-title: "9 Black and White Flicks You Should See ..."
-description: "Sabrina; The Maltese Falcon; To Kill a Mockingbird; Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb; Lolita"
+title: "9 Black and White Flicks You Should See"
+description: "I absolutely adore black and white movies."
 url: "https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-04-05"
 ---
 
-# 9 Black and White Flicks You Should See ...
+# 9 Black and White Flicks You Should See
 
 I absolutely adore black and white movies. Some of my favorite flicks are black and white, if not necessarily film noir, and I'm sure that you've seen many of them before. Actually, you've probably seen me write about them before! Still, I can't resist making some repeats because some movies are just so classic, they naturally come up again and again. And you'll be seeing many of these classics on this list of black and white flicks you should see!
 
@@ -68,18 +68,18 @@ There are tons more black and white flicks you should see, I'm sure. I somehow t
 
 ## Related Posts
 
-- [harry potter food scenes](https://movies.allwomenstalk.com/memorable-and-tasty-food-scenes-in-a-movie/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [9 Great Disaster Movies](https://movies.allwomenstalk.com/great-disaster-movies/)
 - [film word](https://movies.allwomenstalk.com/favourite-four-word-film-reviews/)
-- [9 Great Disaster Movies ...](https://movies.allwomenstalk.com/great-disaster-movies/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
-- [9 Comedies to Watch before You Die ...](https://7fun.net/comedies-to-watch-before-you-die/)
-- [my all time favorite movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [9 Comedies to Watch before You Die](https://7fun.net/comedies-to-watch-before-you-die/)
+- [harry potter food scenes](https://movies.allwomenstalk.com/memorable-and-tasty-food-scenes-in-a-movie/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
 - [good movie trilogies](https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
 - [romantic movie ever](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [my all time favorite movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
 
 ## Site Information
 

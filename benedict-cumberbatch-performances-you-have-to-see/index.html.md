@@ -1,12 +1,12 @@
 ---
-title: "7 Benedict Cumberbatch Performances You Have to See ..."
-description: "The Imitation Game; Parade’s End; The Penguins of Madagascar; Little Favor; Hawking"
+title: "7 Benedict Cumberbatch Performances You Have to See"
+description: "The Benedict Cumberbatch performances have been garnering our attention for some time now."
 url: "https://movies.allwomenstalk.com/benedict-cumberbatch-performances-you-have-to-see/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Benedict Cumberbatch Performances You Have to See ...
+# 7 Benedict Cumberbatch Performances You Have to See
 
 The Benedict Cumberbatch performances have been garnering our attention for some time now. The English actor seems to have been riding the crest of a wave since the huge success of Sherlock. His portrayal of the English detective is being described as seminal, outclassing all previous incarnations by some really great actors, but he has done so much more than Sherlock. Here are some Benedict Cumberbatch performances you should check out.
 
@@ -45,15 +45,15 @@ This is just a small selection of Benedict Cumberbatch performances past and fut
 - [movies for the soul](https://movies.allwomenstalk.com/best-films-to-awaken-the-human-spirit/)
 - [best romcoms on netflix](https://movies.allwomenstalk.com/romantic-comedies-to-check-out-on-netflix-this-month/)
 - [bathrooms in movies](https://movies.allwomenstalk.com/iconic-bathroom-scenes-in-the-movies/)
-- [great performers: 9 kisses](https://celebs.allwomenstalk.com/kiss-me-you-fool-the-years-best-actors-in-intimate-kisses/)
 - [pp2 movie](https://movies.allwomenstalk.com/things-you-need-to-know-about-pitch-perfect-2/)
 - [holiday chick](https://movies.allwomenstalk.com/best-holiday-chick-flicks/)
 - [interstellee](https://movies.allwomenstalk.com/movies-that-rocked/)
 - [movies that motivate you](https://movies.allwomenstalk.com/movies-that-will-boost-your-energy/)
 - [goofy christmas children & family films](https://movies.allwomenstalk.com/hilarious-holiday-movies-to-watch-with-the-family/)
 - [the santa clause villains](https://movies.allwomenstalk.com/dastardly-christmas-movie-villains/)
-- [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
-- [10 Broadway Shows of 2011 You Have to See ...](https://lifestyle.allwomenstalk.com/broadway-shows-of-you-have-to-see/)
+- [great performers: 9 kisses](https://celebs.allwomenstalk.com/kiss-me-you-fool-the-years-best-actors-in-intimate-kisses/)
+- [7 War Movies That You Can't Miss](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [10 Broadway Shows of 2011 You Have to See](https://lifestyle.allwomenstalk.com/broadway-shows-of-you-have-to-see/)
 
 ## Site Information
 

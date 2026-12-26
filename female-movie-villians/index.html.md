@@ -1,12 +1,12 @@
 ---
-title: "9 Female Movie Villians ..."
-description: "Glenn Close – Alex Forrest; Kathy Bates – Annie Wilkes; Rebecca Romijn - Mystique; Kristena Lokken – T-X; Faye Dunaway – Bonnie Parker"
+title: "9 Female Movie Villians"
+description: "I love the movies and I’d quite happily sit in front of them all day."
 url: "https://movies.allwomenstalk.com/female-movie-villians/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 9 Female Movie Villians ...
+# 9 Female Movie Villians
 
 I love the movies and I’d quite happily sit in front of them all day. I really appreciate strong roles for women because they are all played by great actresses. I could wax lyrical about this for hours but I’ve restricted it to 9 female movie villains.
 
@@ -52,18 +52,18 @@ Top Photo Credit: [teresia](https://www.flickr.com/photos/tea_time/)
 
 ## Related Posts
 
-- [classic actresses](https://celebs.allwomenstalk.com/8-of-my-favorite-classic-actresses/)
-- [7 Most Popular Girls Names and What They Mean ...](https://parenting.allwomenstalk.com/7-most-popular-girls-names-and-what-they-mean/)
+- [7 Most Popular Girls Names and What They Mean](https://parenting.allwomenstalk.com/7-most-popular-girls-names-and-what-they-mean/)
 - [romance movies with blonde actress](https://movies.allwomenstalk.com/8-best-actresses-in-a-romantic-role/)
-- [7 Best Multivitamins for Women ...](https://health.allwomenstalk.com/best-multivitamins-for-women/)
-- [leading ladies list](https://movies.allwomenstalk.com/stunning-leading-ladies/)
 - [lady bond](https://movies.allwomenstalk.com/female-bond-villains/)
+- [leading ladies list](https://movies.allwomenstalk.com/stunning-leading-ladies/)
+- [classic actresses](https://celebs.allwomenstalk.com/8-of-my-favorite-classic-actresses/)
 - [well known black actresses](https://celebs.allwomenstalk.com/7-wonderful-black-actresses/)
+- [7 Most Influential Women of the Last Decade](https://celebs.allwomenstalk.com/7-most-influential-women-of-the-last-decade/)
 - [notorious women](https://celebs.allwomenstalk.com/8-notorious-women/)
 - [most beautiful royal princess](https://celebs.allwomenstalk.com/famous-princesses-throughout-history/)
-- [7 Most Influential Women of the Last Decade ...](https://celebs.allwomenstalk.com/7-most-influential-women-of-the-last-decade/)
-- [8 Most Evil Movie Villains of All Time ...](https://movies.allwomenstalk.com/8-most-evil-movie-villains-of-all-time/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [7 Best Multivitamins for Women](https://health.allwomenstalk.com/best-multivitamins-for-women/)
+- [8 Most Evil Movie Villains of All Time](https://movies.allwomenstalk.com/8-most-evil-movie-villains-of-all-time/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "20 Movies to Look Forward to Watching in 2019 ..."
-description: "Captain Marvel; Us; Dumbo; Shazam!; Avengers: Endgame"
+title: "20 Movies to Look Forward to Watching in 2019"
+description: "What wonders does the cinema have in store for us over the next twelve months? I for one, am super excited about what’s to come!"
 url: "https://movies.allwomenstalk.com/movies-to-look-forward-to-watching-in/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-01"
 ---
 
-# 20 Movies to Look Forward to Watching in 2019 ...
+# 20 Movies to Look Forward to Watching in 2019
 
 What wonders does the cinema have in store for us over the next twelve months? I for one, am super excited about what’s to come! Here are 20 of the best **movies to look forward to in 2019**.
 
@@ -92,18 +92,18 @@ The secrets are so well kept in the Star Wars universe that we don’t even know
 
 ## Related Posts
 
-- [Top 7 Realistic College Movies and TV Shows Perfec...](https://movies.allwomenstalk.com/realistic-college-movies-series/)
-- [20 Famous Classic Italian Movies Every Cinematogra...](https://movies.allwomenstalk.com/famous-classic-italian-movies/)
-- [movies with aliens](https://twilight.allwomenstalk.com/5-top-alien-movies/)
-- [20 Academy Awards Best Picture Winners From the Pa...](https://movies.allwomenstalk.com/academy-awards-best-picture-winners/)
-- [movies that robert pattinson played in](https://twilight.allwomenstalk.com/5-other-movies-robert-pattinson-is-in/)
+- [Top 7 Realistic College Movies and TV Shows Perfect for Student Life Inspiration](https://movies.allwomenstalk.com/realistic-college-movies-series/)
+- [5 Essential Marvel Movie Watch Order to Unleash Your Inner Superhero](https://movies.allwomenstalk.com/essential-marvel-movie-watch-order/)
+- [20 Academy Awards Best Picture Winners From the Past 20 Years You Must See](https://movies.allwomenstalk.com/academy-awards-best-picture-winners/)
+- [20 Famous Classic Italian Movies Every Cinematography Buff Should See](https://movies.allwomenstalk.com/famous-classic-italian-movies/)
+- [20 Facts About Catherine Deneuve and Her Iconic Films](https://movies.allwomenstalk.com/catherine-deneuve-facts/)
 - [aliens movies list](https://twilight.allwomenstalk.com/5-movies-on-aliens/)
+- [movies with aliens](https://twilight.allwomenstalk.com/5-top-alien-movies/)
 - [marriage romance movies](https://wedding.allwomenstalk.com/movies-about-love-weddings-marriage-i-cant-wait-to-see/)
+- [movies that robert pattinson played in](https://twilight.allwomenstalk.com/5-other-movies-robert-pattinson-is-in/)
 - [scary monsters movies](https://twilight.allwomenstalk.com/5-scary-monsters-from-movies/)
-- [20 Facts About Catherine Deneuve and Her Iconic Fi...](https://movies.allwomenstalk.com/catherine-deneuve-facts/)
-- [5 Essential Marvel Movie Watch Order to Unleash Yo...](https://movies.allwomenstalk.com/essential-marvel-movie-watch-order/)
-- [5 Movies I Can't Wait to See Next Year ...](https://allwomenstalk.com/5-movies-i-cant-wait-to-see-next-year/)
-- [10 Best Movies of 2010 ...](https://allwomenstalk.com/best-movies-of/)
+- [5 Movies I Can't Wait to See Next Year](https://allwomenstalk.com/5-movies-i-cant-wait-to-see-next-year/)
+- [10 Best Movies of 2010](https://allwomenstalk.com/best-movies-of/)
 
 ## Site Information
 

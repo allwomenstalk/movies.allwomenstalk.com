@@ -1,12 +1,12 @@
 ---
-title: "7 Movies to Make You Feel More Empowered as a Woman ..."
-description: "A League of Their Own; Brave; She's the Man; The Hunger Games; Whip It"
+title: "7 Movies to Make You Feel More Empowered as a Woman"
+description: "We love movies that make us feel empowered and that's exactly why we love guest contributor Ophelia's list!"
 url: "https://movies.allwomenstalk.com/movies-to-make-you-feel-more-empowered-as-a-woman/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Movies to Make You Feel More Empowered as a Woman ...
+# 7 Movies to Make You Feel More Empowered as a Woman
 
 We love movies that make us feel empowered and that's exactly why we love guest contributor Ophelia's list!
 
@@ -44,18 +44,18 @@ I love all of these movies and most of them are my favorite movies of all time, 
 
 ## Related Posts
 
-- [7 Awesomely Courageous Women to Inspire You ...](https://inspiration.allwomenstalk.com/awesomely-courageous-women-to-inspire-you/)
-- [7 of the Best Jobs for Women Today ...](https://money.allwomenstalk.com/of-the-best-jobs-for-women-today/)
-- [7 Important Reasons We Still Need Feminism ...](https://inspiration.allwomenstalk.com/important-reasons-we-still-need-feminism/)
-- [7 Funny Women Changing the Game Right Now ...](https://celebs.allwomenstalk.com/funny-women-changing-the-game-right-now/)
-- [7 of the Most Influential Women in History ...](https://inspiration.allwomenstalk.com/of-the-most-wonderful-things-women-have-done/)
-- [7 Awesome Ways to Celebrate International Women's ...](https://inspiration.allwomenstalk.com/awesome-ways-to-celebrate-international-womens-day/)
-- [7 Female Comedians That Keep Us Laughing ...](https://funny.allwomenstalk.com/female-comedians-that-keep-us-laughing/)
-- [7 Things to Be Grateful for about Being a Woman in...](https://inspiration.allwomenstalk.com/things-to-be-grateful-for-about-being-a-woman-in/)
-- [7 Women-Led Shows That Are Changing the Course of ...](https://movies.allwomenstalk.com/women-led-shows-that-are-changing-the-course-of-television/)
+- [7 of the Best Jobs for Women Today](https://money.allwomenstalk.com/of-the-best-jobs-for-women-today/)
+- [7 Awesomely Courageous Women to Inspire You](https://inspiration.allwomenstalk.com/awesomely-courageous-women-to-inspire-you/)
+- [7 Things to Be Grateful for about Being a Woman in 2014](https://inspiration.allwomenstalk.com/things-to-be-grateful-for-about-being-a-woman-in/)
+- [7 Female Comedians That Keep Us Laughing](https://funny.allwomenstalk.com/female-comedians-that-keep-us-laughing/)
+- [7 Women-Led Shows That Are Changing the Course of Television](https://movies.allwomenstalk.com/women-led-shows-that-are-changing-the-course-of-television/)
+- [7 Awesome Ways to Celebrate International Women's Day](https://inspiration.allwomenstalk.com/awesome-ways-to-celebrate-international-womens-day/)
+- [7 Important Reasons We Still Need Feminism](https://inspiration.allwomenstalk.com/important-reasons-we-still-need-feminism/)
+- [7 of the Most Influential Women in History](https://inspiration.allwomenstalk.com/of-the-most-wonderful-things-women-have-done/)
 - [mindy lahiri and danny castellano](https://celebs.allwomenstalk.com/times-mindy-lahiri-is-your-spirit-animal/)
-- [50 Quotes to Empower and Inspire Women ...](https://lifestyle.allwomenstalk.com/quotes-to-empower-and-inspire-women/)
-- [7 Ways to Boost Girl Power ...](https://allwomenstalk.com/7-ways-to-boost-girl-power/)
+- [7 Funny Women Changing the Game Right Now](https://celebs.allwomenstalk.com/funny-women-changing-the-game-right-now/)
+- [50 Quotes to Empower and Inspire Women](https://lifestyle.allwomenstalk.com/quotes-to-empower-and-inspire-women/)
+- [7 Ways to Boost Girl Power](https://allwomenstalk.com/7-ways-to-boost-girl-power/)
 
 ## Site Information
 

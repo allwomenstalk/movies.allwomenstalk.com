@@ -1,12 +1,12 @@
 ---
-title: "7 Books That Should Be Movies ..."
-description: "Under the Dome by Stephen King; Notting Hell by Rachel Johnson; The Poisonwood Bible by Barbara Kingsolver; Good Omens by Terry Pratchett and Neil Gaiman"
+title: "7 Books That Should Be Movies"
+description: "Books that Should Be Movies are kind of a hobby of mine."
 url: "https://movies.allwomenstalk.com/books-that-should-be-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-02-19"
 ---
 
-# 7 Books That Should Be Movies ...
+# 7 Books That Should Be Movies
 
 **Books that Should Be Movies** are kind of a hobby of mine. I am, as y'all doubtlessly know by now, a big reader, and every time I read a new book, I try to envision whether or not it would make a good film. A lot of times, books can be spoiled by movies, but not always. There are plenty of books that have become movies that I absolutely love. The Lord of the Rings trilogy (and the upcoming Hobbit films) and the Harry Potter series are among the big blockbusters, but there are many lesser known novels that have made great flicks – like Fried Green Tomatoes and The First Wives' Club -- and there are lots of **books that should be movies**, too. Whenever I read a book I really like, I always stop to think about whether it would make a great film or not. Here are some of those **books that should be movies**, in my humble opinion!
 
@@ -63,18 +63,18 @@ These are definitely **books that should be movies**, I think. In the right hand
 
 ## Related Posts
 
-- [funny the movie](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
-- [gripping movies](https://movies.allwomenstalk.com/gripping-legal-movies/)
 - [funny movies 2011](https://movies.allwomenstalk.com/top-romantic-comedies-of-2011/)
-- [common movie](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
-- [best summer movies](https://movies.allwomenstalk.com/best-summer-movies/)
-- [select the correct answer. identify the place show...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
 - [action movies in 2010](https://movies.allwomenstalk.com/best-action-movies-of/)
-- [hilarious new movies](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [common movie](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
+- [select the correct answer. identify the place shown in the picture. a. machu picchu b. copán c. teotihuacán d. la sagrada familia](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
 - [movies for girls nights](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
-- [7 Movies That Shouldn't Be Remade ...](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
+- [best summer movies](https://movies.allwomenstalk.com/best-summer-movies/)
+- [hilarious new movies](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
+- [gripping movies](https://movies.allwomenstalk.com/gripping-legal-movies/)
+- [funny the movie](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
+- [7 Movies That Shouldn't Be Remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
 
 ## Site Information
 

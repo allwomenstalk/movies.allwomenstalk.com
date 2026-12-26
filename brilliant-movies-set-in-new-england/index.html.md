@@ -1,12 +1,12 @@
 ---
-title: "7 Brilliant Movies Set in New England ..."
-description: "The World According to Garp; Little Women; The Paper Chase; Jaws; Mona Lisa Smile"
+title: "7 Brilliant Movies Set in New England"
+description: "I was watching one of my favorite movies this week and realized that I have a penchant for books and movies set in New England."
 url: "https://movies.allwomenstalk.com/brilliant-movies-set-in-new-england/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 7 Brilliant Movies Set in New England ...
+# 7 Brilliant Movies Set in New England
 
 I was watching one of my favorite movies this week and realized that I have a penchant for books and movies set in New England. And, it wasn’t until I thought about it that I realized, there actually are a good number of them. I think it’s a wonderful part of the country with tiny villages, historic towns and vibrant cities, and the gorgeous countryside makes for ideal filming locations. Even though there are hundreds of movies set in New England, I’ve managed to whittle out my favorites. (Note: Contains no spoilers.)
 
@@ -56,18 +56,18 @@ This was just a small selection of movies set in New England that I love to watc
 
 ## Related Posts
 
-- [rainy thriller movies](https://movies.allwomenstalk.com/heart-racing-suspense-thrillers-to-watch-on-a-rainy-day/)
-- [the blondes movie](https://movies.allwomenstalk.com/movies-where-blondes-have-more-fun/)
 - [is untamed heart based on a true story](https://movies.allwomenstalk.com/christian-slater-films-you-simply-have-to-see/)
-- [movies that are unintentionally funny](https://movies.allwomenstalk.com/unintentionally-hilarious-movies-that-will-have-you-cracking-up/)
+- [rainy thriller movies](https://movies.allwomenstalk.com/heart-racing-suspense-thrillers-to-watch-on-a-rainy-day/)
 - [movies with a message](https://movies.allwomenstalk.com/kids-movies-with-a-message/)
-- [tv shows with supernatural powers](https://movies.allwomenstalk.com/great-superpower-themed-tv-shows-you-should-watch/)
-- [bendict cumberbatch](https://movies.allwomenstalk.com/captivating-benedict-cumberbatch-projects-that-are-awe-inducing/)
 - [true romance tattoo scene](https://movies.allwomenstalk.com/most-gut-wrenching-movie-moments-that-will-bring-out-your-inner-romantic/)
-- [recent greek mythology movies](https://movies.allwomenstalk.com/movies-about-ancient-greece-and-greek-mythology/)
+- [bendict cumberbatch](https://movies.allwomenstalk.com/captivating-benedict-cumberbatch-projects-that-are-awe-inducing/)
+- [the blondes movie](https://movies.allwomenstalk.com/movies-where-blondes-have-more-fun/)
 - [anime cutest character](https://movies.allwomenstalk.com/of-the-cutest-anime-film-characters-you-cant-help-but-love/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [tv shows with supernatural powers](https://movies.allwomenstalk.com/great-superpower-themed-tv-shows-you-should-watch/)
+- [movies that are unintentionally funny](https://movies.allwomenstalk.com/unintentionally-hilarious-movies-that-will-have-you-cracking-up/)
+- [recent greek mythology movies](https://movies.allwomenstalk.com/movies-about-ancient-greece-and-greek-mythology/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

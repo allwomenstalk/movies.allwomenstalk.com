@@ -1,12 +1,12 @@
 ---
-title: "Real American Horror Stories to Haunt Your Dreams ..."
-description: "Season 4: John Wayne Gacy; Season 3: Delphine LaLaurie; Season 2: Ed Geins; Season 5: H.H. Holmes; Season 2: Lizzie Borden"
+title: "Real American Horror Stories to Haunt Your Dreams"
+description: "There are so many scary true American horror stories!"
 url: "https://movies.allwomenstalk.com/real-american-horror-stories/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# Real American Horror Stories to Haunt Your Dreams ...
+# Real American Horror Stories to Haunt Your Dreams
 
 There are so many scary **true American horror stories!** With the 7th season of American Horror Story back in all its grisly glory, AHS addicts are scribbling FX fetes on their calendars and breaking out their “All Monsters Are Human” t-shirts. Little do Lady Gaga groupies and Jessica Lange lovers know, many of the characters in the anthology series are inspired by real-life killers. Here are 7 terrifyingly **true American horror stories,** in honor of the show’s 7th season.
 
@@ -54,18 +54,18 @@ Played by Danny Huston in season 3, the Axeman of New Orleans was an American se
 
 ## Related Posts
 
-- [lampoon christmas](https://movies.allwomenstalk.com/current-issues-raised-in-national-lampoons-christmas-vacation/)
-- [gabriel iglesias memes](https://celebs.allwomenstalk.com/comedians-that-will-make-you-pee-your-pants/)
-- [something about love that drives me crazy](https://love.allwomenstalk.com/ways-men-drive-us-crazy/)
-- [martial arts fighting moves](https://lifestyle.allwomenstalk.com/self-defense-moves-from-a-professional-martial-artist/)
-- [poem about ocd](https://books.allwomenstalk.com/ocd-by-neil-hilborn/)
-- [funny holiday video](https://funny.allwomenstalk.com/mila-stauffers-video-thoughts-on-the-holidays/)
 - [asmr magic](https://inspiration.allwomenstalk.com/best-asmrtists-to-follow-on-youtube/)
 - [titus andromedon gif](https://movies.allwomenstalk.com/of-the-best-moments-of-titus-andromedon-from-the-unbreakable-kimmy-schmidt/)
+- [something about love that drives me crazy](https://love.allwomenstalk.com/ways-men-drive-us-crazy/)
+- [gabriel iglesias memes](https://celebs.allwomenstalk.com/comedians-that-will-make-you-pee-your-pants/)
+- [martial arts fighting moves](https://lifestyle.allwomenstalk.com/self-defense-moves-from-a-professional-martial-artist/)
 - [throwback shows](https://movies.allwomenstalk.com/old-tv-shows-you-can-stream-online/)
 - [barbie styling head 2000s](https://lifestyle.allwomenstalk.com/barbie-through-the-ages/)
-- [5 Scary Video Games ...](https://twilight.allwomenstalk.com/5-scary-video-games/)
-- [Great American Novel ...](https://allwomenstalk.com/great-american-novel/)
+- [lampoon christmas](https://movies.allwomenstalk.com/current-issues-raised-in-national-lampoons-christmas-vacation/)
+- [funny holiday video](https://funny.allwomenstalk.com/mila-stauffers-video-thoughts-on-the-holidays/)
+- [poem about ocd](https://books.allwomenstalk.com/ocd-by-neil-hilborn/)
+- [5 Scary Video Games](https://twilight.allwomenstalk.com/5-scary-video-games/)
+- [Great American Novel](https://allwomenstalk.com/great-american-novel/)
 
 ## Site Information
 

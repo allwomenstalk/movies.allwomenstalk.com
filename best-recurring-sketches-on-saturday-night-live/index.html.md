@@ -1,12 +1,12 @@
 ---
-title: "13 Best Recurring Sketches on Saturday Night Live ..."
-description: "Wayne's World; D**k in a Box; Church Chat; Celebrity Jeopardy; Matt Foley, Motivational Speaker"
+title: "13 Best Recurring Sketches on Saturday Night Live"
+description: "\"As a huge fan of sketch comedy, I'd be remiss if I didn't write an article about awesome recurring sketches on “Saturday Night Live”."
 url: "https://movies.allwomenstalk.com/best-recurring-sketches-on-saturday-night-live/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# 13 Best Recurring Sketches on Saturday Night Live ...
+# 13 Best Recurring Sketches on Saturday Night Live
 
 "As a huge fan of sketch comedy, I'd be remiss if I didn't write an article about awesome recurring sketches on “Saturday Night Live”. I think my infatuation with it started in the mid-80s when my sister and I heard Dana Carvey sing “The Broccoli Song” on another show. We wanted to see more like it, so we stayed up on the weekend and watched “Saturday Night Live”. We saw The Church Lady and Dennis Miller on “Weekend Update” and I've been hooked ever since. The show has definitely had its ups and downs, but I can honestly say that there has been a steady stream of crazy sketches and actors that keep me tuning in week after week. If you're in a bad mood or just need a good laugh, here are some of the best and most popular recurring sketches on “Saturday Night Live”. Just make sure you're not drinking or eating anything you wouldn't want sprayed on your computer screen. Trust me on this one.
 
@@ -74,16 +74,16 @@ As you can see, “Saturday Night Live” has put out a lot of interesting and f
 
 - [what is the most controversial tv show](https://movies.allwomenstalk.com/most-controversial-tv-moments/)
 - [sorry for others s01e04 hdtv](https://movies.allwomenstalk.com/tv-characters-we-feel-sorry-for/)
-- [hollywood acting dynasty of kirk and michael](https://movies.allwomenstalk.com/great-acting-dynasties-and-families/)
-- [late cartoon](https://movies.allwomenstalk.com/late-great-cartoons-and-why-we-miss-them/)
-- [segment ideas for talk show](https://funny.allwomenstalk.com/hilarious-segments-from-the-ellen-degeneres-show/)
-- [california eating orange in bathtub](https://funny.allwomenstalk.com/of-americas-strangest-laws/)
-- [michelle phan angelina jolie makeup](https://beauty.allwomenstalk.com/incredible-transformations-on-youtube/)
 - [hot episode guys](https://movies.allwomenstalk.com/great-shows-with-shirtless-guys-that-we-cant-help-but-drool-over/)
-- [ross funny](https://movies.allwomenstalk.com/of-ross-gellers-best-moments-from-the-f-r-i-e-n-d-s-series/)
+- [late cartoon](https://movies.allwomenstalk.com/late-great-cartoons-and-why-we-miss-them/)
+- [hollywood acting dynasty of kirk and michael](https://movies.allwomenstalk.com/great-acting-dynasties-and-families/)
 - [how tall was anne boleyn](https://movies.allwomenstalk.com/pieces-of-popular-culture-inspired-by-anne-boleyn/)
-- [13 Sexiest Funny Stars ...](https://allwomenstalk.com/13-sexiest-funny-stars/)
-- [7 Shows I Really Miss ...](https://allwomenstalk.com/7-shows-i-really-miss/)
+- [ross funny](https://movies.allwomenstalk.com/of-ross-gellers-best-moments-from-the-f-r-i-e-n-d-s-series/)
+- [segment ideas for talk show](https://funny.allwomenstalk.com/hilarious-segments-from-the-ellen-degeneres-show/)
+- [michelle phan angelina jolie makeup](https://beauty.allwomenstalk.com/incredible-transformations-on-youtube/)
+- [california eating orange in bathtub](https://funny.allwomenstalk.com/of-americas-strangest-laws/)
+- [13 Sexiest Funny Stars](https://allwomenstalk.com/13-sexiest-funny-stars/)
+- [7 Shows I Really Miss](https://allwomenstalk.com/7-shows-i-really-miss/)
 
 ## Site Information
 

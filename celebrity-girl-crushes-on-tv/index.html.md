@@ -1,12 +1,12 @@
 ---
-title: "10 Celebrity Girl Crushes on TV ..."
-description: "Temperance Brennan (Bones); Joan Harris; Phoebe Halliwell; Hannah/Belle; Aria Montgomery"
+title: "10 Celebrity Girl Crushes on TV"
+description: "Almost every girl has celebrity girl crushes, mine just happen to be on TV characters."
 url: "https://movies.allwomenstalk.com/celebrity-girl-crushes-on-tv/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 10 Celebrity Girl Crushes on TV ...
+# 10 Celebrity Girl Crushes on TV
 
 Almost every girl has celebrity girl crushes, mine just happen to be on TV characters. Most of the women on this are very strong characters that are different than the other female characters on their shows. Female characters aren’t always written as strong or as funny as their male counterparts, so when they are it really stands out. Let’s take a look at ten of my celebrity girl crushes on TV.
 
@@ -54,18 +54,18 @@ I know for a fact that there are a lot that I missed! There are so many amazing 
 
 ## Related Posts
 
-- [when love crossed over](https://movies.allwomenstalk.com/movie-stars-that-crossed-over-to-tv/)
-- [worst relationship advice](https://celebs.allwomenstalk.com/celebrities-whod-give-you-the-worst-relationship-advice-ever/)
-- [engaged celebrities](https://wedding.allwomenstalk.com/recently-engaged-celebrities/)
-- [who looks like cillian murphy](https://lifestyle.allwomenstalk.com/famous-introverts/)
-- [teen role model](https://celebs.allwomenstalk.com/good-celebrity-teen-role-models/)
-- [celebrity overexposure](https://celebs.allwomenstalk.com/overexposed-celebrities-im-sick-of/)
-- [famous tv show families](https://movies.allwomenstalk.com/famous-tv-families/)
-- [best celebrity marriages](https://celebs.allwomenstalk.com/long-lasting-celebrity-marriages/)
-- [role models for teenagers](https://celebs.allwomenstalk.com/best-tv-teen-role-models/)
 - [hot irish actor](https://celebs.allwomenstalk.com/most-talented-irish-actors/)
-- [Top 10 Sexy Women in Hollywood ...](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
-- [12 Hottest Actors from TV Shows ...](https://celebs.allwomenstalk.com/hottest-actors-from-tv-shows/)
+- [role models for teenagers](https://celebs.allwomenstalk.com/best-tv-teen-role-models/)
+- [famous tv show families](https://movies.allwomenstalk.com/famous-tv-families/)
+- [celebrity overexposure](https://celebs.allwomenstalk.com/overexposed-celebrities-im-sick-of/)
+- [teen role model](https://celebs.allwomenstalk.com/good-celebrity-teen-role-models/)
+- [who looks like cillian murphy](https://lifestyle.allwomenstalk.com/famous-introverts/)
+- [engaged celebrities](https://wedding.allwomenstalk.com/recently-engaged-celebrities/)
+- [worst relationship advice](https://celebs.allwomenstalk.com/celebrities-whod-give-you-the-worst-relationship-advice-ever/)
+- [when love crossed over](https://movies.allwomenstalk.com/movie-stars-that-crossed-over-to-tv/)
+- [best celebrity marriages](https://celebs.allwomenstalk.com/long-lasting-celebrity-marriages/)
+- [Top 10 Sexy Women in Hollywood](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
+- [12 Hottest Actors from TV Shows](https://celebs.allwomenstalk.com/hottest-actors-from-tv-shows/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "12 Feminist Movies Every Girl Should See at Least Once ..."
-description: "POCAHONTAS; THELMA & LOUISE; MISS CONGENIALITY; MATILDA; The HUNTING GROUND"
+title: "12 Feminist Movies Every Girl Should See at Least Once"
+description: "If you take a look at the film industry from a general viewpoint, you would realize that women are underrepresented."
 url: "https://movies.allwomenstalk.com/feminist-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 12 Feminist Movies Every Girl Should See at Least Once ...
+# 12 Feminist Movies Every Girl Should See at Least Once
 
 If you take a look at the film industry from a general viewpoint, you would realize that women are underrepresented. And that's why you need to watch these **feminist movies every girl should see** at least once.
 
@@ -66,18 +66,18 @@ The Stepford Wives is a thriller, horror and sci-fi movie all rolled into one. T
 
 ## Related Posts
 
-- [Movies to Look Forward 🤗 to in 2018 Part II ...](https://movies.allwomenstalk.com/movies-to-look-forward-to-in-part-ii/)
-- [Top 10 Rom Coms Everyone Needs to See ...](https://7fun.net/romcoms-everyone-should-see/)
-- [15 Must See Christmas Movies This Season ...](https://movies.allwomenstalk.com/what-to-watch-in-a-christmas-movie-marathon/)
-- [10 Movies That Turn 10 Years Old in 2018 ...](https://movies.allwomenstalk.com/movies-that-are-years-old-in/)
-- [Christmas Movies the Whole Family ‍‍‍ Will Enjoy �...](https://movies.allwomenstalk.com/christmas-movies-for-the-whole-family/)
-- [New Movies to Watch in March 2018 ...](https://movies.allwomenstalk.com/new-movies-to-watch-in-march/)
-- [zorro sprinkhaan](https://movies.allwomenstalk.com/movies-that-are-20-years-old-in-2018/)
-- [Best Romantic Movies for Valentine's Day (Part 1 o...](https://movies.allwomenstalk.com/best-romantic-movies-for-valentines-day/)
-- [Top 7 Movies That Woman Must See at Least Once ...](https://bilbr.com/movies-every-woman-must-see/)
+- [Top 7 Movies That Woman Must See at Least Once](https://bilbr.com/movies-every-woman-must-see/)
+- [Christmas Movies the Whole Family ‍‍‍ Will Enjoy 🤗](https://movies.allwomenstalk.com/christmas-movies-for-the-whole-family/)
+- [15 Must See Christmas Movies This Season](https://movies.allwomenstalk.com/what-to-watch-in-a-christmas-movie-marathon/)
+- [Best Romantic Movies for Valentine's Day (Part 1 of 2)](https://movies.allwomenstalk.com/best-romantic-movies-for-valentines-day/)
+- [10 Movies That Turn 10 Years Old in 2018](https://movies.allwomenstalk.com/movies-that-are-years-old-in/)
 - [classic movies musicals](https://movies.allwomenstalk.com/classic-film-musicals-you-must-watch/)
-- [10 Best Chick Flicks of All Time ...](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
-- [7 Best Movies for a Girls' Night in ...](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
+- [zorro sprinkhaan](https://movies.allwomenstalk.com/movies-that-are-20-years-old-in-2018/)
+- [Top 10 Rom Coms Everyone Needs to See](https://7fun.net/romcoms-everyone-should-see/)
+- [New Movies to Watch in March 2018](https://movies.allwomenstalk.com/new-movies-to-watch-in-march/)
+- [Movies to Look Forward 🤗 to in 2018 Part II](https://movies.allwomenstalk.com/movies-to-look-forward-to-in-part-ii/)
+- [10 Best Chick Flicks of All Time](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
+- [7 Best Movies for a Girls' Night in](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Film Focus: Women Directors in Hollywood ..."
-description: "Sofia Coppola; Dee Rees; Courtney Hunt; Patty Jenkins; Sarah Polley"
+title: "Film Focus: Women Directors in Hollywood"
+description: "Movie directing seems to be one of those long standing male bastions women have to work really hard at to break down."
 url: "https://movies.allwomenstalk.com/film-focus-women-directors-in-hollywood/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Film Focus: Women Directors in Hollywood ...
+# Film Focus: Women Directors in Hollywood
 
 Movie directing seems to be one of those long standing male bastions women have to work really hard at to break down. If I asked you to name some top movie directors, how many women would feature in your list? Let’s change that. Let’s put the spotlight on some female movie directors. #ReaderKnows
 
@@ -56,18 +56,18 @@ It’s great to see female success in filmmaking off screen. Have you watched an
 
 ## Related Posts
 
-- [disney movies with strong female leads](https://movies.allwomenstalk.com/strong-female-role-models-in-the-disney-movies/)
 - [list of role models](https://teen.allwomenstalk.com/these-are-the-women-who-should-be-your-role-models/)
+- [disney movies with strong female leads](https://movies.allwomenstalk.com/strong-female-role-models-in-the-disney-movies/)
+- [business lady outfit](https://fashion.allwomenstalk.com/check-out-business-lady-vibes-from-these-gorge-celebrities/)
 - [what makes serena williams great](https://celebs.allwomenstalk.com/why-serena-williams-is-awesome/)
 - [little girl movie characters](https://movies.allwomenstalk.com/which-of-these-girl-power-movie-characters-is-you/)
-- [business lady outfit](https://fashion.allwomenstalk.com/check-out-business-lady-vibes-from-these-gorge-celebrities/)
 - [big sister and little sister simpsons](https://movies.allwomenstalk.com/fictional-sisters-you-wish-were-your-sibling/)
+- [becoming a femme fatale movie](https://movies.allwomenstalk.com/which-of-these-movie-femme-fatales-do-you-want-to-be/)
 - [is jack sparrow an anti hero](https://movies.allwomenstalk.com/female-anti-heroes-we-just-have-to-love/)
 - [best skywalks in the world](https://travel.allwomenstalk.com/incredible-skywalks-that-will-take-you-to-the-edge/)
-- [becoming a femme fatale movie](https://movies.allwomenstalk.com/which-of-these-movie-femme-fatales-do-you-want-to-be/)
 - [dorkiest things](https://inspiration.allwomenstalk.com/nerdy-things-that-are-now-incredibly-attractive/)
-- [Top 10 Sexy Women in Hollywood ...](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
-- [9 Female Movie Superheroes ...](https://movies.allwomenstalk.com/female-movie-superheroes/)
+- [Top 10 Sexy Women in Hollywood](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
+- [9 Female Movie Superheroes](https://movies.allwomenstalk.com/female-movie-superheroes/)
 
 ## Site Information
 

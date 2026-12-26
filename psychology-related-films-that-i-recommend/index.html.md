@@ -1,12 +1,12 @@
 ---
-title: "7 Psychology-Related Films That I Recommend ..."
-description: "A Beautiful Mind; The Butterfly Effect; The Snake Pit; Sybil; Primal Fear"
+title: "7 Psychology-Related Films That I Recommend"
+description: "The psych-nerd in me gets super excited whenever I find great psychology-related films."
 url: "https://movies.allwomenstalk.com/psychology-related-films-that-i-recommend/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Psychology\-Related Films That I Recommend ...
+# 7 Psychology\-Related Films That I Recommend
 
 The psych-nerd in me gets super excited whenever I find great psychology-related films. I’m a sucker for abnormal psychology, aka the mental illness side of things, but any film that addresses social, cognitive or biological development is good with me. In fact, they can be pretty interesting to watch and learn about human behavior. These are some amazing psychology-related films that I highly recommend.
 
@@ -42,18 +42,18 @@ Psychology-related films are great to watch because they address developmental e
 
 ## Related Posts
 
-- [goldie hawn 90's](https://movies.allwomenstalk.com/goldie-hawn-movies-that-are-pure-comedy-gold/)
 - [lights out like movies](https://movies.allwomenstalk.com/scary-movies-that-will-have-you-turning-on-the-lights/)
-- [must see indie movies](https://movies.allwomenstalk.com/must-watch-indie-films-for-the-weekend/)
-- [7movies](https://movies.allwomenstalk.com/movies-set-in-africa/)
-- [film with nicole kidman](https://movies.allwomenstalk.com/great-movies-featuring-nicole-kidman-that-youre-gonna-love/)
-- [2014 summer movies](https://movies.allwomenstalk.com/summer-movies-of-we-cant-wait-to-watch/)
 - [john candy films list](https://movies.allwomenstalk.com/john-candy-films-that-make-me-miss-the-comedy-great/)
 - [directors signature styles](https://movies.allwomenstalk.com/movie-directors-with-a-signature-style/)
 - [mother day movie](https://movies.allwomenstalk.com/best-movies-for-mothers-day/)
 - [top alien invasion movies](https://movies.allwomenstalk.com/awesome-alien-invasion-movies/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [goldie hawn 90's](https://movies.allwomenstalk.com/goldie-hawn-movies-that-are-pure-comedy-gold/)
+- [2014 summer movies](https://movies.allwomenstalk.com/summer-movies-of-we-cant-wait-to-watch/)
+- [film with nicole kidman](https://movies.allwomenstalk.com/great-movies-featuring-nicole-kidman-that-youre-gonna-love/)
+- [must see indie movies](https://movies.allwomenstalk.com/must-watch-indie-films-for-the-weekend/)
+- [7movies](https://movies.allwomenstalk.com/movies-set-in-africa/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

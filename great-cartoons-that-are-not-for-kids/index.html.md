@@ -1,12 +1,12 @@
 ---
-title: "7 Great Cartoons That Are Not for Kids ..."
-description: "Ren and Stimpy; Aqua Teen Hunger Force; Wonder Showzen; Robot Chicken; Shin Chan"
+title: "7 Great Cartoons That Are Not for Kids"
+description: "I'm sure I don't have to tell you that there are plenty of cartoons that are not for kids."
 url: "https://movies.allwomenstalk.com/great-cartoons-that-are-not-for-kids/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Great Cartoons That Are Not for Kids ...
+# 7 Great Cartoons That Are Not for Kids
 
 I'm sure I don't have to tell you that there are plenty of cartoons that are not for kids. Some people will see that a show is animated and assume that it's like the Saturday morning cartoons we grew up with - geared toward kids. However, anyone who has watched South Park or (to an extent) Family Guy, knows this isn't the case. Teenagers, maybe, but not kids. As fun as Spongebob and the like can be to watch, sometimes we grownups want something just for us. If this describes you, here are a few cartoons that are not for kids you may not have heard of. For the purposes of this article, I'm including shows that use claymation or mixed media as well as your standard cartoon. I'm mostly thinking of series as opposed to movies since that's what I watch most often. Some are no longer running, but you can usually find reruns online.
 
@@ -71,17 +71,17 @@ As you can see, “cartoon” does not necessarily mean “kid-friendly”. I le
 ## Related Posts
 
 - [high iq tv series](https://movies.allwomenstalk.com/tv-shows-that-will-make-you-smarter/)
+- [robin williams sad movies](https://movies.allwomenstalk.com/most-memorable-characters-played-by-robin-williams/)
+- [which of celestina's biggest hits speaks to you the most](https://lifestyle.allwomenstalk.com/fresh-harry-potter-news-finally/)
+- [shonda rhimes how to get away](https://movies.allwomenstalk.com/shonda-rhimes-hot-cast-teaches-us-how-to-get-away-with-murder/)
+- [improv everywhere](https://funny.allwomenstalk.com/improv-everywhere-missions-that-caused-scenes/)
+- [national geographic baby peacock](https://lifestyle.allwomenstalk.com/national-geographic-birds-in-the-wild/)
+- [classic magazine covers](https://lifestyle.allwomenstalk.com/unforgettable-magazine-covers-from-days-gone-by/)
 - [robin williams tributes](https://celebs.allwomenstalk.com/touching-tributes-to-robin-williams/)
 - [tgif programming](https://movies.allwomenstalk.com/tgif-thank-goodness-its-full-house/)
 - [ice bucket fails](https://funny.allwomenstalk.com/lets-watch-the-best-ever-ice-bucket-challenge-fails-shall-we/)
-- [robin williams sad movies](https://movies.allwomenstalk.com/most-memorable-characters-played-by-robin-williams/)
-- [improv everywhere](https://funny.allwomenstalk.com/improv-everywhere-missions-that-caused-scenes/)
-- [classic magazine covers](https://lifestyle.allwomenstalk.com/unforgettable-magazine-covers-from-days-gone-by/)
-- [shonda rhimes how to get away](https://movies.allwomenstalk.com/shonda-rhimes-hot-cast-teaches-us-how-to-get-away-with-murder/)
-- [which of celestina's biggest hits speaks to you th...](https://lifestyle.allwomenstalk.com/fresh-harry-potter-news-finally/)
-- [national geographic baby peacock](https://lifestyle.allwomenstalk.com/national-geographic-birds-in-the-wild/)
-- [7 Clean Cartoons That Your 5 Year Old Can Watch .....](https://parenting.allwomenstalk.com/7-clean-cartoons-that-your-5-year-old-can-watch/)
-- [My 7 Favourite Cartoons ...](https://movies.allwomenstalk.com/my-favourite-cartoons/)
+- [7 Clean Cartoons That Your 5 Year Old Can Watch](https://parenting.allwomenstalk.com/7-clean-cartoons-that-your-5-year-old-can-watch/)
+- [My 7 Favourite Cartoons](https://movies.allwomenstalk.com/my-favourite-cartoons/)
 
 ## Site Information
 

@@ -1,24 +1,26 @@
 ---
-title: "7 Movies about British Kings and Queens ..."
-description: "The King’s Speech (2010); The Queen (2006); Mrs. Brown (1997); Elizabeth: the Golden Age (1998); Henry V (1989)"
+title: "7 Movies about British Kings and Queens"
+description: "I love movies about British Kings and Queens. It’s logical really – I’m a Brit and I love history – ergo, it’s a no-brainer."
 url: "https://movies.allwomenstalk.com/movies-about-british-kings-and-queens/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Movies about British Kings and Queens ...
+# 7 Movies about British Kings and Queens
 
 I love movies about British Kings and Queens. It’s logical really – I’m a Brit and I love history – ergo, it’s a no-brainer. Their history also makes for fascinating viewing. With characters from ancient Boudicca (Boadicea), scourge of the Romans, to serial womanizer Henry VII to present Queen Liz II, many stories have been turned into great movies about British Kings and Queens.
 
 ## 1. The King’s Speech (2010)
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 Currently reigning at the top of the list of movies about British Kings and Queens is the 2010 box office hit The King’s Speech. Starring Colin Firth as George VI, the film tells the story of how the King conquered his stammer and helped lead the nation through World War II. Filled to the brim with stellar acting performances from the likes of Helena Bonham-Carter and Geoffrey Rush, you’ll be hard pushed to find a better movie about a British King.
 
 ## 2. The Queen (2006)
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 Dame Helen Mirren’s moment of crowning glory came in 2006 when she donned a grey wig and spectacles to play Elizabeth II in The Queen. The movie deals with the incredible reaction of the public to the death of Princess Diana in 1997, and the aftermath that affected the British Royal family forever. The critics raved about the performance and Mirren won Best Actress at that year’s Academy Awards. She, of course, dedicated the award to Her Majesty!
 
@@ -56,18 +58,18 @@ Drama, intrigue, romance, battles and fabulous costumes – what do you enjoy mo
 
 ## Related Posts
 
-- [popcorn fun facts](https://food.allwomenstalk.com/fun-popcorn-facts-for-your-next-movie-night/)
+- [movies set in south of france](https://movies.allwomenstalk.com/fantastic-films-to-watch-before-visiting-france/)
+- [movies that were surprisingly good](https://movies.allwomenstalk.com/movies-that-were-surprisingly-successful/)
+- [hot man movie](https://funny.allwomenstalk.com/funny-movies-with-hot-actors/)
 - [old long movie names](https://movies.allwomenstalk.com/movies-with-incredibly-long-titles/)
+- [movies about world war 1](https://movies.allwomenstalk.com/movies-about-world-war-i/)
+- [movies where actors really did it](https://movies.allwomenstalk.com/movies-featuring-real-life-related-actors/)
+- [are nick nolte and robert redford friends](https://movies.allwomenstalk.com/robert-redford-movies-that-prove-he-is-a-masterful-actor/)
+- [popcorn fun facts](https://food.allwomenstalk.com/fun-popcorn-facts-for-your-next-movie-night/)
 - [glamorous homes](https://movies.allwomenstalk.com/gorgeous-homes-in-movies-worth-envying/)
 - [movies with one syllable titles](https://movies.allwomenstalk.com/movies-with-one-word-titles/)
-- [movies that were surprisingly good](https://movies.allwomenstalk.com/movies-that-were-surprisingly-successful/)
-- [movies about world war 1](https://movies.allwomenstalk.com/movies-about-world-war-i/)
-- [are nick nolte and robert redford friends](https://movies.allwomenstalk.com/robert-redford-movies-that-prove-he-is-a-masterful-actor/)
-- [movies set in south of france](https://movies.allwomenstalk.com/fantastic-films-to-watch-before-visiting-france/)
-- [hot man movie](https://funny.allwomenstalk.com/funny-movies-with-hot-actors/)
-- [movies where actors really did it](https://movies.allwomenstalk.com/movies-featuring-real-life-related-actors/)
-- [8 Colin Firth Movies I Can't Get Enough of ...](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
-- [8 Classic British Movies ...](https://movies.allwomenstalk.com/classic-british-movies/)
+- [8 Colin Firth Movies I Can't Get Enough of](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
+- [8 Classic British Movies](https://movies.allwomenstalk.com/classic-british-movies/)
 
 ## Site Information
 

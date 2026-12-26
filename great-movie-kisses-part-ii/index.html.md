@@ -1,12 +1,12 @@
 ---
-title: "Great Movie Kisses - Part II ..."
-description: "Chris and Nola, \"Match Point\"; Johnny and Baby, \"Dirty Dancing\"; Harry and Hermione, \"the Deathly Hallows - Part I\"; Katherine and Cecile, \"Cruel Intentions\""
+title: "Great Movie Kisses - Part II"
+description: "So you've seen the first selection of movie kisses (and if not, why not? ^_^)."
 url: "https://movies.allwomenstalk.com/great-movie-kisses-part-ii/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-02-22"
 ---
 
-# Great Movie Kisses \- Part II ...
+# Great Movie Kisses \- Part II
 
 So you've seen the first selection of movie kisses (and if not, why not? ^_^). Let's move on to some more great clinchers that set our hearts all a-flutter.
 
@@ -306,18 +306,18 @@ So my lovelies, that's it. My selection of great movie kisses has come to an end
 
 ## Related Posts
 
-- [lgbt movies romance](https://movies.allwomenstalk.com/lgbt-movies-with-the-best-love-stories-youve-ever-seen/)
-- [food fight film](https://movies.allwomenstalk.com/of-the-best-movie-food-fights-ever/)
-- [anti valentine's day movies](https://movies.allwomenstalk.com/anti-love-movies-for-singles-to-watch-on-valentines-day/)
-- [tim roth game of thrones](https://movies.allwomenstalk.com/calling-all-game-of-thrones-fans-peter-dinklage-movies-you-need-to-see/)
-- [movies everyone needs to see](https://movies.allwomenstalk.com/movies-everyone-should-watch-before-graduation/)
-- [ravenous rotten tomatoes](https://movies.allwomenstalk.com/worst-comic-book-movies-of-all-time/)
-- [films for kids and adults](https://movies.allwomenstalk.com/kids-movies-you-need-to-rewatch-as-an-adult/)
-- [50 first dates movies like](https://movies.allwomenstalk.com/romance-films-that-he-will-like-too/)
 - [movies with confusing endings](https://movies.allwomenstalk.com/movies-ruined-by-uncanny-endings/)
+- [ravenous rotten tomatoes](https://movies.allwomenstalk.com/worst-comic-book-movies-of-all-time/)
+- [anti valentine's day movies](https://movies.allwomenstalk.com/anti-love-movies-for-singles-to-watch-on-valentines-day/)
+- [50 first dates movies like](https://movies.allwomenstalk.com/romance-films-that-he-will-like-too/)
 - [best tv shows you haven't seen](https://movies.allwomenstalk.com/tv-shows-you-shouldve-binge-watched-but-havent-yet/)
-- [10 Romantic Movies of 2011 ...](https://7fun.net/romantic-movies-of-2011/)
-- [New Year Bash Wrap-up: Part 2 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-2/)
+- [food fight film](https://movies.allwomenstalk.com/of-the-best-movie-food-fights-ever/)
+- [tim roth game of thrones](https://movies.allwomenstalk.com/calling-all-game-of-thrones-fans-peter-dinklage-movies-you-need-to-see/)
+- [films for kids and adults](https://movies.allwomenstalk.com/kids-movies-you-need-to-rewatch-as-an-adult/)
+- [movies everyone needs to see](https://movies.allwomenstalk.com/movies-everyone-should-watch-before-graduation/)
+- [lgbt movies romance](https://movies.allwomenstalk.com/lgbt-movies-with-the-best-love-stories-youve-ever-seen/)
+- [10 Romantic Movies of 2011](https://7fun.net/romantic-movies-of-2011/)
+- [New Year Bash Wrap-up: Part 2](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-2/)
 
 ## Site Information
 

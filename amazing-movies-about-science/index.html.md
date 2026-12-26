@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Movies about Science ..."
-description: "Longitude; Creation; A Beautiful Mind; Madame Curie; Jurassic Park"
+title: "7 Amazing Movies about Science"
+description: "The are so many great movies about science - everything from biographies to documentaries."
 url: "https://movies.allwomenstalk.com/amazing-movies-about-science/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Amazing Movies about Science ...
+# 7 Amazing Movies about Science
 
 The are so many great movies about science - everything from biographies to documentaries. It can be fascinating to learn more about how the great inventors and pioneers made the discoveries that we take for granted today. Watch these amazing movies about science for an entertaining introduction to the many aspects of this fascinating topic …
 
@@ -42,18 +42,18 @@ Science isn't as dull as you might think, so check out these movies and some of 
 
 ## Related Posts
 
-- [فيلم بريطاني ملكي](https://movies.allwomenstalk.com/movies-about-british-kings-and-queens/)
-- [old long movie names](https://movies.allwomenstalk.com/movies-with-incredibly-long-titles/)
-- [most famous john wayne movies](https://movies.allwomenstalk.com/john-wayne-movies-everyone-should-see/)
-- [movies about world war 1](https://movies.allwomenstalk.com/movies-about-world-war-i/)
-- [agatha christie best films](https://movies.allwomenstalk.com/movies-based-on-the-novels-of-agatha-christie/)
-- [movies that were surprisingly good](https://movies.allwomenstalk.com/movies-that-were-surprisingly-successful/)
-- [similar movies released same time](https://movies.allwomenstalk.com/pairs-of-similar-movies-released-at-the-same-time/)
 - [movie about fake town](https://movies.allwomenstalk.com/coolest-fictional-cities-in-the-movies/)
-- [hot man movie](https://funny.allwomenstalk.com/funny-movies-with-hot-actors/)
+- [similar movies released same time](https://movies.allwomenstalk.com/pairs-of-similar-movies-released-at-the-same-time/)
+- [most famous john wayne movies](https://movies.allwomenstalk.com/john-wayne-movies-everyone-should-see/)
+- [agatha christie best films](https://movies.allwomenstalk.com/movies-based-on-the-novels-of-agatha-christie/)
+- [فيلم بريطاني ملكي](https://movies.allwomenstalk.com/movies-about-british-kings-and-queens/)
 - [movies set in south of france](https://movies.allwomenstalk.com/fantastic-films-to-watch-before-visiting-france/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [movies that were surprisingly good](https://movies.allwomenstalk.com/movies-that-were-surprisingly-successful/)
+- [hot man movie](https://funny.allwomenstalk.com/funny-movies-with-hot-actors/)
+- [old long movie names](https://movies.allwomenstalk.com/movies-with-incredibly-long-titles/)
+- [movies about world war 1](https://movies.allwomenstalk.com/movies-about-world-war-i/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

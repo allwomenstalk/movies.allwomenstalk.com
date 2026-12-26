@@ -1,12 +1,12 @@
 ---
-title: "7 Exciting Shows to Watch on Netflix ..."
-description: "The Vampire Diaries; Doctor Who; Sherlock; Lost; Drop Dead Diva"
+title: "7 Exciting Shows to Watch on Netflix"
+description: "If you're a TV buff looking for shows to watch, check out guest contributor Audrey Chaffin's exciting list!"
 url: "https://movies.allwomenstalk.com/exciting-shows-to-watch-on-netflix/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Exciting Shows to Watch on Netflix ...
+# 7 Exciting Shows to Watch on Netflix
 
 If you're a TV buff looking for shows to watch, check out guest contributor Audrey Chaffin's exciting list!
 
@@ -56,18 +56,18 @@ Hopefully this article has helped you discover shows that will keep you on the e
 
 ## Related Posts
 
-- [fairy tale movies to watch](https://movies.allwomenstalk.com/upcoming-fairy-tale-movies-to-look-forward-to/)
-- [life is beautiful joshua](https://movies.allwomenstalk.com/great-moments-from-the-award-winning-film-life-is-beautiful/)
-- [best of tyler perry movies](https://movies.allwomenstalk.com/tyler-perry-movies-that-teach-us-valuable-lessons/)
-- [comedy specials netflix](https://funny.allwomenstalk.com/hilarious-stand-up-specials-available-on-netflix/)
-- [movies starring drew barrymore](https://movies.allwomenstalk.com/amazing-films-featuring-drew-barrymore-that-youre-gonna-love/)
-- [harrison ford romantic movies](https://movies.allwomenstalk.com/harrison-ford-movies-to-rent-for-a-great-movie-night/)
 - [movies with heart](https://movies.allwomenstalk.com/tragic-movies-that-will-break-your-heart/)
+- [harrison ford romantic movies](https://movies.allwomenstalk.com/harrison-ford-movies-to-rent-for-a-great-movie-night/)
+- [fairy tale movies to watch](https://movies.allwomenstalk.com/upcoming-fairy-tale-movies-to-look-forward-to/)
+- [best of tyler perry movies](https://movies.allwomenstalk.com/tyler-perry-movies-that-teach-us-valuable-lessons/)
+- [movies starring drew barrymore](https://movies.allwomenstalk.com/amazing-films-featuring-drew-barrymore-that-youre-gonna-love/)
 - [what movies is anne hathaway in](https://movies.allwomenstalk.com/great-anne-hathaway-movies-that-i-enjoyed/)
-- [movie related to psychology](https://movies.allwomenstalk.com/psychology-related-films-that-i-recommend/)
+- [life is beautiful joshua](https://movies.allwomenstalk.com/great-moments-from-the-award-winning-film-life-is-beautiful/)
 - [movies about female friendship](https://movies.allwomenstalk.com/movies-about-friendship-to-watch-with-your-girls/)
-- [7 Best Shows on TV Right Now ...](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
-- [7 TV Shows That Everyone Should Be Watching ...](https://movies.allwomenstalk.com/tv-shows-that-everyone-should-be-watching/)
+- [comedy specials netflix](https://funny.allwomenstalk.com/hilarious-stand-up-specials-available-on-netflix/)
+- [movie related to psychology](https://movies.allwomenstalk.com/psychology-related-films-that-i-recommend/)
+- [7 Best Shows on TV Right Now](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
+- [7 TV Shows That Everyone Should Be Watching](https://movies.allwomenstalk.com/tv-shows-that-everyone-should-be-watching/)
 
 ## Site Information
 

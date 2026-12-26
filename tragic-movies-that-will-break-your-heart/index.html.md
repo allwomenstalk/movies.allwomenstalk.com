@@ -1,12 +1,12 @@
 ---
-title: "7 Tragic Movies That Will Break Your Heart ..."
-description: "Seven Pounds; Titanic; The Notebook; Armageddon; The Boy in the Striped Pyjamas"
+title: "7 Tragic Movies That Will Break Your Heart"
+description: "I’ve never really understood why I am attracted to tragic movies."
 url: "https://movies.allwomenstalk.com/tragic-movies-that-will-break-your-heart/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Tragic Movies That Will Break Your Heart ...
+# 7 Tragic Movies That Will Break Your Heart
 
 I’ve never really understood why I am attracted to tragic movies. They always make me cry, and I sit through each one of them knowing what the ending is, but wishing for it to be different anyway. I guess that is what makes tragic movies a bit cathartic. It lets us release those pent up emotions that are bubbling away inside us. If you’re ready to bawl like a maniac, I have some great suggestions.
 
@@ -42,18 +42,18 @@ So those are my tragic movie recommendations! Sometimes it is nice to just sit d
 
 ## Related Posts
 
-- [movies starring drew barrymore](https://movies.allwomenstalk.com/amazing-films-featuring-drew-barrymore-that-youre-gonna-love/)
-- [best of tyler perry movies](https://movies.allwomenstalk.com/tyler-perry-movies-that-teach-us-valuable-lessons/)
-- [fairy tale movies to watch](https://movies.allwomenstalk.com/upcoming-fairy-tale-movies-to-look-forward-to/)
 - [harrison ford romantic movies](https://movies.allwomenstalk.com/harrison-ford-movies-to-rent-for-a-great-movie-night/)
-- [lights out like movies](https://movies.allwomenstalk.com/scary-movies-that-will-have-you-turning-on-the-lights/)
-- [movies about female friendship](https://movies.allwomenstalk.com/movies-about-friendship-to-watch-with-your-girls/)
+- [fairy tale movies to watch](https://movies.allwomenstalk.com/upcoming-fairy-tale-movies-to-look-forward-to/)
+- [best of tyler perry movies](https://movies.allwomenstalk.com/tyler-perry-movies-that-teach-us-valuable-lessons/)
+- [movies starring drew barrymore](https://movies.allwomenstalk.com/amazing-films-featuring-drew-barrymore-that-youre-gonna-love/)
 - [what movies is anne hathaway in](https://movies.allwomenstalk.com/great-anne-hathaway-movies-that-i-enjoyed/)
 - [life is beautiful joshua](https://movies.allwomenstalk.com/great-moments-from-the-award-winning-film-life-is-beautiful/)
+- [movies about female friendship](https://movies.allwomenstalk.com/movies-about-friendship-to-watch-with-your-girls/)
 - [comedy specials netflix](https://funny.allwomenstalk.com/hilarious-stand-up-specials-available-on-netflix/)
 - [movie related to psychology](https://movies.allwomenstalk.com/psychology-related-films-that-i-recommend/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
-- [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [lights out like movies](https://movies.allwomenstalk.com/scary-movies-that-will-have-you-turning-on-the-lights/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [7 War Movies That You Can't Miss](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 
 ## Site Information
 

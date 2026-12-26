@@ -1,12 +1,12 @@
 ---
-title: "9 Entertaining but Eclectic TV Series for Your Next Binge Watch ..."
-description: "Orange is the New Black; Dexter; House of Cards; Sons of Anarchy; Downton Abbey"
+title: "9 Entertaining but Eclectic TV Series for Your Next Binge Watch"
+description: "Given that binge watching has become increasingly popular and given that much of the United States, at least, is getting shut down once a week due to…"
 url: "https://movies.allwomenstalk.com/entertaining-but-eclectic-tv-series-for-your-next-binge-watch/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Entertaining but Eclectic TV Series for Your Next Binge Watch ...
+# 9 Entertaining but Eclectic TV Series for Your Next Binge Watch
 
 Given that binge watching has become increasingly popular and given that much of the United States, at least, is getting shut down once a week due to snow-calypse 2014, a lot of you may be looking for a few new TV series to binge watch. Allow me to help you, because living in the wilds of Massachusetts in winter has given me ever so much time to do some hands on research. You shouldn't binge watch too often, of course, because watching too much TV at a stretch will, at the very least, make your butt feel numb, but when you're snowed in, sick, or simply tired of the cold, you can absolutely indulge in a veg session. Just start with one or two of these TV series to binge watch – some old, some new, all awesome.
 
@@ -68,18 +68,18 @@ Binge watching has its place, especially when you just need to lose yourself for
 
 ## Related Posts
 
+- [kids dog cartoons](https://movies.allwomenstalk.com/tolerable-kids-cartoons-to-dvr-right-now/)
+- [funny frozen](https://funny.allwomenstalk.com/funny-videos-inspired-by-disneys-frozen/)
+- [what movie is playing on syfy right now](https://movies.allwomenstalk.com/syfy-shows-you-need-to-be-watching/)
+- [steve buscemi makeup](https://movies.allwomenstalk.com/career-defining-steve-buscemi-perfomances/)
 - [good things to watch on yourube](https://lifestyle.allwomenstalk.com/must-watch-youtube-videos-for-when-youre-bored/)
 - [why did topanga break up with cory](https://movies.allwomenstalk.com/ways-cory-and-topanga-ruined-real-life-for-us/)
-- [watch truly strange](https://fitness.allwomenstalk.com/strange-olympic-sports-that-are-actually-fun-to-watch/)
-- [steve buscemi makeup](https://movies.allwomenstalk.com/career-defining-steve-buscemi-perfomances/)
 - [promise phan](https://makeup.allwomenstalk.com/disney-makeup-transformations-that-are-simply-amazing/)
+- [watch truly strange](https://fitness.allwomenstalk.com/strange-olympic-sports-that-are-actually-fun-to-watch/)
 - [best fantasy shows on tv](https://movies.allwomenstalk.com/great-fantasy-shows-for-young-adults/)
-- [what movie is playing on syfy right now](https://movies.allwomenstalk.com/syfy-shows-you-need-to-be-watching/)
-- [funny frozen](https://funny.allwomenstalk.com/funny-videos-inspired-by-disneys-frozen/)
-- [kids dog cartoons](https://movies.allwomenstalk.com/tolerable-kids-cartoons-to-dvr-right-now/)
 - [top 10 buffy episodes](https://movies.allwomenstalk.com/best-episodes-of-buffy-the-vampire-slayer-that-youve-got-to-see/)
-- [8 Best TV Shows of All Time ...](https://7fun.net/8-best-tv-shows-of-all-time/)
-- [Top 9 Shows from the 90's ...](https://lifestyle.allwomenstalk.com/top-shows-from-the-90s/)
+- [8 Best TV Shows of All Time](https://7fun.net/8-best-tv-shows-of-all-time/)
+- [Top 9 Shows from the 90's](https://lifestyle.allwomenstalk.com/top-shows-from-the-90s/)
 
 ## Site Information
 

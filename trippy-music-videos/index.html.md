@@ -1,12 +1,12 @@
 ---
-title: "7 Trippy Music Videos ..."
-description: "First of the Year (Equinox) by Skrillex; Around the World by Daft Punk; Fjögur Píanó by Sigur Ros; Flying Lotus by MmmHmm; Time to Pretend by MGMT"
+title: "7 Trippy Music Videos"
+description: "What makes trippy music videos so unique are the visuals that make them stand apart from other music videos."
 url: "https://movies.allwomenstalk.com/trippy-music-videos/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 7 Trippy Music Videos ...
+# 7 Trippy Music Videos
 
 What makes trippy music videos so unique are the visuals that make them stand apart from other music videos. Some have an underlying message and some are just pure shenanigans. Either way, here are some of the trippy music videos I have seen. Enjoy and maybe you will be just as confused as I was after watching these.
 
@@ -43,17 +43,17 @@ Trippy music videos are not for everyone. But if you are ever in the mood to sit
 ## Related Posts
 
 - [road trip summer songs](https://travel.allwomenstalk.com/travel-songs-for-your-summer-playlist/)
-- [famous musician couples](https://music.allwomenstalk.com/musical-power-couples/)
 - [songs for teenage](https://lifestyle.allwomenstalk.com/classic-rock-songs-that-every-teen-should-know/)
-- [fun songs to dance](https://lifestyle.allwomenstalk.com/fun-songs-to-dance-to/)
 - [songs to bang to](https://love.allwomenstalk.com/worst-songs-to-have-sex-to/)
 - [songs with around in the title](https://travel.allwomenstalk.com/songs-with-countries-in-the-title/)
 - [love song 2013](https://love.allwomenstalk.com/love-songs-to-listen-to-for/)
-- [best edm all time](https://music.allwomenstalk.com/best-edm-songs/)
+- [fun songs to dance](https://lifestyle.allwomenstalk.com/fun-songs-to-dance-to/)
 - [best country road trip songs](https://lifestyle.allwomenstalk.com/best-road-trip-songs/)
+- [best edm all time](https://music.allwomenstalk.com/best-edm-songs/)
+- [famous musician couples](https://music.allwomenstalk.com/musical-power-couples/)
 - [best songs to wake up in the morning](https://music.allwomenstalk.com/songs-for-your-wake-up-playlist/)
-- [7 Interesting YouTube Channels ...](https://7fun.net/interesting-youtube-channels/)
-- [7 Music Videos You Will Love ...](https://lifestyle.allwomenstalk.com/music-videos-you-will-love/)
+- [7 Interesting YouTube Channels](https://7fun.net/interesting-youtube-channels/)
+- [7 Music Videos You Will Love](https://lifestyle.allwomenstalk.com/music-videos-you-will-love/)
 
 ## Site Information
 

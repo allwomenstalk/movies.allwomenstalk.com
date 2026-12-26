@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Characters Voiced by Seth MarFarlane ..."
-description: "Peter Griffin; Ted; Stewie Griffin; Brian Griffin; Quagmire"
+title: "7 Awesome Characters Voiced by Seth MarFarlane"
+description: "If you are a fan of Family Guy, American Dad or the Cleveland Show, you are probably already familiar with characters voiced by Seth MacFarlane."
 url: "https://movies.allwomenstalk.com/awesome-characters-voiced-by-seth-marfarlane/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 7 Awesome Characters Voiced by Seth MarFarlane ...
+# 7 Awesome Characters Voiced by Seth MarFarlane
 
 If you are a fan of Family Guy, American Dad or the Cleveland Show, you are probably already familiar with characters voiced by Seth MacFarlane. He has voiced various characters on these shows, as he is the creator of Family Guy and co-creator of the other two. What blows me out of the water is the amount of talent he has, to bring such depth and uniqueness to each character. He is just one person, but it is as if he has several characters living within him. Let’s take a look at these memorable characters voiced by Seth MacFarlane.
 
@@ -52,18 +52,18 @@ I am still very impressed with Seth MacFarlane and his ability to create such di
 
 ## Related Posts
 
+- [doggett orange is the new black](https://movies.allwomenstalk.com/amazing-orange-is-the-new-black-characters/)
 - [victorian house in england](https://lifestyle.allwomenstalk.com/dangerous-things-in-homes-of-victorian-england/)
+- [tribe in rainforest](https://travel.allwomenstalk.com/tribes-of-the-rainforest/)
 - [sitcoms from the 1990s](https://movies.allwomenstalk.com/90s-sitcoms-we-need-to-see-make-a-revival/)
-- [friends rolling stone cover](https://movies.allwomenstalk.com/best-90s-shows-that-i-miss-dearly/)
 - [sarah hughes skater wedding](https://celebs.allwomenstalk.com/great-olympic-ice-skaters-from-past-olympics/)
 - [wales myths and legends](https://lifestyle.allwomenstalk.com/welsh-myths-and-legends-to-rival-hollywood/)
-- [doggett orange is the new black](https://movies.allwomenstalk.com/amazing-orange-is-the-new-black-characters/)
-- [tribe in rainforest](https://travel.allwomenstalk.com/tribes-of-the-rainforest/)
-- [most famous black scientists](https://lifestyle.allwomenstalk.com/brilliant-black-scientists-to-celebrate/)
-- [asiantv only for love](https://movies.allwomenstalk.com/great-asian-tv-shows-you-should-be-watching/)
 - [american stereotypes in europe](https://travel.allwomenstalk.com/stereotypes-of-americans-held-by-other-countries/)
-- [8 of My Favourite Movie Characters ...](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
-- [7 of My Favorite Celebrities ...](https://celebs.allwomenstalk.com/7-of-my-favorite-celebrities/)
+- [friends rolling stone cover](https://movies.allwomenstalk.com/best-90s-shows-that-i-miss-dearly/)
+- [asiantv only for love](https://movies.allwomenstalk.com/great-asian-tv-shows-you-should-be-watching/)
+- [most famous black scientists](https://lifestyle.allwomenstalk.com/brilliant-black-scientists-to-celebrate/)
+- [8 of My Favourite Movie Characters](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
+- [7 of My Favorite Celebrities](https://celebs.allwomenstalk.com/7-of-my-favorite-celebrities/)
 
 ## Site Information
 

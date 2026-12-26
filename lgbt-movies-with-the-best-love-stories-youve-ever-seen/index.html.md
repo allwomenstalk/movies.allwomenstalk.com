@@ -1,12 +1,12 @@
 ---
-title: "7 LGBT Movies with the Best Love Stories You've Ever Seen ..."
-description: "Blue is the Warmest Color; Brokeback Mountain; Weekend; The Birdcage; Hedwig and the Angry Inch"
+title: "7 LGBT Movies with the Best Love Stories You've Ever Seen"
+description: "Love is love, which is why there are some amazing LGBT movies that are just as touching as any films containing straight couples."
 url: "https://movies.allwomenstalk.com/lgbt-movies-with-the-best-love-stories-youve-ever-seen/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-06-09"
 ---
 
-# 7 LGBT Movies with the Best Love Stories You've Ever Seen ...
+# 7 LGBT Movies with the Best Love Stories You've Ever Seen
 
 Love is love, which is why there are some amazing LGBT movies that are just as touching as any films containing straight couples. After all, it doesn't matter what gender is involved, as long as love is involved. However, for some reason, LGBT films don't seem to get as much fame as they deserve. Here are some LGBT movies with the best love stories you've ever seen that you need to watch as soon as you can:
 
@@ -43,17 +43,17 @@ There are some pretty amazing LGBT love stories out there that should get far mo
 ## Related Posts
 
 - [movie theaters in eureka](https://travel.allwomenstalk.com/you-will-not-believe-how-old-these-movie-theaters-are/)
-- [films for sleepovers](https://movies.allwomenstalk.com/so-bad-that-theyre-good-awful-movies-to-enjoy-at-your-next-sleepover/)
 - [films like house bunny](https://movies.allwomenstalk.com/amazing-movies-to-watch-if-you-loved-mean-girls/)
-- [last line of gone with the wind movie](https://movies.allwomenstalk.com/the-end-best-last-lines-in-the-movies/)
-- [top 50 highest-grossing movies in the world](https://movies.allwomenstalk.com/the-highest-grossing-movies-of-all-time/)
-- [jim carrey martial arts](https://movies.allwomenstalk.com/kick-ass-martial-arts-movies/)
-- [taboo 1979 movie](https://movies.allwomenstalk.com/hottest-and-trendiest-movies-that-broke-sexual-taboos/)
 - [disney jokes funny](https://funny.allwomenstalk.com/disney-jokes-about-all-your-favorite-films/)
 - [saddest rom coms](https://movies.allwomenstalk.com/need-a-good-cry-romcoms-youll-need-tissues-to-get-through/)
+- [taboo 1979 movie](https://movies.allwomenstalk.com/hottest-and-trendiest-movies-that-broke-sexual-taboos/)
+- [top 50 highest-grossing movies in the world](https://movies.allwomenstalk.com/the-highest-grossing-movies-of-all-time/)
 - [princesses in movies](https://movies.allwomenstalk.com/grab-a-bucket-of-popcorn-and-your-bucketlist-9-princess-movies-to-see-before-you-die/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [9 Inspiring LGBT Films ...](https://movies.allwomenstalk.com/inspiring-lgbt-films/)
+- [films for sleepovers](https://movies.allwomenstalk.com/so-bad-that-theyre-good-awful-movies-to-enjoy-at-your-next-sleepover/)
+- [last line of gone with the wind movie](https://movies.allwomenstalk.com/the-end-best-last-lines-in-the-movies/)
+- [jim carrey martial arts](https://movies.allwomenstalk.com/kick-ass-martial-arts-movies/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [9 Inspiring LGBT Films](https://movies.allwomenstalk.com/inspiring-lgbt-films/)
 
 ## Site Information
 

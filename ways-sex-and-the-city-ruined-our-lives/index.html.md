@@ -1,12 +1,12 @@
 ---
-title: "7 Ways Sex and the City Ruined Our Lives ..."
-description: "Designer Everything; Rent Control; Bra Optional; Bank of Charlotte; Luxury Galore"
+title: "7 Ways Sex and the City Ruined Our Lives"
+description: "SATC mania might be over but have you ever thought about the Sex and the City influence on our lives?"
 url: "https://movies.allwomenstalk.com/ways-sex-and-the-city-ruined-our-lives/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-29"
 ---
 
-# 7 Ways Sex and the City Ruined Our Lives ...
+# 7 Ways Sex and the City Ruined Our Lives
 
 SATC mania might be over but have you ever thought about the Sex and the City influence on our lives? As much as I adored the fab four of Manhattan in their heyday, I can’t help but think that the show did us a disfavor by leading us to believe certain things about New York, life as a single woman and so on. Still don’t believe me? Keep reading this list to see if our beloved girls or Candice Bushnell and Darren Star mislead us about life!
 
@@ -44,18 +44,18 @@ Top Photo Source:
 
 ## Related Posts
 
-- [gemini man scorpio woman](https://love.allwomenstalk.com/enchanting-sex-tips-for-a-gemini/)
-- [7 Surprisingly Common Sex Injuries ...](https://love.allwomenstalk.com/surprisingly-common-sex-injuries/)
+- [my wife makes excuses not to sleep with me](https://love.allwomenstalk.com/excuses-not-to-have-sex-you-can-pull-when-you-are-not-in-the-mood/)
+- [weird surveys](https://health.allwomenstalk.com/weird-things-we-learnt-from-sex-surveys-this-year/)
+- [soymonks life](https://food.allwomenstalk.com/worst-foods-for-your-sex-life/)
+- [7 Surprisingly Common Sex Injuries](https://love.allwomenstalk.com/surprisingly-common-sex-injuries/)
+- [why do people have one night stands](https://love.allwomenstalk.com/pros-cons-of-one-night-stands/)
+- [elbow kisses](https://love.allwomenstalk.com/erogenous-zones-to-explore/)
 - [i want to make it clear](https://love.allwomenstalk.com/ways-to-make-clear-you-just-want-sex/)
 - [how freaky are cancers](https://love.allwomenstalk.com/awesome-sex-tips-for-a-cancer/)
-- [elbow kisses](https://love.allwomenstalk.com/erogenous-zones-to-explore/)
-- [weird surveys](https://health.allwomenstalk.com/weird-things-we-learnt-from-sex-surveys-this-year/)
-- [why do people have one night stands](https://love.allwomenstalk.com/pros-cons-of-one-night-stands/)
-- [my wife makes excuses not to sleep with me](https://love.allwomenstalk.com/excuses-not-to-have-sex-you-can-pull-when-you-are-not-in-the-mood/)
 - [are sagittarius good in bed](https://love.allwomenstalk.com/beautiful-sex-tips-for-a-sagittarius/)
-- [soymonks life](https://food.allwomenstalk.com/worst-foods-for-your-sex-life/)
-- [8 of the Worst Reasons to Get Pregnant ...](https://parenting.allwomenstalk.com/8-of-the-worst-reasons-to-get-pregnant/)
-- [7 Reasons to Not Get Married ...](https://love.allwomenstalk.com/reasons-to-not-get-married/)
+- [gemini man scorpio woman](https://love.allwomenstalk.com/enchanting-sex-tips-for-a-gemini/)
+- [8 of the Worst Reasons to Get Pregnant](https://parenting.allwomenstalk.com/8-of-the-worst-reasons-to-get-pregnant/)
+- [7 Reasons to Not Get Married](https://love.allwomenstalk.com/reasons-to-not-get-married/)
 
 ## Site Information
 

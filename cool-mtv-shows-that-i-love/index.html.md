@@ -1,12 +1,12 @@
 ---
-title: "8 Cool MTV Shows That I Love ..."
-description: "Catfish; Jersey Shore; True Life; Teen Mom/Teen Mom 2; TRL"
+title: "8 Cool MTV Shows That I Love"
+description: "Even before there were shows like Catfish and Teen Mom, there were tons of different cool MTV shows that I absolutely loved."
 url: "https://movies.allwomenstalk.com/cool-mtv-shows-that-i-love/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Cool MTV Shows That I Love ...
+# 8 Cool MTV Shows That I Love
 
 Even before there were shows like Catfish and Teen Mom, there were tons of different cool MTV shows that I absolutely loved. This list of cool MTV shows that I love encompasses the past, the present and everything in between! So, whether you miss the old MTV shows or you are looking forward to the new ones, take a look at all of the MTV shows that I totally love
 
@@ -46,18 +46,18 @@ So, while MTV has changed over the years, there is no way they can take these co
 
 ## Related Posts
 
-- [why is minkus not in season 2](https://movies.allwomenstalk.com/tv-characters-that-disappeared-without-explination/)
-- [saturday night live stuart smalley](https://movies.allwomenstalk.com/priceless-snl-sketches/)
-- [bill murray funniest movies](https://movies.allwomenstalk.com/brilliant-bill-murray-characters/)
 - [was tvs best partners](https://movies.allwomenstalk.com/of-the-best-partners-on-tv/)
 - [best unexpected kisses](https://movies.allwomenstalk.com/best-tv-show-first-kisses/)
-- [loreal paris riche stylo smoldering](https://movies.allwomenstalk.com/worst-series-finales/)
 - [rugs to riches stories](https://celebs.allwomenstalk.com/rags-to-riches-stories/)
 - [classic 7tv](https://movies.allwomenstalk.com/tv-shows-made-from-comic-books/)
 - [minnie mouse high heels](https://shoes.allwomenstalk.com/pretty-disney-pumps/)
 - [denny ducette](https://movies.allwomenstalk.com/tv-moments-that-made-me-cry-like-a-baby/)
-- [8 Best TV Shows of All Time ...](https://7fun.net/8-best-tv-shows-of-all-time/)
-- [7 TV Shows That I Miss Dearly ...](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
+- [why is minkus not in season 2](https://movies.allwomenstalk.com/tv-characters-that-disappeared-without-explination/)
+- [saturday night live stuart smalley](https://movies.allwomenstalk.com/priceless-snl-sketches/)
+- [bill murray funniest movies](https://movies.allwomenstalk.com/brilliant-bill-murray-characters/)
+- [loreal paris riche stylo smoldering](https://movies.allwomenstalk.com/worst-series-finales/)
+- [8 Best TV Shows of All Time](https://7fun.net/8-best-tv-shows-of-all-time/)
+- [7 TV Shows That I Miss Dearly](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
 
 ## Site Information
 

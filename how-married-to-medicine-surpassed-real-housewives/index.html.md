@@ -1,12 +1,12 @@
 ---
-title: "How Married to Medicine Surpassed Real Housewives ..."
-description: "As I was watching the Real Housewives of New York reunion, I felt confused and a little irritated. One of my all time favorite reality shows was actually…"
+title: "How Married to Medicine Surpassed Real Housewives"
+description: "As I was watching the Real Housewives of New York reunion, I felt confused and a little irritated."
 url: "https://movies.allwomenstalk.com/how-married-to-medicine-surpassed-real-housewives/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
-# How Married to Medicine Surpassed Real Housewives ...
+# How Married to Medicine Surpassed Real Housewives
 
 As I was watching the Real Housewives of New York reunion, I felt confused and a little irritated. One of my all time favorite reality shows was actually starting to bore me when just a few weeks ago I would look forward to a new episode on Wednesday night. What changed? Married to Medicine changed the way that I view the Real Housewives series.
 
@@ -20,18 +20,18 @@ Just to conclude my thoughts, I will still watch select Real Housewives cities b
 
 ## Related Posts
 
-- [mysterious love facts](https://love.allwomenstalk.com/love-moves-in-mysterious-ways/)
-- [allwomentalk](https://allwomenstalk.com/legacy-of-lost-laundry-socks/)
-- [luke perry 90s](https://celebs.allwomenstalk.com/a-goodbye-message-to-dylan-mckay-luke-perry/)
-- [game of thrones arts](https://movies.allwomenstalk.com/game-of-thrones-art/)
-- [The Morning after ...](https://allwomenstalk.com/the-morning-after-in-my-bag/)
-- [michael jackson problems](https://celebs.allwomenstalk.com/the-michael-jackson-problem/)
-- [Blogdorf Goodman 101 ...](https://allwomenstalk.com/blogdorf-goodman-101/)
 - [sayings for kindness rocks](https://diy.allwomenstalk.com/origin-of-the-kindness-rocks-project/)
+- [michael jackson problems](https://celebs.allwomenstalk.com/the-michael-jackson-problem/)
+- [luke perry 90s](https://celebs.allwomenstalk.com/a-goodbye-message-to-dylan-mckay-luke-perry/)
+- [mysterious love facts](https://love.allwomenstalk.com/love-moves-in-mysterious-ways/)
 - [60s spider-man memes](https://funny.allwomenstalk.com/spiderman-memes/)
-- [If Only Liberace Could Have Been Here ...](https://allwomenstalk.com/if-only-liberace-could-have-been-here/)
-- [Kyle Richards Not Sure about Being a Housewife…](https://celebs.allwomenstalk.com/kyle-richards-not-sure-about-being-a-housewife/)
-- [The Exes ...](https://allwomenstalk.com/the-exes/)
+- [game of thrones arts](https://movies.allwomenstalk.com/game-of-thrones-art/)
+- [allwomentalk](https://allwomenstalk.com/legacy-of-lost-laundry-socks/)
+- [If Only Liberace Could Have Been Here](https://allwomenstalk.com/if-only-liberace-could-have-been-here/)
+- [Blogdorf Goodman 101](https://allwomenstalk.com/blogdorf-goodman-101/)
+- [The Morning after](https://allwomenstalk.com/the-morning-after-in-my-bag/)
+- [Kyle Richards Not Sure about Being a Housewife](https://celebs.allwomenstalk.com/kyle-richards-not-sure-about-being-a-housewife/)
+- [The Exes](https://allwomenstalk.com/the-exes/)
 
 ## Site Information
 

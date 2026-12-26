@@ -1,12 +1,12 @@
 ---
-title: "Terrifying Movies Where the Killers Aren't Human ..."
-description: "Jaws; Snakes on a Plane; The Birds; Piranha; Deep Blue Sea"
+title: "Terrifying Movies Where the Killers Aren't Human"
+description: "I love a good horror movie with a menacing killer or two on the loose, wreaking havoc wherever they go, and there are some terrifying movies where the…"
 url: "https://movies.allwomenstalk.com/terrifying-movies-where-the-killers-arent-human/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2025-05-23"
 ---
 
-# Terrifying Movies Where the Killers Aren't Human ...
+# Terrifying Movies Where the Killers Aren't Human
 
 I love a good horror movie with a menacing killer or two on the loose, wreaking havoc wherever they go, and there are some terrifying movies where the killers aren't human that you're sure to love. For some reason, the human mind loves to be terrified and there are films that promise thrills and spills galore with a little gore thrown in for good measure. From B movies in the 1950s with strange blob-like creatures to life-threatening leviathans, the movie industry has cashed in from the outset on our fears of all creatures great and without empathy. Here are my favorite terrifying movies where the killers have a pulse but not necessarily two legs!
 
@@ -42,18 +42,18 @@ These are my favorite movies where the killers aren't human, which are yours?
 
 ## Related Posts
 
-- [musicals based on films](https://movies.allwomenstalk.com/movies-that-turned-into-musicals/)
 - [shindlers list movie](https://movies.allwomenstalk.com/greatest-movie-scenes-the-world-will-never-tire-of/)
 - [the best movie musicals](https://movies.allwomenstalk.com/best-movie-musicals-to-boost-your-mood/)
 - [film depardieu](https://movies.allwomenstalk.com/gerard-depardieu-movies-to-make-you-go-oh-la-la/)
-- [marilyn monroe movies about](https://movies.allwomenstalk.com/marilyn-monroe-movies-that-you-must-see/)
-- [movies with heart](https://movies.allwomenstalk.com/tragic-movies-that-will-break-your-heart/)
-- [the originals fmovies](https://movies.allwomenstalk.com/movie-remakes-that-absolutely-overshadowed-the-originals/)
-- [harrison ford romantic movies](https://movies.allwomenstalk.com/harrison-ford-movies-to-rent-for-a-great-movie-night/)
 - [seven cringe movie](https://movies.allwomenstalk.com/of-the-worst-movies-of-that-will-make-you-cringe/)
+- [marilyn monroe movies about](https://movies.allwomenstalk.com/marilyn-monroe-movies-that-you-must-see/)
+- [musicals based on films](https://movies.allwomenstalk.com/movies-that-turned-into-musicals/)
+- [the originals fmovies](https://movies.allwomenstalk.com/movie-remakes-that-absolutely-overshadowed-the-originals/)
 - [drop dead diva netflix](https://movies.allwomenstalk.com/exciting-shows-to-watch-on-netflix/)
-- [5 Amazing Vampires from Movies ...](https://twilight.allwomenstalk.com/5-amazing-vampires-from-movies/)
-- [5 Scary Movies ...](https://twilight.allwomenstalk.com/5-scary-movies/)
+- [movies with heart](https://movies.allwomenstalk.com/tragic-movies-that-will-break-your-heart/)
+- [harrison ford romantic movies](https://movies.allwomenstalk.com/harrison-ford-movies-to-rent-for-a-great-movie-night/)
+- [5 Amazing Vampires from Movies](https://twilight.allwomenstalk.com/5-amazing-vampires-from-movies/)
+- [5 Scary Movies](https://twilight.allwomenstalk.com/5-scary-movies/)
 
 ## Site Information
 

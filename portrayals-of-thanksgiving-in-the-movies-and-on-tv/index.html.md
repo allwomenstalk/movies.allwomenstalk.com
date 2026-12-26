@@ -1,12 +1,12 @@
 ---
-title: "7 Portrayals of Thanksgiving in the Movies and on TV ..."
-description: "A Family Thanksgiving; The Holiday Engagement; Every Friends Thanksgiving, Ever; A Charlie Brown Thanksgiving; The Blind Side"
+title: "7 Portrayals of Thanksgiving in the Movies and on TV"
+description: "I’m a huge fan of movies about big, dysfunctional families, so of course I love watching Thanksgiving in the movies."
 url: "https://movies.allwomenstalk.com/portrayals-of-thanksgiving-in-the-movies-and-on-tv/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-11-12"
 ---
 
-# 7 Portrayals of Thanksgiving in the Movies and on TV ...
+# 7 Portrayals of Thanksgiving in the Movies and on TV
 
 I’m a huge fan of movies about big, dysfunctional families, so of course I love watching Thanksgiving in the movies. Thanksgiving is all about spending time with your big, dysfunctional family, so it’s always fun to watch it in the movies! Whether you’re looking for a romantic comedy or something a little darker, you’ll find something on this list of portrayals of Thanksgiving in the movies you’ll love to watch during this holiday season!
 
@@ -42,18 +42,18 @@ What’s your favorite movie about Thanksgiving? Give me some suggestions in the
 
 ## Related Posts
 
-- [The "Jurassic World" Trailer is Everything You Cou...](https://movies.allwomenstalk.com/the-jurassic-world-trailer-is-everything-you-couldve-hoped-for/)
-- [Stand up for Human Rights Day! ...](https://lifestyle.allwomenstalk.com/stand-up-for-human-rights-day/)
+- [The "Jurassic World" Trailer is Everything You Could've Hoped for](https://movies.allwomenstalk.com/the-jurassic-world-trailer-is-everything-you-couldve-hoped-for/)
+- [The Amazing Spider-Dad Surprises His Sick Son in Heart-Warming Video](https://inspiration.allwomenstalk.com/the-amazing-spiderdad-surprises-his-sick-son-in-heart-warming-video/)
 - [loreal paris maximalist eyeshadow blinged and](https://wedding.allwomenstalk.com/aw-these-ring-cam-proposals-will-give-you-major-feels/)
-- [The Force Has Been Awakened in New Star Wars Trail...](https://movies.allwomenstalk.com/the-force-has-been-awakened-in-new-star-wars-trailer/)
+- [Stand up for Human Rights Day!](https://lifestyle.allwomenstalk.com/stand-up-for-human-rights-day/)
+- [The Force Has Been Awakened in New Star Wars Trailer](https://movies.allwomenstalk.com/the-force-has-been-awakened-in-new-star-wars-trailer/)
 - [unknowns tv series](https://movies.allwomenstalk.com/great-unknown-tv-series-to-watch-this-winter/)
-- [The Amazing Spider-Dad Surprises His Sick Son in H...](https://inspiration.allwomenstalk.com/the-amazing-spiderdad-surprises-his-sick-son-in-heart-warming-video/)
-- [Your Favorite Show Might Be Based on an Awesome Co...](https://movies.allwomenstalk.com/intriguing-comic-based-television-shows/)
+- [The Meme Review: What Made Us Laugh This Year](https://7fun.net/hilarious-memes-that-sum-up/)
 - [trailer entourage](https://movies.allwomenstalk.com/heres-your-first-look-at-the-official-teaser-trailer-for-entourage/)
-- [You HAVE to See/Listen to This Epic "Frozen" Chris...](https://lifestyle.allwomenstalk.com/you-have-to-seelisten-to-this-epic-frozen-christmas-lights-display/)
-- [The Meme Review: What Made Us Laugh This Year ...](https://7fun.net/hilarious-memes-that-sum-up/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
-- [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [Your Favorite Show Might Be Based on an Awesome Comic Book](https://movies.allwomenstalk.com/intriguing-comic-based-television-shows/)
+- [You HAVE to See/Listen to This Epic "Frozen" Christmas Lights Display](https://lifestyle.allwomenstalk.com/you-have-to-seelisten-to-this-epic-frozen-christmas-lights-display/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [My 7 All-time Favorite Movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
 
 ## Site Information
 

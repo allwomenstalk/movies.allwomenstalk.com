@@ -1,12 +1,12 @@
 ---
-title: "7 Broadway Shows That Should Be Movies ..."
-description: "Wicked; The Book of Mormon; Spring Awakening; The 25th Annual Putnam County Spelling Bee; Avenue Q"
+title: "7 Broadway Shows That Should Be Movies"
+description: "With so many incredible musicals out there, it is surprising that more of the Broadway shows that should be a movie, have not been adapted for the big…"
 url: "https://movies.allwomenstalk.com/broadway-shows-that-should-be-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Broadway Shows That Should Be Movies ...
+# 7 Broadway Shows That Should Be Movies
 
 With so many incredible musicals out there, it is surprising that more of the Broadway shows that should be a movie, have not been adapted for the big screen. Musical movies have made quite the comeback in the past few years, and what better inspiration for a movie than a beloved musical? Broadway shows are loved by so many, and can be loved by so many more if they have their spotlight on the silver screen. From family fun to adults only, these are some of my favorite Broadway shows that should be a movie.
 
@@ -56,18 +56,18 @@ It is pretty common for a Broadway musical to be adapted from a movie, but I thi
 
 ## Related Posts
 
-- [7 Great Movies That Almost Didn't Make It to the B...](https://movies.allwomenstalk.com/great-movies-that-almost-didnt-make-it-to-the-big-screen/)
-- [9 Movies That Are Just as Good as the Book ...](https://bilbr.com/movies-that-are-just-as-good-as-the-book/)
-- [7 Superhero Movies You Must Watch if You Haven't A...](https://movies.allwomenstalk.com/superhero-movies-you-must-watch-if-you-havent-already/)
-- [9 Best Movie Adaptations of Novels That You Will L...](https://bilbr.com/best-movie-adaptations-of-novels-that-you-will-love/)
+- [9 Brilliant Bad-but-Good Movies That Are Perfect for Movie Night](https://movies.allwomenstalk.com/brilliant-bad-but-good-movies-that-are-perfect-for-movie-night/)
+- [7 Movies Based on Historic Events We Should All Watch](https://movies.allwomenstalk.com/movies-based-on-historic-events-we-should-all-watch/)
 - [loreal paris le stylo eye amour](https://movies.allwomenstalk.com/movies-with-the-best-new-years-scenes/)
-- [7 High Action Movies to Enjoy with Your Guy ...](https://movies.allwomenstalk.com/high-action-movies-to-enjoy-with-your-guy/)
-- [7 Movies Based on Historic Events We Should All Wa...](https://movies.allwomenstalk.com/movies-based-on-historic-events-we-should-all-watch/)
-- [9 Brilliant Bad-but-Good Movies That Are Perfect f...](https://movies.allwomenstalk.com/brilliant-bad-but-good-movies-that-are-perfect-for-movie-night/)
+- [7 Great Movies That Almost Didn't Make It to the Big Screen](https://movies.allwomenstalk.com/great-movies-that-almost-didnt-make-it-to-the-big-screen/)
 - [amanda seyfried musicals](https://movies.allwomenstalk.com/amazing-musicals-i-wouldnt-mind-watching-over-and-over-again/)
-- [7 Classic Black-and-White Films You Should Check o...](https://movies.allwomenstalk.com/classic-black-and-white-films-you-should-check-out/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [9 Movies That Are Just as Good as the Book](https://bilbr.com/movies-that-are-just-as-good-as-the-book/)
+- [7 Superhero Movies You Must Watch if You Haven't Already](https://movies.allwomenstalk.com/superhero-movies-you-must-watch-if-you-havent-already/)
+- [7 High Action Movies to Enjoy with Your Guy](https://movies.allwomenstalk.com/high-action-movies-to-enjoy-with-your-guy/)
+- [7 Classic Black-and-White Films You Should Check out](https://movies.allwomenstalk.com/classic-black-and-white-films-you-should-check-out/)
+- [9 Best Movie Adaptations of Novels That You Will Love](https://bilbr.com/best-movie-adaptations-of-novels-that-you-will-love/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
 
 ## Site Information
 

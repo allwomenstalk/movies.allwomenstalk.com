@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Nora Ephron Movies to Watch This Weekend ..."
-description: "You’ve Got Mail; Sleepless in Seattle; Julie and Julia; Hanging up; Heartburn"
+title: "7 Amazing Nora Ephron Movies to Watch This Weekend"
+description: "I don’t think there’s anyone out there who doesn’t love a good Nora Ephron movie."
 url: "https://movies.allwomenstalk.com/amazing-nora-ephron-movies-to-watch-this-weekend/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Amazing Nora Ephron Movies to Watch This Weekend ...
+# 7 Amazing Nora Ephron Movies to Watch This Weekend
 
 I don’t think there’s anyone out there who doesn’t love a good Nora Ephron movie. She made everyone’s favorite movies, from Sleepless in Seattle to When Harry Met Sally. No matter which is your favorite, there’s most likely a movie on this list you haven’t seen yet. That being said, after watching a few of these movies this weekend you may find your new favorite Nora Ephron movie.
 
@@ -42,18 +42,18 @@ What’s your favorite Nora Ephron movie? Is it one from this list? Let me know 
 
 ## Related Posts
 
-- [michael caine accent](https://movies.allwomenstalk.com/michael-caine-movies-everyone-should-see/)
-- [all disney movies in order from oldest to newest](https://movies.allwomenstalk.com/rare-disney-movies-youve-never-heard-of/)
 - [movies to watch when you feel low](https://movies.allwomenstalk.com/movies-to-boost-your-mood-when-youre-feeling-low/)
 - [upcoming sequels](https://movies.allwomenstalk.com/upcoming-sequels-that-deserve-your-excitement/)
-- [best steampunk movie](https://movies.allwomenstalk.com/fantastic-steampunk-themed-movies-to-enjoy-on-movie-night/)
 - [best tv proposals](https://movies.allwomenstalk.com/more-sweet-tv-and-movie-proposals/)
+- [michael caine accent](https://movies.allwomenstalk.com/michael-caine-movies-everyone-should-see/)
+- [best steampunk movie](https://movies.allwomenstalk.com/fantastic-steampunk-themed-movies-to-enjoy-on-movie-night/)
+- [all disney movies in order from oldest to newest](https://movies.allwomenstalk.com/rare-disney-movies-youve-never-heard-of/)
 - [must see movies 2013](https://movies.allwomenstalk.com/amazing-movies-of-that-youve-got-to-watch/)
-- [catherine hepburn movies](https://movies.allwomenstalk.com/katharine-hepburn-films-you-must-see/)
-- [top steve carell movies](https://movies.allwomenstalk.com/of-steve-carells-funniest-movietv-roles/)
 - [zac efron nicholas sparks movie](https://movies.allwomenstalk.com/best-nicholas-sparks-inspired-movies/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [top steve carell movies](https://movies.allwomenstalk.com/of-steve-carells-funniest-movietv-roles/)
+- [catherine hepburn movies](https://movies.allwomenstalk.com/katharine-hepburn-films-you-must-see/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

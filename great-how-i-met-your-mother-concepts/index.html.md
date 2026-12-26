@@ -1,12 +1,12 @@
 ---
-title: "7 Great How I Met Your Mother Concepts ..."
-description: "The Olive Theory; The Front Porch Test; The Pit Person; Being on the Hook; The Mermaid Effect"
+title: "7 Great How I Met Your Mother Concepts"
+description: "There are plenty of great “How I Met Your Mother” concepts. Every so often, the writers come up with ideas that connect with their fans."
 url: "https://movies.allwomenstalk.com/great-how-i-met-your-mother-concepts/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2013-02-09"
 ---
 
-# 7 Great How I Met Your Mother Concepts ...
+# 7 Great How I Met Your Mother Concepts
 
 There are plenty of great “How I Met Your Mother” concepts. Every so often, the writers come up with ideas that connect with their fans. Sometimes the concepts are funny and sometimes they’re lessons or names for things that we go through. If I named all of them, this list could go on for a while, but let’s take a look at seven “How I Met Your Mother” concepts.
 
@@ -42,18 +42,18 @@ There are a million “How I Met Your Mother” concepts like this, I’m sure I
 
 ## Related Posts
 
-- [classic 7tv](https://movies.allwomenstalk.com/tv-shows-made-from-comic-books/)
-- [saturday night live stuart smalley](https://movies.allwomenstalk.com/priceless-snl-sketches/)
-- [was tvs best partners](https://movies.allwomenstalk.com/of-the-best-partners-on-tv/)
-- [rugs to riches stories](https://celebs.allwomenstalk.com/rags-to-riches-stories/)
 - [old.mtv shows](https://movies.allwomenstalk.com/cool-mtv-shows-that-i-love/)
+- [was tvs best partners](https://movies.allwomenstalk.com/of-the-best-partners-on-tv/)
 - [best unexpected kisses](https://movies.allwomenstalk.com/best-tv-show-first-kisses/)
-- [denny ducette](https://movies.allwomenstalk.com/tv-moments-that-made-me-cry-like-a-baby/)
+- [rugs to riches stories](https://celebs.allwomenstalk.com/rags-to-riches-stories/)
+- [classic 7tv](https://movies.allwomenstalk.com/tv-shows-made-from-comic-books/)
 - [minnie mouse high heels](https://shoes.allwomenstalk.com/pretty-disney-pumps/)
-- [bill murray funniest movies](https://movies.allwomenstalk.com/brilliant-bill-murray-characters/)
+- [denny ducette](https://movies.allwomenstalk.com/tv-moments-that-made-me-cry-like-a-baby/)
 - [why is minkus not in season 2](https://movies.allwomenstalk.com/tv-characters-that-disappeared-without-explination/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
-- [7 Best Topics for a First Date ...](https://love.allwomenstalk.com/best-topics-for-a-first-date/)
+- [saturday night live stuart smalley](https://movies.allwomenstalk.com/priceless-snl-sketches/)
+- [bill murray funniest movies](https://movies.allwomenstalk.com/brilliant-bill-murray-characters/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [7 Best Topics for a First Date](https://love.allwomenstalk.com/best-topics-for-a-first-date/)
 
 ## Site Information
 

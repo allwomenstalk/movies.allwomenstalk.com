@@ -1,12 +1,12 @@
 ---
-title: "7 Alan Rickman Movies That Show How Great He Was ..."
-description: "Harry Potter and the Deathly Hallows Part II; Robin Hood, Prince of Thieves; Sense and Sensibility; Truly, Madly, Deeply; Love Actually"
+title: "7 Alan Rickman Movies That Show How Great He Was"
+description: "On January 14, 2016, we said goodbye to one of this generation's great actors. Alan Rickman passed away after a battle with cancer."
 url: "https://movies.allwomenstalk.com/alan-rickman-movies-that-show-how-great-he-is/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 7 Alan Rickman Movies That Show How Great He Was ...
+# 7 Alan Rickman Movies That Show How Great He Was
 
 On January 14, 2016, we said goodbye to one of this generation's great actors. Alan Rickman passed away after a battle with cancer. I’m a big fan of Alan Rickman movies. I think he was a truly great actor and brought to life some very interesting and intriguing characters. He was also a really nice guy in real life – he once let me go in front of him at the supermarket checkout because I had one item and he had a basket load! And it was accompanied by that very special smile he has.
 
@@ -60,18 +60,18 @@ RIP Alan. God bless.
 
 ## Related Posts
 
-- [the dhamma brothers trailer](https://movies.allwomenstalk.com/documentaries-on-netflix-you-will-love/)
-- [spoofing movies](https://movies.allwomenstalk.com/horrifyingly-hilarious-spoof-movies/)
 - [challenging movies](https://movies.allwomenstalk.com/most-mentally-challenging-tv-shows-and-movies/)
 - [funny teen girl movies](https://funny.allwomenstalk.com/funny-college-movies-all-students-should-watch/)
-- [movie the dragon](https://movies.allwomenstalk.com/best-talking-dragons-in-the-movies/)
-- [movies about d-day](https://movies.allwomenstalk.com/movies-about-d-day-6th-june/)
-- [best dads in movies](https://movies.allwomenstalk.com/greatest-movie-dads-that-you-cant-help-but-love/)
 - [terrible movies that are fun to watch](https://funny.allwomenstalk.com/terrible-movies-that-you-have-to-watch/)
 - [twilight zone plastic surgery episode](https://movies.allwomenstalk.com/twilight-zone-episodes-for-a-nostalgic-movie-night/)
+- [movies about d-day](https://movies.allwomenstalk.com/movies-about-d-day-6th-june/)
+- [movie the dragon](https://movies.allwomenstalk.com/best-talking-dragons-in-the-movies/)
 - [international movies to watch](https://movies.allwomenstalk.com/reasons-to-watch-foreign-films/)
-- [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
-- [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [best dads in movies](https://movies.allwomenstalk.com/greatest-movie-dads-that-you-cant-help-but-love/)
+- [spoofing movies](https://movies.allwomenstalk.com/horrifyingly-hilarious-spoof-movies/)
+- [the dhamma brothers trailer](https://movies.allwomenstalk.com/documentaries-on-netflix-you-will-love/)
+- [My 7 All-time Favorite Movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [7 War Movies That You Can't Miss](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 
 ## Site Information
 

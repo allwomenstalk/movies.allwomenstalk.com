@@ -1,12 +1,12 @@
 ---
-title: "8 Romantic Movies about Older People in Love ..."
-description: "Hope Springs; As Good as It Gets; Something's Gotta Give; Away from Her; Last Chance Harvey"
+title: "8 Romantic Movies about Older People in Love"
+description: "There really aren't enough romantic movies about older people."
 url: "https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-03-04"
 ---
 
-# 8 Romantic Movies about Older People in Love ...
+# 8 Romantic Movies about Older People in Love
 
 There really aren't enough romantic movies about older people. I mean, really thoughtful movies that make you consider another perspective – they're few and far between. Rarely do you even find a youthful starlet or hero falling in love with someone older. The very fact that there are so few romantic movies about older people simply upholds the stereotype that Hollywood really doesn't have any use for you once you're over 40, maybe 45. I think that's ridiculous, so I found some exceptions to the rule.
 
@@ -46,18 +46,18 @@ I'll admit, a lot of these movies star Diane Keaton, Meryl Streep, or Jack Nicho
 
 ## Related Posts
 
+- [great movies 2013](https://movies.allwomenstalk.com/must-see-movies-of/)
+- [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
+- [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
+- [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
 - [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
 - [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
-- [great movies 2013](https://movies.allwomenstalk.com/must-see-movies-of/)
-- [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
-- [best musical autobiographies](https://lifestyle.allwomenstalk.com/interesting-musical-biographies/)
-- [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
-- [netflix caught out](https://movies.allwomenstalk.com/tv-shows-on-netflix-to-catch-up-on/)
-- [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
-- [walker hayes jawline](https://movies.allwomenstalk.com/top-superhero-movies/)
 - [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
-- [7 Romantic Movies Guys Dig ...](https://bilbr.com/7-romantic-movies-guys-dig/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [netflix caught out](https://movies.allwomenstalk.com/tv-shows-on-netflix-to-catch-up-on/)
+- [best musical autobiographies](https://lifestyle.allwomenstalk.com/interesting-musical-biographies/)
+- [walker hayes jawline](https://movies.allwomenstalk.com/top-superhero-movies/)
+- [7 Romantic Movies Guys Dig](https://bilbr.com/7-romantic-movies-guys-dig/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
 
 ## Site Information
 

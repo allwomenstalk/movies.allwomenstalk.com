@@ -1,12 +1,12 @@
 ---
-title: "Top 5 Indian Documentaries That Reflect on Real Life Problems in the Country ..."
-description: "An Insignificant Man; Children of the Pyre; Powerless; India’s Daughter; Red Ant Dream"
+title: "Top 5 Indian Documentaries That Reflect on Real Life Problems in the Country"
+description: "It is time that we as concerned citizens of the nation focus on what is going on in our country."
 url: "https://movies.allwomenstalk.com/top-indian-documentaries-that-reflect-on-real-life-problems-in-the-country/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Top 5 Indian Documentaries That Reflect on Real Life Problems in the Country ...
+# Top 5 Indian Documentaries That Reflect on Real Life Problems in the Country
 
 It is time that we as concerned citizens of the nation focus on what is going on in our country. Documentaries are a good source that enlighten us with general knowledge and problems in the country; it provides a factual report on a particular subject. Look for some of the best ones that have been talking about some major concerns in India.
 
@@ -33,18 +33,18 @@ It is a 2013 documentary film directed by Sanjay Kak. This documentary is based 
 
 ## Related Posts
 
-- [luke perry 90s](https://celebs.allwomenstalk.com/a-goodbye-message-to-dylan-mckay-luke-perry/)
 - [who does ella end up with pll](https://movies.allwomenstalk.com/pretty-little-liars-endgame-couples/)
 - [when does iris get her powers](https://movies.allwomenstalk.com/times-iris-west-proved-you-didnt-need-powers-to-be-a-hero/)
-- [sayings for kindness rocks](https://diy.allwomenstalk.com/origin-of-the-kindness-rocks-project/)
 - [if i should grow frail poem](https://inspiration.allwomenstalk.com/the-last-battle-poem/)
 - [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/magical-sensations-of-autumn/)
+- [tv show married to medicine](https://movies.allwomenstalk.com/how-married-to-medicine-surpassed-real-housewives/)
+- [sayings for kindness rocks](https://diy.allwomenstalk.com/origin-of-the-kindness-rocks-project/)
 - [michael jackson problems](https://celebs.allwomenstalk.com/the-michael-jackson-problem/)
+- [luke perry 90s](https://celebs.allwomenstalk.com/a-goodbye-message-to-dylan-mckay-luke-perry/)
 - [mysterious love facts](https://love.allwomenstalk.com/love-moves-in-mysterious-ways/)
 - [60s spider-man memes](https://funny.allwomenstalk.com/spiderman-memes/)
-- [tv show married to medicine](https://movies.allwomenstalk.com/how-married-to-medicine-surpassed-real-housewives/)
-- [7 Must See Alien Documentaries ...](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
-- [7 Shockingly True Crime Documentaries ...](https://movies.allwomenstalk.com/shockingly-true-crime-documentaries/)
+- [7 Must See Alien Documentaries](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
+- [7 Shockingly True Crime Documentaries](https://movies.allwomenstalk.com/shockingly-true-crime-documentaries/)
 
 ## Site Information
 

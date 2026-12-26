@@ -1,12 +1,12 @@
 ---
-title: "The 50 Best Summer Movies ..."
-description: "Dirty Dancing (1987); Jaws (1975); Weekend at Bernie’s (1989); Summer Holiday (1963); The Seven Year Itch (1955)"
+title: "The 50 Best Summer Movies"
+description: "Ah summer. The heat."
 url: "https://movies.allwomenstalk.com/the-best-summer-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# The 50 Best Summer Movies ...
+# The 50 Best Summer Movies
 
 Ah summer. The heat. The beach. School’s out. Surf’s up. It’s easier to smile. It’s easier to laugh. Love is found and lost. Vacations are memorable. But then the heat makes blood boil and there’s murder and mayhem. Love perhaps finds a wrong course. It’s all captured in the best summer movies. Here they are - in no particular order:
 
@@ -57,8 +57,9 @@ Buy at [itunes.apple.com](https://itunes.apple.com/us/movie/summertime/id4815857
 
 ## 10. Vicky Cristina Barcelona (2008)
 
+_
 A vacation opportunity of a lifetime. A threesome in the steamy heat of Barcelona.
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 11. The Great Outdoors (1988)
 
@@ -97,8 +98,9 @@ Buy at [itunes.apple.com](https://goo.gl/6DwMlT)
 
 ## 18. Betty Blue (1986)
 
+_
 Casual work and casual sex by the beach for Jorg (Jean-Hugues Anglade) when he meets Betty (Beatrice Dalle).
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 19. American Graffiti (1973)
 
@@ -112,8 +114,9 @@ Buy at [itunes.apple.com](https://goo.gl/VnH2E8)
 
 ## 21. Adventureland (2009)
 
+_
 What do you do when your European vacation plans go awry? You go to work for the summer in a theme park.
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 22. Mr. Hobbs Takes a Vacation (1962)
 
@@ -162,8 +165,9 @@ Buy at [itunes.apple.com](https://itunes.apple.com/us/movie/dazed-and-confused/i
 
 ## 31. On Golden Pond (1981)
 
+_
 The story of a fractured family’s lakeside vacation.
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 32. Summer of ’42 (1971)
 
@@ -242,8 +246,9 @@ Buy at [itunes.apple.com](https://itunes.apple.com/us/movie/brokeback-mountain/i
 
 ## 47. A Walk on the Moon (1999)
 
+_
 The summer brings a man to the moon and free love to a small farm near Woodstock, shaking up the safe, happy life of a vacationing housewife.
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 48. Rear Window (1954)
 
@@ -264,18 +269,18 @@ So which ones did I miss, in your opinion?
 
 ## Related Posts
 
-- [7 Times the Movies Got History Wrong ...](https://movies.allwomenstalk.com/times-the-movies-got-history-wrong/)
-- [How RomComs Are Soo Much Different from Real Life ...](https://love.allwomenstalk.com/how-romcoms-are-completely-different-than-real-life/)
-- [Fabulous Movies with Life Changing Messages Every ...](https://movies.allwomenstalk.com/movies-with-a-message-every-girl-should-see/)
-- [7️⃣ Movies to Change Your Life and Really Get You ...](https://movies.allwomenstalk.com/life-changing-movies-thatll-really-make-you-think/)
-- [7 Entertaining Indie Movies to Watch on Netflix .....](https://movies.allwomenstalk.com/entertaining-indie-movies-to-watch-on-netflix/)
-- [Movies Every Friend Group Should See This Fall ...](https://movies.allwomenstalk.com/movies-every-friend-group-should-see-this-fall/)
 - [moviess wen](https://movies.allwomenstalk.com/how-to-watch-great-movies-when-you-cant-afford-the-ticket/)
-- [Eye-Opening Movies That Will Make You Run out Imme...](https://movies.allwomenstalk.com/movies-thatll-make-you-change-your-diet/)
-- [2015 Movies for All of You Adventurers ...](https://movies.allwomenstalk.com/movies-for-all-of-you-adventurers/)
+- [How RomComs Are Soo Much Different from Real Life](https://love.allwomenstalk.com/how-romcoms-are-completely-different-than-real-life/)
+- [Movies Every Friend Group Should See This Fall](https://movies.allwomenstalk.com/movies-every-friend-group-should-see-this-fall/)
+- [7️⃣ Movies to Change Your Life and Really Get You Thinking 🤔](https://movies.allwomenstalk.com/life-changing-movies-thatll-really-make-you-think/)
+- [Eye-Opening Movies That Will Make You Run out Immediately and Change Your Diet](https://movies.allwomenstalk.com/movies-thatll-make-you-change-your-diet/)
+- [2015 Movies for All of You Adventurers](https://movies.allwomenstalk.com/movies-for-all-of-you-adventurers/)
 - [movies to watch at a girl sleepover](https://movies.allwomenstalk.com/girl-power-movies-that-are-fit-for-a-sleepover/)
-- [8 Best Summer Movies ...](https://movies.allwomenstalk.com/best-summer-movies/)
-- [7 Stellar Summer Camp Movies ...](https://movies.allwomenstalk.com/stellar-summer-camp-movies/)
+- [7 Entertaining Indie Movies to Watch on Netflix](https://movies.allwomenstalk.com/entertaining-indie-movies-to-watch-on-netflix/)
+- [Fabulous Movies with Life Changing Messages Every Girl Needs to See](https://movies.allwomenstalk.com/movies-with-a-message-every-girl-should-see/)
+- [7 Times the Movies Got History Wrong](https://movies.allwomenstalk.com/times-the-movies-got-history-wrong/)
+- [8 Best Summer Movies](https://movies.allwomenstalk.com/best-summer-movies/)
+- [7 Stellar Summer Camp Movies](https://movies.allwomenstalk.com/stellar-summer-camp-movies/)
 
 ## Site Information
 

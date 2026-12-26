@@ -1,12 +1,12 @@
 ---
-title: "7 Dustin Hoffman Movies That Show His Greatness ..."
-description: "Kramer V Kramer; All the President's Men; Marathon Man; Rain Man; Wag the Dog"
+title: "7 Dustin Hoffman Movies That Show His Greatness"
+description: "I don’t think there’s any in the long list of Dustin Hoffman movies that I don’t enjoy."
 url: "https://movies.allwomenstalk.com/dustin-hoffman-movies-that-show-his-greatness/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Dustin Hoffman Movies That Show His Greatness ...
+# 7 Dustin Hoffman Movies That Show His Greatness
 
 I don’t think there’s any in the long list of Dustin Hoffman movies that I don’t enjoy. I have been a serious fan of this supremely talented actor for a long time. I had the pleasure of seeing him play Shylock in Shakespeare’s The Merchant of Venice on the London stage in May 1989 and it was one of my best birthday presents ever. I’d like to share some of his triumphs with some of the best Dustin Hoffman movies.
 
@@ -56,18 +56,18 @@ This was just a small selection of terrific Dustin Hoffman movies and I didn’t
 
 ## Related Posts
 
+- [timeless on netflix](https://movies.allwomenstalk.com/timeless-films-to-add-to-your-netflix-playlist/)
+- [messages in disney movies](https://movies.allwomenstalk.com/disney-movies-that-taught-us-terrible-lessons/)
+- [riche le stylo smoky eye shadow always pearly pink](https://movies.allwomenstalk.com/judi-dench-movies-in-which-she-excels/)
+- [french revolution movie](https://movies.allwomenstalk.com/thought-provoking-movies-about-revolutionary-france/)
 - [movies that start at the end](https://movies.allwomenstalk.com/movies-that-start-with-the-ending/)
 - [movies on science](https://movies.allwomenstalk.com/amazing-movies-about-science/)
-- [messages in disney movies](https://movies.allwomenstalk.com/disney-movies-that-taught-us-terrible-lessons/)
 - [movie about fake town](https://movies.allwomenstalk.com/coolest-fictional-cities-in-the-movies/)
-- [agatha christie best films](https://movies.allwomenstalk.com/movies-based-on-the-novels-of-agatha-christie/)
-- [french revolution movie](https://movies.allwomenstalk.com/thought-provoking-movies-about-revolutionary-france/)
-- [most famous john wayne movies](https://movies.allwomenstalk.com/john-wayne-movies-everyone-should-see/)
-- [timeless on netflix](https://movies.allwomenstalk.com/timeless-films-to-add-to-your-netflix-playlist/)
 - [similar movies released same time](https://movies.allwomenstalk.com/pairs-of-similar-movies-released-at-the-same-time/)
-- [riche le stylo smoky eye shadow always pearly pink](https://movies.allwomenstalk.com/judi-dench-movies-in-which-she-excels/)
-- [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
-- [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [most famous john wayne movies](https://movies.allwomenstalk.com/john-wayne-movies-everyone-should-see/)
+- [agatha christie best films](https://movies.allwomenstalk.com/movies-based-on-the-novels-of-agatha-christie/)
+- [My 7 All-time Favorite Movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [7 War Movies That You Can't Miss](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 
 ## Site Information
 

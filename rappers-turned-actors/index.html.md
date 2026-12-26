@@ -1,12 +1,12 @@
 ---
-title: "7 Rappers Turned Actors ..."
-description: "Will Smith; Marky Mark; Ice-T; LL Cool J; Queen Latifah"
+title: "7 Rappers Turned Actors"
+description: "There have been a lot more rappers turned actors than I realized."
 url: "https://movies.allwomenstalk.com/rappers-turned-actors/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Rappers Turned Actors ...
+# 7 Rappers Turned Actors
 
 There have been a lot more rappers turned actors than I realized. I could name a few off of the top of my head, but when I went looking for more I realized that there were a lot that I was missing. All of a sudden this list went from me needing more names to having to narrow down the list. Let’s take a look at seven of the rappers turned actors that I came up with!
 
@@ -42,18 +42,18 @@ I forgot that a lot of these people were rappers before they were actors! I’m 
 
 ## Related Posts
 
-- [alanis morissette spouse](https://celebs.allwomenstalk.com/celebrity-couples-who-never-made-it-down-the-aisle/)
+- [male british actors in their 40s](https://celebs.allwomenstalk.com/sexiest-male-british-actors/)
 - [trends started by celebrities](https://celebs.allwomenstalk.com/trends-started-by-celebrities/)
 - [gordon rasmsay](https://celebs.allwomenstalk.com/celebs-youre-ashamed-to-admit-you-have-a-crush-on/)
+- [sky ferreira michael jackson](https://lifestyle.allwomenstalk.com/music-stars-to-watch-in/)
+- [gamer celebrities](https://lifestyle.allwomenstalk.com/celebrity-girl-gamers/)
+- [alanis morissette spouse](https://celebs.allwomenstalk.com/celebrity-couples-who-never-made-it-down-the-aisle/)
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/unlikely-celebrity-style-icons/)
 - [boys singer](https://celebs.allwomenstalk.com/hottest-male-singers/)
-- [gamer celebrities](https://lifestyle.allwomenstalk.com/celebrity-girl-gamers/)
-- [male british actors in their 40s](https://celebs.allwomenstalk.com/sexiest-male-british-actors/)
-- [adan canto vampire diaries](https://celebs.allwomenstalk.com/hunky-new-actors-were-beginning-to-see-more-of/)
-- [sky ferreira michael jackson](https://lifestyle.allwomenstalk.com/music-stars-to-watch-in/)
 - [amandla stenberg as a kid](https://movies.allwomenstalk.com/up-and-coming-actresses-to-look-out-for/)
-- [7 Iconic Movies Roles That Were Almost Played by O...](https://movies.allwomenstalk.com/7-iconic-movies-roles-that-were-almost-played-by-other-actors/)
-- [7 Wonderful Black Actresses ...](https://celebs.allwomenstalk.com/7-wonderful-black-actresses/)
+- [adan canto vampire diaries](https://celebs.allwomenstalk.com/hunky-new-actors-were-beginning-to-see-more-of/)
+- [7 Iconic Movies Roles That Were Almost Played by Other Actors](https://movies.allwomenstalk.com/7-iconic-movies-roles-that-were-almost-played-by-other-actors/)
+- [7 Wonderful Black Actresses](https://celebs.allwomenstalk.com/7-wonderful-black-actresses/)
 
 ## Site Information
 

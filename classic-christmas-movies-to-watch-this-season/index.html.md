@@ -1,12 +1,12 @@
 ---
-title: "7 Classic Christmas Movies to Watch This Season ..."
-description: "A Christmas Carol; The Nightmare before Christmas; It’s a Wonderful Life; White Christmas; Rudolph the Red-Nosed Reindeer"
+title: "7 Classic Christmas Movies to Watch This Season"
+description: "These classic Christmas movies will add to that homey, comfy feeling that all of us love to experience this time of the year."
 url: "https://movies.allwomenstalk.com/classic-christmas-movies-to-watch-this-season/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Classic Christmas Movies to Watch This Season ...
+# 7 Classic Christmas Movies to Watch This Season
 
 These classic Christmas movies will add to that homey, comfy feeling that all of us love to experience this time of the year. Nothing says “Happy Holidays” better than a plate full of chocolate chip cookies, a glass of warm milk, a fireplace and some classic Christmas movies to snuggle up to. So in no particular order, here's seven of our all-time-favorite Christmas movies that will warm your heart:
 
@@ -43,17 +43,17 @@ Any more movies you want to add to this list?
 ## Related Posts
 
 - [films by john hughes](https://movies.allwomenstalk.com/of-the-best-john-hughes-movies/)
-- [most iconic movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-i/)
-- [books that became musicals](https://music.allwomenstalk.com/musicals-based-on-novels/)
-- [movies with confusing endings](https://movies.allwomenstalk.com/movies-ruined-by-uncanny-endings/)
 - [harry potter map easter egg](https://movies.allwomenstalk.com/easter-eggs-you-never-noticed-in-your-favorite-movies/)
-- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
+- [books that became musicals](https://music.allwomenstalk.com/musicals-based-on-novels/)
 - [highlander rotten tomatoes](https://movies.allwomenstalk.com/movies-that-became-a-tv-series/)
+- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
+- [most iconic movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-i/)
+- [great movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-ii/)
+- [movies with confusing endings](https://movies.allwomenstalk.com/movies-ruined-by-uncanny-endings/)
 - [ravenous rotten tomatoes](https://movies.allwomenstalk.com/worst-comic-book-movies-of-all-time/)
 - [anti valentine's day movies](https://movies.allwomenstalk.com/anti-love-movies-for-singles-to-watch-on-valentines-day/)
-- [great movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-ii/)
-- [10 Classic Old Christmas Movies You'll Love ...](https://movies.allwomenstalk.com/classic-old-christmas-movies-youll-love/)
-- [10 Fun Christmas Movies You Have to Watch This Hol...](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
+- [10 Classic Old Christmas Movies You'll Love](https://movies.allwomenstalk.com/classic-old-christmas-movies-youll-love/)
+- [10 Fun Christmas Movies You Have to Watch This Holiday Season](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
 
 ## Site Information
 

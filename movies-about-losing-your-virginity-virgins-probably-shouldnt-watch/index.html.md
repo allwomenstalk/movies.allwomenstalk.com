@@ -1,12 +1,12 @@
 ---
-title: "Movies about Losing Your Virginity Virgins Probably Shouldn't Watch ..."
-description: "American Pie (1999); Very Good Girls (2013); The Virgin Suicides (1999); Easy a (2010); Little Darlings (1980)"
+title: "Movies about Losing Your Virginity Virgins Probably Shouldn't Watch"
+description: "We can learn many things from movies – and that includes what NOT to do. Losing your virginity is not one of the topics the screen media does awfully well."
 url: "https://movies.allwomenstalk.com/movies-about-losing-your-virginity-virgins-probably-shouldnt-watch/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# Movies about Losing Your Virginity Virgins Probably Shouldn't Watch ...
+# Movies about Losing Your Virginity Virgins Probably Shouldn't Watch
 
 We can learn many things from movies – and that includes what NOT to do. Losing your virginity is not one of the topics the screen media does awfully well. What should be one of the most special moments in your life is usually reduced to a comedic episode with many of its factors blown out of proportion to get the laugh. These are not movies to watch to learn the finer points about a first sexual encounter, but they do raise some issues all virgins (and non-virgins) should know of.
 
@@ -41,9 +41,10 @@ Buy at [amazon.com](http://www.amazon.com?ref=allwomenstalk.com)
 
 ## 6. Cruel Intentions (1999)
 
+_
 In a modern take of Les Liaisons Dangereuses/Dangerous Liaisons, Cruel Intentions is a story of pursuit, temptation and resolve. The protagonists in the triangle are bad boy Sebastian, who wants to seduce Annette, a virgin who wants to wait until marriage to lose her virginity, his cohort (and step-sister) Kathryn, who is manipulative and vengeful, and the object in her plan, naive and sheltered Cecile. Telling you what happens will simply spoil the plot. It’s a fascinating interplay between people whose sexual aims clash.
 
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 7. Fast Times at Ridgemont High (1982)
 
@@ -55,18 +56,18 @@ Are you willing to tell us if your first time was anything like these virginal e
 
 ## Related Posts
 
-- [acapella movies like pitch perfect](https://movies.allwomenstalk.com/love-pitch-perfect-youll-love-these-movies-too/)
-- [movie with siblings](https://movies.allwomenstalk.com/watch-these-movies-about-sisters-with-your-siblings/)
 - [breakup blues film](https://movies.allwomenstalk.com/best-movies-to-beat-the-breakup-blues/)
-- [high school romance comedy movies](https://movies.allwomenstalk.com/romantic-comedies-set-in-high-school/)
-- [movies about a chef](https://movies.allwomenstalk.com/films-guaranteed-to-make-you-super-hungry/)
+- [movie with siblings](https://movies.allwomenstalk.com/watch-these-movies-about-sisters-with-your-siblings/)
 - [best pixar shorts](https://movies.allwomenstalk.com/the-most-adorable-pixar-shorts-ever-created/)
+- [acapella movies like pitch perfect](https://movies.allwomenstalk.com/love-pitch-perfect-youll-love-these-movies-too/)
+- [movies about a chef](https://movies.allwomenstalk.com/films-guaranteed-to-make-you-super-hungry/)
+- [netnaija romance movies](https://movies.allwomenstalk.com/movies-thatll-encourage-a-make-out-session/)
 - [hot men movie](https://movies.allwomenstalk.com/hot-men-with-accents-star-in-these-thrilling-movies/)
 - [movies for single girls](https://movies.allwomenstalk.com/movies-thatll-make-you-love-the-single-life/)
 - [what is considered a chick flick](https://movies.allwomenstalk.com/the-problem-with-chick-flicks/)
-- [netnaija romance movies](https://movies.allwomenstalk.com/movies-thatll-encourage-a-make-out-session/)
-- [5 Reasons You May Not like the Twilight Movie ...](https://twilight.allwomenstalk.com/5-reasons-you-may-not-like-the-twilight-movie/)
-- [19 Common Misconceptions from Movies ...](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
+- [high school romance comedy movies](https://movies.allwomenstalk.com/romantic-comedies-set-in-high-school/)
+- [5 Reasons You May Not like the Twilight Movie](https://twilight.allwomenstalk.com/5-reasons-you-may-not-like-the-twilight-movie/)
+- [19 Common Misconceptions from Movies](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
 
 ## Site Information
 

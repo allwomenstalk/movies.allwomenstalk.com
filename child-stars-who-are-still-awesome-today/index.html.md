@@ -1,12 +1,12 @@
 ---
-title: "7 Child Stars Who Are Still Awesome Today ..."
-description: "Abigail Breslin; Hilary Duff; Melissa Joan Hart; Neil Patrick Harris; Joseph Gordon Levitt"
+title: "7 Child Stars Who Are Still Awesome Today"
+description: "Child stars have a tendency to go a little crazy on us, but thankfully there are child stars who are still awesome today!"
 url: "https://movies.allwomenstalk.com/child-stars-who-are-still-awesome-today/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Child Stars Who Are Still Awesome Today ...
+# 7 Child Stars Who Are Still Awesome Today
 
 Child stars have a tendency to go a little crazy on us, but thankfully there are child stars who are still awesome today! It can be tough to be a child star growing up around all of the fame and money that follows Hollywood actors and actresses, especially at such a young age, but thankfully there are a bunch of child stars who are still awesome today!
 
@@ -56,18 +56,18 @@ Who’s your favorite child star? I think it’s so interesting to see child sta
 
 ## Related Posts
 
-- [celebrities unicef](https://celebs.allwomenstalk.com/celebrities-share-makeup-free-selfies-for-new-unicef-campaign/)
-- [10 Celebrity #TBT Posts You Might've Missed This W...](https://celebs.allwomenstalk.com/celebrity-tbt-posts-you-mightve-missed-this-week-2/)
-- [10 Celebrity Posts You Might've Missed This Weeken...](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend-2/)
-- [tbt posts](https://celebs.allwomenstalk.com/celebrity-tbt-posts-you-mightve-missed-this-week-3/)
-- [Celebs Share Voting Day Selfies to Encourage Fans ...](https://celebs.allwomenstalk.com/celebs-share-voting-day-selfies-to-encourage-fans-to-vote/)
-- [10 Celebrity #TBT Photos You May Have Missed This ...](https://celebs.allwomenstalk.com/celebrity-tbt-photos-you-may-have-missed-this-week-2/)
-- [9 Celebrities Open up about Filming Those Awkward ...](https://movies.allwomenstalk.com/celebrities-open-up-about-filming-those-awkward-sex-scenes/)
 - [riche le stylo eye shadow timeless blue spark](https://celebs.allwomenstalk.com/celebrity-tbt-posts-you-mightve-missed-this-week/)
-- [10 Celebrity Posts You Might've Missed This Weeken...](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend/)
-- [10 Celebrity Posts You Might've Missed This Weeken...](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend-4/)
-- [5 Latest News about Our Favorite Young Stars ...](https://allwomenstalk.com/5-latest-news-about-our-favorite-young-stars/)
-- [8 Child Stars Who Achieved Adult Success ...](https://allwomenstalk.com/8-child-stars-who-achieved-adult-success/)
+- [9 Celebrities Open up about Filming Those Awkward Sex Scenes](https://movies.allwomenstalk.com/celebrities-open-up-about-filming-those-awkward-sex-scenes/)
+- [10 Celebrity #TBT Posts You Might've Missed This Week](https://celebs.allwomenstalk.com/celebrity-tbt-posts-you-mightve-missed-this-week-2/)
+- [celebrities unicef](https://celebs.allwomenstalk.com/celebrities-share-makeup-free-selfies-for-new-unicef-campaign/)
+- [10 Celebrity #TBT Photos You May Have Missed This Week](https://celebs.allwomenstalk.com/celebrity-tbt-photos-you-may-have-missed-this-week-2/)
+- [10 Celebrity Posts You Might've Missed This Weekend](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend/)
+- [10 Celebrity Posts You Might've Missed This Weekend](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend-2/)
+- [Celebs Share Voting Day Selfies to Encourage Fans to Vote](https://celebs.allwomenstalk.com/celebs-share-voting-day-selfies-to-encourage-fans-to-vote/)
+- [10 Celebrity Posts You Might've Missed This Weekend](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend-4/)
+- [tbt posts](https://celebs.allwomenstalk.com/celebrity-tbt-posts-you-mightve-missed-this-week-3/)
+- [5 Latest News about Our Favorite Young Stars](https://allwomenstalk.com/5-latest-news-about-our-favorite-young-stars/)
+- [8 Child Stars Who Achieved Adult Success](https://allwomenstalk.com/8-child-stars-who-achieved-adult-success/)
 
 ## Site Information
 

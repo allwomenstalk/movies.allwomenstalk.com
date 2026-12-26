@@ -1,12 +1,12 @@
 ---
-title: "7 TV Shows I Wish I Had Watched ..."
-description: "Fringe; Castle; Downton Abbey; Parenthood; Entourage"
+title: "7 TV Shows I Wish I Had Watched"
+description: "There are so many TV shows I wish I had watched."
 url: "https://movies.allwomenstalk.com/tv-shows-i-wish-i-had-watched/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 TV Shows I Wish I Had Watched ...
+# 7 TV Shows I Wish I Had Watched
 
 There are so many TV shows I wish I had watched. You would think that as an obsessed TV watching, I would have seen at least one episode of every show, but this isn’t true. There are a lot of shows that I wish I had caught in the beginning and now it just seems too late to get into them! Let’s take a look at seven TV shows I wish I had watched when they first came on.
 
@@ -42,18 +42,18 @@ Now that I think about it, it’s never too late to start watching new shows! Th
 
 ## Related Posts
 
-- [7 Heartbreaking TV Relationships ...](https://movies.allwomenstalk.com/heartbreaking-tv-relationships/)
-- [7 of the Best Series Finales ...](https://7fun.net/of-the-best-series-finales/)
+- [7 of the Best Series Finales](https://7fun.net/of-the-best-series-finales/)
 - [loreal paris color riche stylo smoky bottomless](https://movies.allwomenstalk.com/memorable-tv-catchphrases/)
-- [7 Great Competition Shows ...](https://movies.allwomenstalk.com/great-competition-shows/)
-- [7 Hilarious Hoaxes That Will Keep You Guessing ...](https://7fun.net/hilarious-hoaxes-that-will-keep-you-guessing/)
-- [7 TV Characters I'd Love to Have in My Life ...](https://movies.allwomenstalk.com/tv-characters-id-love-to-have-in-my-life/)
-- [7 Creative Cable Shows They Should Bring Back ...](https://movies.allwomenstalk.com/creative-cable-shows-they-should-bring-back/)
+- [7 TV Shows That Everyone Should Be Watching](https://movies.allwomenstalk.com/tv-shows-that-everyone-should-be-watching/)
 - [loreal paris la petite timeless spark](https://lifestyle.allwomenstalk.com/must-see-tv-programmes/)
-- [7 TV Shows That Everyone Should Be Watching ...](https://movies.allwomenstalk.com/tv-shows-that-everyone-should-be-watching/)
-- [Top 8 Shows for Teens ...](https://lifestyle.allwomenstalk.com/top-shows-for-teens/)
-- [7 TV Shows That I Miss Dearly ...](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [7 Hilarious Hoaxes That Will Keep You Guessing](https://7fun.net/hilarious-hoaxes-that-will-keep-you-guessing/)
+- [7 Heartbreaking TV Relationships](https://movies.allwomenstalk.com/heartbreaking-tv-relationships/)
+- [7 TV Characters I'd Love to Have in My Life](https://movies.allwomenstalk.com/tv-characters-id-love-to-have-in-my-life/)
+- [7 Great Competition Shows](https://movies.allwomenstalk.com/great-competition-shows/)
+- [Top 8 Shows for Teens](https://lifestyle.allwomenstalk.com/top-shows-for-teens/)
+- [7 Creative Cable Shows They Should Bring Back](https://movies.allwomenstalk.com/creative-cable-shows-they-should-bring-back/)
+- [7 TV Shows That I Miss Dearly](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

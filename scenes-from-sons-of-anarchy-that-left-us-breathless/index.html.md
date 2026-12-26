@@ -1,12 +1,12 @@
 ---
-title: "7 Scenes from Sons of Anarchy That Left Us Breathless ..."
-description: "Opie's Violent End; Jax Sabotages Wendy; Abel Gets Taken; Every Scene Involving Otto, Ever; Ant Eaters"
+title: "7 Scenes from Sons of Anarchy That Left Us Breathless"
+description: "I don't think you'd call me a crow-eater, but I'm a big enough fan that there are certain scenes from Sons of Anarchy that still give me the chills."
 url: "https://movies.allwomenstalk.com/scenes-from-sons-of-anarchy-that-left-us-breathless/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Scenes from Sons of Anarchy That Left Us Breathless ...
+# 7 Scenes from Sons of Anarchy That Left Us Breathless
 
 I don't think you'd call me a crow-eater, but I'm a big enough fan that there are certain scenes from Sons of Anarchy that still give me the chills. Since season 6 just wrapped up in the most jaw-dropping way possible, I thought it would be a great time to share some of the moments that left fans breathless. Whether you're crazy about Jax or adore Gemma's mother bear moments, I hope you'll agree that these are some of the best scenes from Sons of Anarchy ever. If you haven't finished the final season yet, there be spoilers in #6, so be warned!
 
@@ -56,18 +56,18 @@ Sons of Anarchy is definitely one of my favorite shows, and I'm slightly heartbr
 
 ## Related Posts
 
-- [burj khalifa next to mount everest](https://travel.allwomenstalk.com/adrenaline-pumping-heart-in-throat-heights/)
-- [what episode does andrew deluca die](https://movies.allwomenstalk.com/of-the-saddest-greys-anatomy-episodes-that-made-me-cry/)
-- [best sitcom characters of all time](https://movies.allwomenstalk.com/massively-misunderstood-sitcom-characters/)
-- [hunger games bird](https://lifestyle.allwomenstalk.com/hunger-games-tattoo-ideas-for-huge-fans/)
-- [political clothing inspiration](https://fashion.allwomenstalk.com/political-style-icons-we-all-look-up-to/)
-- [disney love stories](https://movies.allwomenstalk.com/disney-relationships-that-send-a-good-message/)
-- [the little pleasures of life](https://inspiration.allwomenstalk.com/guilty-little-pleasures-of-life/)
-- [isabella fife pageant age](https://movies.allwomenstalk.com/worst-reality-show-concepts-ever/)
 - [villains of history](https://lifestyle.allwomenstalk.com/historical-villains-that-you-couldnt-make-up/)
+- [hunger games bird](https://lifestyle.allwomenstalk.com/hunger-games-tattoo-ideas-for-huge-fans/)
+- [what episode does andrew deluca die](https://movies.allwomenstalk.com/of-the-saddest-greys-anatomy-episodes-that-made-me-cry/)
 - [underrated shows](https://movies.allwomenstalk.com/extremely-underrated-television-shows-to-start-watching-now/)
-- [7 Shocking Movie Moments ...](https://allwomenstalk.com/7-shocking-movie-moments/)
-- [7 Best Movie Fight Scenes ...](https://allwomenstalk.com/7-best-movie-fight-scenes/)
+- [burj khalifa next to mount everest](https://travel.allwomenstalk.com/adrenaline-pumping-heart-in-throat-heights/)
+- [political clothing inspiration](https://fashion.allwomenstalk.com/political-style-icons-we-all-look-up-to/)
+- [isabella fife pageant age](https://movies.allwomenstalk.com/worst-reality-show-concepts-ever/)
+- [best sitcom characters of all time](https://movies.allwomenstalk.com/massively-misunderstood-sitcom-characters/)
+- [the little pleasures of life](https://inspiration.allwomenstalk.com/guilty-little-pleasures-of-life/)
+- [disney love stories](https://movies.allwomenstalk.com/disney-relationships-that-send-a-good-message/)
+- [7 Shocking Movie Moments](https://allwomenstalk.com/7-shocking-movie-moments/)
+- [7 Best Movie Fight Scenes](https://allwomenstalk.com/7-best-movie-fight-scenes/)
 
 ## Site Information
 

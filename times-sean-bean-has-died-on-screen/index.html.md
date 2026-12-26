@@ -1,12 +1,12 @@
 ---
-title: "9 Times Sean Bean Has Died on Screen ..."
-description: "Alec Trevelyan in Goldeneye; Ulrich in Black Death; Sean Miller in Patriot Games; Ranuccio in Caravaggio; Lord Eddard Stark – Game of Thrones"
+title: "9 Times Sean Bean Has Died on Screen"
+description: "Can you even take a guess at the number of times Sean Bean has died on screen? And even if you do guess, did you get anywhere near the number 25?"
 url: "https://movies.allwomenstalk.com/times-sean-bean-has-died-on-screen/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 9 Times Sean Bean Has Died on Screen ...
+# 9 Times Sean Bean Has Died on Screen
 
 Can you even take a guess at the number of times Sean Bean has died on screen? And even if you do guess, did you get anywhere near the number 25? Now don’t quote me on that because depending on your sources, some of which contain movies and shows that haven’t been aired yet, it might even be 27, but we can definitely count 25. Sean Bean is a brilliant and rugged British actor, born in Sheffield in the north of England, and seems to have found a niche for himself in on-screen deaths. Baddy, goody, hero, anti-hero … headliner, star, supporting cast … it doesn’t seem to matter – they all meet a demise; some right from the outset, others at the close. In no particular order, here are some of the times Sean Bean has died on screen.
 
@@ -86,18 +86,18 @@ Of all the times Sean Bean has died on screen I am glad to say that two of his g
 
 ## Related Posts
 
-- [once upon a time medusa](https://movies.allwomenstalk.com/awesome-disney-characters-who-should-appear-on-once-upon-a-time/)
-- [period piece actors](https://movies.allwomenstalk.com/absolutely-swoon-worthy-period-drama-men-and-the-actors-that-brought-them-to-life/)
-- [hope for a strong future essay](https://inspiration.allwomenstalk.com/of-my-hopes-for-our-future-world/)
-- [how to find college parties](https://lifestyle.allwomenstalk.com/of-the-craziest-college-parties-around-the-country/)
-- [hachiko death scene](https://movies.allwomenstalk.com/heartbreaking-fictional-deaths-i-will-never-get-over/)
 - [tv show with most reruns](https://movies.allwomenstalk.com/popular-rerun-shows-that-never-seem-to-get-old/)
-- [minions cartoon characters](https://movies.allwomenstalk.com/cutest-cartoon-characters-we-all-tend-to-like/)
-- [tv shows science](https://movies.allwomenstalk.com/mind-boggling-science-fiction-tv-shows-youll-definitely-enjoy/)
+- [hope for a strong future essay](https://inspiration.allwomenstalk.com/of-my-hopes-for-our-future-world/)
+- [hachiko death scene](https://movies.allwomenstalk.com/heartbreaking-fictional-deaths-i-will-never-get-over/)
+- [period piece actors](https://movies.allwomenstalk.com/absolutely-swoon-worthy-period-drama-men-and-the-actors-that-brought-them-to-life/)
 - [things children are afraid of](https://lifestyle.allwomenstalk.com/things-that-scared-us-all-as-kids/)
 - [guilty pleasure netflix](https://movies.allwomenstalk.com/guilty-pleasure-reality-shows-we-cant-resist/)
-- [Top 9 Movie Kisses ...](https://7fun.net/my-top-9-movie-kisses/)
-- [7 Best James Bond Actors ...](https://movies.allwomenstalk.com/7-best-james-bond-actors/)
+- [once upon a time medusa](https://movies.allwomenstalk.com/awesome-disney-characters-who-should-appear-on-once-upon-a-time/)
+- [how to find college parties](https://lifestyle.allwomenstalk.com/of-the-craziest-college-parties-around-the-country/)
+- [tv shows science](https://movies.allwomenstalk.com/mind-boggling-science-fiction-tv-shows-youll-definitely-enjoy/)
+- [minions cartoon characters](https://movies.allwomenstalk.com/cutest-cartoon-characters-we-all-tend-to-like/)
+- [Top 9 Movie Kisses](https://7fun.net/my-top-9-movie-kisses/)
+- [7 Best James Bond Actors](https://movies.allwomenstalk.com/7-best-james-bond-actors/)
 
 ## Site Information
 

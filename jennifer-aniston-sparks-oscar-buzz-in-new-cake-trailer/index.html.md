@@ -1,12 +1,12 @@
 ---
-title: "Jennifer Aniston Sparks Oscar Buzz in New \"Cake\" Trailer ..."
-description: "There's a lot of buzz behind Daniel Barnz's new film and after seeing the first, official trailer, it's easy to see why! The trailer features a makeup-free…"
+title: "Jennifer Aniston Sparks Oscar Buzz in New \"Cake\" Trailer"
+description: "There's a lot of buzz behind Daniel Barnz's new film and after seeing the first, official trailer, it's easy to see why!"
 url: "https://movies.allwomenstalk.com/jennifer-aniston-sparks-oscar-buzz-in-new-cake-trailer/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-10-23"
 ---
 
-# Jennifer Aniston Sparks Oscar Buzz in New "Cake" Trailer ...
+# Jennifer Aniston Sparks Oscar Buzz in New "Cake" Trailer
 
 There's a lot of buzz behind Daniel Barnz's new film and after seeing the first, official trailer, it's easy to see why! The trailer features a makeup-free Jennifer Aniston, who plays the role of Claire - a woman who becomes obsessed with the suicide of a member from her chronic pain support group (Anna Kendrick). She befriends the woman's widower (Sam Worthington) but as everything is turned upside down for her, she begins to see the woman around when she needs her most.
 
@@ -17,16 +17,16 @@ Lucy Punch, Chris Messina, Felicity Huffman, William H. Macy, Mamie Gummer, and 
 ## Related Posts
 
 - [solange photoshoot](https://wedding.allwomenstalk.com/take-a-look-at-solange-knowles-sweet-honeymoon-photos/)
-- [lance bass](https://celebs.allwomenstalk.com/which-nsync-band-member-performed-at-lance-bass-wedding-ceremony/)
-- [jlo 2014](https://celebs.allwomenstalk.com/killer-jennifer-lopez-looks-from/)
-- [blank space mom parody](https://funny.allwomenstalk.com/taylor-swifts-blank-space-gets-mom-fied-in-hilarious-parody/)
-- [helen mirren casual clothes](https://celebs.allwomenstalk.com/gorgeous-at-every-age-a-peek-inside-helen-mirrens-lookbook/)
 - [fifty shades of grey release date](https://music.allwomenstalk.com/new-fifty-shades-of-grey-movie-soundtrack-song-released-whos-the-singer/)
-- [gigi hadid step dad](https://celebs.allwomenstalk.com/facts-about-model-gigi-hadid-thatll-make-you-wish-you-were-bffs/)
-- [This is What Kim Kardashian Would Print with a 3D ...](https://celebs.allwomenstalk.com/this-is-what-kim-kardashian-would-print-with-a-3d-printer/)
+- [lance bass](https://celebs.allwomenstalk.com/which-nsync-band-member-performed-at-lance-bass-wedding-ceremony/)
+- [blank space mom parody](https://funny.allwomenstalk.com/taylor-swifts-blank-space-gets-mom-fied-in-hilarious-parody/)
 - [ojly fans](https://fashion.allwomenstalk.com/kim-kardashian-for-vogue-australias-feb-cover/)
+- [jlo 2014](https://celebs.allwomenstalk.com/killer-jennifer-lopez-looks-from/)
+- [helen mirren casual clothes](https://celebs.allwomenstalk.com/gorgeous-at-every-age-a-peek-inside-helen-mirrens-lookbook/)
+- [gigi hadid step dad](https://celebs.allwomenstalk.com/facts-about-model-gigi-hadid-thatll-make-you-wish-you-were-bffs/)
 - [victoria secret models no makeup](https://makeup.allwomenstalk.com/the-power-of-makeup-wait-til-you-see-these-victoria-secrets-models-au-naturel/)
-- [Angelina Reveals Her Latest Talent…](https://celebs.allwomenstalk.com/angelina-reveals-her-latest-talent/)
+- [This is What Kim Kardashian Would Print with a 3D Printer](https://celebs.allwomenstalk.com/this-is-what-kim-kardashian-would-print-with-a-3d-printer/)
+- [Angelina Reveals Her Latest Talent](https://celebs.allwomenstalk.com/angelina-reveals-her-latest-talent/)
 - [Meg Ryan and Matthew Perry in New Romance?](https://allwomenstalk.com/meg-ryan-and-matthew-perry-in-new-romance/)
 
 ## Site Information

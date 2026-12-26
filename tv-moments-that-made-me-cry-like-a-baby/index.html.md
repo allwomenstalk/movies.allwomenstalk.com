@@ -1,12 +1,12 @@
 ---
-title: "17 TV Moments That Made Me Cry like a Baby ..."
-description: "The Six Feet under Series Finale; Paul Hennesy’s Death; Sanctuary/Death and All His Friends; Journey’s End; Goodbye, Michael"
+title: "17 TV Moments That Made Me Cry like a Baby"
+description: "There have been way too many TV moments that made me cry! I’m admittedly a crybaby when it comes to TV; I just get so emotionally invested."
 url: "https://movies.allwomenstalk.com/tv-moments-that-made-me-cry-like-a-baby/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-09-29"
 ---
 
-# 17 TV Moments That Made Me Cry like a Baby ...
+# 17 TV Moments That Made Me Cry like a Baby
 
 There have been way too many TV moments that made me cry! I’m admittedly a crybaby when it comes to TV; I just get so emotionally invested. Maybe not every one of these moments made you cry, but I bet there’s at least one! Let’s take a look at ten of the TV moments that made me cry.
 
@@ -87,15 +87,15 @@ This article was written in collaboration with editor Vladlena Lee.
 - [why is minkus not in season 2](https://movies.allwomenstalk.com/tv-characters-that-disappeared-without-explination/)
 - [saturday night live stuart smalley](https://movies.allwomenstalk.com/priceless-snl-sketches/)
 - [bill murray funniest movies](https://movies.allwomenstalk.com/brilliant-bill-murray-characters/)
-- [worst spinoffs](https://movies.allwomenstalk.com/worst-tv-spinoffs-of-all-time/)
-- [fresh pronce of bell air](https://movies.allwomenstalk.com/best-reruns-to-watch-when-you-get-home-from-school/)
-- [top chef: just desserts scandal](https://movies.allwomenstalk.com/fab-competition-tv-shows-that-are-amazing-to-watch/)
 - [loreal paris riche stylo smoldering](https://movies.allwomenstalk.com/worst-series-finales/)
-- [shows that went on too long](https://money.allwomenstalk.com/shows-that-lasted-way-too-long/)
+- [worst spinoffs](https://movies.allwomenstalk.com/worst-tv-spinoffs-of-all-time/)
 - [house md character](https://movies.allwomenstalk.com/of-the-most-annoying-tv-characters/)
 - [best tv show friendships](https://movies.allwomenstalk.com/of-the-best-tv-friendships/)
-- [7 Shocking Moments on This Season's "Biggest Loser...](https://weightloss.allwomenstalk.com/shocking-moments-on-this-seasons-biggest-loser/)
-- [7 TV Shows That I Miss Dearly ...](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
+- [fresh pronce of bell air](https://movies.allwomenstalk.com/best-reruns-to-watch-when-you-get-home-from-school/)
+- [top chef: just desserts scandal](https://movies.allwomenstalk.com/fab-competition-tv-shows-that-are-amazing-to-watch/)
+- [shows that went on too long](https://money.allwomenstalk.com/shows-that-lasted-way-too-long/)
+- [7 Shocking Moments on This Season's "Biggest Loser"](https://weightloss.allwomenstalk.com/shocking-moments-on-this-seasons-biggest-loser/)
+- [7 TV Shows That I Miss Dearly](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
 
 ## Site Information
 

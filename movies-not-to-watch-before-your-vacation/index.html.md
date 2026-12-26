@@ -1,12 +1,12 @@
 ---
-title: "7 Movies Not to Watch before Your Vacation ..."
-description: "Final Destination; Jaws; Man on Fire; Deliverance; Hostel"
+title: "7 Movies Not to Watch before Your Vacation"
+description: "Work is over, you’ve finished packing and the plane leaves at 10am tomorrow."
 url: "https://movies.allwomenstalk.com/movies-not-to-watch-before-your-vacation/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Movies Not to Watch before Your Vacation ...
+# 7 Movies Not to Watch before Your Vacation
 
 Work is over, you’ve finished packing and the plane leaves at 10am tomorrow. There’s just time for a nice, relaxing film before you go to bed and… oops, you’ve blown it. With one bad DVD selection, you’ve sent your relaxed, holiday-ready brain into paranoia overdrive. Airplane crashes, terrorist insurrections, violent kidnappings and more will now be swirling round your head as you take off for that ill-advised holiday in Somalia (or wherever). Hey, it happens. But fret not – we’ve gone through our DVD collections and uncovered the very worst pre-holiday films to watch, so you don’t have to. In no particular order:
 
@@ -42,18 +42,18 @@ Are you scared of taveling now? What are your favorite anti-travel movies?
 
 ## Related Posts
 
-- [7 Items of Movie News You're Going to Love ...](https://movies.allwomenstalk.com/items-of-movie-news-youre-going-to-love/)
-- [9 of the Greatest Ever Movie Love Stories ...](https://bilbr.com/of-the-greatest-ever-movie-love-stories/)
+- [7 Items of Movie News You're Going to Love](https://movies.allwomenstalk.com/items-of-movie-news-youre-going-to-love/)
+- [9 of the Greatest Ever Movie Love Stories](https://bilbr.com/of-the-greatest-ever-movie-love-stories/)
+- [7 Marvelous Ed Norton Movies That Make Us Love Him](https://movies.allwomenstalk.com/marvelous-ed-norton-movies-that-make-us-love-him/)
+- [7 True Crime Documentaries to Add to Your Must-Watch List](https://movies.allwomenstalk.com/true-crime-documentaries-to-add-to-your-must-watch-list/)
+- [11 Absolutely Classic Movies That Originally Bombed](https://bilbr.com/absolutely-classic-movies-that-originally-bombed/)
 - [krystal mcmahon](https://food.allwomenstalk.com/popcorn-flavors-to-knock-your-socks-off-on-movie-night/)
-- [7 True Crime Documentaries to Add to Your Must-Wat...](https://movies.allwomenstalk.com/true-crime-documentaries-to-add-to-your-must-watch-list/)
-- [7 Marvelous Ed Norton Movies That Make Us Love Him...](https://movies.allwomenstalk.com/marvelous-ed-norton-movies-that-make-us-love-him/)
-- [7 Top Disney Live Action Movies That I Can Watch o...](https://bilbr.com/top-disney-live-action-movies-that-i-can-watch-over-and-over/)
-- [13 of the Most Anticipated Movies of 2014 ...](https://bilbr.com/of-the-most-anticipated-movies-of/)
-- [7 Real Life Whistleblowers Portrayed in the Movies...](https://movies.allwomenstalk.com/real-life-whistleblowers-portrayed-in-the-movies/)
-- [11 Absolutely Classic Movies That Originally Bombe...](https://bilbr.com/absolutely-classic-movies-that-originally-bombed/)
-- [7 Upcoming Winter Movies to Look Forward to ...](https://bilbr.com/upcoming-winter-movies-to-look-forward-to/)
-- [7 Tips for Traveling Safely ...](https://travel.allwomenstalk.com/tips-for-traveling-safely/)
-- [10 Vacation Scams to Watch out for ...](https://travel.allwomenstalk.com/vacation-scams-to-watch-out-for/)
+- [7 Top Disney Live Action Movies That I Can Watch over and over](https://bilbr.com/top-disney-live-action-movies-that-i-can-watch-over-and-over/)
+- [7 Upcoming Winter Movies to Look Forward to](https://bilbr.com/upcoming-winter-movies-to-look-forward-to/)
+- [13 of the Most Anticipated Movies of 2014](https://bilbr.com/of-the-most-anticipated-movies-of/)
+- [7 Real Life Whistleblowers Portrayed in the Movies](https://movies.allwomenstalk.com/real-life-whistleblowers-portrayed-in-the-movies/)
+- [7 Tips for Traveling Safely](https://travel.allwomenstalk.com/tips-for-traveling-safely/)
+- [10 Vacation Scams to Watch out for](https://travel.allwomenstalk.com/vacation-scams-to-watch-out-for/)
 
 ## Site Information
 

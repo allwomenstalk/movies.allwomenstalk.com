@@ -1,12 +1,12 @@
 ---
-title: "Biggest Tear Jerker Movies of All Time for when You Need a Good Cry ..."
-description: "Grave of the Fireflies; The Boy in the Striped Pajamas; Boys Don't Cry; Ballad of a Soldier; Amour"
+title: "Biggest Tear Jerker Movies of All Time for when You Need a Good Cry"
+description: "Do you love movies that make you cry? You'll need a box of tissues at hand when you watch the tearjerkers I've picked out for you."
 url: "https://movies.allwomenstalk.com/these-movies-are-the-biggest-tearjerkers-youll-ever-see/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-10-25"
 ---
 
-# Biggest Tear Jerker Movies of All Time for when You Need a Good Cry ...
+# Biggest Tear Jerker Movies of All Time for when You Need a Good Cry
 
 Do you love movies that make you cry? You'll need a box of tissues at hand when you watch the tearjerkers I've picked out for you. They're guaranteed to leave you sobbing, with their tragic endings and emotional impact. These movies are the biggest tearjerkers you'll ever see …
 
@@ -42,18 +42,18 @@ So grab your tissues, curl up on the sofa, and be prepared to sob, because these
 
 ## Related Posts
 
-- [new tv series worth watching](https://movies.allwomenstalk.com/streaming-tv-shows-worth-watching-this-fall/)
 - [must watch comedy movies on netflix](https://movies.allwomenstalk.com/of-the-best-comedy-movies-on-netflix/)
 - [funny girls night movies](https://movies.allwomenstalk.com/funniest-comedies-for-a-girls-night-in/)
-- [solo movie night](https://movies.allwomenstalk.com/the-best-movies-for-a-night-home-alone/)
 - [movies that feel like autumn](https://movies.allwomenstalk.com/awesome-movies-thatll-get-you-excited-for-autumn/)
+- [new tv series worth watching](https://movies.allwomenstalk.com/streaming-tv-shows-worth-watching-this-fall/)
 - [top ten box office movies](https://movies.allwomenstalk.com/the-top-highest-grossing-british-movies/)
 - [halloween movies with cats](https://movies.allwomenstalk.com/cinema-for-scaredy-cats-cheesy-charming-halloween-flicks/)
 - [movies about dystopias](https://movies.allwomenstalk.com/movie-dystopias-we-wouldnt-want-to-live-in/)
+- [solo movie night](https://movies.allwomenstalk.com/the-best-movies-for-a-night-home-alone/)
 - [films to cheer you up](https://movies.allwomenstalk.com/these-movies-will-cheer-you-up-when-love-has-you-down/)
 - [ferris bueller's day off izle](https://movies.allwomenstalk.com/best-movies-set-in-high-school/)
-- [8 Movies to Watch when You Are Sad ...](https://movies.allwomenstalk.com/8-movies-to-watch-when-you-are-sad/)
-- [21 Tearjerking Romantic Movies Perfect for Valenti...](https://allwomenstalk.com/10-romantic-movies-to-cry-over-this-valentines/)
+- [8 Movies to Watch when You Are Sad](https://movies.allwomenstalk.com/8-movies-to-watch-when-you-are-sad/)
+- [21 Tearjerking Romantic Movies Perfect for Valentine's Day](https://allwomenstalk.com/10-romantic-movies-to-cry-over-this-valentines/)
 
 ## Site Information
 

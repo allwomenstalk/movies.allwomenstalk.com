@@ -1,12 +1,12 @@
 ---
-title: "11 New TV Shows to Get Hooked on This Season ..."
-description: "How to Get Away with Murder; Forever; A to Z; Gotham; State of Affairs"
+title: "11 New TV Shows to Get Hooked on This Season"
+description: "If you ask me, all the new TV shows this fall season are incredible!"
 url: "https://movies.allwomenstalk.com/new-tv-shows-to-get-hooked-on-this-season/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 11 New TV Shows to Get Hooked on This Season ...
+# 11 New TV Shows to Get Hooked on This Season
 
 If you ask me, all the new TV shows this fall season are incredible! Seriously, I've become hooked on all of them and can't wait to see how these shows progress. Thank God for DVR and On Demand, right?! Check out some of hottest new TV shows you should be obsessing over this season:
 
@@ -69,18 +69,18 @@ Well, there you have it. These are just 11 out of many new TV shows to obsess ov
 
 ## Related Posts
 
-- [quest](https://books.allwomenstalk.com/quest-objects-that-are-subject-of-fantastic-tales/)
-- [husband films wife](https://music.allwomenstalk.com/lol-man-secretly-tapes-his-wife-rapping-to-salt-n-peppa/)
-- [grumpy cats movie](https://movies.allwomenstalk.com/the-trailer-for-grumpy-cats-worst-christmas-will-make-you-lol/)
-- [disneyland rainbow caverns](https://lifestyle.allwomenstalk.com/wonderful-former-disney-rides-we-still-miss/)
+- [simpsons chronological order](https://movies.allwomenstalk.com/biggest-simpsons-family-milestones-in-chronological-order/)
+- [whens fall.](https://movies.allwomenstalk.com/fall-finale-dates-have-been-revealed-whens-your-fave-show-ending/)
 - [furious love trailer](https://movies.allwomenstalk.com/watch-paul-walker-in-his-final-movie-trailer-for-furious/)
+- [grumpy cats movie](https://movies.allwomenstalk.com/the-trailer-for-grumpy-cats-worst-christmas-will-make-you-lol/)
 - [funniest sketches of all time](https://funny.allwomenstalk.com/most-hilarious-sketches-on-youtube/)
 - [ashley qualls net worth](https://teen.allwomenstalk.com/inspiring-teenage-entrepreneurs-who-made-millions/)
-- [whens fall.](https://movies.allwomenstalk.com/fall-finale-dates-have-been-revealed-whens-your-fave-show-ending/)
+- [quest](https://books.allwomenstalk.com/quest-objects-that-are-subject-of-fantastic-tales/)
 - [the grey movie trailer](https://movies.allwomenstalk.com/mr-grey-will-see-you-now-the-first-fifty-shades-trailer-is-finally-here/)
-- [simpsons chronological order](https://movies.allwomenstalk.com/biggest-simpsons-family-milestones-in-chronological-order/)
-- [10 Fall TV Shows I Can't Wait to See ...](https://lifestyle.allwomenstalk.com/fall-tv-shows-i-cant-wait-to-see/)
-- [7 TV Shows to Stay Tuned for ...](https://allwomenstalk.com/7-tv-shows-to-stay-tuned-for/)
+- [disneyland rainbow caverns](https://lifestyle.allwomenstalk.com/wonderful-former-disney-rides-we-still-miss/)
+- [husband films wife](https://music.allwomenstalk.com/lol-man-secretly-tapes-his-wife-rapping-to-salt-n-peppa/)
+- [10 Fall TV Shows I Can't Wait to See](https://lifestyle.allwomenstalk.com/fall-tv-shows-i-cant-wait-to-see/)
+- [7 TV Shows to Stay Tuned for](https://allwomenstalk.com/7-tv-shows-to-stay-tuned-for/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Movie Remakes That Absolutely Overshadowed the Originals ..."
-description: "101 Dalmatians; Father of the Bride; The Longest Yard; Miracle on 34th Street; The Nutty Professor"
+title: "7 Movie Remakes That Absolutely Overshadowed the Originals"
+description: "Every so often there are movie remakes that are so good, we forget all about the originals. Movie remakes come in many forms."
 url: "https://movies.allwomenstalk.com/movie-remakes-that-absolutely-overshadowed-the-originals/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Movie Remakes That Absolutely Overshadowed the Originals ...
+# 7 Movie Remakes That Absolutely Overshadowed the Originals
 
 Every so often there are movie remakes that are so good, we forget all about the originals. Movie remakes come in many forms. Some have been done time and time again, like The Great Gatsby and Wuthering Heights. Others we probably wouldn’t have heard of if it wasn’t for the new version. With Jamie Foxx’s superb looking Annie around the corner, I think now is a good time to celebrate other remakes!
 
@@ -42,18 +42,18 @@ Movie remakes aren’t always amazing. I can think of a few horrors that definit
 
 ## Related Posts
 
-- [what movies is anne hathaway in](https://movies.allwomenstalk.com/great-anne-hathaway-movies-that-i-enjoyed/)
 - [drop dead diva netflix](https://movies.allwomenstalk.com/exciting-shows-to-watch-on-netflix/)
-- [best of tyler perry movies](https://movies.allwomenstalk.com/tyler-perry-movies-that-teach-us-valuable-lessons/)
-- [fairy tale movies to watch](https://movies.allwomenstalk.com/upcoming-fairy-tale-movies-to-look-forward-to/)
 - [movies with heart](https://movies.allwomenstalk.com/tragic-movies-that-will-break-your-heart/)
-- [movies about female friendship](https://movies.allwomenstalk.com/movies-about-friendship-to-watch-with-your-girls/)
 - [harrison ford romantic movies](https://movies.allwomenstalk.com/harrison-ford-movies-to-rent-for-a-great-movie-night/)
-- [comedy specials netflix](https://funny.allwomenstalk.com/hilarious-stand-up-specials-available-on-netflix/)
+- [fairy tale movies to watch](https://movies.allwomenstalk.com/upcoming-fairy-tale-movies-to-look-forward-to/)
+- [best of tyler perry movies](https://movies.allwomenstalk.com/tyler-perry-movies-that-teach-us-valuable-lessons/)
 - [movies starring drew barrymore](https://movies.allwomenstalk.com/amazing-films-featuring-drew-barrymore-that-youre-gonna-love/)
+- [what movies is anne hathaway in](https://movies.allwomenstalk.com/great-anne-hathaway-movies-that-i-enjoyed/)
 - [life is beautiful joshua](https://movies.allwomenstalk.com/great-moments-from-the-award-winning-film-life-is-beautiful/)
-- [7 Sequels That Were Better than the Original ...](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
-- [7 Awesome Hollywood Remakes ...](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [movies about female friendship](https://movies.allwomenstalk.com/movies-about-friendship-to-watch-with-your-girls/)
+- [comedy specials netflix](https://funny.allwomenstalk.com/hilarious-stand-up-specials-available-on-netflix/)
+- [7 Sequels That Were Better than the Original](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
+- [7 Awesome Hollywood Remakes](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
 
 ## Site Information
 

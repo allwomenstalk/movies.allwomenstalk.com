@@ -1,12 +1,12 @@
 ---
-title: "7 Women-Led Shows That Are Changing the Course of Television ..."
-description: "Parks and Recreation; The Mindy Project; 30 Rock; Girls; New Girl"
+title: "7 Women-Led Shows That Are Changing the Course of Television"
+description: "Now more than ever, women led shows are becoming more and more popular. Even a few years ago, women in TV were not nearly as popular as they are today."
 url: "https://movies.allwomenstalk.com/women-led-shows-that-are-changing-the-course-of-television/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Women\-Led Shows That Are Changing the Course of Television ...
+# 7 Women\-Led Shows That Are Changing the Course of Television
 
 Now more than ever, women led shows are becoming more and more popular. Even a few years ago, women in TV were not nearly as popular as they are today. Not only are women led shows with a strong female cast becoming more prominent, but also shows created by women are becoming increasingly popular in TV today. Whether you love The Mindy Project or 2 Broke Girls, there are shows on this list blowing other sitcoms out of the water, and it’s all thanks to the women behind them!
 
@@ -56,18 +56,18 @@ Do you watch any of these female-led sitcoms? Which is your favorite? Let’s ta
 
 ## Related Posts
 
-- [7 Things to Love about Girl Meets World's Leading ...](https://celebs.allwomenstalk.com/things-to-love-about-girl-meets-worlds-leading-ladies/)
+- [7 Awesome Ways to Celebrate International Women's Day](https://inspiration.allwomenstalk.com/awesome-ways-to-celebrate-international-womens-day/)
+- [7 Important Reasons We Still Need Feminism](https://inspiration.allwomenstalk.com/important-reasons-we-still-need-feminism/)
+- [7 of the Most Influential Women in History](https://inspiration.allwomenstalk.com/of-the-most-wonderful-things-women-have-done/)
 - [mindy lahiri and danny castellano](https://celebs.allwomenstalk.com/times-mindy-lahiri-is-your-spirit-animal/)
-- [7 Admirable Heroines from YA Literature ...](https://inspiration.allwomenstalk.com/admirable-heroines-from-ya-literature/)
-- [7 Awesome Ways to Celebrate International Women's ...](https://inspiration.allwomenstalk.com/awesome-ways-to-celebrate-international-womens-day/)
-- [7 Important Reasons We Still Need Feminism ...](https://inspiration.allwomenstalk.com/important-reasons-we-still-need-feminism/)
-- [7 Stereotypes about Women That Are Actually True ....](https://lifestyle.allwomenstalk.com/stereotypes-about-women-that-are-actually-true/)
-- [7 Funny Women Changing the Game Right Now ...](https://celebs.allwomenstalk.com/funny-women-changing-the-game-right-now/)
-- [7 of the Most Influential Women in History ...](https://inspiration.allwomenstalk.com/of-the-most-wonderful-things-women-have-done/)
-- [9 Fun Facts about Tina Fey and Amy Poehler's Epic ...](https://7fun.net/fun-facts-about-tina-fey-and-amy-poehlers-epic-friendship/)
-- [9 Firsts for Women in Politics in the USA ...](https://lifestyle.allwomenstalk.com/firsts-for-women-in-politics-in-the-usa/)
-- [7 Best Shows on TV Right Now ...](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [7 Funny Women Changing the Game Right Now](https://celebs.allwomenstalk.com/funny-women-changing-the-game-right-now/)
+- [7 Admirable Heroines from YA Literature](https://inspiration.allwomenstalk.com/admirable-heroines-from-ya-literature/)
+- [9 Firsts for Women in Politics in the USA](https://lifestyle.allwomenstalk.com/firsts-for-women-in-politics-in-the-usa/)
+- [9 Fun Facts about Tina Fey and Amy Poehler's Epic Friendship](https://7fun.net/fun-facts-about-tina-fey-and-amy-poehlers-epic-friendship/)
+- [7 Stereotypes about Women That Are Actually True](https://lifestyle.allwomenstalk.com/stereotypes-about-women-that-are-actually-true/)
+- [7 Things to Love about Girl Meets World's Leading Ladies](https://celebs.allwomenstalk.com/things-to-love-about-girl-meets-worlds-leading-ladies/)
+- [7 Best Shows on TV Right Now](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Unmissable Documentaries That Will Change Your Perspective about Life ..."
-description: "Supersize Me; Dispatches: Undercover in the Secret State; No Woman No Cry; Battle for the Elephants; Picture Me"
+title: "7 Unmissable Documentaries That Will Change Your Perspective about Life"
+description: "Documentaries that will change your perspective on life take some of the world’s most hard hitting issues and present them in a digestible way."
 url: "https://movies.allwomenstalk.com/unmissable-documentaries-that-will-change-your-perspective-about-life/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Unmissable Documentaries That Will Change Your Perspective about Life ...
+# 7 Unmissable Documentaries That Will Change Your Perspective about Life
 
 Documentaries that will change your perspective on life take some of the world’s most hard hitting issues and present them in a digestible way. Some are seriously tough to watch. Others, well, they’re hilarious. Some of the documentaries that will change your perspective on life you may have heard of. Others are newcomers to the documentary world!
 
@@ -42,18 +42,18 @@ If you can think of a hard hitting, contentious, or even ‘normal’ subject, I
 
 ## Related Posts
 
+- [7 Great Marvel Movies to Add to Your List](https://movies.allwomenstalk.com/great-marvel-movies-to-add-to-your-list/)
+- [7 Australian Movies the World Needs to Watch Immediately](https://movies.allwomenstalk.com/australian-movies-the-world-needs-to-watch-immediately/)
 - [best movies set in india](https://movies.allwomenstalk.com/awesome-movies-set-in-india/)
-- [7 Great Marvel Movies to Add to Your List ...](https://movies.allwomenstalk.com/great-marvel-movies-to-add-to-your-list/)
-- [19 Must Watch Cult Classics ...](https://movies.allwomenstalk.com/must-watch-cult-classics/)
-- [7 Movies That Will Inspire You to Run ...](https://movies.allwomenstalk.com/movies-that-will-inspire-you-to-run/)
-- [9 Absolutely Awesome Film Noir Movies ...](https://movies.allwomenstalk.com/absolutely-awesome-film-noir-movies/)
+- [7 Movies That Will Inspire You to Run](https://movies.allwomenstalk.com/movies-that-will-inspire-you-to-run/)
 - [best hulu originals](https://movies.allwomenstalk.com/best-hulu-original-shows-for-when-youre-bored/)
-- [9 Funny Shows You Need to Watch on Netflix Now ...](https://funny.allwomenstalk.com/funny-shows-you-need-to-watch-on-netflix-now/)
-- [7 Australian Movies the World Needs to Watch Immed...](https://movies.allwomenstalk.com/australian-movies-the-world-needs-to-watch-immediately/)
 - [underrated film hd](https://movies.allwomenstalk.com/underrated-movies-to-watch-on-a-rainy-day-this-spring/)
-- [7 Reasons to Watch 1930's Movies ...](https://movies.allwomenstalk.com/reasons-to-watch-1930s-movies/)
-- [7 Must See Alien Documentaries ...](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
-- [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [19 Must Watch Cult Classics](https://movies.allwomenstalk.com/must-watch-cult-classics/)
+- [9 Absolutely Awesome Film Noir Movies](https://movies.allwomenstalk.com/absolutely-awesome-film-noir-movies/)
+- [9 Funny Shows You Need to Watch on Netflix Now](https://funny.allwomenstalk.com/funny-shows-you-need-to-watch-on-netflix-now/)
+- [7 Reasons to Watch 1930's Movies](https://movies.allwomenstalk.com/reasons-to-watch-1930s-movies/)
+- [7 Must See Alien Documentaries](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
+- [7 War Movies That You Can't Miss](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 
 ## Site Information
 

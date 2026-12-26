@@ -1,12 +1,12 @@
 ---
-title: "9 Celebrities Open up about Filming Those Awkward Sex Scenes ..."
-description: "Shailene Woodley; Lena Dunham; Jeff Perry; Robert Pattinson; Mila Kunis"
+title: "9 Celebrities Open up about Filming Those Awkward Sex Scenes"
+description: "Turns out that those awkward-to-watch sex scenes in movies are just as awkward to make!"
 url: "https://movies.allwomenstalk.com/celebrities-open-up-about-filming-those-awkward-sex-scenes/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 9 Celebrities Open up about Filming Those Awkward Sex Scenes ...
+# 9 Celebrities Open up about Filming Those Awkward Sex Scenes
 
 Turns out that those awkward-to-watch sex scenes in movies are just as awkward to make! I mean, we all know that there's a lot that happens behind the scenes but now, these celebrities have opened up about it. LOL, see what they had to say about filming!
 
@@ -50,18 +50,18 @@ The next time you watch a sex scene, you can be pretty sure that those actors fe
 
 ## Related Posts
 
-- [tbt posts](https://celebs.allwomenstalk.com/celebrity-tbt-posts-you-mightve-missed-this-week-3/)
-- [10 Celebrity Posts You Might've Missed This Weeken...](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend-4/)
-- [Celebs Share Voting Day Selfies to Encourage Fans ...](https://celebs.allwomenstalk.com/celebs-share-voting-day-selfies-to-encourage-fans-to-vote/)
-- [10 Celebrity Posts You Might've Missed This Weeken...](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend-2/)
-- [10 Celebrity Posts You Might've Missed This Weeken...](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend-5/)
-- [10 Celebrity Posts You Might've Missed This Weeken...](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend/)
-- [10 Celebrity #TBT Photos You May Have Missed This ...](https://celebs.allwomenstalk.com/celebrity-tbt-photos-you-may-have-missed-this-week-2/)
+- [10 Celebrity #TBT Posts You Might've Missed This Week](https://celebs.allwomenstalk.com/celebrity-tbt-posts-you-mightve-missed-this-week-2/)
 - [celebrities unicef](https://celebs.allwomenstalk.com/celebrities-share-makeup-free-selfies-for-new-unicef-campaign/)
-- [10 Celebrity #TBT Photos You May Have Missed This ...](https://celebs.allwomenstalk.com/celebrity-tbt-photos-you-may-have-missed-this-week-3/)
-- [10 Celebrity #TBT Posts You Might've Missed This W...](https://celebs.allwomenstalk.com/celebrity-tbt-posts-you-mightve-missed-this-week-2/)
-- [Top 9 Movie Kisses ...](https://7fun.net/my-top-9-movie-kisses/)
-- [7 Hottest Nude Movie Scenes ...](https://movies.allwomenstalk.com/hottest-nude-movie-scenes/)
+- [10 Celebrity #TBT Photos You May Have Missed This Week](https://celebs.allwomenstalk.com/celebrity-tbt-photos-you-may-have-missed-this-week-2/)
+- [10 Celebrity Posts You Might've Missed This Weekend](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend/)
+- [10 Celebrity Posts You Might've Missed This Weekend](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend-2/)
+- [Celebs Share Voting Day Selfies to Encourage Fans to Vote](https://celebs.allwomenstalk.com/celebs-share-voting-day-selfies-to-encourage-fans-to-vote/)
+- [10 Celebrity Posts You Might've Missed This Weekend](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend-4/)
+- [tbt posts](https://celebs.allwomenstalk.com/celebrity-tbt-posts-you-mightve-missed-this-week-3/)
+- [10 Celebrity Posts You Might've Missed This Weekend](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend-5/)
+- [10 Celebrity #TBT Photos You May Have Missed This Week](https://celebs.allwomenstalk.com/celebrity-tbt-photos-you-may-have-missed-this-week-3/)
+- [Top 9 Movie Kisses](https://7fun.net/my-top-9-movie-kisses/)
+- [7 Hottest Nude Movie Scenes](https://movies.allwomenstalk.com/hottest-nude-movie-scenes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Best Gerry Anderson Shows Featuring Supermarionation ..."
-description: "Stingray; Thunderbirds; Fireball XL5; Joe 90; Captain Scarlet and the Mysterons"
+title: "7 Best Gerry Anderson Shows Featuring Supermarionation"
+description: "When I was a kid, I was a big fan of Gerry Anderson shows."
 url: "https://movies.allwomenstalk.com/best-gerry-anderson-shows-featuring-supermarionation/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Best Gerry Anderson Shows Featuring Supermarionation ...
+# 7 Best Gerry Anderson Shows Featuring Supermarionation
 
 When I was a kid, I was a big fan of Gerry Anderson shows. Before the days of sophisticated animation and incredible stop motion puppetry from the likes of the Aardman team (Wallace and Gromit) kid’s shows were pretty tame. Then along came Gerry Anderson and his revolutionary Supermarionation, a form of puppetry where the “dolls” were lifelike – they even edited in actual body parts for some shots, such as actions done by hands. Not only did the characters seem more human but they took us on all sorts of futuristic adventures in all sorts of amazing places. I’ll always fondly remember the Gerry Anderson shows I grew up with and wished kids today could enjoy them as much.
 
@@ -70,18 +70,18 @@ With today’s amazing special effects and far-reaching dramas I know you aren�
 
 ## Related Posts
 
-- [political cartoons about teddy roosevelt](https://lifestyle.allwomenstalk.com/famous-political-cartoons-about-theodore-roosevelt/)
 - [popular shows on cartoon network](https://movies.allwomenstalk.com/all-time-favorite-cartoon-network-shows/)
-- [characters with disabilities](https://movies.allwomenstalk.com/brilliant-tv-and-film-characters-with-disabilities/)
-- [ahs season 4](https://movies.allwomenstalk.com/ideas-for-season-4-of-american-horror-story/)
-- [britain's favourite christmas adverts](https://movies.allwomenstalk.com/of-the-best-british-christmas-adverts/)
-- [comedians in serious roles](https://movies.allwomenstalk.com/of-the-best-dramatic-performances-by-comedians-thatll-blow-your-mind/)
-- [tv shows from the 2000s](https://movies.allwomenstalk.com/staple-american-shows-of-the-2000s/)
 - [period dramas itv](https://movies.allwomenstalk.com/addictive-period-dramas-you-cant-stop-watching/)
-- [guilty pleasure apk](https://movies.allwomenstalk.com/guilty-pleasure-reality-shows-we-cant-stop-watching/)
 - [cw television shows](https://movies.allwomenstalk.com/cw-tv-shows-you-cant-possibly-miss-out-on/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
-- [My 7 Favourite Cartoons ...](https://movies.allwomenstalk.com/my-favourite-cartoons/)
+- [ahs season 4](https://movies.allwomenstalk.com/ideas-for-season-4-of-american-horror-story/)
+- [political cartoons about teddy roosevelt](https://lifestyle.allwomenstalk.com/famous-political-cartoons-about-theodore-roosevelt/)
+- [characters with disabilities](https://movies.allwomenstalk.com/brilliant-tv-and-film-characters-with-disabilities/)
+- [guilty pleasure apk](https://movies.allwomenstalk.com/guilty-pleasure-reality-shows-we-cant-stop-watching/)
+- [comedians in serious roles](https://movies.allwomenstalk.com/of-the-best-dramatic-performances-by-comedians-thatll-blow-your-mind/)
+- [britain's favourite christmas adverts](https://movies.allwomenstalk.com/of-the-best-british-christmas-adverts/)
+- [tv shows from the 2000s](https://movies.allwomenstalk.com/staple-american-shows-of-the-2000s/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [My 7 Favourite Cartoons](https://movies.allwomenstalk.com/my-favourite-cartoons/)
 
 ## Site Information
 

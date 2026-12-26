@@ -1,12 +1,12 @@
 ---
-title: "7 Interesting Facts about Disney Princes ..."
-description: "Aladdin; Flynn Rider; The Beast; Phillip; Naveen"
+title: "7 Interesting Facts about Disney Princes"
+description: "With all the focus on the princesses, it’s time to look at some facts about the Disney princes."
 url: "https://movies.allwomenstalk.com/interesting-facts-about-disney-princes/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Interesting Facts about Disney Princes ...
+# 7 Interesting Facts about Disney Princes
 
 With all the focus on the princesses, it’s time to look at some facts about the Disney princes. I find it interesting to see the role differences the princes have in films like “Cinderella” and “Aladdin.” It’s really interesting to me that the film is named after Aladdin, not Princess Jasmine. Check out these facts about Disney princes and you might learn something new!
 
@@ -56,18 +56,18 @@ I find these facts about Disney Princes interesting because they have played suc
 
 ## Related Posts
 
-- [fun facts about women's suffrage](https://lifestyle.allwomenstalk.com/interesting-facts-about-womens-suffrage-in-the-us/)
+- [7 amazing facts about your eyes](https://health.allwomenstalk.com/amazing-facts-about-your-eyes-you-didnt-know-about/)
 - [where did the princess and the frog take place](https://movies.allwomenstalk.com/fun-facts-about-disneys-the-princess-and-the-frog/)
-- [funny facts about wyoming](https://travel.allwomenstalk.com/unique-facts-about-living-in-wyoming/)
+- [true but unbelievable facts](https://lifestyle.allwomenstalk.com/crazy-facts-you-wont-believe-are-true/)
+- [do it on a dime](https://beauty.allwomenstalk.com/interesting-characteristics-of-a-dime/)
+- [fun facts about women's suffrage](https://lifestyle.allwomenstalk.com/interesting-facts-about-womens-suffrage-in-the-us/)
+- [sloth cool facts](https://lifestyle.allwomenstalk.com/informative-and-entertaining-fun-facts-about-sloths/)
+- [interesting facts about washington](https://travel.allwomenstalk.com/fun-facts-about-washington-d-c/)
 - [is quark lactose free](https://food.allwomenstalk.com/facts-about-quark-you-should-know/)
 - [how old is anna shaman king](https://movies.allwomenstalk.com/things-to-know-about-anna-and-the-king/)
-- [interesting facts about washington](https://travel.allwomenstalk.com/fun-facts-about-washington-d-c/)
-- [7 amazing facts about your eyes](https://health.allwomenstalk.com/amazing-facts-about-your-eyes-you-didnt-know-about/)
-- [do it on a dime](https://beauty.allwomenstalk.com/interesting-characteristics-of-a-dime/)
-- [sloth cool facts](https://lifestyle.allwomenstalk.com/informative-and-entertaining-fun-facts-about-sloths/)
-- [true but unbelievable facts](https://lifestyle.allwomenstalk.com/crazy-facts-you-wont-believe-are-true/)
-- [7 Most Loved Disney Characters ...](https://allwomenstalk.com/7-most-loved-disney-characters/)
-- [7 Adorable Disney Characters ...](https://movies.allwomenstalk.com/adorable-disney-characters/)
+- [funny facts about wyoming](https://travel.allwomenstalk.com/unique-facts-about-living-in-wyoming/)
+- [7 Most Loved Disney Characters](https://allwomenstalk.com/7-most-loved-disney-characters/)
+- [7 Adorable Disney Characters](https://movies.allwomenstalk.com/adorable-disney-characters/)
 
 ## Site Information
 

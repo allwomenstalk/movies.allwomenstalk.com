@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Dancers on TV and in the Movies ..."
-description: "Brad Pitt, Burn after Reading; Julia Louis-Dreyfus, Seinfeld; Carlton Banks, the Fresh Prince of Bel Air; Tobey Maguire, Spider-Man 3"
+title: "7 Worst Dancers on TV and in the Movies"
+description: "Patrick Swayze and John Travolta are not among the seven worst dancers on TV and movies."
 url: "https://movies.allwomenstalk.com/worst-dancers-on-tv-and-in-the-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Worst Dancers on TV and in the Movies ...
+# 7 Worst Dancers on TV and in the Movies
 
 Patrick Swayze and John Travolta are not among the seven worst dancers on TV and movies. However, this list of brilliantly awful dance moves should have you laughing for days. While I'm sure that off-camera these actors and actresses have plenty of great moves all their own, these are not those moves. Without further delay, let's learn more about the seven worst dancers on TV and movies.
 
@@ -37,7 +37,8 @@ As a Southern girl, let me say, there's two-stepping and there's line dancing; t
 
 ## 6. Matthew Lillard, She's All That
 
-_itunes.apple.com_
+_
+itunes.apple.com_
 While the song states, “Give it to me, Baby,” I implore you, please don't! This is among the worst dance scenes I've seen in a long, long, LONG time. While everyone should have their own signature moves, for Matthew Lillard, these should not be them. The break-dancing bit is just way too much!
 
 ## 7. Kevin James, Hitch
@@ -49,18 +50,18 @@ While I applaud these ensemble cast of characters for the laughs, I hope that th
 
 ## Related Posts
 
+- [disney look alikes](https://celebs.allwomenstalk.com/whoa-celebrities-and-their-disney-lookalikes/)
+- [flynn rider irl](https://celebs.allwomenstalk.com/celebs-you-probably-forgot-voiced-disney-characters/)
 - [celebrities on bereal](https://celebs.allwomenstalk.com/celebrities-and-their-honest-opinions-on-motherhood/)
 - [dennis rodman belly button](https://celebs.allwomenstalk.com/celebrities-you-may-have-forgotten-had-facial-piercings/)
-- [famous actors with parkinson's](https://celebs.allwomenstalk.com/celebrities-with-parkinsons-disease/)
-- [ellen pompeo and patrick dempsey bts](https://celebs.allwomenstalk.com/tgit-shondaland-celebrities-you-should-be-following-on-twitter/)
-- [wedding dress magazines free](https://wedding.allwomenstalk.com/gorgeous-celebrities-who-have-covered-wedding-magazines/)
-- [strange facts about celebrities](https://celebs.allwomenstalk.com/little-known-facts-about-your-favorite-celebrities/)
 - [cute pairings](https://celebs.allwomenstalk.com/adorable-pairings-of-celebrity-best-friends/)
-- [flynn rider irl](https://celebs.allwomenstalk.com/celebs-you-probably-forgot-voiced-disney-characters/)
-- [disney look alikes](https://celebs.allwomenstalk.com/whoa-celebrities-and-their-disney-lookalikes/)
 - [handsome david beckham](https://celebs.allwomenstalk.com/of-the-hunkiest-celebrity-dads-around/)
-- [7 Popular Animals in the Movies ...](https://movies.allwomenstalk.com/7-popular-animals-in-the-movies/)
-- [7 Worst Awards-Show Hosts ...](https://movies.allwomenstalk.com/7-worst-awards-show-hosts/)
+- [wedding dress magazines free](https://wedding.allwomenstalk.com/gorgeous-celebrities-who-have-covered-wedding-magazines/)
+- [ellen pompeo and patrick dempsey bts](https://celebs.allwomenstalk.com/tgit-shondaland-celebrities-you-should-be-following-on-twitter/)
+- [famous actors with parkinson's](https://celebs.allwomenstalk.com/celebrities-with-parkinsons-disease/)
+- [strange facts about celebrities](https://celebs.allwomenstalk.com/little-known-facts-about-your-favorite-celebrities/)
+- [7 Popular Animals in the Movies](https://movies.allwomenstalk.com/7-popular-animals-in-the-movies/)
+- [7 Worst Awards-Show Hosts](https://movies.allwomenstalk.com/7-worst-awards-show-hosts/)
 
 ## Site Information
 

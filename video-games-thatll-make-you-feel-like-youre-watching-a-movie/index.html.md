@@ -1,12 +1,12 @@
 ---
-title: "7 Video Games That'll Make You Feel like You're Watching a Movie ..."
-description: "Life is Strange; Until Dawn; The Wolf among Us; The Walking Dead; Beyond Two Souls"
+title: "7 Video Games That'll Make You Feel like You're Watching a Movie"
+description: "Not all video games consist of shooting down enemies and racing cars on a track. Some of them have in depth stories that you'll be dying to finish."
 url: "https://movies.allwomenstalk.com/video-games-thatll-make-you-feel-like-youre-watching-a-movie/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-02-19"
 ---
 
-# 7 Video Games That'll Make You Feel like You're Watching a Movie ...
+# 7 Video Games That'll Make You Feel like You're Watching a Movie
 
 Not all video games consist of shooting down enemies and racing cars on a track. Some of them have in depth stories that you'll be dying to finish. They'll let you take on the role of a character and control their actions and dialogue choices. That's why it'll actually feel more like you're watching an interactive movie than playing a game. If you like that idea, here are a few games you should check out:
 
@@ -42,18 +42,18 @@ If you want to feel like you're watching a movie that you're actually involved i
 
 ## Related Posts
 
-- [pulitzer prize winning](https://movies.allwomenstalk.com/movies-based-on-pulitzer-prize-winners/)
-- [movies about empowering women](https://movies.allwomenstalk.com/empowering-movies-independent-women-will-love/)
 - [schools movies](https://movies.allwomenstalk.com/best-fictional-schools-in-the-movies/)
-- [stuck in love where to watch](https://movies.allwomenstalk.com/binge-watch-these-movies-over-your-winter-break/)
-- [one day movies](https://movies.allwomenstalk.com/movies-that-all-happen-in-one-day-or-less/)
 - [corny movies](https://movies.allwomenstalk.com/corny-lifetime-christmas-movies-that-are-actually-romantic/)
+- [movies taking place in rome](https://movies.allwomenstalk.com/feel-classy-by-watching-these-old-movies-set-in-rome/)
+- [movies about empowering women](https://movies.allwomenstalk.com/empowering-movies-independent-women-will-love/)
 - [it's true all of it](https://movies.allwomenstalk.com/star-wars-memes-to-get-you-in-the-mood-for-the-new-movie/)
 - [not your typical christmas movie](https://movies.allwomenstalk.com/non-traditional-christmas-movies-to-watch-this-holiday/)
+- [stuck in love where to watch](https://movies.allwomenstalk.com/binge-watch-these-movies-over-your-winter-break/)
+- [one day movies](https://movies.allwomenstalk.com/movies-that-all-happen-in-one-day-or-less/)
+- [pulitzer prize winning](https://movies.allwomenstalk.com/movies-based-on-pulitzer-prize-winners/)
 - [best booker prize winning books](https://movies.allwomenstalk.com/movies-based-on-booker-prize-winning-novels/)
-- [movies taking place in rome](https://movies.allwomenstalk.com/feel-classy-by-watching-these-old-movies-set-in-rome/)
-- [5 Vampire Video Games ...](https://twilight.allwomenstalk.com/5-vampire-video-games/)
-- [7 Books That Should Be Movies ...](https://movies.allwomenstalk.com/books-that-should-be-movies/)
+- [5 Vampire Video Games](https://twilight.allwomenstalk.com/5-vampire-video-games/)
+- [7 Books That Should Be Movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
 
 ## Site Information
 

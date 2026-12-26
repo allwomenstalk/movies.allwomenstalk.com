@@ -1,12 +1,12 @@
 ---
-title: "Epic on-Screen Kisses to Hit You in the Feels ..."
-description: "Ron and Hermione, \"the Deathly Hallows Part II\"; Tris and Tobias, \"Divergent\"; Rhett and Scarlett, \"Gone with the Wind\""
+title: "Epic on-Screen Kisses to Hit You in the Feels"
+description: "A movie kiss will make us go aww. It might make us go eww."
 url: "https://movies.allwomenstalk.com/epic-on-screen-kisses-to-hit-you-in-the-feels/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-11-21"
 ---
 
-# Epic on\-Screen Kisses to Hit You in the Feels ...
+# Epic on\-Screen Kisses to Hit You in the Feels
 
 A movie kiss will make us go aww. It might make us go eww. A great movie kiss draws us in and makes us hold our breath. Were we expecting it? Yes or no, either way a movie kiss can help us enjoy a movie more because a whole plot can live or die by the meeting of two pairs of lips. Ready to relive some great movie kisses?
 
@@ -570,18 +570,18 @@ So my lovelies, that's it. My selection of great movie kisses has come to an end
 
 ## Related Posts
 
-- [asmr magic](https://inspiration.allwomenstalk.com/best-asmrtists-to-follow-on-youtube/)
-- [american horror story hh holmes](https://movies.allwomenstalk.com/real-american-horror-stories/)
-- [duplass brothers](https://celebs.allwomenstalk.com/the-time-i-met-the-duplass-brothers/)
-- [something about love that drives me crazy](https://love.allwomenstalk.com/ways-men-drive-us-crazy/)
-- [shelly knotek movie where to watch](https://lifestyle.allwomenstalk.com/podcasts-about-true-crimes/)
-- [titus andromedon gif](https://movies.allwomenstalk.com/of-the-best-moments-of-titus-andromedon-from-the-unbreakable-kimmy-schmidt/)
-- [martial arts fighting moves](https://lifestyle.allwomenstalk.com/self-defense-moves-from-a-professional-martial-artist/)
-- [best short series](https://movies.allwomenstalk.com/mini-series-to-binge-watch/)
-- [gabriel iglesias memes](https://celebs.allwomenstalk.com/comedians-that-will-make-you-pee-your-pants/)
 - [provocative stories](https://books.allwomenstalk.com/a-short-story-provocative-part-one/)
-- [The New Year's Eve Kiss ...](https://allwomenstalk.com/the-new-years-eve-kiss/)
-- [The Times We All Love to Be Kissed ...](https://love.allwomenstalk.com/best-times-to-be-kissed-by-your-partner/)
+- [best short series](https://movies.allwomenstalk.com/mini-series-to-binge-watch/)
+- [shelly knotek movie where to watch](https://lifestyle.allwomenstalk.com/podcasts-about-true-crimes/)
+- [duplass brothers](https://celebs.allwomenstalk.com/the-time-i-met-the-duplass-brothers/)
+- [american horror story hh holmes](https://movies.allwomenstalk.com/real-american-horror-stories/)
+- [asmr magic](https://inspiration.allwomenstalk.com/best-asmrtists-to-follow-on-youtube/)
+- [titus andromedon gif](https://movies.allwomenstalk.com/of-the-best-moments-of-titus-andromedon-from-the-unbreakable-kimmy-schmidt/)
+- [something about love that drives me crazy](https://love.allwomenstalk.com/ways-men-drive-us-crazy/)
+- [gabriel iglesias memes](https://celebs.allwomenstalk.com/comedians-that-will-make-you-pee-your-pants/)
+- [martial arts fighting moves](https://lifestyle.allwomenstalk.com/self-defense-moves-from-a-professional-martial-artist/)
+- [The New Year's Eve Kiss](https://allwomenstalk.com/the-new-years-eve-kiss/)
+- [The Times We All Love to Be Kissed](https://love.allwomenstalk.com/best-times-to-be-kissed-by-your-partner/)
 
 ## Site Information
 

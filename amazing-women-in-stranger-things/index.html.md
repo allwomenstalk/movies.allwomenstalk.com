@@ -1,12 +1,12 @@
 ---
-title: "5 Amazing Women from Stranger Things to Blow Your Mind ..."
-description: "Eleven; Max; Joyce; Barb; Nancy"
+title: "5 Amazing Women from Stranger Things to Blow Your Mind"
+description: "Are you looking for amazing women in \"Stranger Things\" ? SPOILER ALERT!"
 url: "https://movies.allwomenstalk.com/amazing-women-in-stranger-things/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-10-07"
 ---
 
-# 5 Amazing Women from Stranger Things to Blow Your Mind ...
+# 5 Amazing Women from Stranger Things to Blow Your Mind
 
 Are you looking for **amazing women in "Stranger Things"**?
 SPOILER ALERT! Do not read this unless you’ve watched Stranger Things 2 on Netflix. If you haven’t yet… GO.
@@ -45,18 +45,18 @@ Is it weird to be proud of a character? Because I am proud of Nancy. In season o
 
 ## Related Posts
 
-- [best female villains in movies](https://movies.allwomenstalk.com/badass-female-movie-villians/)
-- [ladies singers](https://music.allwomenstalk.com/empowering-female-singers/)
 - [top 5 disney princesses](https://inspiration.allwomenstalk.com/which-disney-princesses-make-the-best-role-models/)
 - [loyal women](https://lifestyle.allwomenstalk.com/women-who-do-nothing-for-the-cause-of-sisterhood/)
-- [female cartoon characters with long hair](https://movies.allwomenstalk.com/best-female-cartoon-characters-from-cartoon-network/)
 - [all female characters in star wars](https://movies.allwomenstalk.com/the-new-order-of-women-in-star-wars/)
 - [successful female comedians](https://movies.allwomenstalk.com/7-top-female-tv-comediens/)
-- [cartoon characters from nickelodeon](https://movies.allwomenstalk.com/best-nickelodeon-female-cartoon-characters/)
-- [modern pin up models](https://beauty.allwomenstalk.com/ways-the-pin-up-girl-influences-modern-women/)
 - [manic pixie dream girl by olivia](https://books.allwomenstalk.com/manic-pixie-dream-girl-by-olivia-gatwood/)
-- [Top 10 Sexy Women in Hollywood ...](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
-- [5 Young Hollywood Celeb News to Inspire You ...](https://allwomenstalk.com/5-young-hollywood-celeb-news-to-inspire-you/)
+- [cartoon characters from nickelodeon](https://movies.allwomenstalk.com/best-nickelodeon-female-cartoon-characters/)
+- [best female villains in movies](https://movies.allwomenstalk.com/badass-female-movie-villians/)
+- [ladies singers](https://music.allwomenstalk.com/empowering-female-singers/)
+- [modern pin up models](https://beauty.allwomenstalk.com/ways-the-pin-up-girl-influences-modern-women/)
+- [female cartoon characters with long hair](https://movies.allwomenstalk.com/best-female-cartoon-characters-from-cartoon-network/)
+- [Top 10 Sexy Women in Hollywood](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
+- [5 Young Hollywood Celeb News to Inspire You](https://allwomenstalk.com/5-young-hollywood-celeb-news-to-inspire-you/)
 
 ## Site Information
 

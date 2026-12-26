@@ -1,12 +1,12 @@
 ---
-title: "7 Best Alien Movies That Are out of This World ..."
-description: "Alien & Aliens; The War of the Worlds; Paul; Cloverfield; E.T"
+title: "7 Best Alien Movies That Are out of This World"
+description: "I love a good alien movie and I would like to share some of what I believe are the best alien movies that are out of this world."
 url: "https://movies.allwomenstalk.com/best-alien-movies-that-are-out-of-this-world/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Best Alien Movies That Are out of This World ...
+# 7 Best Alien Movies That Are out of This World
 
 I love a good alien movie and I would like to share some of what I believe are the best alien movies that are out of this world. It seems we have long been fascinated by the possibility of not being alone and we would be arrogant to assume that there aren't other life forms out there. But what do they look like? Are they hostile? And why is it that all the pictures make them out to be grey creatures with huge almond shaped eyes and spindly fingers? Whilst I cogitate these philosophical questions for the millionth time, here are some of the best alien movies.
 
@@ -18,7 +18,8 @@ Ok, I've been a bit cheeky and surreptitiously shoe-horned two movies in one go 
 
 ## 2. The War of the Worlds
 
-_itunes.apple.com_
+_
+itunes.apple.com_
 
 This Spielberg movie from 2005, starring Tom Cruise and Dakota fanning, scared the living daylights out of me. With those H.G Wells' inspired alien tripods and their propensity to suck blood and then spray it everywhere, it truly was a terrifying movie. The tripod design was actually based on Wells' original description from his book and the heat rays at the ends of the arms as well as the red weed, were all part of Wells's remarkable vision all those years ago. I love the original book which was published in 1898 and since then, it has spawned several films, radio dramas, comic books, video games and a TV series. In short, it has inspired generations of alien invasion enthusiasts.
 
@@ -56,18 +57,18 @@ The alien theme has long fascinated writers and filmmakers alike and I'm sure th
 
 ## Related Posts
 
-- [film depardieu](https://movies.allwomenstalk.com/gerard-depardieu-movies-to-make-you-go-oh-la-la/)
-- [marilyn monroe movies about](https://movies.allwomenstalk.com/marilyn-monroe-movies-that-you-must-see/)
 - [disney romances](https://movies.allwomenstalk.com/disney-love-stories-that-are-beautifully-romantic/)
 - [girls movie night](https://movies.allwomenstalk.com/movie-marathon-ideas-for-a-girls-night-in/)
-- [the best movie musicals](https://movies.allwomenstalk.com/best-movie-musicals-to-boost-your-mood/)
-- [killer birds movie](https://movies.allwomenstalk.com/terrifying-movies-where-the-killers-arent-human/)
-- [seven cringe movie](https://movies.allwomenstalk.com/of-the-worst-movies-of-that-will-make-you-cringe/)
-- [shindlers list movie](https://movies.allwomenstalk.com/greatest-movie-scenes-the-world-will-never-tire-of/)
-- [films by baz luhrmann](https://movies.allwomenstalk.com/baz-luhrmann-movie-moments-that-are-beautifully-romantic/)
 - [rom coms you need to watch](https://movies.allwomenstalk.com/lesser-known-romantic-comedies-you-need-to-watch/)
-- [5 Movies on Aliens ...](https://twilight.allwomenstalk.com/5-movies-on-aliens/)
-- [7 Must See Alien Documentaries ...](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
+- [films by baz luhrmann](https://movies.allwomenstalk.com/baz-luhrmann-movie-moments-that-are-beautifully-romantic/)
+- [killer birds movie](https://movies.allwomenstalk.com/terrifying-movies-where-the-killers-arent-human/)
+- [shindlers list movie](https://movies.allwomenstalk.com/greatest-movie-scenes-the-world-will-never-tire-of/)
+- [the best movie musicals](https://movies.allwomenstalk.com/best-movie-musicals-to-boost-your-mood/)
+- [film depardieu](https://movies.allwomenstalk.com/gerard-depardieu-movies-to-make-you-go-oh-la-la/)
+- [seven cringe movie](https://movies.allwomenstalk.com/of-the-worst-movies-of-that-will-make-you-cringe/)
+- [marilyn monroe movies about](https://movies.allwomenstalk.com/marilyn-monroe-movies-that-you-must-see/)
+- [5 Movies on Aliens](https://twilight.allwomenstalk.com/5-movies-on-aliens/)
+- [7 Must See Alien Documentaries](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
 
 ## Site Information
 

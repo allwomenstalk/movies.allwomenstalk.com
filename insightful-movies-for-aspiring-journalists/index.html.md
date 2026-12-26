@@ -1,12 +1,12 @@
 ---
-title: "Insightful Films to Inspire Aspiring Journalists ..."
-description: "-30-; Shattered Glass; The Paper; Veronica Guerin; Wag the Dog"
+title: "Insightful Films to Inspire Aspiring Journalists"
+description: "One of my favorite activities in college was watching movies for journalists - well, aspiring journalists to be exact - because it gave me and my friends…"
 url: "https://movies.allwomenstalk.com/insightful-movies-for-aspiring-journalists/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Insightful Films to Inspire Aspiring Journalists ...
+# Insightful Films to Inspire Aspiring Journalists
 
 One of my favorite activities in college was watching movies for journalists - well, aspiring journalists to be exact - because it gave me and my friends a sneak peek of the pressures and pleasures of the media world. I studied Mass Communication but as my program offered more units on journalism, by my second year, I was already contributing articles to newspapers. Here are some movies for journalists that I viewed some years back with insights that those who want to become reporters/journalists can maybe take note of:
 
@@ -42,18 +42,18 @@ What do you think of these movies?
 
 ## Related Posts
 
-- [films made in canada](https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/)
-- [movie unwind](https://movies.allwomenstalk.com/best-movies-to-unwind-to/)
-- [inspirational teacher movies](https://movies.allwomenstalk.com/inspiring-teachers-from-movies/)
-- [jack black rock](https://movies.allwomenstalk.com/reasons-why-school-of-rock-is-the-best-jack-black-film-ever/)
 - [robin williams height](https://movies.allwomenstalk.com/looking-forward-to-robin-williams-future-films/)
-- [films on disney plus uk](https://movies.allwomenstalk.com/disney-movies-set-in-the-uk/)
+- [films made in canada](https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/)
 - [veggietales kids](https://movies.allwomenstalk.com/great-veggie-tales-movies-for-kids/)
+- [jack black rock](https://movies.allwomenstalk.com/reasons-why-school-of-rock-is-the-best-jack-black-film-ever/)
 - [film about a nanny](https://movies.allwomenstalk.com/movies-about-nannies/)
-- [disney movie pictures](https://movies.allwomenstalk.com/great-images-from-some-of-the-best-disney-movies-of-all-time/)
+- [films on disney plus uk](https://movies.allwomenstalk.com/disney-movies-set-in-the-uk/)
 - [witches tv series list](https://movies.allwomenstalk.com/excellent-movies-and-tv-shows-about-witches/)
-- [21 Most Beautiful Inspirational Movies Ever Made ....](https://movies.allwomenstalk.com/most-beautiful-and-inspirational-movies-ever-made/)
-- [Screenwriter Cynicism ...](https://allwomenstalk.com/screenwriter-cynicism/)
+- [inspirational teacher movies](https://movies.allwomenstalk.com/inspiring-teachers-from-movies/)
+- [disney movie pictures](https://movies.allwomenstalk.com/great-images-from-some-of-the-best-disney-movies-of-all-time/)
+- [movie unwind](https://movies.allwomenstalk.com/best-movies-to-unwind-to/)
+- [21 Most Beautiful Inspirational Movies Ever Made](https://movies.allwomenstalk.com/most-beautiful-and-inspirational-movies-ever-made/)
+- [Screenwriter Cynicism](https://allwomenstalk.com/screenwriter-cynicism/)
 
 ## Site Information
 

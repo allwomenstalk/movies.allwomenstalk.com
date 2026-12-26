@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Adaptations of Charles Dickens' Novels ..."
-description: "Oliver!; A Tale of Two Cities; The Muppet Christmas Carol; Bleak House; David Copperfield"
+title: "7 Awesome Adaptations of Charles Dickens' Novels"
+description: "I love his works so it follows that I would love adaptations of Charles Dickens’ novels."
 url: "https://movies.allwomenstalk.com/awesome-adaptations-of-charles-dickens-novels/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Awesome Adaptations of Charles Dickens' Novels ...
+# 7 Awesome Adaptations of Charles Dickens' Novels
 
 I love his works so it follows that I would love adaptations of Charles Dickens’ novels. For much of the world, their view of the life and times of Victorian England comes from this master’s pen. He captured the social structure, the harshness, malaise, and doom and gloom that was the lot of the ordinary man. Miserable and depressing, he also managed to find light where there was dark, and hope where there had been none. I hope you find his stories magical as they come to life in these adaptations of Charles Dickens’ novels.
 
@@ -42,7 +42,8 @@ The names may not mean very much to us these days, but back when this was made, 
 
 ## 6. The Life and Adventures of Nicholas Nickleby
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 We go back to 1982 and to yet another of the BBC's most excellent adaptations of Charles Dickens’ novels, for what in my opinion is the best version of Nicholas Nickleby. Roger Rees was an unknown newcomer when he was picked for the title role. The cast and production are actually the effort of the Royal Shakespeare Company, so you know you’re in for something special when you watch the story of yet another young man who seeks his fortune in London and tries to right social injustices.
 
@@ -56,18 +57,18 @@ Over to you now! I’d love to hear what you think of Dickens. Have you read any
 
 ## Related Posts
 
-- [7 Top Book Releases for the Summer ...](https://books.allwomenstalk.com/top-book-releases-for-the-summer/)
-- [7 Books That Should Be Turned into Movies ...](https://books.allwomenstalk.com/books-that-should-be-turned-into-movies/)
-- [8 Places to Score Free Books ...](https://books.allwomenstalk.com/places-to-score-free-books/)
-- [7 Female Authors to Add to Your Reading List ...](https://books.allwomenstalk.com/female-authors-to-add-to-your-reading-list/)
-- [7 of the Best Books of 2014 so Far ...](https://books.allwomenstalk.com/of-the-best-books-of-so-far/)
-- [best health books to read](https://books.allwomenstalk.com/health-books-you-just-have-to-read/)
-- [7 Books to Put on Your 2014 Summer Reading List .....](https://books.allwomenstalk.com/books-you-must-have-on-your-summer-reading-list/)
+- [7 Books to Put on Your 2014 Summer Reading List](https://books.allwomenstalk.com/books-you-must-have-on-your-summer-reading-list/)
+- [7 Books That Should Be Turned into Movies](https://books.allwomenstalk.com/books-that-should-be-turned-into-movies/)
+- [7 Top Book Releases for the Summer](https://books.allwomenstalk.com/top-book-releases-for-the-summer/)
 - [essential oils for writer's block](https://funny.allwomenstalk.com/story-prompts-to-use-when-you-have-writers-block/)
-- [7 Books to Read if You Are Interested in a Plant B...](https://books.allwomenstalk.com/books-to-read-if-you-are-interested-in-a-plant-based-diet/)
-- [7 Amazing Memoirs I Need to Get My Hands on ...](https://books.allwomenstalk.com/amazing-memoirs-i-need-to-get-my-hands-on/)
-- [8 Great Victorian Novelists ...](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
-- [7 Best Book to Movie Adaptations ...](https://allwomenstalk.com/7-best-book-to-movie-adaptations/)
+- [7 of the Best Books of 2014 so Far](https://books.allwomenstalk.com/of-the-best-books-of-so-far/)
+- [best health books to read](https://books.allwomenstalk.com/health-books-you-just-have-to-read/)
+- [8 Places to Score Free Books](https://books.allwomenstalk.com/places-to-score-free-books/)
+- [7 Amazing Memoirs I Need to Get My Hands on](https://books.allwomenstalk.com/amazing-memoirs-i-need-to-get-my-hands-on/)
+- [7 Female Authors to Add to Your Reading List](https://books.allwomenstalk.com/female-authors-to-add-to-your-reading-list/)
+- [7 Books to Read if You Are Interested in a Plant Based Diet](https://books.allwomenstalk.com/books-to-read-if-you-are-interested-in-a-plant-based-diet/)
+- [8 Great Victorian Novelists](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
+- [7 Best Book to Movie Adaptations](https://allwomenstalk.com/7-best-book-to-movie-adaptations/)
 
 ## Site Information
 

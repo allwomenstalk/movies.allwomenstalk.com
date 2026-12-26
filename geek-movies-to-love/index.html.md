@@ -1,12 +1,12 @@
 ---
-title: "10 Geek Movies to Love..."
-description: "Harry Potter; Lord of the Rings; Star Wars Collection; The Avengers; The Matrix"
+title: "10 Geek Movies to Love"
+description: "As a self-proclaimed geek, I love nerdy movies. The science fiction, the magic, the action, and the cute superheroes, what’s not to love?"
 url: "https://movies.allwomenstalk.com/geek-movies-to-love/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Geek Movies to Love...
+# 10 Geek Movies to Love
 
 As a self-proclaimed geek, I love nerdy movies. The science fiction, the magic, the action, and the cute superheroes, what’s not to love? I would probably pick a geeky movie over a romantic comedy any day. They take you to different times and places and can let your mind run wild. So curl up on the couch, turn your cell phone off, and release your inner dork with these top 10 geek movies.
 
@@ -52,22 +52,20 @@ So it’s not exactly a movie but I am too obsessed with Dr. Who to not include 
 
 Are you a self-proclaimed nerd? Have you seen any of these movies? What are your favorite geek movies?
 
-Top Image Source: _blog.enpointephotography.com_
-
 ## Related Posts
 
-- [8 Fascinating Must-See Documentaries ...](https://movies.allwomenstalk.com/fascinating-must-see-documentaries/)
-- [8 Action Movie Moments You've Got to See ...](https://movies.allwomenstalk.com/action-movie-moments-youve-got-to-see/)
-- [supernatural love movies](https://movies.allwomenstalk.com/exciting-supernatural-movies-of/)
-- [8 Awesome Movies I Can't Wait to See in 2013 ...](https://movies.allwomenstalk.com/awesome-movies-i-cant-wait-to-see-in/)
-- [8 Dynamite Movies Starring Diane Keaton ...](https://bilbr.com/dynamite-movies-starring-diane-keaton/)
-- [7 Movies That Were Actually Better than the Book ....](https://bilbr.com/movies-that-were-actually-better-than-the-book/)
-- [7 Exciting Movie Sequels in 2013 ...](https://movies.allwomenstalk.com/exciting-movie-sequels-in/)
+- [8 Fascinating Must-See Documentaries](https://movies.allwomenstalk.com/fascinating-must-see-documentaries/)
+- [8 Action Movie Moments You've Got to See](https://movies.allwomenstalk.com/action-movie-moments-youve-got-to-see/)
+- [7 Wonderful Upcoming Winter Blockbuster Movies 2012-2013](https://bilbr.com/wonderful-upcoming-winter-blockbuster-movies/)
+- [7 Movies That Were Actually Better than the Book](https://bilbr.com/movies-that-were-actually-better-than-the-book/)
+- [8 Awesome Movies I Can't Wait to See in 2013](https://movies.allwomenstalk.com/awesome-movies-i-cant-wait-to-see-in/)
+- [8 Dynamite Movies Starring Diane Keaton](https://bilbr.com/dynamite-movies-starring-diane-keaton/)
+- [8 Amazing Will Smith Movies](https://7fun.net/amazing-will-smith-movies/)
+- [7 Exciting Movie Sequels in 2013](https://movies.allwomenstalk.com/exciting-movie-sequels-in/)
 - [childrenmovies](https://lifestyle.allwomenstalk.com/must-watch-children-movies/)
-- [8 Amazing Will Smith Movies ...](https://7fun.net/amazing-will-smith-movies/)
-- [7 Wonderful Upcoming Winter Blockbuster Movies 201...](https://bilbr.com/wonderful-upcoming-winter-blockbuster-movies/)
-- [10 Action Movies I Love (and Why!) ...](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
-- [9 Inspiring Underdog Movies You'll Love ...](https://movies.allwomenstalk.com/inspiring-underdog-movies-youll-love/)
+- [supernatural love movies](https://movies.allwomenstalk.com/exciting-supernatural-movies-of/)
+- [10 Action Movies I Love (and Why!)](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
+- [9 Inspiring Underdog Movies You'll Love](https://movies.allwomenstalk.com/inspiring-underdog-movies-youll-love/)
 
 ## Site Information
 

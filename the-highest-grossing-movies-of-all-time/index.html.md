@@ -1,12 +1,12 @@
 ---
-title: "The 50 Highest Grossing Movies of All Time ..."
-description: "Avatar (2009); Titanic (1997); The Avengers (2012); Harry Potter and the Deathly Hallows: Part 2 (2011); Frozen"
+title: "The 50 Highest Grossing Movies of All Time"
+description: "There may be so many different media for watching movies these days, but in terms of ranking, it is still theatre revenues by which success is adjudged."
 url: "https://movies.allwomenstalk.com/the-highest-grossing-movies-of-all-time/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# The 50 Highest Grossing Movies of All Time ...
+# The 50 Highest Grossing Movies of All Time
 
 There may be so many different media for watching movies these days, but in terms of ranking, it is still theatre revenues by which success is adjudged. So what according to Wikipedia’s most up to date information are the 50 Top Box office earning movies of all time?
 
@@ -132,7 +132,8 @@ Buy at [itunes.apple.com](https://goo.gl/nRsyAI)
 
 ## 31. Shrek 2 (2004)
 
-Buy at _itunes.apple.com_
+_
+Buy at itunes.apple.com_
 
 ## 32. Harry Potter and the Goblet of Fire (2005)
 
@@ -188,7 +189,8 @@ Buy at [amazon.com](http://www.amazon.com?ref=allwomenstalk.com)
 
 ## 45. Shrek the Third (2007)
 
-Buy at _itunes.apple.com_
+_
+Buy at itunes.apple.com_
 
 ## 46. Harry Potter and the Prisoner of Azkaban (2004)
 
@@ -217,18 +219,18 @@ These figures are as of April 2015 and are not adjusted for inflation.
 
 ## Related Posts
 
+- [princesses in movies](https://movies.allwomenstalk.com/grab-a-bucket-of-popcorn-and-your-bucketlist-9-princess-movies-to-see-before-you-die/)
+- [films for sleepovers](https://movies.allwomenstalk.com/so-bad-that-theyre-good-awful-movies-to-enjoy-at-your-next-sleepover/)
+- [last line of gone with the wind movie](https://movies.allwomenstalk.com/the-end-best-last-lines-in-the-movies/)
 - [jim carrey martial arts](https://movies.allwomenstalk.com/kick-ass-martial-arts-movies/)
 - [quincy brown movies and tv shows](https://movies.allwomenstalk.com/the-hottest-movies-and-men-hitting-the-big-screen-this-summer/)
-- [movie with siblings](https://movies.allwomenstalk.com/watch-these-movies-about-sisters-with-your-siblings/)
 - [virgin girls movie](https://movies.allwomenstalk.com/movies-about-losing-your-virginity-virgins-probably-shouldnt-watch/)
-- [best pixar shorts](https://movies.allwomenstalk.com/the-most-adorable-pixar-shorts-ever-created/)
-- [last line of gone with the wind movie](https://movies.allwomenstalk.com/the-end-best-last-lines-in-the-movies/)
-- [acapella movies like pitch perfect](https://movies.allwomenstalk.com/love-pitch-perfect-youll-love-these-movies-too/)
-- [films for sleepovers](https://movies.allwomenstalk.com/so-bad-that-theyre-good-awful-movies-to-enjoy-at-your-next-sleepover/)
-- [princesses in movies](https://movies.allwomenstalk.com/grab-a-bucket-of-popcorn-and-your-bucketlist-9-princess-movies-to-see-before-you-die/)
 - [breakup blues film](https://movies.allwomenstalk.com/best-movies-to-beat-the-breakup-blues/)
-- [10 Best Chick Flicks of All Time ...](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
-- [7 Highest Grossing Films in History ...](https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/)
+- [movie with siblings](https://movies.allwomenstalk.com/watch-these-movies-about-sisters-with-your-siblings/)
+- [best pixar shorts](https://movies.allwomenstalk.com/the-most-adorable-pixar-shorts-ever-created/)
+- [acapella movies like pitch perfect](https://movies.allwomenstalk.com/love-pitch-perfect-youll-love-these-movies-too/)
+- [10 Best Chick Flicks of All Time](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
+- [7 Highest Grossing Films in History](https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/)
 
 ## Site Information
 

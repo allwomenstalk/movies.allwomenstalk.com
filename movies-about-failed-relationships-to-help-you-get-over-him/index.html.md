@@ -1,12 +1,12 @@
 ---
-title: "7 Movies about Failed Relationships to Help You Get over Him ..."
-description: "Chasing Amy; Forgetting Sarah Marshall; The Breakup; The Wedding Singer; (500) Days of Summer"
+title: "7 Movies about Failed Relationships to Help You Get over Him"
+description: "Unfortunately, just because you're in love with someone doesn't mean that you should spend the rest of your life with him."
 url: "https://movies.allwomenstalk.com/movies-about-failed-relationships-to-help-you-get-over-him/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-03-01"
 ---
 
-# 7 Movies about Failed Relationships to Help You Get over Him ...
+# 7 Movies about Failed Relationships to Help You Get over Him
 
 Unfortunately, just because you're in love with someone doesn't mean that you should spend the rest of your life with him. Sometimes, your paths are going to separate. Even though it's what's best for you, it's hard to handle, which is why you should watch these movies about failed relationships to help you get over your ex:
 
@@ -42,18 +42,18 @@ It's hard to get over someone that you loved dearly. However, it's entirely poss
 
 ## Related Posts
 
+- [breakup essentials](https://love.allwomenstalk.com/essentials-you-need-to-get-through-a-breakup/)
 - [how to break up with someone you love over text](https://love.allwomenstalk.com/steps-to-connecting-with-an-old-flame/)
+- [signs a girl is vain](https://love.allwomenstalk.com/ways-to-cope-with-a-vain-boyfriend/)
 - [watch my ex](https://love.allwomenstalk.com/ways-to-handle-watching-your-ex-move-on/)
+- [what if my crush doesn't like me](https://love.allwomenstalk.com/ways-to-cope-when-your-crush-doesnt-feel-the-same-way/)
 - [new love pick](https://love.allwomenstalk.com/how-to-pick-yourself-up-after-a-breakup-and-feel-like-a-new-improved-woman/)
+- [to fighting for who you love including yourself](https://love.allwomenstalk.com/reassuring-things-to-tell-yourself-when-youre-fighting-with-your-man/)
+- [how to feel whole again after a breakup](https://love.allwomenstalk.com/heres-how-to-feel-whole-again-after-a-breakup/)
 - [you're a heartbreaker](https://love.allwomenstalk.com/heres-how-to-avoid-heartbreak-and-be-a-heartbreaker-instead/)
 - [what to do if your best friend is moving away](https://lifestyle.allwomenstalk.com/this-is-exactly-what-you-should-do-if-your-best-friend-moves-away/)
-- [breakup essentials](https://love.allwomenstalk.com/essentials-you-need-to-get-through-a-breakup/)
-- [to fighting for who you love including yourself](https://love.allwomenstalk.com/reassuring-things-to-tell-yourself-when-youre-fighting-with-your-man/)
-- [what if my crush doesn't like me](https://love.allwomenstalk.com/ways-to-cope-when-your-crush-doesnt-feel-the-same-way/)
-- [how to feel whole again after a breakup](https://love.allwomenstalk.com/heres-how-to-feel-whole-again-after-a-breakup/)
-- [signs a girl is vain](https://love.allwomenstalk.com/ways-to-cope-with-a-vain-boyfriend/)
-- [7 Ways to Move past a Breakup ...](https://love.allwomenstalk.com/ways-to-move-past-a-breakup/)
-- [10 Songs to Get You through a Breakup ...](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
+- [7 Ways to Move past a Breakup](https://love.allwomenstalk.com/ways-to-move-past-a-breakup/)
+- [10 Songs to Get You through a Breakup](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
 
 ## Site Information
 

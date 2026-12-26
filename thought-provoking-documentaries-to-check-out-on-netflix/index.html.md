@@ -1,12 +1,12 @@
 ---
-title: "7 Thought Provoking Documentaries to Check out on Netflix ..."
-description: "Life Story (2014); Blackfish (2013); Twinsters (2015); Forks over Knives (2011); Virunga (2014)"
+title: "7 Thought Provoking Documentaries to Check out on Netflix"
+description: "In a mood to gain a deeper understanding of a particular topic?"
 url: "https://movies.allwomenstalk.com/thought-provoking-documentaries-to-check-out-on-netflix/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2020-12-16"
 ---
 
-# 7 Thought Provoking Documentaries to Check out on Netflix ...
+# 7 Thought Provoking Documentaries to Check out on Netflix
 
 In a mood to gain a deeper understanding of a particular topic? Log onto Netflix and browse through thousands of documentaries available to you at no extra cost! There is a large range of topics covered by two hour or so films that go deep into detail to provide a thought provoking kick and a little bit of enlightenment. However, to save you some browsing time here are a few of our top picks!
 
@@ -42,18 +42,18 @@ Which of these documentaries will you be checking out first? Let us know in the 
 
 ## Related Posts
 
-- [inspiring romance movies](https://movies.allwomenstalk.com/inspiring-movies-about-love-based-on-true-life-events/)
+- [watch funny movie](https://movies.allwomenstalk.com/movies-to-watch-when-youre-looking-to-pee-your-pants-from-laughter/)
 - [top ten saddest movies](https://movies.allwomenstalk.com/the-saddest-movies-of/)
-- [movies for knowledge](https://movies.allwomenstalk.com/movies-to-watch-if-you-want-to-increase-your-intelligence/)
+- [romantic obsession movies on netflix](https://movies.allwomenstalk.com/must-watch-movies-for-girls-who-want-dark-ominous-love-stories/)
+- [inspiring romance movies](https://movies.allwomenstalk.com/inspiring-movies-about-love-based-on-true-life-events/)
 - [best thanksgiving.movies](https://movies.allwomenstalk.com/the-best-thanksgiving-movies-for-people-who-need-to-get-in-the-mood/)
 - [movies to make you smile](https://movies.allwomenstalk.com/these-are-the-funniest-movies-to-put-a-smile-on-your-face/)
+- [movies for knowledge](https://movies.allwomenstalk.com/movies-to-watch-if-you-want-to-increase-your-intelligence/)
 - [outlet.naiston glorious](https://movies.allwomenstalk.com/movies-thatll-give-you-the-perfect-outlet-for-your-pms-outbursts/)
-- [watch funny movie](https://movies.allwomenstalk.com/movies-to-watch-when-youre-looking-to-pee-your-pants-from-laughter/)
-- [romantic obsession movies on netflix](https://movies.allwomenstalk.com/must-watch-movies-for-girls-who-want-dark-ominous-love-stories/)
 - [cheesy christmas romance movies](https://movies.allwomenstalk.com/cheesy-holiday-movies-to-get-you-excited-for-xmas/)
 - [best motivational movies](https://movies.allwomenstalk.com/inspirational-movies-that-will-show-you-your-dreams-are-within-reach/)
-- [7 Must See Alien Documentaries ...](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Must See Alien Documentaries](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
 
 ## Site Information
 

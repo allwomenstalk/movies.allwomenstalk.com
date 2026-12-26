@@ -1,12 +1,12 @@
 ---
-title: "9 Strong Female Characters on TV Who Are Truly Inspiring ..."
-description: "Daenerys Targaryen, Game of Thrones; Temperance Brennan, Bones; Callie Torres, Grey's Anatomy; Emily Thorne, Revenge; Arya Stark, Game of Thrones"
+title: "9 Strong Female Characters on TV Who Are Truly Inspiring"
+description: "I always enjoy reading about strong female characters on TV. My major in college was communication, with a focus on writing."
 url: "https://movies.allwomenstalk.com/strong-female-characters-on-tv-who-are-truly-inspiring/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Strong Female Characters on TV Who Are Truly Inspiring ...
+# 9 Strong Female Characters on TV Who Are Truly Inspiring
 
 I always enjoy reading about strong female characters on TV. My major in college was communication, with a focus on writing. I've read and seen a lot of shows that make women either look like sex objects or the damsel in distress. There's nothing saying that strong female characters on TV can't be sexy or vulnerable, but I find it very empowering to see women who are not afraid to stand up for themselves. To that end, here are just a few of the examples I've found. Even if they're not the kicking butt ninja types, there's a sense of quiet determination all of these women have that anyone can learn from.
 
@@ -68,18 +68,18 @@ I know I've left some people out, but there are just too many to name in one art
 
 ## Related Posts
 
-- [is geena davis nice?](https://celebs.allwomenstalk.com/actresses-that-speak-their-minds/)
+- [princess movie characters](https://movies.allwomenstalk.com/unofficial-disney-princesses-that-you-might-not-know-about/)
 - [50s models](https://celebs.allwomenstalk.com/most-beautiful-and-inspiring-over-50s-models/)
-- [most fashionable women](https://celebs.allwomenstalk.com/most-stylish-women-to-emulate/)
-- [be the woman you would look up to](https://inspiration.allwomenstalk.com/powerful-women-to-look-up-to/)
-- [red dress blair waldorf](https://movies.allwomenstalk.com/kick-ass-female-characters-that-are-truly-inspiring/)
-- [the wild swans movie 1994](https://movies.allwomenstalk.com/fairytale-princesses-who-dont-have-disney-movies/)
-- [angelinia jolie](https://celebs.allwomenstalk.com/iconic-actresses-we-love-to-watch-on-the-big-screen/)
+- [is geena davis nice?](https://celebs.allwomenstalk.com/actresses-that-speak-their-minds/)
 - [on wednesdays we wear pink date](https://teen.allwomenstalk.com/mean-girls-references-you-need-to-be-aware-of-for-any-conversation/)
 - [most beautiful actresses under 25](https://celebs.allwomenstalk.com/wonderful-actresses-under-25-to-look-up-to/)
-- [princess movie characters](https://movies.allwomenstalk.com/unofficial-disney-princesses-that-you-might-not-know-about/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
-- [9 Female Movie Superheroes ...](https://movies.allwomenstalk.com/female-movie-superheroes/)
+- [red dress blair waldorf](https://movies.allwomenstalk.com/kick-ass-female-characters-that-are-truly-inspiring/)
+- [angelinia jolie](https://celebs.allwomenstalk.com/iconic-actresses-we-love-to-watch-on-the-big-screen/)
+- [be the woman you would look up to](https://inspiration.allwomenstalk.com/powerful-women-to-look-up-to/)
+- [the wild swans movie 1994](https://movies.allwomenstalk.com/fairytale-princesses-who-dont-have-disney-movies/)
+- [most fashionable women](https://celebs.allwomenstalk.com/most-stylish-women-to-emulate/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [9 Female Movie Superheroes](https://movies.allwomenstalk.com/female-movie-superheroes/)
 
 ## Site Information
 

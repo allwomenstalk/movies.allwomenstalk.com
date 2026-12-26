@@ -1,12 +1,12 @@
 ---
-title: "13 Famous Lines in Movies That Were Improvised on the Spot ..."
-description: "“Here’s Johnny” from the Shining; “You Talkin’ to Me?” from Taxi Driver; “Here’s Looking at You, Kid” from Casablanca"
+title: "13 Famous Lines in Movies That Were Improvised on the Spot"
+description: "While we all quote them, not many of us know that some of the most famous lines in movies were actually improvised right ton the spot."
 url: "https://movies.allwomenstalk.com/famous-lines-in-moves-that-were-improvised-on-the-spot/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-15"
 ---
 
-# 13 Famous Lines in Movies That Were Improvised on the Spot ...
+# 13 Famous Lines in Movies That Were Improvised on the Spot
 
 While we all quote them, not many of us know that some of the most famous lines in movies were actually improvised right ton the spot. Actors have this amazing talent of getting to know the characters they are playing. Sometimes when the camera is rolling, they tap so far into their character and create memorable lines that have been remembered ever since, or sometimes they just forget their line and go with it. But no matter what caused the improvised line, here are some of the most famous lines in movies that were completely made up on the spot.
 
@@ -70,18 +70,18 @@ This article was written in collaboration with editor Vladlena Lee.
 
 ## Related Posts
 
-- [cliches in writing](https://lifestyle.allwomenstalk.com/overused-cliches-to-avoid-when-writing/)
 - [aleni name meaning](https://parenting.allwomenstalk.com/not-so-common-baby-names-that-are-thankfully-not-strange/)
-- [nc romeo and juliet law](https://lifestyle.allwomenstalk.com/weird-laws-in-the-united-states-thatll-make-you-laugh/)
-- [rare vocabulary words](https://lifestyle.allwomenstalk.com/uncommon-words-to-add-to-your-vocabulary/)
-- [small boutique ideas](https://lifestyle.allwomenstalk.com/ridiculous-questions-you-hear-as-a-small-boutique-owner/)
-- [code name for friends](https://lifestyle.allwomenstalk.com/creative-ways-to-create-nicknames-for-your-friends/)
 - [kalology facts](https://lifestyle.allwomenstalk.com/more-words-you-probably-dont-know/)
-- [how to pronounce billerica ma](https://travel.allwomenstalk.com/towns-in-massachusetts-youve-been-mispronouncing/)
-- [talkers](https://lifestyle.allwomenstalk.com/most-entertaining-types-of-talkers/)
 - [victorian english words](https://lifestyle.allwomenstalk.com/victorian-words-you-should-add-to-your-vocabulary/)
-- [19 Common Misconceptions from Movies ...](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
-- [7 Romantic Lines from Movies ...](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
+- [small boutique ideas](https://lifestyle.allwomenstalk.com/ridiculous-questions-you-hear-as-a-small-boutique-owner/)
+- [nc romeo and juliet law](https://lifestyle.allwomenstalk.com/weird-laws-in-the-united-states-thatll-make-you-laugh/)
+- [talkers](https://lifestyle.allwomenstalk.com/most-entertaining-types-of-talkers/)
+- [code name for friends](https://lifestyle.allwomenstalk.com/creative-ways-to-create-nicknames-for-your-friends/)
+- [cliches in writing](https://lifestyle.allwomenstalk.com/overused-cliches-to-avoid-when-writing/)
+- [rare vocabulary words](https://lifestyle.allwomenstalk.com/uncommon-words-to-add-to-your-vocabulary/)
+- [how to pronounce billerica ma](https://travel.allwomenstalk.com/towns-in-massachusetts-youve-been-mispronouncing/)
+- [19 Common Misconceptions from Movies](https://movies.allwomenstalk.com/19-common-misconceptions-from-movies/)
+- [7 Romantic Lines from Movies](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
 
 ## Site Information
 

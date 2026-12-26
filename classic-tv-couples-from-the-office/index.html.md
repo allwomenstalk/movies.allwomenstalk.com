@@ -1,12 +1,12 @@
 ---
-title: "7 Classic TV Couples from the Office ..."
-description: "Dwight and Angela; Michael and Jan; Michael and Holly; Pete and Erin; Andy and Angela"
+title: "7 Classic TV Couples from the Office"
+description: "There are so many TV couples from The Office that are now considered classic TV couples."
 url: "https://movies.allwomenstalk.com/classic-tv-couples-from-the-office/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Classic TV Couples from the Office ...
+# 7 Classic TV Couples from the Office
 
 There are so many TV couples from The Office that are now considered classic TV couples. There was Michael and Holly, Dwight and Angela, and the most classic TV couple of all, Jim and Pam. Everyone loves the couples on The Office, and you’ve probably identified with a few of them, whether your relationship falls more in the Jim and Pam or Kelly and Ryan realms. Some were crazy, some were cute, but these TV couples from The Office will always be classics.
 
@@ -58,18 +58,18 @@ What’s your favorite couple from The Office? Mine, like everyone else’s, is 
 
 ## Related Posts
 
-- [ghosts videos](https://movies.allwomenstalk.com/ghost-videos-on-youtube-that-cant-be-explained/)
-- [most famous assassinations](https://celebs.allwomenstalk.com/most-famous-assassinations-in-history/)
-- [shows we watched as a kid](https://movies.allwomenstalk.com/childhood-tv-shows-that-will-make-you-reminisce/)
-- [celebrities in cars getting coffee](https://movies.allwomenstalk.com/must-see-interviews-on-comedians-in-cars-getting-coffee/)
-- [neil patrick harris twitter](https://funny.allwomenstalk.com/hysterical-tweets-from-neil-patrick-harris/)
-- [24 moments](https://movies.allwomenstalk.com/24-moments-that-will-get-you-pumped-for-24-live-another-day/)
-- [craziest sport](https://fitness.allwomenstalk.com/craziest-sports-that-really-exist/)
-- [sci fi villain](https://movies.allwomenstalk.com/best-science-fiction-villains/)
-- [cute fictional couples](https://movies.allwomenstalk.com/cutest-tv-couples-that-give-us-goosebumps/)
 - [bizarre state laws](https://lifestyle.allwomenstalk.com/bizarre-state-laws-that-are-still-on-the-books/)
-- [7 Celebrity Dream Couples ...](https://allwomenstalk.com/7-celebrity-dream-couples/)
-- [Top 7 Funny Actors on TV ...](https://7fun.net/top-7-funny-actors-on-tv/)
+- [shows we watched as a kid](https://movies.allwomenstalk.com/childhood-tv-shows-that-will-make-you-reminisce/)
+- [craziest sport](https://fitness.allwomenstalk.com/craziest-sports-that-really-exist/)
+- [ghosts videos](https://movies.allwomenstalk.com/ghost-videos-on-youtube-that-cant-be-explained/)
+- [24 moments](https://movies.allwomenstalk.com/24-moments-that-will-get-you-pumped-for-24-live-another-day/)
+- [neil patrick harris twitter](https://funny.allwomenstalk.com/hysterical-tweets-from-neil-patrick-harris/)
+- [most famous assassinations](https://celebs.allwomenstalk.com/most-famous-assassinations-in-history/)
+- [sci fi villain](https://movies.allwomenstalk.com/best-science-fiction-villains/)
+- [celebrities in cars getting coffee](https://movies.allwomenstalk.com/must-see-interviews-on-comedians-in-cars-getting-coffee/)
+- [cute fictional couples](https://movies.allwomenstalk.com/cutest-tv-couples-that-give-us-goosebumps/)
+- [7 Celebrity Dream Couples](https://allwomenstalk.com/7-celebrity-dream-couples/)
+- [Top 7 Funny Actors on TV](https://7fun.net/top-7-funny-actors-on-tv/)
 
 ## Site Information
 

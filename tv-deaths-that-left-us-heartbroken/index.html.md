@@ -1,12 +1,12 @@
 ---
-title: "TV Deaths That Left Us Heartbroken ..."
-description: "Dr. Derek Shephard – Grey’s Anatomy; Will Gardner – the Good Wife; Rita Morgan – Dexter; Dr. Lance Sweets – Bones; Moira Queen – Arrow"
+title: "TV Deaths That Left Us Heartbroken"
+description: "We become so invested in our favorite TV shows that when a character leaves or is killed off, we are devastated."
 url: "https://movies.allwomenstalk.com/tv-deaths-that-left-us-heartbroken/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# TV Deaths That Left Us Heartbroken ...
+# TV Deaths That Left Us Heartbroken
 
 We become so invested in our favorite TV shows that when a character leaves or is killed off, we are devastated. It takes us a good few episodes to get over the loss (if ever we do) or until there’s a new character introduced that fills the hole in our TV heart. Over the years some major characters have departed TV terra firma to go to the firmament of stars past. Let’s be reminded of them.
 
@@ -117,17 +117,17 @@ Which TV deaths do you mourn the most?
 ## Related Posts
 
 - [squashed baby head meme](https://parenting.allwomenstalk.com/you-have-to-see-these-rice-ball-babies/)
-- [true crime docs](https://movies.allwomenstalk.com/true-crime-shock-docs-that-will-keep-you-up-at-night/)
-- [loreal paris riche le stylo vegas](https://movies.allwomenstalk.com/funny-superbowl-commercials-youll-crack-up-at/)
 - [spin the bottle with sister](https://love.allwomenstalk.com/short-story-spin-the-bottle/)
-- [cheating girlfriend story](https://love.allwomenstalk.com/an-eye-opening-short-story-about-cheating/)
-- [funny football commercials](https://funny.allwomenstalk.com/the-funniest-commercials-from-superbowl-50/)
 - [17gifs](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-cancer/)
 - [marrige gif](https://love.allwomenstalk.com/the-first-year-of-marriage-a-trainwreck-fairy-tale-told-in-gifs/)
 - [plastic surgery you can't hide it forever](https://beauty.allwomenstalk.com/youll-never-believe-these-plastic-surgery-stories/)
 - [kissing gif for whatsapp](https://love.allwomenstalk.com/pieces-of-pda-that-arent-at-all-inappropriate/)
-- [7 Shows I Really Miss ...](https://allwomenstalk.com/7-shows-i-really-miss/)
-- [10 Celebrities Who Died Too Young ...](https://allwomenstalk.com/10-celebrities-who-died-too-young/)
+- [cheating girlfriend story](https://love.allwomenstalk.com/an-eye-opening-short-story-about-cheating/)
+- [loreal paris riche le stylo vegas](https://movies.allwomenstalk.com/funny-superbowl-commercials-youll-crack-up-at/)
+- [funny football commercials](https://funny.allwomenstalk.com/the-funniest-commercials-from-superbowl-50/)
+- [true crime docs](https://movies.allwomenstalk.com/true-crime-shock-docs-that-will-keep-you-up-at-night/)
+- [7 Shows I Really Miss](https://allwomenstalk.com/7-shows-i-really-miss/)
+- [10 Celebrities Who Died Too Young](https://allwomenstalk.com/10-celebrities-who-died-too-young/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Best TV Proposals ..."
-description: "Monica and Chandler; Barney and Robin; Michael Scott and Holly; McDreamy and Grey; Leo and Piper"
+title: "7 Best TV Proposals"
+description: "I always get really wrapped up in TV relationships, so it makes sense that I could make a list of the best TV proposals."
 url: "https://movies.allwomenstalk.com/best-tv-proposals/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Best TV Proposals ...
+# 7 Best TV Proposals
 
 I always get really wrapped up in TV relationships, so it makes sense that I could make a list of the best TV proposals. To be able to write this I watched them all again and they all put a smile on my face. Each of these couples has something special about them that make them lovable and their proposals are just as special. The best TV proposals seem to be the ones that reflect the couples themselves. So here’s a list of seven of my favorite proposals.
 
@@ -42,18 +42,18 @@ I’m sure there are a lot of other proposals that people love, but I can’t th
 
 ## Related Posts
 
-- [loreal paris le stylo shadow hollywood](https://movies.allwomenstalk.com/cartoons-made-for-adults/)
-- [popular tv shows of the 80s](https://movies.allwomenstalk.com/tv-shows-that-make-you-laugh-out-loud/)
-- [prime suspect cancelled](https://movies.allwomenstalk.com/shows-cancelled-before-their-time/)
-- [7 oldest african tribes](https://travel.allwomenstalk.com/ancient-tribes-of-africa/)
-- [best bond villain](https://movies.allwomenstalk.com/best-bond-villains/)
-- [currencies no longer in circulation](https://money.allwomenstalk.com/currencies-that-have-disappeared/)
 - [cult classic tv shows](https://movies.allwomenstalk.com/cult-tv-shows-worth-watching/)
+- [7 oldest african tribes](https://travel.allwomenstalk.com/ancient-tribes-of-africa/)
+- [popular tv shows of the 80s](https://movies.allwomenstalk.com/tv-shows-that-make-you-laugh-out-loud/)
+- [loreal paris le stylo shadow hollywood](https://movies.allwomenstalk.com/cartoons-made-for-adults/)
+- [best bond villain](https://movies.allwomenstalk.com/best-bond-villains/)
 - [funny bone movie](https://movies.allwomenstalk.com/shows-to-tickle-your-funny-bone/)
-- [the 60s tv series](https://movies.allwomenstalk.com/enjoyable-60s-tv-series/)
+- [currencies no longer in circulation](https://money.allwomenstalk.com/currencies-that-have-disappeared/)
+- [prime suspect cancelled](https://movies.allwomenstalk.com/shows-cancelled-before-their-time/)
 - [fictional president movies](https://movies.allwomenstalk.com/of-the-best-fictional-presidents/)
-- [7 Funny Proposals-Went-Wrong Videos ...](https://wedding.allwomenstalk.com/funny-proposals-went-wrong-videos/)
-- [7 Best Shows on TV Right Now ...](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
+- [the 60s tv series](https://movies.allwomenstalk.com/enjoyable-60s-tv-series/)
+- [7 Funny Proposals-Went-Wrong Videos](https://wedding.allwomenstalk.com/funny-proposals-went-wrong-videos/)
+- [7 Best Shows on TV Right Now](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
 
 ## Site Information
 

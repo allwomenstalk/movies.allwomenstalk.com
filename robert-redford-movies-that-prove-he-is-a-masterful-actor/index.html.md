@@ -1,12 +1,12 @@
 ---
-title: "7 Robert Redford Movies That Prove He is a Masterful Actor ..."
-description: "All the President’s Men (1976); The Sting (1973); Butch Cassidy & the Sundance Kid (1969); The Way We Were (1973); Sneakers (1992)"
+title: "7 Robert Redford Movies That Prove He is a Masterful Actor"
+description: "Many people have commented in the past that Brad Pitt resembles a young Robert Redford, and although I would have to agree with those that say Brad is…"
 url: "https://movies.allwomenstalk.com/robert-redford-movies-that-prove-he-is-a-masterful-actor/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Robert Redford Movies That Prove He is a Masterful Actor ...
+# 7 Robert Redford Movies That Prove He is a Masterful Actor
 
 Many people have commented in the past that Brad Pitt resembles a young Robert Redford, and although I would have to agree with those that say Brad is more handsome, I prefer Robert Redford movies over Brad Pitt movies. Maybe my age? Anyway, for whatever reason, he’s always been one of my favorite actors and over the years I have always looked forward to Robert Redford movies with great anticipation. Movies like these for example:
 
@@ -56,18 +56,18 @@ Have you seen any of these Robert Redford movies? Or maybe you prefer another of
 
 ## Related Posts
 
-- [veggietales kids](https://movies.allwomenstalk.com/great-veggie-tales-movies-for-kids/)
 - [popcorn fun facts](https://food.allwomenstalk.com/fun-popcorn-facts-for-your-next-movie-night/)
-- [jack black rock](https://movies.allwomenstalk.com/reasons-why-school-of-rock-is-the-best-jack-black-film-ever/)
 - [glamorous homes](https://movies.allwomenstalk.com/gorgeous-homes-in-movies-worth-envying/)
 - [movies with one syllable titles](https://movies.allwomenstalk.com/movies-with-one-word-titles/)
-- [films made in canada](https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/)
 - [minimalist movie](https://movies.allwomenstalk.com/refashioned-re-envisaged-and-minimalist-movie-posters/)
 - [comedian movie on netflix](https://movies.allwomenstalk.com/quirky-comedies-on-netflix-for-movie-night/)
 - [movies about reporters](https://movies.allwomenstalk.com/insightful-movies-for-aspiring-journalists/)
 - [robin williams height](https://movies.allwomenstalk.com/looking-forward-to-robin-williams-future-films/)
-- [7 Best James Bond Actors ...](https://movies.allwomenstalk.com/7-best-james-bond-actors/)
-- [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [films made in canada](https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/)
+- [veggietales kids](https://movies.allwomenstalk.com/great-veggie-tales-movies-for-kids/)
+- [jack black rock](https://movies.allwomenstalk.com/reasons-why-school-of-rock-is-the-best-jack-black-film-ever/)
+- [7 Best James Bond Actors](https://movies.allwomenstalk.com/7-best-james-bond-actors/)
+- [7 War Movies That You Can't Miss](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 
 ## Site Information
 

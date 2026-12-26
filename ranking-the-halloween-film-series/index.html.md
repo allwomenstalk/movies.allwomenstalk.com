@@ -1,12 +1,12 @@
 ---
-title: "Ranking the Halloween Film Series ..."
-description: "The Original Halloween (1978); Halloween II (1981); Halloween 4: the Return of Michael Myers (1988); Halloween H2O: 20 Years Later (1998)"
+title: "Ranking the Halloween Film Series"
+description: "After watching the recent trailer for the new Halloween film, I immediately thought about ranking the series for an article."
 url: "https://movies.allwomenstalk.com/ranking-the-halloween-film-series/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Ranking the Halloween Film Series ...
+# Ranking the Halloween Film Series
 
 After watching the recent trailer for the new Halloween film, I immediately thought about ranking the series for an article. The Halloween film series is an iconic part of the horror genre and the most memorable horror franchise of all time. But which film is the best and which is the worst? Yes, this article will contain some minor spoilers so if you haven’t watched then you may want to exit now. This ranking is 100 percent my opinion and I rank based on the characters, atmosphere, entertainment factor, and rewatchability. Without further ado here is my ranking of the Halloween film series and yes it will include Rob Zombie’s remakes.
 
@@ -54,18 +54,18 @@ This concludes my Halloween film series ranking and now I’m even more excited 
 
 ## Related Posts
 
-- [right left halloween game](https://lifestyle.allwomenstalk.com/halloween-games-for-kids/)
-- [zodiac sign halloween](https://lifestyle.allwomenstalk.com/the-spirit-halloween-decoration-for-your-zodiac-sign/)
 - [cute couple costumes](https://lifestyle.allwomenstalk.com/couples-costume-ideas-for-halloween-hell-love/)
-- [kids halloween films](https://movies.allwomenstalk.com/top-halloween-movies-for-kids/)
-- [last-minute couples costumes](https://diy.allwomenstalk.com/last-minute-halloween-costumes/)
-- [how to throw an epic halloween party](https://lifestyle.allwomenstalk.com/how-to-throw-the-most-epic-halloween-party-at-your-college/)
 - [halloween costumes tesco](https://lifestyle.allwomenstalk.com/awesome-tips-for-choosing-a-halloween-costume/)
-- [what do adults do on halloween](https://lifestyle.allwomenstalk.com/things-grown-ups-can-do-this-halloween/)
+- [zodiac sign halloween](https://lifestyle.allwomenstalk.com/the-spirit-halloween-decoration-for-your-zodiac-sign/)
 - [horror party games](https://teen.allwomenstalk.com/scary-halloween-party-games/)
+- [how to throw an epic halloween party](https://lifestyle.allwomenstalk.com/how-to-throw-the-most-epic-halloween-party-at-your-college/)
+- [last-minute couples costumes](https://diy.allwomenstalk.com/last-minute-halloween-costumes/)
 - [last minute costume diy](https://lifestyle.allwomenstalk.com/last-minute-diy-halloween-costumes/)
-- [5 Scary Movies ...](https://twilight.allwomenstalk.com/5-scary-movies/)
-- [7 Best Monster Movies ...](https://movies.allwomenstalk.com/7-best-monster-movies/)
+- [what do adults do on halloween](https://lifestyle.allwomenstalk.com/things-grown-ups-can-do-this-halloween/)
+- [kids halloween films](https://movies.allwomenstalk.com/top-halloween-movies-for-kids/)
+- [right left halloween game](https://lifestyle.allwomenstalk.com/halloween-games-for-kids/)
+- [5 Scary Movies](https://twilight.allwomenstalk.com/5-scary-movies/)
+- [7 Best Monster Movies](https://movies.allwomenstalk.com/7-best-monster-movies/)
 
 ## Site Information
 

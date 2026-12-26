@@ -1,12 +1,12 @@
 ---
-title: "7 Hottest and Trendiest Movies That Broke Sexual Taboos ..."
-description: "Ecstasy (1933); Sweetback's Baadasssss Song (1971); The Devils (1971); Don't Look Now (1973); Last Tango in Paris"
+title: "7 Hottest and Trendiest Movies That Broke Sexual Taboos"
+description: "We’re used to saying practically anything on our movie and TV screens these days."
 url: "https://movies.allwomenstalk.com/hottest-and-trendiest-movies-that-broke-sexual-taboos/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-08"
 ---
 
-# 7 Hottest and Trendiest Movies That Broke Sexual Taboos ...
+# 7 Hottest and Trendiest Movies That Broke Sexual Taboos
 
 We’re used to saying practically anything on our movie and TV screens these days. But so much of what we see today has, not so very long ago, been classified as pornography. It was only in 1960 that the first official publication of the printed version of Lady Chatterley’s Lover went on trial in the UK for flouting the obscenity laws. Through the decades, various movies have gone out on a limb to break sexual taboos. Here are some of them:
 
@@ -52,15 +52,15 @@ Have you seen any of these? What other movies that broke sexual taboos do you kn
 - [top 50 highest-grossing movies in the world](https://movies.allwomenstalk.com/the-highest-grossing-movies-of-all-time/)
 - [princesses in movies](https://movies.allwomenstalk.com/grab-a-bucket-of-popcorn-and-your-bucketlist-9-princess-movies-to-see-before-you-die/)
 - [films for sleepovers](https://movies.allwomenstalk.com/so-bad-that-theyre-good-awful-movies-to-enjoy-at-your-next-sleepover/)
+- [last line of gone with the wind movie](https://movies.allwomenstalk.com/the-end-best-last-lines-in-the-movies/)
 - [jim carrey martial arts](https://movies.allwomenstalk.com/kick-ass-martial-arts-movies/)
 - [quincy brown movies and tv shows](https://movies.allwomenstalk.com/the-hottest-movies-and-men-hitting-the-big-screen-this-summer/)
-- [breakup blues film](https://movies.allwomenstalk.com/best-movies-to-beat-the-breakup-blues/)
 - [virgin girls movie](https://movies.allwomenstalk.com/movies-about-losing-your-virginity-virgins-probably-shouldnt-watch/)
+- [breakup blues film](https://movies.allwomenstalk.com/best-movies-to-beat-the-breakup-blues/)
 - [movie with siblings](https://movies.allwomenstalk.com/watch-these-movies-about-sisters-with-your-siblings/)
-- [last line of gone with the wind movie](https://movies.allwomenstalk.com/the-end-best-last-lines-in-the-movies/)
 - [best pixar shorts](https://movies.allwomenstalk.com/the-most-adorable-pixar-shorts-ever-created/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

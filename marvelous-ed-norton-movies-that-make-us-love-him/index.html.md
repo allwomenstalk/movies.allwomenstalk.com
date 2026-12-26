@@ -1,12 +1,12 @@
 ---
-title: "7 Marvelous Ed Norton Movies That Make Us Love Him ..."
-description: "American History X; Death to Smoochy; Fight Club; Moonrise Kingdom; Rounders"
+title: "7 Marvelous Ed Norton Movies That Make Us Love Him"
+description: "There are so many truly excellent Ed Norton movies that narrowing down the list is well nigh impossible."
 url: "https://movies.allwomenstalk.com/marvelous-ed-norton-movies-that-make-us-love-him/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-07"
 ---
 
-# 7 Marvelous Ed Norton Movies That Make Us Love Him ...
+# 7 Marvelous Ed Norton Movies That Make Us Love Him
 
 There are so many truly excellent Ed Norton movies that narrowing down the list is well nigh impossible. If I had my way, I would include his entire filmography, but failing that, I've simply including the films I watch over and over again. Edward Norton is just amazing. There's something about him, some kind of charisma that allows him to play the innocent boy and the villain – and often he straddles the line in between those two extremes. Check out my favorite Ed Norton movies, and be sure to add yours as well!
 
@@ -56,18 +56,18 @@ Call me crazy, but I think Edward Norton is a bit of a sex symbol. I don't know 
 
 ## Related Posts
 
-- [7 Films to Get You in the Christmas Spirit ...](https://bilbr.com/films-to-get-you-in-the-christmas-spirit/)
-- [7 Top Disney Live Action Movies That I Can Watch o...](https://bilbr.com/top-disney-live-action-movies-that-i-can-watch-over-and-over/)
+- [7 True Crime Documentaries to Add to Your Must-Watch List](https://movies.allwomenstalk.com/true-crime-documentaries-to-add-to-your-must-watch-list/)
+- [11 Absolutely Classic Movies That Originally Bombed](https://bilbr.com/absolutely-classic-movies-that-originally-bombed/)
 - [krystal mcmahon](https://food.allwomenstalk.com/popcorn-flavors-to-knock-your-socks-off-on-movie-night/)
-- [13 of the Most Anticipated Movies of 2014 ...](https://bilbr.com/of-the-most-anticipated-movies-of/)
-- [7 Real Life Whistleblowers Portrayed in the Movies...](https://movies.allwomenstalk.com/real-life-whistleblowers-portrayed-in-the-movies/)
-- [7 Upcoming Winter Movies to Look Forward to ...](https://bilbr.com/upcoming-winter-movies-to-look-forward-to/)
-- [7 Festive Romantic Comedies You Need to Watch This...](https://movies.allwomenstalk.com/festive-romantic-comedies-you-need-to-watch-this-holiday-season/)
-- [7 True Crime Documentaries to Add to Your Must-Wat...](https://movies.allwomenstalk.com/true-crime-documentaries-to-add-to-your-must-watch-list/)
-- [9 Marvelous Movies Set in New York ...](https://bilbr.com/marvelous-movies-set-in-new-york/)
-- [11 Absolutely Classic Movies That Originally Bombe...](https://bilbr.com/absolutely-classic-movies-that-originally-bombed/)
-- [10 Action Movies I Love (and Why!) ...](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
-- [7 Inspiring Male Characters from Movies ...](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
+- [7 Top Disney Live Action Movies That I Can Watch over and over](https://bilbr.com/top-disney-live-action-movies-that-i-can-watch-over-and-over/)
+- [7 Upcoming Winter Movies to Look Forward to](https://bilbr.com/upcoming-winter-movies-to-look-forward-to/)
+- [13 of the Most Anticipated Movies of 2014](https://bilbr.com/of-the-most-anticipated-movies-of/)
+- [7 Real Life Whistleblowers Portrayed in the Movies](https://movies.allwomenstalk.com/real-life-whistleblowers-portrayed-in-the-movies/)
+- [7 Films to Get You in the Christmas Spirit](https://bilbr.com/films-to-get-you-in-the-christmas-spirit/)
+- [9 Marvelous Movies Set in New York](https://bilbr.com/marvelous-movies-set-in-new-york/)
+- [7 Festive Romantic Comedies You Need to Watch This Holiday Season](https://movies.allwomenstalk.com/festive-romantic-comedies-you-need-to-watch-this-holiday-season/)
+- [10 Action Movies I Love (and Why!)](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
+- [7 Inspiring Male Characters from Movies](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
 
 ## Site Information
 

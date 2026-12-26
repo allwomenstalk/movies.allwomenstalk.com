@@ -1,12 +1,12 @@
 ---
-title: "Top 10 Must-See Richard Curtis Movies ..."
-description: "Bridget Jones’s Diary (Writer); Notting Hill (Writer/Producer); Four Weddings and a Funeral (Writer/ Co-producer); Love Actually"
+title: "Top 10 Must-See Richard Curtis Movies"
+description: "Richard Curtis movies are probably very familiar to you even if the name means little, New Zealand-born British director, screen-writer, actor and music…"
 url: "https://movies.allwomenstalk.com/top-must-see-richard-curtis-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# Top 10 Must\-See Richard Curtis Movies ...
+# Top 10 Must\-See Richard Curtis Movies
 
 **Richard Curtis movies are probably** very familiar to you even if the name means little, New Zealand-born British director, screen-writer, actor and music producer is well-known for his feel-good British romcoms. Richard Curtis movies made Hugh Grant a star and provided the British nation and worldwide with iconic self-deprecating and quirky-characters in adorably hilarious scenarios. For a cosy night in take a look at this Top 10 Must-See Richard Curtis Movies and watch some of his best and most popular work, with a hot chocolate, fluffy slippers and a bottle of bubbly!
 
@@ -54,18 +54,18 @@ Not technically a movie, although there is a full-length feature (Blackadder Bac
 
 ## Related Posts
 
-- [the best 60s movies](https://movies.allwomenstalk.com/groovy-60s-films-to-watch/)
-- [top ten movies for kids](https://movies.allwomenstalk.com/best-movies-for-kids-ever/)
 - [movies taking place in ireland](https://movies.allwomenstalk.com/delightful-movies-set-in-ireland/)
-- [top recent romantic movies](https://allwomenstalk.com/top-20-recent-romantic-movies/)
 - [angelina jolie movies in order](https://movies.allwomenstalk.com/absolutely-amazing-angelina-jolie-movies/)
-- [best john waters movies](https://movies.allwomenstalk.com/completely-inappropriate-john-waters-movies/)
+- [the best 60s movies](https://movies.allwomenstalk.com/groovy-60s-films-to-watch/)
 - [famous movies set in paris](https://movies.allwomenstalk.com/movies-that-will-make-you-want-to-visit-paris/)
 - [love classic movies](https://allwomenstalk.com/10-most-romantic-movies/)
-- [love movie scene](https://allwomenstalk.com/sexy-you-sexiest-movie-love-scenes/)
+- [best john waters movies](https://movies.allwomenstalk.com/completely-inappropriate-john-waters-movies/)
 - [alfred hitchcock movie titles](https://movies.allwomenstalk.com/amazing-alfred-hitchcock-movies/)
-- [10 Best Chick Flicks of All Time ...](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
-- [8 Classic British Movies ...](https://movies.allwomenstalk.com/classic-british-movies/)
+- [top ten movies for kids](https://movies.allwomenstalk.com/best-movies-for-kids-ever/)
+- [love movie scene](https://allwomenstalk.com/sexy-you-sexiest-movie-love-scenes/)
+- [top recent romantic movies](https://allwomenstalk.com/top-20-recent-romantic-movies/)
+- [10 Best Chick Flicks of All Time](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
+- [8 Classic British Movies](https://movies.allwomenstalk.com/classic-british-movies/)
 
 ## Site Information
 

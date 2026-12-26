@@ -1,12 +1,12 @@
 ---
-title: "7 John Wayne Movies Everyone Should See ..."
-description: "True Grit; The Sons of Katie Elder; The Alamo; The Quiet Man; The Searchers"
+title: "7 John Wayne Movies Everyone Should See"
+description: "I would guess that a good number of the younger generation have probably not seen many John Wayne movies and therefore probably have no appreciation of…"
 url: "https://movies.allwomenstalk.com/john-wayne-movies-everyone-should-see/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 John Wayne Movies Everyone Should See ...
+# 7 John Wayne Movies Everyone Should See
 
 I would guess that a good number of the younger generation have probably not seen many John Wayne movies and therefore probably have no appreciation of just how great an actor he was. He may only have ever won one Oscar, but he would definitely be high up the list in the “people’s choice” as one of the most beloved and best actors ever. John Wayne movies will never be on the menu for a night in with the girls but if you want drama, action, soldiers, cowboys, roughnecks and rollicking good stories, that’s practically guaranteed.
 
@@ -58,18 +58,18 @@ How many John Wayne movies have you seen? None? I would recommend any of these f
 
 ## Related Posts
 
-- [movies about world war 1](https://movies.allwomenstalk.com/movies-about-world-war-i/)
-- [movies that were surprisingly good](https://movies.allwomenstalk.com/movies-that-were-surprisingly-successful/)
-- [movies set in south of france](https://movies.allwomenstalk.com/fantastic-films-to-watch-before-visiting-france/)
-- [movies where actors really did it](https://movies.allwomenstalk.com/movies-featuring-real-life-related-actors/)
-- [are nick nolte and robert redford friends](https://movies.allwomenstalk.com/robert-redford-movies-that-prove-he-is-a-masterful-actor/)
-- [فيلم بريطاني ملكي](https://movies.allwomenstalk.com/movies-about-british-kings-and-queens/)
 - [agatha christie best films](https://movies.allwomenstalk.com/movies-based-on-the-novels-of-agatha-christie/)
+- [فيلم بريطاني ملكي](https://movies.allwomenstalk.com/movies-about-british-kings-and-queens/)
+- [movies set in south of france](https://movies.allwomenstalk.com/fantastic-films-to-watch-before-visiting-france/)
+- [movies that were surprisingly good](https://movies.allwomenstalk.com/movies-that-were-surprisingly-successful/)
 - [hot man movie](https://funny.allwomenstalk.com/funny-movies-with-hot-actors/)
 - [old long movie names](https://movies.allwomenstalk.com/movies-with-incredibly-long-titles/)
+- [movies about world war 1](https://movies.allwomenstalk.com/movies-about-world-war-i/)
+- [movies where actors really did it](https://movies.allwomenstalk.com/movies-featuring-real-life-related-actors/)
+- [are nick nolte and robert redford friends](https://movies.allwomenstalk.com/robert-redford-movies-that-prove-he-is-a-masterful-actor/)
 - [popcorn fun facts](https://food.allwomenstalk.com/fun-popcorn-facts-for-your-next-movie-night/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
 
 ## Site Information
 

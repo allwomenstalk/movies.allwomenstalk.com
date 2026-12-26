@@ -1,12 +1,12 @@
 ---
-title: "17 on-Screen Couples That Would Never Work in the Real World ..."
-description: "Dean and Rory, Gilmore Girls; Josh and Cher, Clueless; Ben and Alison, Knocked up; House and Dr. Cuddy, House; Johnny and Baby, Dirty Dancing"
+title: "17 on-Screen Couples That Would Never Work in the Real World"
+description: "So, I get way too invested in movie and television couples. I'm not proud of the fact, but it happens."
 url: "https://movies.allwomenstalk.com/on-screen-couples-that-would-never-work-in-the-real-world/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-05-07"
 ---
 
-# 17 on\-Screen Couples That Would Never Work in the Real World ...
+# 17 on\-Screen Couples That Would Never Work in the Real World
 
 So, I get way too invested in movie and television couples. I'm not proud of the fact, but it happens. It happens with books, too, but for the purposes of this post, we're gonna focus on TV and movie couples because … well, because I want to and I'm writing this, so there. Back to my odd behavior, though, as much as I love shipping certain couples, even I have to admit that many of the cutest, steamiest, or sexiest couples wouldn't work in the real world. Never. Not one single chance. Check out my opinions, then tell me yours!
 
@@ -116,18 +116,18 @@ And speaking of picks (kind of), who are yours? Any on-screen couples you know w
 
 ## Related Posts
 
-- [list of lgbt youtubers](https://inspiration.allwomenstalk.com/inspirational-lgbt-youtube-channels-you-should-start-watching/)
-- [finding dory mac and cheese](https://movies.allwomenstalk.com/moments-from-finding-dory-that-will-give-you-the-feels/)
 - [earth destruction images](https://lifestyle.allwomenstalk.com/heart-breaking-pictures-of-how-humans-are-damaging-planet-earth/)
-- [boondocks style](https://lifestyle.allwomenstalk.com/if-i-knew-how-to-draw-this-is-what-i-would-do/)
-- [most dramatic reality shows](https://movies.allwomenstalk.com/of-the-best-trashy-yet-entertaining-tv-shows-to-watch/)
 - [talk shows nyc](https://travel.allwomenstalk.com/tv-shows-you-can-see-for-free-live-in-nyc/)
 - [beyonce twitter search](https://music.allwomenstalk.com/twitter-reactions-to-lemonade-every-beyonce-fan-must-see/)
-- [movie white girl trailer](https://movies.allwomenstalk.com/the-thrilling-first-trailer-for-white-girl/)
-- [lacrosse stick tattoos](https://beauty.allwomenstalk.com/adorable-tattoos-walt-disney-would-love/)
+- [list of lgbt youtubers](https://inspiration.allwomenstalk.com/inspirational-lgbt-youtube-channels-you-should-start-watching/)
+- [most dramatic reality shows](https://movies.allwomenstalk.com/of-the-best-trashy-yet-entertaining-tv-shows-to-watch/)
 - [rapunzel's makeup](https://makeup.allwomenstalk.com/i-wish-i-had-this-guys-disney-princess-skills/)
-- [7 Celebrity Dream Couples ...](https://allwomenstalk.com/7-celebrity-dream-couples/)
-- [7 Very Strange Celebrity Couples ...](https://allwomenstalk.com/7-very-strange-celebrity-couples/)
+- [lacrosse stick tattoos](https://beauty.allwomenstalk.com/adorable-tattoos-walt-disney-would-love/)
+- [boondocks style](https://lifestyle.allwomenstalk.com/if-i-knew-how-to-draw-this-is-what-i-would-do/)
+- [movie white girl trailer](https://movies.allwomenstalk.com/the-thrilling-first-trailer-for-white-girl/)
+- [finding dory mac and cheese](https://movies.allwomenstalk.com/moments-from-finding-dory-that-will-give-you-the-feels/)
+- [7 Celebrity Dream Couples](https://allwomenstalk.com/7-celebrity-dream-couples/)
+- [7 Very Strange Celebrity Couples](https://allwomenstalk.com/7-very-strange-celebrity-couples/)
 
 ## Site Information
 

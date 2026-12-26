@@ -1,18 +1,19 @@
 ---
-title: "7 Scary Movies That Will Keep You on the Edge of Your Seat ..."
-description: "Saw; The Orphan; Halloween; The Exorcist; House at the End of the Street"
+title: "7 Scary Movies That Will Keep You on the Edge of Your Seat"
+description: "I love watching scary movies."
 url: "https://movies.allwomenstalk.com/scary-movies-that-will-keep-you-on-the-edge-of-your-seat/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Scary Movies That Will Keep You on the Edge of Your Seat ...
+# 7 Scary Movies That Will Keep You on the Edge of Your Seat
 
 I love watching scary movies. Horror and thriller movies are not everyone's cup of tea, but when I'm looking for an adrenaline rush, that is what I turn to. There are so many movies out there that claim to be scary, but are actually more laughable than frightening. If you are looking for some genuinely scary movies, then check out some of these!
 
 ## 1. Saw
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 Saw is one of my favorite scary movies. It is about a man called Jigsaw who realizes how much his life is worth once he is diagnosed with cancer. His life mission is to teach others to cherish their lives; but he does so in the sickest manner possible - putting them in situations where they have to suffer immense pain to live, or they can die. While the Saw series is extremely sick, these movies will keep you on the edge of your seat and make you wonder what you would do if you were placed in some of these situations.
 
@@ -24,13 +25,15 @@ The Orphan is an extremely creepy movie about a family who decides to adopt an o
 
 ## 3. Halloween
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 One of the scariest movies I've ever seen is Halloween. Imagine being stalked by someone who escaped from an insane asylum and is out to kill you, for seemingly no reason. This movie keeps me on the edge of my seat no matter how many times I watch it!
 
 ## 4. The Exorcist
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 The first time I saw The Exorcist, I was eight and thoroughly scared. The movie is about a girl who is possessed by a demon. She speaks in tongues, twists her body in ways that are unimaginable, and levitates. While I was scared by this movie, what sealed the deal for me was when I saw the finally commentary that this is based on a true story. Good luck sleeping after this movie!
 
@@ -56,18 +59,18 @@ Scary movies can be really fun to watch if you're in the mood. What other scary 
 
 ## Related Posts
 
-- [best mother and daughter movies](https://movies.allwomenstalk.com/great-movies-about-mother-daughter-relationships-to-enjoy-with-your-mom/)
-- [best nostalgic 80s movies](https://movies.allwomenstalk.com/top-movies-of-the-80s-for-when-youre-in-a-nostalgic-mood/)
-- [tv shows with english subtitles](https://movies.allwomenstalk.com/best-tv-shows-with-subtitles-youll-love/)
-- [best chemistry on screen](https://movies.allwomenstalk.com/fabulous-on-screen-couples-with-the-best-chemistry/)
-- [movies of teens](https://movies.allwomenstalk.com/great-science-fiction-movies-for-teens/)
-- [night movies](https://movies.allwomenstalk.com/top-movies-of-the-70s-that-are-perfect-for-retro-movie-night/)
-- [iconic movie quotes](https://movies.allwomenstalk.com/90s-movies-quotes-that-will-make-you-swoon/)
-- [in real life members](https://movies.allwomenstalk.com/movies-starring-real-life-family-members/)
 - [hardx upcoming](https://movies.allwomenstalk.com/upcoming-sequels-and-prequels-releasing-in/)
+- [best mother and daughter movies](https://movies.allwomenstalk.com/great-movies-about-mother-daughter-relationships-to-enjoy-with-your-mom/)
+- [best chemistry on screen](https://movies.allwomenstalk.com/fabulous-on-screen-couples-with-the-best-chemistry/)
+- [night movies](https://movies.allwomenstalk.com/top-movies-of-the-70s-that-are-perfect-for-retro-movie-night/)
+- [best nostalgic 80s movies](https://movies.allwomenstalk.com/top-movies-of-the-80s-for-when-youre-in-a-nostalgic-mood/)
+- [movies of teens](https://movies.allwomenstalk.com/great-science-fiction-movies-for-teens/)
+- [tv shows with english subtitles](https://movies.allwomenstalk.com/best-tv-shows-with-subtitles-youll-love/)
+- [iconic movie quotes](https://movies.allwomenstalk.com/90s-movies-quotes-that-will-make-you-swoon/)
 - [french learning movies](https://movies.allwomenstalk.com/french-movies-that-will-help-you-learn-the-language/)
-- [5 Scary Movies ...](https://twilight.allwomenstalk.com/5-scary-movies/)
-- [7 Horror Flicks That Give Me Permanent Goose Bumps...](https://movies.allwomenstalk.com/7-horror-flicks-that-give-me-permanent-goose-bumps/)
+- [in real life members](https://movies.allwomenstalk.com/movies-starring-real-life-family-members/)
+- [5 Scary Movies](https://twilight.allwomenstalk.com/5-scary-movies/)
+- [7 Horror Flicks That Give Me Permanent Goose Bumps](https://movies.allwomenstalk.com/7-horror-flicks-that-give-me-permanent-goose-bumps/)
 
 ## Site Information
 

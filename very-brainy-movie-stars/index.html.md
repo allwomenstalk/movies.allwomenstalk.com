@@ -1,12 +1,12 @@
 ---
-title: "9 Very Brainy Movie Stars ..."
-description: "Stephen Fry; Emma Watson; Natalie Portman; Colin Firth; Reese Witherspoon"
+title: "9 Very Brainy Movie Stars"
+description: "Movie stars are known for the glitz and glamour that surrounds a Hollywood blockbuster."
 url: "https://movies.allwomenstalk.com/very-brainy-movie-stars/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 9 Very Brainy Movie Stars ...
+# 9 Very Brainy Movie Stars
 
 Movie stars are known for the glitz and glamour that surrounds a Hollywood blockbuster. You may be surprised therefore, to hear that many of our much-loved film idols, although having millions of dollars in the bank, are still very brainy indeed – if you would like to know more, read on for my list of 9 very brainy movie stars!
 
@@ -80,18 +80,18 @@ Top Photo Credit: _David Hulme_
 
 ## Related Posts
 
-- [Top 8 Worst Movies Ever Made ...](https://movies.allwomenstalk.com/top-worst-movies-ever-made/)
-- [what to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
+- [Top 8 Worst Movies Ever Made](https://movies.allwomenstalk.com/top-worst-movies-ever-made/)
 - [good war movies](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
-- [barbara kingsolver movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
-- [movies that shouldn't be remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
-- [best remakes movies](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [what to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
 - [chick flicks, best chick flicks](https://movies.allwomenstalk.com/good-chic-flicks-that-i-love/)
-- [treason movies](https://movies.allwomenstalk.com/movies-about-betrayal-2/)
+- [best remakes movies](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [movies that shouldn't be remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
 - [best old british films](https://movies.allwomenstalk.com/classic-british-movies/)
+- [treason movies](https://movies.allwomenstalk.com/movies-about-betrayal-2/)
 - [kevin soacey films](https://movies.allwomenstalk.com/great-kevin-spacey-movies/)
-- [8 Most Memorable Silent Movie Stars ...](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
-- [9 Female Movie Superheroes ...](https://movies.allwomenstalk.com/female-movie-superheroes/)
+- [barbara kingsolver movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
+- [8 Most Memorable Silent Movie Stars](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
+- [9 Female Movie Superheroes](https://movies.allwomenstalk.com/female-movie-superheroes/)
 
 ## Site Information
 

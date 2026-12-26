@@ -1,12 +1,12 @@
 ---
-title: "7 Main Contenders for the 2014 Oscars ..."
-description: "Best Actor; Best Supporting Actor; Best Actress; Best Supporting Actress; Best Director"
+title: "7 Main Contenders for the 2014 Oscars"
+description: "It’s awards season and we’ve already had the Golden Globes and The Screen Actors Guild Awards but I wonder, were any of their winners an indication of…"
 url: "https://movies.allwomenstalk.com/main-contenders-for-the-oscars/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 7 Main Contenders for the 2014 Oscars ...
+# 7 Main Contenders for the 2014 Oscars
 
 It’s awards season and we’ve already had the Golden Globes and The Screen Actors Guild Awards but I wonder, were any of their winners an indication of how the 2014 Oscar contenders will fare when the coveted golden statues are given out on 2nd March. Every year it seems as if the competition just gets hotter and hotter and we see a slew of familiar names as well as a few new ones marking their mark. The 2014 Oscar contenders include some very big names indeed. Read on for a peek into who might be chewing their nails when the golden envelopes are opened.
 
@@ -50,18 +50,18 @@ I always stay up all night for the Oscars ceremony (I’m in the UK so it kicks 
 
 ## Related Posts
 
-- [singers wearing red](https://makeup.allwomenstalk.com/celebrities-wearing-a-red-lip-who-wore-it-best/)
-- [oscar nominations 2014 best dress](https://celebs.allwomenstalk.com/of-the-best-dressed-celebs-at-the-oscars/)
-- [celebrity skirts](https://celebs.allwomenstalk.com/celebrities-wearing-patent-skirts-who-wore-it-best/)
 - [famous band t shirts](https://celebs.allwomenstalk.com/celebrities-wearing-band-t-shirts-who-wore-it-best/)
-- [michelle obama myers briggs](https://celebs.allwomenstalk.com/of-michelle-obamas-best-looks/)
 - [sheer panels dress](https://fashion.allwomenstalk.com/sheer-panel-outfits-that-took-over-the-red-carpet/)
 - [who are divas in music](https://music.allwomenstalk.com/best-musical-divas-in-the-last-decade/)
 - [figure skating uniforms](https://fashion.allwomenstalk.com/of-the-most-gorgeous-ice-skating-costumes-of-the-sochi-winter-olympics/)
+- [oscar nominations 2014 best dress](https://celebs.allwomenstalk.com/of-the-best-dressed-celebs-at-the-oscars/)
 - [best dressed couple](https://celebs.allwomenstalk.com/best-dressed-couples-at-the-oscars/)
+- [michelle obama myers briggs](https://celebs.allwomenstalk.com/of-michelle-obamas-best-looks/)
+- [celebrity skirts](https://celebs.allwomenstalk.com/celebrities-wearing-patent-skirts-who-wore-it-best/)
+- [singers wearing red](https://makeup.allwomenstalk.com/celebrities-wearing-a-red-lip-who-wore-it-best/)
 - [male celebrities with braids](https://hair.allwomenstalk.com/celebrities-wearing-braids-who-wore-it-best/)
-- [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
-- [Top 7 Romantic Comedies ...](https://movies.allwomenstalk.com/top-romantic-comedies/)
+- [My 7 All-time Favorite Movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [Top 7 Romantic Comedies](https://movies.allwomenstalk.com/top-romantic-comedies/)
 
 ## Site Information
 

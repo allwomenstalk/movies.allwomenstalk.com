@@ -1,12 +1,12 @@
 ---
-title: "10 Best Movies about Rock Idols ..."
-description: "Searching for Sugar Man (2012); La Bamba (1987); The Runaways (2010); The Doors (1991); Sid and Nancy (1986)"
+title: "10 Best Movies about Rock Idols"
+description: "Rock and Roll stars have always enthralled us; we are continually fascinated by their lives, lifestyles and antics."
 url: "https://movies.allwomenstalk.com/best-movies-to-watch-about-your-fave-rock-idols/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 10 Best Movies about Rock Idols ...
+# 10 Best Movies about Rock Idols
 
 Rock and Roll stars have always enthralled us; we are continually fascinated by their lives, lifestyles and antics. They almost seem to lead a surreal life of excess, indulgence and extraordinary fame and we cannot help but want to follow them, and see what they have been up to, what they are going to be up to next and what havoc they are causing.
 
@@ -59,17 +59,17 @@ The most recent biopic and surely one of the best, Bohemian Rhapsody is the stor
 ## Related Posts
 
 - [movies about internet](https://movies.allwomenstalk.com/movies-for-internet-addicts/)
-- [movies like mean girls on netflix](https://movies.allwomenstalk.com/movies-like-the-duff-everyone-can-relate-to/)
 - [netflix scam movies](https://movies.allwomenstalk.com/top-movies-about-online-dating-that-will-make-you-feel-all-the-feels/)
 - [best period dramas movies](https://movies.allwomenstalk.com/best-movie-costume-dramas-for-history-lovers/)
-- [no kissing list](https://movies.allwomenstalk.com/movies-like-the-kissing-booth/)
 - [romance movies that will make you cry](https://movies.allwomenstalk.com/movies-like-notebook/)
-- [movies similar to harry potter and lord of the rin...](https://movies.allwomenstalk.com/movies-like-harry-potter/)
+- [movies similar to harry potter and lord of the rings](https://movies.allwomenstalk.com/movies-like-harry-potter/)
 - [blowmind movies](https://movies.allwomenstalk.com/movies-like-inception/)
-- [movies about supernatural](https://movies.allwomenstalk.com/movies-like-twilight-that-will-quench-your-thirst-for-the-supernatural/)
 - [movies similar to 27 dresses](https://movies.allwomenstalk.com/movies-like-bridesmaids/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [movies like mean girls on netflix](https://movies.allwomenstalk.com/movies-like-the-duff-everyone-can-relate-to/)
+- [movies about supernatural](https://movies.allwomenstalk.com/movies-like-twilight-that-will-quench-your-thirst-for-the-supernatural/)
+- [no kissing list](https://movies.allwomenstalk.com/movies-like-the-kissing-booth/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
 
 ## Site Information
 

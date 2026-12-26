@@ -1,12 +1,12 @@
 ---
-title: "7 Childhood TV Shows They Should Bring Back ..."
-description: "Doug; Rocket Power; Hey Arnold!; Pepper Ann; All That"
+title: "7 Childhood TV Shows They Should Bring Back"
+description: "There are many TV shows they should bring back. I can remember the best shows dating from the 90's and I'm pretty bummed that they're not airing now!"
 url: "https://movies.allwomenstalk.com/childhood-tv-shows-they-should-bring-back/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 7 Childhood TV Shows They Should Bring Back ...
+# 7 Childhood TV Shows They Should Bring Back
 
 There are many TV shows they should bring back. I can remember the best shows dating from the 90's and I'm pretty bummed that they're not airing now! Although some of these shows I'm glad that they're no longer airing, because of the quality and/or the story line. But, there are some theme songs I miss singing along to, but low and behold they can now be found on Netflix! Here are a few TV shows they should bring back, and keep!
 
@@ -44,16 +44,16 @@ These are my favorite TV must watch shows! Although, there are so many more show
 
 - [sudden dance in public](https://lifestyle.allwomenstalk.com/spectacular-dancing-flash-mobs/)
 - [mysteries of the mayans](https://travel.allwomenstalk.com/mysteries-of-the-mayans-revealed/)
-- [regular show acid trip episode](https://movies.allwomenstalk.com/kids-cartoons-that-adults-watch-too/)
 - [felicia day chris hardwick](https://lifestyle.allwomenstalk.com/great-youtube-shows/)
 - [videos of funny pranks](https://lifestyle.allwomenstalk.com/funny-youtube-pranks-thatll-surely-make-you-smile/)
-- [supervillains](https://celebs.allwomenstalk.com/sexiest-supervillains/)
 - [top 10 worst series finales](https://movies.allwomenstalk.com/worst-tv-series-finales-that-should-be-changed/)
+- [regular show acid trip episode](https://movies.allwomenstalk.com/kids-cartoons-that-adults-watch-too/)
+- [taken miniseries streaming](https://movies.allwomenstalk.com/completed-tv-series-to-stream-instantly-on-netflix/)
+- [supervillains](https://celebs.allwomenstalk.com/sexiest-supervillains/)
 - [types of art movement](https://lifestyle.allwomenstalk.com/art-movements-explained/)
 - [shows similar to dateline](https://lifestyle.allwomenstalk.com/best-true-crime-tv-shows/)
-- [taken miniseries streaming](https://movies.allwomenstalk.com/completed-tv-series-to-stream-instantly-on-netflix/)
-- [7 TV Shows That I Miss Dearly ...](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
-- [7 Old TV Shows Worth Watching Again ...](https://movies.allwomenstalk.com/old-tv-shows-worth-watching-again/)
+- [7 TV Shows That I Miss Dearly](https://movies.allwomenstalk.com/7-tv-shows-that-i-miss-dearly/)
+- [7 Old TV Shows Worth Watching Again](https://movies.allwomenstalk.com/old-tv-shows-worth-watching-again/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "We Wish These Cult Classics Were Still on TV ..."
-description: "Happy Endings; BFF; Freaks and Geeks; Smash; The Carrie Diaries"
+title: "We Wish These Cult Classics Were Still on TV"
+description: "With the recent announcement of a Twin Peaks revival, it has everyone talking about the cult classic TV shows we miss and would love to see brought back."
 url: "https://movies.allwomenstalk.com/cult-classic-tv-shows-we-wish-were-still-on-tv/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# We Wish These Cult Classics Were Still on TV ...
+# We Wish These Cult Classics Were Still on TV
 
 With the recent announcement of a Twin Peaks revival, it has everyone talking about the cult classic TV shows we miss and would love to see brought back. Whether your favorite cult classic TV shows were cancelled this year or twenty years ago, you can’t help but be hopeful that it will be revived at some point!
 
@@ -42,18 +42,18 @@ What shows are you upset got canceled? Let me know in the comments!
 
 ## Related Posts
 
-- [THIS is How You Break the Internet - Watch Beyonce...](https://music.allwomenstalk.com/this-is-how-you-break-the-internet-watch-beyonces-new-homemade-music-video/)
-- [The Amazing Spider-Dad Surprises His Sick Son in H...](https://inspiration.allwomenstalk.com/the-amazing-spiderdad-surprises-his-sick-son-in-heart-warming-video/)
-- [loreal paris maximalist eyeshadow blinged and](https://wedding.allwomenstalk.com/aw-these-ring-cam-proposals-will-give-you-major-feels/)
+- [LOL - Watch Benedict Cumberbatch Impersonate 11 Celebs in Just One Minute](https://funny.allwomenstalk.com/lol-watch-benedict-cumberbatch-impersonate-celebs-in-just-one-minute/)
+- [Twins Separated at Birth Reunite Thanks to Social Media](https://lifestyle.allwomenstalk.com/twins-separated-at-birth-reunite-thanks-to-social-media/)
 - [female baby cartoon characters](https://parenting.allwomenstalk.com/adorable-baby-girl-gets-really-emotional-while-watching-a-cartoon/)
-- [The "Jurassic World" Trailer is Everything You Cou...](https://movies.allwomenstalk.com/the-jurassic-world-trailer-is-everything-you-couldve-hoped-for/)
-- [Stand up for Human Rights Day! ...](https://lifestyle.allwomenstalk.com/stand-up-for-human-rights-day/)
+- [THIS is How You Break the Internet - Watch Beyonce's New Homemade Music Video](https://music.allwomenstalk.com/this-is-how-you-break-the-internet-watch-beyonces-new-homemade-music-video/)
 - [dan in real life thanksgiving](https://movies.allwomenstalk.com/portrayals-of-thanksgiving-in-the-movies-and-on-tv/)
-- [The Force Has Been Awakened in New Star Wars Trail...](https://movies.allwomenstalk.com/the-force-has-been-awakened-in-new-star-wars-trailer/)
-- [Twins Separated at Birth Reunite Thanks to Social ...](https://lifestyle.allwomenstalk.com/twins-separated-at-birth-reunite-thanks-to-social-media/)
-- [LOL - Watch Benedict Cumberbatch Impersonate 11 Ce...](https://funny.allwomenstalk.com/lol-watch-benedict-cumberbatch-impersonate-celebs-in-just-one-minute/)
-- [7 Amazing Television Heroines from the '90s ...](https://lifestyle.allwomenstalk.com/amazing-television-heroines-from-the-90s/)
-- [7 Disney Shows from the Early 2000s That We Can't ...](https://movies.allwomenstalk.com/disney-shows-from-the-early-2000s-that-we-cant-forget/)
+- [The "Jurassic World" Trailer is Everything You Could've Hoped for](https://movies.allwomenstalk.com/the-jurassic-world-trailer-is-everything-you-couldve-hoped-for/)
+- [The Amazing Spider-Dad Surprises His Sick Son in Heart-Warming Video](https://inspiration.allwomenstalk.com/the-amazing-spiderdad-surprises-his-sick-son-in-heart-warming-video/)
+- [loreal paris maximalist eyeshadow blinged and](https://wedding.allwomenstalk.com/aw-these-ring-cam-proposals-will-give-you-major-feels/)
+- [Stand up for Human Rights Day!](https://lifestyle.allwomenstalk.com/stand-up-for-human-rights-day/)
+- [The Force Has Been Awakened in New Star Wars Trailer](https://movies.allwomenstalk.com/the-force-has-been-awakened-in-new-star-wars-trailer/)
+- [7 Amazing Television Heroines from the '90s](https://lifestyle.allwomenstalk.com/amazing-television-heroines-from-the-90s/)
+- [7 Disney Shows from the Early 2000s That We Can't Forget](https://movies.allwomenstalk.com/disney-shows-from-the-early-2000s-that-we-cant-forget/)
 
 ## Site Information
 

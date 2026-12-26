@@ -1,12 +1,12 @@
 ---
-title: "7 Classic Movies to Pull Style Inspiration from ..."
-description: "Breakfast at Tiffany’s; Funny Face; Bonnie and Clyde; Grease; Clueless"
+title: "7 Classic Movies to Pull Style Inspiration from"
+description: "As a lover of classic movies myself, I especially love watching them to inspire a little bit of style inspiration in me."
 url: "https://movies.allwomenstalk.com/classic-movies-to-pull-style-inspiration-from/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Classic Movies to Pull Style Inspiration from ...
+# 7 Classic Movies to Pull Style Inspiration from
 
 As a lover of classic movies myself, I especially love watching them to inspire a little bit of style inspiration in me. As much as I love watching classic movies, I also love seeing what they wore years ago, especially in movies like Funny Face, where Audrey Hepburn was dressed entirely in Givenchy throughout the movie. These movies have inspired some of the biggest style movements over the course of the past few decades, which means that if you’re looking for style ideas and trends, these are the movies you need to see!
 
@@ -42,18 +42,18 @@ What’s the movie you watch when you need a little bit of style inspiration? Do
 
 ## Related Posts
 
-- [fashionista film](https://movies.allwomenstalk.com/most-fashionable-movies-every-fashionista-must-watch/)
-- [7 Horror Films You Should Not Watch Alone ...](https://7fun.net/horror-films-you-should-not-watch-alone/)
-- [These 13 Movies Are Perfect for Your Next Girls' N...](https://movies.allwomenstalk.com/these-movies-are-perfect-for-your-next-girls-night/)
-- [7 Must-See Movies You Should Stream on Netflix Ton...](https://7fun.net/must-see-movies-you-should-stream-on-netflix-tonight/)
-- [19 RomComs That'll Make You Fall in Love over & ov...](https://bilbr.com/romcoms-thatll-make-you-fall-in-love-over-over-again/)
-- [Period Films to Watch if You Love Downton Abbey .....](https://movies.allwomenstalk.com/period-films-to-watch-if-you-love-downton-abbey/)
-- [9 Movies That Will Inspire You to Pack up and Trav...](https://movies.allwomenstalk.com/movies-that-will-inspire-you-to-pack-up-and-travel-the-world/)
-- [50 best summer movies](https://movies.allwomenstalk.com/the-best-summer-movies/)
+- [7 Horror Films You Should Not Watch Alone](https://7fun.net/horror-films-you-should-not-watch-alone/)
 - [honest trailers](https://movies.allwomenstalk.com/honest-movie-trailers-thatll-have-you-on-the-ground-laughing/)
-- [Get Pumped for the following Movie Releases ...](https://movies.allwomenstalk.com/get-pumped-for-the-following-movie-releases/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
-- [7 Inspiring Male Characters from Movies ...](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
+- [fashionista film](https://movies.allwomenstalk.com/most-fashionable-movies-every-fashionista-must-watch/)
+- [9 Movies That Will Inspire You to Pack up and Travel the World](https://movies.allwomenstalk.com/movies-that-will-inspire-you-to-pack-up-and-travel-the-world/)
+- [19 RomComs That'll Make You Fall in Love over & over Again](https://bilbr.com/romcoms-thatll-make-you-fall-in-love-over-over-again/)
+- [These 13 Movies Are Perfect for Your Next Girls' Night](https://movies.allwomenstalk.com/these-movies-are-perfect-for-your-next-girls-night/)
+- [7 Must-See Movies You Should Stream on Netflix Tonight](https://7fun.net/must-see-movies-you-should-stream-on-netflix-tonight/)
+- [Period Films to Watch if You Love Downton Abbey](https://movies.allwomenstalk.com/period-films-to-watch-if-you-love-downton-abbey/)
+- [Get Pumped for the following Movie Releases](https://movies.allwomenstalk.com/get-pumped-for-the-following-movie-releases/)
+- [50 best summer movies](https://movies.allwomenstalk.com/the-best-summer-movies/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [7 Inspiring Male Characters from Movies](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
 
 ## Site Information
 

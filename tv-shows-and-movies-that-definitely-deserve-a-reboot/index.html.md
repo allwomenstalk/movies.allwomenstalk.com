@@ -1,12 +1,12 @@
 ---
-title: "25 TV Shows and Movies That Definitely Deserve a Reboot ..."
-description: "Lost; The Twilight Zone; Firefly; METALOCALYPSE; Queer as Folk"
+title: "25 TV Shows and Movies That Definitely Deserve a Reboot"
+description: "Hollywood's run out of ideas, so they're slowly but surely remaking all our old favorite movies and TV shows."
 url: "https://movies.allwomenstalk.com/tv-shows-and-movies-that-definitely-deserve-a-reboot/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-04-02"
 ---
 
-# 25 TV Shows and Movies That Definitely Deserve a Reboot ...
+# 25 TV Shows and Movies That Definitely Deserve a Reboot
 
 Hollywood's run out of ideas, so they're slowly but surely remaking all our old favorite movies and TV shows. I doubt the big boys in Lalaland are taking requests, but just in case, here's what I want to see on the small screen and the big screen. No more Chipmunks movies, please.
 
@@ -114,18 +114,18 @@ Agree, disagree, have choices of your own? Hit me with it!
 
 ## Related Posts
 
-- [boss tattoo rocky horror](https://beauty.allwomenstalk.com/these-tattoos-will-impress-any-movie-buff/)
-- [funny movie scene](https://movies.allwomenstalk.com/the-best-i-quit-moments-from-the-movies/)
-- [villains that look like heroes](https://movies.allwomenstalk.com/movie-villains-we-loved-more-than-the-heroes/)
-- [quarter life crisis movies](https://movies.allwomenstalk.com/your-quarter-life-crisis-as-told-in-the-movies/)
-- [seduces movie](https://movies.allwomenstalk.com/the-sexiest-seduction-scenes-from-movies/)
-- [country love movies](https://movies.allwomenstalk.com/movies-about-love-that-dont-actually-suck/)
-- [movie that motivates you](https://movies.allwomenstalk.com/movies-thatll-motivate-you-to-be-a-better-person/)
 - [cutest couples in movies](https://movies.allwomenstalk.com/the-cutest-movie-couples-to-watch-on-valentines-day/)
-- [grand gesture movie](https://movies.allwomenstalk.com/the-most-romantic-grand-gestures-in-the-movies/)
 - [films about being single](https://love.allwomenstalk.com/the-best-movies-about-being-single/)
-- [7 Awesome Hollywood Remakes ...](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
-- [7 Movies That Shouldn't Be Remade ...](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
+- [seduces movie](https://movies.allwomenstalk.com/the-sexiest-seduction-scenes-from-movies/)
+- [movie that motivates you](https://movies.allwomenstalk.com/movies-thatll-motivate-you-to-be-a-better-person/)
+- [boss tattoo rocky horror](https://beauty.allwomenstalk.com/these-tattoos-will-impress-any-movie-buff/)
+- [country love movies](https://movies.allwomenstalk.com/movies-about-love-that-dont-actually-suck/)
+- [funny movie scene](https://movies.allwomenstalk.com/the-best-i-quit-moments-from-the-movies/)
+- [quarter life crisis movies](https://movies.allwomenstalk.com/your-quarter-life-crisis-as-told-in-the-movies/)
+- [villains that look like heroes](https://movies.allwomenstalk.com/movie-villains-we-loved-more-than-the-heroes/)
+- [grand gesture movie](https://movies.allwomenstalk.com/the-most-romantic-grand-gestures-in-the-movies/)
+- [7 Awesome Hollywood Remakes](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [7 Movies That Shouldn't Be Remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
 
 ## Site Information
 

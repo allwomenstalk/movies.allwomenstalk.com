@@ -1,12 +1,12 @@
 ---
-title: "Netflix Rolls out Some Amazing Rom-coms ..."
-description: "Liberal Arts; Silver Linings Playbook; Stuck in Love; Under the Tuscan Sun; The Big Wedding"
+title: "Netflix Rolls out Some Amazing Rom-coms"
+description: "I can admit it, I’m a sucker for good romantic comedies, and these Netflix picks are perfect for a movie night-in this weekend!"
 url: "https://movies.allwomenstalk.com/romantic-comedies-to-check-out-on-netflix-this-month/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Netflix Rolls out Some Amazing Rom\-coms ...
+# Netflix Rolls out Some Amazing Rom\-coms
 
 I can admit it, I’m a sucker for good romantic comedies, and these Netflix picks are perfect for a movie night-in this weekend! Whether they’re falling in love with the love of their lives, themselves, or something else entirely, these romantic comedies will leave you feeling so happy, no matter what your mood is!
 
@@ -44,16 +44,16 @@ What romantic comedies are you watching on Netflix this month? Give me some idea
 
 - [bathrooms in movies](https://movies.allwomenstalk.com/iconic-bathroom-scenes-in-the-movies/)
 - [pp2 movie](https://movies.allwomenstalk.com/things-you-need-to-know-about-pitch-perfect-2/)
-- [movies that motivate you](https://movies.allwomenstalk.com/movies-that-will-boost-your-energy/)
+- [holiday chick](https://movies.allwomenstalk.com/best-holiday-chick-flicks/)
 - [interstellee](https://movies.allwomenstalk.com/movies-that-rocked/)
-- [binge watch free movies](https://movies.allwomenstalk.com/movies-and-tv-show-to-binge-watch-during-your-christmas-break/)
+- [movies that motivate you](https://movies.allwomenstalk.com/movies-that-will-boost-your-energy/)
+- [goofy christmas children & family films](https://movies.allwomenstalk.com/hilarious-holiday-movies-to-watch-with-the-family/)
 - [the santa clause villains](https://movies.allwomenstalk.com/dastardly-christmas-movie-villains/)
 - [great performers: 9 kisses](https://celebs.allwomenstalk.com/kiss-me-you-fool-the-years-best-actors-in-intimate-kisses/)
+- [binge watch free movies](https://movies.allwomenstalk.com/movies-and-tv-show-to-binge-watch-during-your-christmas-break/)
 - [truck chases car movie](https://movies.allwomenstalk.com/thrilling-car-chases-in-the-movies/)
-- [holiday chick](https://movies.allwomenstalk.com/best-holiday-chick-flicks/)
-- [goofy christmas children & family films](https://movies.allwomenstalk.com/hilarious-holiday-movies-to-watch-with-the-family/)
-- [10 Romantic Movies of 2010 ...](https://bilbr.com/romantic-movies-of/)
-- [10 Romantic Movies of 2011 ...](https://7fun.net/romantic-movies-of-2011/)
+- [10 Romantic Movies of 2010](https://bilbr.com/romantic-movies-of/)
+- [10 Romantic Movies of 2011](https://7fun.net/romantic-movies-of-2011/)
 
 ## Site Information
 

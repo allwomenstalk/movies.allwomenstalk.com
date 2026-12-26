@@ -1,19 +1,20 @@
 ---
-title: "Period Films to Watch if You Love Downton Abbey ..."
-description: "An Ideal Husband; Gosford Park; Belle; A Room with a View; The House of Mirth"
+title: "Period Films to Watch if You Love Downton Abbey"
+description: "What are you going to watch when Downton Abbey finishes? Don’t worry!"
 url: "https://movies.allwomenstalk.com/period-films-to-watch-if-you-love-downton-abbey/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# Period Films to Watch if You Love Downton Abbey ...
+# Period Films to Watch if You Love Downton Abbey
 
 What are you going to watch when Downton Abbey finishes? Don’t worry! There are plenty of movies to get your fix of period drama. So many in fact, that once you start looking for them, you’ll be wondering what to watch first. Here are some of my favorites:
 
 ## 1. An Ideal Husband
 
+_
 I adore Oscar Wilde’s writings. I had a hard choice picking between this one and The Importance of Being Earnest. Both are heavy on the wit and tangled and complicated personal relationships but I think it’s the cast of An Ideal Husband that wins it for me. With Cate Blanchett, Julieanne Moore, Minnie Driver, Rupert Everett and Jeremy Northam as the main protagonists, it’s a feast of drama and a jolly good story that draws you in.
-Get it here _itunes.apple.com_
+Get it here itunes.apple.com_
 
 ## 2. Gosford Park
 
@@ -49,18 +50,18 @@ There are so many period dramas I just know that you have your own favorites. Pl
 
 ## Related Posts
 
-- [Get Pumped for the following Movie Releases ...](https://movies.allwomenstalk.com/get-pumped-for-the-following-movie-releases/)
-- [How RomComs Are Soo Much Different from Real Life ...](https://love.allwomenstalk.com/how-romcoms-are-completely-different-than-real-life/)
+- [Get Pumped for the following Movie Releases](https://movies.allwomenstalk.com/get-pumped-for-the-following-movie-releases/)
 - [50 best summer movies](https://movies.allwomenstalk.com/the-best-summer-movies/)
-- [7 Entertaining Indie Movies to Watch on Netflix .....](https://movies.allwomenstalk.com/entertaining-indie-movies-to-watch-on-netflix/)
-- [Eye-Opening Movies That Will Make You Run out Imme...](https://movies.allwomenstalk.com/movies-thatll-make-you-change-your-diet/)
-- [Movies Every Friend Group Should See This Fall ...](https://movies.allwomenstalk.com/movies-every-friend-group-should-see-this-fall/)
-- [movies to watch at a girl sleepover](https://movies.allwomenstalk.com/girl-power-movies-that-are-fit-for-a-sleepover/)
 - [moviess wen](https://movies.allwomenstalk.com/how-to-watch-great-movies-when-you-cant-afford-the-ticket/)
-- [2015 Movies for All of You Adventurers ...](https://movies.allwomenstalk.com/movies-for-all-of-you-adventurers/)
-- [7️⃣ Movies to Change Your Life and Really Get You ...](https://movies.allwomenstalk.com/life-changing-movies-thatll-really-make-you-think/)
-- [8 Classic British Movies ...](https://movies.allwomenstalk.com/classic-british-movies/)
-- [10 Timeless Black and White Romantic Movies to Wat...](https://movies.allwomenstalk.com/timeless-black-and-white-romantic-movies-to-watch/)
+- [How RomComs Are Soo Much Different from Real Life](https://love.allwomenstalk.com/how-romcoms-are-completely-different-than-real-life/)
+- [Movies Every Friend Group Should See This Fall](https://movies.allwomenstalk.com/movies-every-friend-group-should-see-this-fall/)
+- [7️⃣ Movies to Change Your Life and Really Get You Thinking 🤔](https://movies.allwomenstalk.com/life-changing-movies-thatll-really-make-you-think/)
+- [Eye-Opening Movies That Will Make You Run out Immediately and Change Your Diet](https://movies.allwomenstalk.com/movies-thatll-make-you-change-your-diet/)
+- [2015 Movies for All of You Adventurers](https://movies.allwomenstalk.com/movies-for-all-of-you-adventurers/)
+- [movies to watch at a girl sleepover](https://movies.allwomenstalk.com/girl-power-movies-that-are-fit-for-a-sleepover/)
+- [7 Entertaining Indie Movies to Watch on Netflix](https://movies.allwomenstalk.com/entertaining-indie-movies-to-watch-on-netflix/)
+- [8 Classic British Movies](https://movies.allwomenstalk.com/classic-british-movies/)
+- [10 Timeless Black and White Romantic Movies to Watch](https://movies.allwomenstalk.com/timeless-black-and-white-romantic-movies-to-watch/)
 
 ## Site Information
 

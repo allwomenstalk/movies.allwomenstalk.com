@@ -1,12 +1,12 @@
 ---
-title: "7 Indie Movies on Netflix You Need to Watch Now ..."
-description: "Like Crazy; Blue Valentine; Ira and Abby; 28 Hotel Rooms; The Giant Mechanical Man"
+title: "7 Indie Movies on Netflix You Need to Watch Now"
+description: "Being a somewhat new subscriber to Netflix Instant Streaming, I’ve found myself completely enchanted at the seemingly endless Indie movies on Netflix."
 url: "https://movies.allwomenstalk.com/indie-movies-on-netflix-you-need-to-watch-now/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Indie Movies on Netflix You Need to Watch Now ...
+# 7 Indie Movies on Netflix You Need to Watch Now
 
 Being a somewhat new subscriber to Netflix Instant Streaming, I’ve found myself completely enchanted at the seemingly endless Indie movies on Netflix. If you had asked me a few weeks ago, I could have named the Indie movies I’d seen on one hand. Post-Netflix, I would like to consider myself an Indie movie aficionado. If you’re ready to jump into the world of Indie movies on Netflix but don’t know where to start, I’ve got you covered!
 
@@ -42,18 +42,18 @@ What’s your favorite Indie movie on Netflix? What should I watch next? Let me 
 
 ## Related Posts
 
-- [what movie will make you cry](https://movies.allwomenstalk.com/movies-thatll-make-you-cry-every-single-time/)
-- [twisted mind movies](https://movies.allwomenstalk.com/movies-with-twisted-plots-that-will-blow-your-mind/)
-- [sandra bullock and roselyn sanchez](https://movies.allwomenstalk.com/movies-with-sandra-bullock-you-have-to-see/)
-- [best disney channel romance movies](https://movies.allwomenstalk.com/disney-channel-original-movies-you-probably-forgot-about/)
-- [all women actors](https://movies.allwomenstalk.com/awesome-movies-with-an-all-female-cast/)
-- [teenage girls movie](https://movies.allwomenstalk.com/movies-all-teenage-girls-should-watch/)
-- [best bingeworthy shows on netflix](https://movies.allwomenstalk.com/binge-worthy-series-on-netflix-thatll-get-you-hooked/)
-- [comedy old movies](https://movies.allwomenstalk.com/classic-comedies-to-crack-you-up/)
-- [about him film](https://movies.allwomenstalk.com/movies-that-will-make-you-forget-about-him/)
 - [favorite classic movies](https://movies.allwomenstalk.com/of-my-favorite-classic-movies-you-need-to-take-time-to-watch/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [about him film](https://movies.allwomenstalk.com/movies-that-will-make-you-forget-about-him/)
+- [comedy old movies](https://movies.allwomenstalk.com/classic-comedies-to-crack-you-up/)
+- [teenage girls movie](https://movies.allwomenstalk.com/movies-all-teenage-girls-should-watch/)
+- [all women actors](https://movies.allwomenstalk.com/awesome-movies-with-an-all-female-cast/)
+- [best disney channel romance movies](https://movies.allwomenstalk.com/disney-channel-original-movies-you-probably-forgot-about/)
+- [sandra bullock and roselyn sanchez](https://movies.allwomenstalk.com/movies-with-sandra-bullock-you-have-to-see/)
+- [twisted mind movies](https://movies.allwomenstalk.com/movies-with-twisted-plots-that-will-blow-your-mind/)
+- [best bingeworthy shows on netflix](https://movies.allwomenstalk.com/binge-worthy-series-on-netflix-thatll-get-you-hooked/)
+- [what movie will make you cry](https://movies.allwomenstalk.com/movies-thatll-make-you-cry-every-single-time/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

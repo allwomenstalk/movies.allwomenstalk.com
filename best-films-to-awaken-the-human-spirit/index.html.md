@@ -1,12 +1,12 @@
 ---
-title: "7 Best Films to Awaken the Human Spirit ..."
-description: "Happy; Wake up; DMT: the Spirit Molecule; Baraka; Samsara"
+title: "7 Best Films to Awaken the Human Spirit"
+description: "Whilst there are some fabulous books about spirituality, there are also some wonderful films to awaken the human spirit and they may even change your life."
 url: "https://movies.allwomenstalk.com/best-films-to-awaken-the-human-spirit/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Best Films to Awaken the Human Spirit ...
+# 7 Best Films to Awaken the Human Spirit
 
 Whilst there are some fabulous books about spirituality, there are also some wonderful films to awaken the human spirit and they may even change your life. Films can be powerful and visually astounding. These are no exception and are my top films to awaken the human spirit.
 
@@ -42,18 +42,18 @@ These are my favorite films to awaken the human spirit. Have you seen any of the
 
 ## Related Posts
 
-- [pp2 movie](https://movies.allwomenstalk.com/things-you-need-to-know-about-pitch-perfect-2/)
+- [best romcoms on netflix](https://movies.allwomenstalk.com/romantic-comedies-to-check-out-on-netflix-this-month/)
 - [bathrooms in movies](https://movies.allwomenstalk.com/iconic-bathroom-scenes-in-the-movies/)
-- [great performers: 9 kisses](https://celebs.allwomenstalk.com/kiss-me-you-fool-the-years-best-actors-in-intimate-kisses/)
+- [pp2 movie](https://movies.allwomenstalk.com/things-you-need-to-know-about-pitch-perfect-2/)
+- [holiday chick](https://movies.allwomenstalk.com/best-holiday-chick-flicks/)
+- [interstellee](https://movies.allwomenstalk.com/movies-that-rocked/)
 - [movies that motivate you](https://movies.allwomenstalk.com/movies-that-will-boost-your-energy/)
 - [goofy christmas children & family films](https://movies.allwomenstalk.com/hilarious-holiday-movies-to-watch-with-the-family/)
 - [the santa clause villains](https://movies.allwomenstalk.com/dastardly-christmas-movie-villains/)
-- [interstellee](https://movies.allwomenstalk.com/movies-that-rocked/)
-- [best romcoms on netflix](https://movies.allwomenstalk.com/romantic-comedies-to-check-out-on-netflix-this-month/)
+- [great performers: 9 kisses](https://celebs.allwomenstalk.com/kiss-me-you-fool-the-years-best-actors-in-intimate-kisses/)
 - [binge watch free movies](https://movies.allwomenstalk.com/movies-and-tv-show-to-binge-watch-during-your-christmas-break/)
-- [holiday chick](https://movies.allwomenstalk.com/best-holiday-chick-flicks/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
-- [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [7 War Movies That You Can't Miss](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 
 ## Site Information
 

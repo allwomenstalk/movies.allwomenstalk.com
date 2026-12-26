@@ -1,12 +1,12 @@
 ---
-title: "7 Oscar Nominated Movies the World Has Fallen in Love with ..."
-description: "The Butler; The Wolf of Wall Street; Captain Phillips; The Croods; Nebraska"
+title: "7 Oscar Nominated Movies the World Has Fallen in Love with"
+description: "As is standard for the world’s biggest movie event, the 2014 Oscar nominated movies we all adore are simply spectacular."
 url: "https://movies.allwomenstalk.com/oscar-nominated-movies-the-world-has-fallen-in-love-with/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Oscar Nominated Movies the World Has Fallen in Love with ...
+# 7 Oscar Nominated Movies the World Has Fallen in Love with
 
 As is standard for the world’s biggest movie event, the 2014 Oscar nominated movies we all adore are simply spectacular. With the BAFTAs out of the way, we can look at the 2014 Oscar nominated movies to see what else Hollywood (and the movie world beyond) has given us in recent months. The world has fallen in love with these features! Some of these movies are apparently dead certs for winning. Before that even happens, here are some I think we should celebrate.
 
@@ -42,18 +42,18 @@ Now that we know what is what as far as the Oscars are concerned, it is time to 
 
 ## Related Posts
 
-- [7 Endlessly Funny Comedies to Watch when You Are F...](https://movies.allwomenstalk.com/endlessly-funny-comedies-to-watch-when-you-are-feeling-down/)
-- [7 British Comedies You Need to Start Watching ...](https://7fun.net/british-comedies-you-need-to-start-watching/)
-- [7 Great Movies Set in High School You Will Enjoy ....](https://movies.allwomenstalk.com/great-movies-set-in-high-school-you-are-going-to-enjoy/)
-- [7 2014 BAFTA Winning Movies That Have Stolen Our H...](https://movies.allwomenstalk.com/bafta-winning-movies-that-have-stolen-our-hearts/)
-- [7 Hugh Grant Movies His Biggest Fans Will Love ...](https://movies.allwomenstalk.com/hugh-grant-movies-his-biggest-fans-will-love/)
-- [9 Noughties Films That Will Take You Back to Being...](https://7fun.net/noughties-films-that-will-take-you-back-to-being-a-teenager/)
-- [paris color riche le stylo eye blinged brilliant](https://movies.allwomenstalk.com/oscar-nominated-films-you-should-be-seeing-now/)
-- [7 Silly Rom-Com Lies to Ignore Completeley ...](https://movies.allwomenstalk.com/silly-rom-com-lies-to-ignore-completeley/)
-- [7 Eddie Murphy Movies That Always Brighten My Day ...](https://7fun.net/eddie-murphy-movies-that-always-brighten-my-day/)
 - [most beloved movies of all time](https://movies.allwomenstalk.com/of-the-most-beloved-classic-movies-of-all-time/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [paris color riche le stylo eye blinged brilliant](https://movies.allwomenstalk.com/oscar-nominated-films-you-should-be-seeing-now/)
+- [9 Noughties Films That Will Take You Back to Being a Teenager](https://7fun.net/noughties-films-that-will-take-you-back-to-being-a-teenager/)
+- [7 Hugh Grant Movies His Biggest Fans Will Love](https://movies.allwomenstalk.com/hugh-grant-movies-his-biggest-fans-will-love/)
+- [7 2014 BAFTA Winning Movies That Have Stolen Our Hearts](https://movies.allwomenstalk.com/bafta-winning-movies-that-have-stolen-our-hearts/)
+- [7 Silly Rom-Com Lies to Ignore Completeley](https://movies.allwomenstalk.com/silly-rom-com-lies-to-ignore-completeley/)
+- [7 Eddie Murphy Movies That Always Brighten My Day](https://7fun.net/eddie-murphy-movies-that-always-brighten-my-day/)
+- [7 Great Movies Set in High School You Will Enjoy](https://movies.allwomenstalk.com/great-movies-set-in-high-school-you-are-going-to-enjoy/)
+- [7 British Comedies You Need to Start Watching](https://7fun.net/british-comedies-you-need-to-start-watching/)
+- [7 Endlessly Funny Comedies to Watch when You Are Feeling down](https://movies.allwomenstalk.com/endlessly-funny-comedies-to-watch-when-you-are-feeling-down/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [My 7 All-time Favorite Movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
 
 ## Site Information
 

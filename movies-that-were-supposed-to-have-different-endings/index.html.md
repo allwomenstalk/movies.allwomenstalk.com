@@ -1,9 +1,9 @@
 ---
 title: "What if Your Favorite Film Had a Different Ending?"
-description: "Pretty Woman; The Shining; Titanic; Pirates of the Caribbean: at World’s End; Australia"
+description: "These movies that were supposed to have different endings are so surprising!"
 url: "https://movies.allwomenstalk.com/movies-that-were-supposed-to-have-different-endings/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
 # What if Your Favorite Film Had a Different Ending?
@@ -56,17 +56,17 @@ There are actually so many movies out there that have been filmed with alternate
 
 ## Related Posts
 
-- [Subscription Services: Which One Should You Sign u...](https://beauty.allwomenstalk.com/subscription-services-which-one-should-you-sign-up-for/)
-- [What Color is Your Aura? ...](https://inspiration.allwomenstalk.com/what-color-is-your-aura/)
-- [Are You Dealing with Social Anxiety? ...](https://lifestyle.allwomenstalk.com/are-you-dealing-with-social-anxiety/)
-- [Do You Smooch Your Sweetie like Miley Kisses Patri...](https://celebs.allwomenstalk.com/do-you-smooch-your-sweetie-like-miley-kisses-patrick/)
+- [What Color is Your Aura?](https://inspiration.allwomenstalk.com/what-color-is-your-aura/)
+- [Are You Dealing with Social Anxiety?](https://lifestyle.allwomenstalk.com/are-you-dealing-with-social-anxiety/)
+- [Are You Hooked on Social Media?](https://lifestyle.allwomenstalk.com/are-you-hooked-on-social-media/)
+- [Subscription Services: Which One Should You Sign up for?](https://beauty.allwomenstalk.com/subscription-services-which-one-should-you-sign-up-for/)
 - [are dating apps ruining relationships](https://gadgets.allwomenstalk.com/are-apps-ruining-your-relationship/)
+- [Are You Conveying Insecurity with These Behaviors?](https://inspiration.allwomenstalk.com/ways-you-show-your-insecurity-to-others/)
+- [What Would You Pick - Creative Control or One Million Dollars?](https://inspiration.allwomenstalk.com/what-would-you-pick-creative-control-or-one-million-dollars/)
 - [loreal paris riche le stylo blue spark](https://lifestyle.allwomenstalk.com/ever-wondered-what-your-favorite-superheroes-would-look-like-in-the-olden-days/)
-- [Are You Conveying Insecurity with These Behaviors?...](https://inspiration.allwomenstalk.com/ways-you-show-your-insecurity-to-others/)
-- [What Would You Pick - Creative Control or One Mill...](https://inspiration.allwomenstalk.com/what-would-you-pick-creative-control-or-one-million-dollars/)
-- [Are You Hooked on Social Media? ...](https://lifestyle.allwomenstalk.com/are-you-hooked-on-social-media/)
-- [Is You Favorite Video on This List of Most Popular...](https://movies.allwomenstalk.com/is-you-favorite-video-on-this-list-of-most-popular-youtube-videos/)
-- [5 Reasons You May Not like the Twilight Movie ...](https://twilight.allwomenstalk.com/5-reasons-you-may-not-like-the-twilight-movie/)
+- [Do You Smooch Your Sweetie like Miley Kisses Patrick?](https://celebs.allwomenstalk.com/do-you-smooch-your-sweetie-like-miley-kisses-patrick/)
+- [Is You Favorite Video on This List of Most Popular YouTube Videos?](https://movies.allwomenstalk.com/is-you-favorite-video-on-this-list-of-most-popular-youtube-videos/)
+- [5 Reasons You May Not like the Twilight Movie](https://twilight.allwomenstalk.com/5-reasons-you-may-not-like-the-twilight-movie/)
 - [When I Fall in Love with a Film](https://allwomenstalk.com/when-i-fall-in-love-with-a-film/)
 
 ## Site Information

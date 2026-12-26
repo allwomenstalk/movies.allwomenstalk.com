@@ -1,12 +1,12 @@
 ---
-title: "Your Guide to Christmas Horror Movies ..."
-description: "Black Christmas; Jack Frost; Silent Night, Deadly Night; Christmas Evil"
+title: "Your Guide to Christmas Horror Movies"
+description: "Christmas is a time to spend with family and friends around a tree filled with ornaments."
 url: "https://movies.allwomenstalk.com/your-guide-to-christmas-horror-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-12-19"
 ---
 
-# Your Guide to Christmas Horror Movies ...
+# Your Guide to Christmas Horror Movies
 
 Christmas is a time to spend with family and friends around a tree filled with ornaments. It is a time to drink eggnog while listening to All I Want for Christmas is You. Christmas is also a great time to sit back and enjoy a really good horror movie. Here is a spoiler-free list of some classic **Christmas horror movies** that you should check out in December to get in the holiday spirit.
 
@@ -30,18 +30,18 @@ If you love a good horror film and you want to watch something a little scary or
 
 ## Related Posts
 
-- [best period dramas movies](https://movies.allwomenstalk.com/best-movie-costume-dramas-for-history-lovers/)
-- [movies about internet](https://movies.allwomenstalk.com/movies-for-internet-addicts/)
-- [romance movies that will make you cry](https://movies.allwomenstalk.com/movies-like-notebook/)
 - [hot night movies](https://movies.allwomenstalk.com/date-night-movies-to-get-you-in-the-mood/)
 - [magical christmas movies](https://movies.allwomenstalk.com/the-most-magical-movies-to-see-this-christmas-with-the-kids/)
 - [christmas movies that arent christmas movies](https://movies.allwomenstalk.com/christmas-movies-we-love-that-arent-really-christmas-movies/)
 - [idols film](https://movies.allwomenstalk.com/best-movies-to-watch-about-your-fave-rock-idols/)
-- [blowmind movies](https://movies.allwomenstalk.com/movies-like-inception/)
+- [movies about internet](https://movies.allwomenstalk.com/movies-for-internet-addicts/)
 - [netflix scam movies](https://movies.allwomenstalk.com/top-movies-about-online-dating-that-will-make-you-feel-all-the-feels/)
-- [movies similar to harry potter and lord of the rin...](https://movies.allwomenstalk.com/movies-like-harry-potter/)
-- [5 Weird Horror Movies to Watch ...](https://twilight.allwomenstalk.com/5-weird-horror-movies-to-watch/)
-- [8 Touching Holiday Movies You Can't Miss ...](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
+- [best period dramas movies](https://movies.allwomenstalk.com/best-movie-costume-dramas-for-history-lovers/)
+- [romance movies that will make you cry](https://movies.allwomenstalk.com/movies-like-notebook/)
+- [movies similar to harry potter and lord of the rings](https://movies.allwomenstalk.com/movies-like-harry-potter/)
+- [blowmind movies](https://movies.allwomenstalk.com/movies-like-inception/)
+- [5 Weird Horror Movies to Watch](https://twilight.allwomenstalk.com/5-weird-horror-movies-to-watch/)
+- [8 Touching Holiday Movies You Can't Miss](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Reasons to Love Breaking Bad ..."
-description: "Crazy Characters; Sizzling Setting; Superb Cinematography; Sublime Story Lines; Funny Guys"
+title: "7 Awesome Reasons to Love Breaking Bad"
+description: "I must confess, I jumped onto the Breaking Bad bandwagon quite late but as a result of becoming addicted to this fabulous show, I can now share some of…"
 url: "https://movies.allwomenstalk.com/awesome-reasons-to-love-breaking-bad/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Awesome Reasons to Love Breaking Bad ...
+# 7 Awesome Reasons to Love Breaking Bad
 
 I must confess, I jumped onto the Breaking Bad bandwagon quite late but as a result of becoming addicted to this fabulous show, I can now share some of the awesome reasons to love Breaking Bad. Thanks to websites such as Netflix, boxset binge viewing is a luxury we can all engage in. Let's face it, it's brilliant to be able to finish watching a season of a show one minute and move straight onto the next one without the agonising year long wait. Breaking Bad started in 2008 and recently finished in its 5th and final season. And whilst I loved every methylamine soaked minute and didn't want it to end, the writer Vince Gilligan needs to be applauded for ending it when he did and on a 'high' (excuse the pun). Far too often, shows tend go on for two seasons too long and end sloppily (don't even get me started on Dexter). So whilst I lie here, still reeling from the show's finale and in a Breaking Bad induced stupor, here are some reasons to love Breaking Bad. And for those out there who haven't watched it yet, I will keep the spoilers to a minimum, I promise.
 
@@ -45,17 +45,17 @@ So, if you haven't watched Breaking Bad, then say good bye to your social life a
 ## Related Posts
 
 - [cillian murphy naomi harris](https://celebs.allwomenstalk.com/reasons-why-you-should-know-naomie-harris/)
-- [7 Reasons Why Ellen Degeneres is Awesome ...](https://celebs.allwomenstalk.com/reasons-why-ellen-degeneres-is-awesome/)
+- [7 Reasons Why Ellen Degeneres is Awesome](https://celebs.allwomenstalk.com/reasons-why-ellen-degeneres-is-awesome/)
 - [ross and joey napping](https://movies.allwomenstalk.com/reasons-why-friends-was-the-best-show-ever-made/)
-- [do you think it is important to read the book befo...](https://movies.allwomenstalk.com/reasons-to-read-the-book-before-watching-the-movie/)
-- [the reason why the twins love me](https://lifestyle.allwomenstalk.com/reasons-why-being-a-twin-is-awesome/)
+- [do you think it is important to read the book before watching the movie version of it?](https://movies.allwomenstalk.com/reasons-to-read-the-book-before-watching-the-movie/)
 - [flirty wine captions](https://food.allwomenstalk.com/excellent-reasons-to-love-red-wine/)
 - [girl meets love](https://movies.allwomenstalk.com/reasons-to-be-excited-for-girl-meets-world/)
 - [where can i watch the hart of dixie](https://movies.allwomenstalk.com/reasons-why-hart-of-dixie-is-my-favourite-tv-show/)
 - [why was the 90s so good](https://lifestyle.allwomenstalk.com/reasons-why-the-90s-were-the-best/)
 - [notman reedus son](https://celebs.allwomenstalk.com/facts-about-norman-reedus-that-will-make-you-love-him-more/)
-- [7 Brilliant Reasons to Watch Jersey Shore ...](https://lifestyle.allwomenstalk.com/brilliant-reasons-to-watch-jersey-shore/)
-- [10 Reasons Why I Love True Blood ...](https://allwomenstalk.com/10-reasons-why-i-love-true-blood/)
+- [the reason why the twins love me](https://lifestyle.allwomenstalk.com/reasons-why-being-a-twin-is-awesome/)
+- [7 Brilliant Reasons to Watch Jersey Shore](https://lifestyle.allwomenstalk.com/brilliant-reasons-to-watch-jersey-shore/)
+- [10 Reasons Why I Love True Blood](https://allwomenstalk.com/10-reasons-why-i-love-true-blood/)
 
 ## Site Information
 

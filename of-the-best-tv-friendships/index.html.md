@@ -1,12 +1,12 @@
 ---
-title: "7 of the Best TV Friendships ..."
-description: "Ted, Barney, Marshall; The Doctor and Donna; Joey and Chandler; Sheldon and Penny; Wilson and House"
+title: "7 of the Best TV Friendships"
+description: "Some of the best TV friendships are highly underrated, while others are constantly talked about as being great."
 url: "https://movies.allwomenstalk.com/of-the-best-tv-friendships/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 of the Best TV Friendships ...
+# 7 of the Best TV Friendships
 
 Some of the best TV friendships are highly underrated, while others are constantly talked about as being great. The following list is a combination of the two types of TV friendships. Friends on TV shows always make me a little jealous because, even though I love my own friends, sometimes I wish I was a part of these friendships. Why wouldn’t I want to be friends with these amazing characters?! Let’s take a look at seven of the best TV friendships.
 
@@ -42,18 +42,18 @@ I love talking about great TV friendships! They’re all so amazing for their ow
 
 ## Related Posts
 
-- [childhood tv programmes](https://movies.allwomenstalk.com/childhood-tv-shows-they-should-bring-back/)
-- [mysteries of the mayans](https://travel.allwomenstalk.com/mysteries-of-the-mayans-revealed/)
-- [shows that went on too long](https://money.allwomenstalk.com/shows-that-lasted-way-too-long/)
 - [fresh pronce of bell air](https://movies.allwomenstalk.com/best-reruns-to-watch-when-you-get-home-from-school/)
-- [videos of funny pranks](https://lifestyle.allwomenstalk.com/funny-youtube-pranks-thatll-surely-make-you-smile/)
+- [top chef: just desserts scandal](https://movies.allwomenstalk.com/fab-competition-tv-shows-that-are-amazing-to-watch/)
+- [shows that went on too long](https://money.allwomenstalk.com/shows-that-lasted-way-too-long/)
 - [anonymous acts of kindness](https://lifestyle.allwomenstalk.com/random-acts-of-kindness-2/)
 - [most annoying characters](https://celebs.allwomenstalk.com/most-annoying-tv-characters/)
-- [top chef: just desserts scandal](https://movies.allwomenstalk.com/fab-competition-tv-shows-that-are-amazing-to-watch/)
+- [childhood tv programmes](https://movies.allwomenstalk.com/childhood-tv-shows-they-should-bring-back/)
 - [sudden dance in public](https://lifestyle.allwomenstalk.com/spectacular-dancing-flash-mobs/)
+- [mysteries of the mayans](https://travel.allwomenstalk.com/mysteries-of-the-mayans-revealed/)
 - [felicia day chris hardwick](https://lifestyle.allwomenstalk.com/great-youtube-shows/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
-- [7 Most Popular Television Shows ...](https://allwomenstalk.com/7-most-popular-television-shows/)
+- [videos of funny pranks](https://lifestyle.allwomenstalk.com/funny-youtube-pranks-thatll-surely-make-you-smile/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [7 Most Popular Television Shows](https://allwomenstalk.com/7-most-popular-television-shows/)
 
 ## Site Information
 

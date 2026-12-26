@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Why You May Not Identify with the TV Show Girls ..."
-description: "Swanky Apartments; Free Spirit; The Men; Drugs; Warehouse Parties"
+title: "7 Reasons Why You May Not Identify with the TV Show Girls"
+description: "Everyone raves about the TV show Girls. It's received numerous awards, critical acclaim and Lena Dunham is now the poster child for twenty-something women."
 url: "https://movies.allwomenstalk.com/reasons-why-you-may-not-identify-with-the-tv-show-girls/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons Why You May Not Identify with the TV Show Girls ...
+# 7 Reasons Why You May Not Identify with the TV Show Girls
 
 Everyone raves about the TV show Girls. It's received numerous awards, critical acclaim and Lena Dunham is now the poster child for twenty-something women. Let me say first that I really enjoy the show - however, I really don't think it is anywhere near as representative of me or the people I know as it's apparently meant to be. It really annoys me when people make out it's exactly like reality, because it isn't. I don't particularly identify with the TV show Girls and here's why.
 
@@ -42,18 +42,18 @@ Despite all of the above, I think it's a great show and parts of it, like the fr
 
 ## Related Posts
 
-- [why do i not want to get married](https://love.allwomenstalk.com/reasons-why-its-okay-to-not-want-to-get-married/)
-- [7 Reasons It May Be Better to Lose than to Win at ...](https://funny.allwomenstalk.com/reasons-it-may-be-better-to-lose-than-to-win-at-the-oscars/)
-- [Reasons Why He Probably Didn't Text You Back ...](https://love.allwomenstalk.com/reasons-why-he-probably-didnt-text-you-back/)
-- [loreal paris riche le stylo bronzed](https://lifestyle.allwomenstalk.com/reasons-why-its-fine-not-to-be-sociable/)
-- [7 Reasons Why Dating a Friend May Work ...](https://love.allwomenstalk.com/reasons-why-dating-a-friend-may-work/)
-- [he hasn't text me](https://love.allwomenstalk.com/possible-reasons-he-hasnt-texted-you/)
+- [Reasons It's Okay to Say No from Time to Time for Your Own Wellbeing](https://inspiration.allwomenstalk.com/reasons-its-okay-to-say-no-from-time-to-time/)
 - [valid reason for leave](https://money.allwomenstalk.com/valid-reasons-to-leave-your-job/)
-- [7 Reasons Why You Shouldn't Get Married with Debt ...](https://money.allwomenstalk.com/reasons-why-you-shouldnt-get-married-with-debt/)
+- [loreal paris riche le stylo bronzed](https://lifestyle.allwomenstalk.com/reasons-why-its-fine-not-to-be-sociable/)
+- [7 Reasons It May Be Better to Lose than to Win at the Oscars](https://funny.allwomenstalk.com/reasons-it-may-be-better-to-lose-than-to-win-at-the-oscars/)
+- [why do i not want to get married](https://love.allwomenstalk.com/reasons-why-its-okay-to-not-want-to-get-married/)
+- [he hasn't text me](https://love.allwomenstalk.com/possible-reasons-he-hasnt-texted-you/)
 - [don't turn your hobby into a job](https://money.allwomenstalk.com/reasons-why-you-shouldnt-turn-your-hobby-into-a-side-business/)
-- [Reasons It's Okay to Say No from Time to Time for ...](https://inspiration.allwomenstalk.com/reasons-its-okay-to-say-no-from-time-to-time/)
-- [5 Reasons Someone May Not like Twilight ...](https://twilight.allwomenstalk.com/5-reasons-someone-may-not-like-twilight/)
-- [5 Reasons You May Not like the Twilight Movie ...](https://twilight.allwomenstalk.com/5-reasons-you-may-not-like-the-twilight-movie/)
+- [7 Reasons Why You Shouldn't Get Married with Debt](https://money.allwomenstalk.com/reasons-why-you-shouldnt-get-married-with-debt/)
+- [Reasons Why He Probably Didn't Text You Back](https://love.allwomenstalk.com/reasons-why-he-probably-didnt-text-you-back/)
+- [7 Reasons Why Dating a Friend May Work](https://love.allwomenstalk.com/reasons-why-dating-a-friend-may-work/)
+- [5 Reasons Someone May Not like Twilight](https://twilight.allwomenstalk.com/5-reasons-someone-may-not-like-twilight/)
+- [5 Reasons You May Not like the Twilight Movie](https://twilight.allwomenstalk.com/5-reasons-you-may-not-like-the-twilight-movie/)
 
 ## Site Information
 

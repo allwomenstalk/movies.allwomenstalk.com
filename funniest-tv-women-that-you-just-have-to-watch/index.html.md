@@ -1,12 +1,12 @@
 ---
-title: "7 Funniest TV Women That You Just Have to Watch ..."
-description: "Kaitlin Olson on \"It's Always Sunny in Philadelphia\"; Mindy Kaling on \"the Mindy Project\"; Aubrey Plaza on \"Parks and Recreation\""
+title: "7 Funniest TV Women That You Just Have to Watch"
+description: "Is it just me, or have some of the funniest TV women ever been hamming it up on the small screen recently?"
 url: "https://movies.allwomenstalk.com/funniest-tv-women-that-you-just-have-to-watch/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Funniest TV Women That You Just Have to Watch ...
+# 7 Funniest TV Women That You Just Have to Watch
 
 Is it just me, or have some of the funniest TV women ever been hamming it up on the small screen recently? Tina Fey might be gone, but there's definitely no lack of laugh-inducing ladies on the ol' boob tube. These amazing women play characters from all walks of life, from struggling waitresses to successful OB/GYNs. So if you haven't seen some of the funniest TV women on the shows listed below, you better put on your comfiest jammies and get ready for a big binge-watch:
 
@@ -56,18 +56,18 @@ Now that we've covered the funniest women currently on TV, let's take a moment t
 
 ## Related Posts
 
-- [princess movie characters](https://movies.allwomenstalk.com/unofficial-disney-princesses-that-you-might-not-know-about/)
 - [best fashion magazine subscriptions](https://lifestyle.allwomenstalk.com/most-fabulous-lifestyle-magazines-for-women/)
+- [7 Kick-Ass Celebrities Who Support Women's Rights](https://celebs.allwomenstalk.com/kick-ass-celebrities-who-support-womens-rights/)
+- [margareta av anjou](https://celebs.allwomenstalk.com/controversial-queens-we-still-talk-about-today/)
+- [glamorous jobs that pay well](https://lifestyle.allwomenstalk.com/glamorous-careers-wed-all-kill-to-have/)
 - [supermodels on trampoline](https://celebs.allwomenstalk.com/amazing-supermodels-i-want-to-be-friends-with/)
 - [best tv moms of all time](https://movies.allwomenstalk.com/of-the-best-tv-moms-that-you-wish-were-yours/)
-- [margareta av anjou](https://celebs.allwomenstalk.com/controversial-queens-we-still-talk-about-today/)
-- [7 Kick-Ass Celebrities Who Support Women's Rights ...](https://celebs.allwomenstalk.com/kick-ass-celebrities-who-support-womens-rights/)
-- [tv shows with strong female leads](https://movies.allwomenstalk.com/strong-female-characters-on-tv-who-are-truly-inspiring/)
-- [50s models](https://celebs.allwomenstalk.com/most-beautiful-and-inspiring-over-50s-models/)
 - [vera farmiga sister actress](https://celebs.allwomenstalk.com/underrated-actresses-who-deserve-more-attention/)
-- [glamorous jobs that pay well](https://lifestyle.allwomenstalk.com/glamorous-careers-wed-all-kill-to-have/)
-- [Top 7 Funny Actors on TV ...](https://7fun.net/top-7-funny-actors-on-tv/)
-- [8 Powerful Women Characters on TV ...](https://allwomenstalk.com/8-powerful-women-characters-on-tv/)
+- [tv shows with strong female leads](https://movies.allwomenstalk.com/strong-female-characters-on-tv-who-are-truly-inspiring/)
+- [princess movie characters](https://movies.allwomenstalk.com/unofficial-disney-princesses-that-you-might-not-know-about/)
+- [50s models](https://celebs.allwomenstalk.com/most-beautiful-and-inspiring-over-50s-models/)
+- [Top 7 Funny Actors on TV](https://7fun.net/top-7-funny-actors-on-tv/)
+- [8 Powerful Women Characters on TV](https://allwomenstalk.com/8-powerful-women-characters-on-tv/)
 
 ## Site Information
 

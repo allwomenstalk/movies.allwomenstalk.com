@@ -1,12 +1,12 @@
 ---
-title: "Movies to Look Forward to in 2018 Part I ..."
-description: "Avengers: Infinity War; Deadpool 2; Solo: a Star Wars Story; Jurassic World: Fallen Kingdom; Ocean’s 8"
+title: "Movies to Look Forward to in 2018 Part I"
+description: "There are so many big movies to look forward to in 2018 ."
 url: "https://movies.allwomenstalk.com/movies-to-look-forward-to-in-part-i/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# Movies to Look Forward to in 2018 Part I ...
+# Movies to Look Forward to in 2018 Part I
 
 There are so many big **movies to look forward to in 2018**. If you are anything like me, then the beginning of every month starts with a look at the cinema listings to see which new movies will be coming out over the course of the next few weeks! Movies are a huge source of enjoyment and escapism to many people all over the world, and with awards season now behind us, it’s time to look forward and take a look at the cinematic delights that are coming. Here are some of the most interesting and exciting **movies to look forward to in 2018**!
 
@@ -44,18 +44,18 @@ Ant-Man is one of Marvel’s more quirky, indie spin-offs, but thankfully it’s
 
 ## Related Posts
 
-- [20 best christmas movies](https://movies.allwomenstalk.com/the-best-christmas-movies-ever-made-that-need-to-be-on-your-watch-list-this-year/)
-- [Be a Star when You Stay in One of These Hotels fro...](https://travel.allwomenstalk.com/be-a-star-when-you-stay-in-one-of-these-hotels-from-the-movies/)
-- [Top 10 Movies for Romantics This Christmas ...](https://movies.allwomenstalk.com/top-movies-for-romantics-this-christmas/)
-- [5 Movies That Are Perfect for Girl's Night in ...](https://movies.allwomenstalk.com/movies-that-are-perfect-for-girls-night-in/)
-- [20 Movies to Look Forward to Watching in 2019 ...](https://movies.allwomenstalk.com/movies-to-look-forward-to-watching-in/)
-- [best chick flicks](https://7fun.net/best-ever-chick-flicks-every-girl-should-see-at-least-once/)
-- [Top 7 Realistic College Movies and TV Shows Perfec...](https://movies.allwomenstalk.com/realistic-college-movies-series/)
-- [5 Essential Marvel Movie Watch Order to Unleash Yo...](https://movies.allwomenstalk.com/essential-marvel-movie-watch-order/)
-- [The Must See Movies This December ...](https://movies.allwomenstalk.com/the-must-see-movies-this-december/)
+- [Be a Star when You Stay in One of These Hotels from the Movies](https://travel.allwomenstalk.com/be-a-star-when-you-stay-in-one-of-these-hotels-from-the-movies/)
+- [5 Movies That Are Perfect for Girl's Night in](https://movies.allwomenstalk.com/movies-that-are-perfect-for-girls-night-in/)
 - [downton abbey myers briggs](https://movies.allwomenstalk.com/everything-you-need-to-know-about-the-new-downton-abbey-movie/)
-- [7 Awesome New Movies I Can't Wait to Come out ...](https://lifestyle.allwomenstalk.com/awesome-new-movies-i-cant-wait-to-come-out/)
-- [5 Movies I Can't Wait to See Next Year ...](https://allwomenstalk.com/5-movies-i-cant-wait-to-see-next-year/)
+- [The Must See Movies This December](https://movies.allwomenstalk.com/the-must-see-movies-this-december/)
+- [Top 10 Movies for Romantics This Christmas](https://movies.allwomenstalk.com/top-movies-for-romantics-this-christmas/)
+- [20 best christmas movies](https://movies.allwomenstalk.com/the-best-christmas-movies-ever-made-that-need-to-be-on-your-watch-list-this-year/)
+- [best chick flicks](https://7fun.net/best-ever-chick-flicks-every-girl-should-see-at-least-once/)
+- [20 Movies to Look Forward to Watching in 2019](https://movies.allwomenstalk.com/movies-to-look-forward-to-watching-in/)
+- [Top 7 Realistic College Movies and TV Shows Perfect for Student Life Inspiration](https://movies.allwomenstalk.com/realistic-college-movies-series/)
+- [5 Essential Marvel Movie Watch Order to Unleash Your Inner Superhero](https://movies.allwomenstalk.com/essential-marvel-movie-watch-order/)
+- [7 Awesome New Movies I Can't Wait to Come out](https://lifestyle.allwomenstalk.com/awesome-new-movies-i-cant-wait-to-come-out/)
+- [5 Movies I Can't Wait to See Next Year](https://allwomenstalk.com/5-movies-i-cant-wait-to-see-next-year/)
 
 ## Site Information
 

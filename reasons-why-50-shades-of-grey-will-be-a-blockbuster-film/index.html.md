@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Why 50 Shades of Grey Will Be a Blockbuster Film ..."
-description: "It's a Fairytale Story; It's a Movie out of a Book; It's Part of a Trilogy; It's Erotic; It Stars Jamie Dornan"
+title: "7 Reasons Why 50 Shades of Grey Will Be a Blockbuster Film"
+description: "My Facebook newsfeed was flooded with people sharing the trailer of 50 Shades of Grey on the first day it was released to the public."
 url: "https://movies.allwomenstalk.com/reasons-why-50-shades-of-grey-will-be-a-blockbuster-film/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2014-08-27"
 ---
 
-# 7 Reasons Why 50 Shades of Grey Will Be a Blockbuster Film ...
+# 7 Reasons Why 50 Shades of Grey Will Be a Blockbuster Film
 
 My Facebook newsfeed was flooded with people sharing the trailer of 50 Shades of Grey on the first day it was released to the public. Most of those who shared the trailer were young professionals and college students, but there were pockets of rebellion in several age groups. Take for example my fifty-year-old hopeless romantic aunt, who finished reading all three books in one week, and is now looking forward to the movie's showing come 2015. I have no single thread of doubt that 50 Shades of Grey will be a blockbuster film. Here are the reasons why I believe so:
 
@@ -44,16 +44,16 @@ How about you? Do you think this movie will hit it big?
 
 - [baby switch disneyland paris](https://travel.allwomenstalk.com/reasons-to-love-disneyland/)
 - [allison williams thong](https://celebs.allwomenstalk.com/awesome-reasons-to-love-allison-williams/)
-- [meryl streep 1975](https://celebs.allwomenstalk.com/reasons-to-love-meryl-streep/)
 - [landon liboiron net worth](https://celebs.allwomenstalk.com/awesome-reasons-to-love-landon-liboiron/)
-- [brown colour objects](https://lifestyle.allwomenstalk.com/things-that-prove-brown-is-brilliant-not-boring/)
-- [liana liberato and luke bracey relationship](https://celebs.allwomenstalk.com/reasons-to-love-luke-bracey/)
 - [jake miller ex girlfriend](https://celebs.allwomenstalk.com/awesome-reasons-to-love-jake-miller/)
 - [luke bracey](https://celebs.allwomenstalk.com/wonderful-reasons-to-love-liana-liberato/)
+- [meryl streep 1975](https://celebs.allwomenstalk.com/reasons-to-love-meryl-streep/)
+- [liana liberato and luke bracey relationship](https://celebs.allwomenstalk.com/reasons-to-love-luke-bracey/)
+- [brown colour objects](https://lifestyle.allwomenstalk.com/things-that-prove-brown-is-brilliant-not-boring/)
 - [max greenfield look alike](https://celebs.allwomenstalk.com/reasons-to-love-max-greenfield/)
 - [emma watson favorite music](https://celebs.allwomenstalk.com/inspiring-reasons-to-love-emma-watson/)
-- [5 Reasons the Book is Better than the Movie ...](https://twilight.allwomenstalk.com/5-reasons-the-book-is-better-than-the-movie/)
-- [5 Reasons You'll like the Twilight Movie ...](https://twilight.allwomenstalk.com/5-reasons-youll-like-the-twilight-movie/)
+- [5 Reasons the Book is Better than the Movie](https://twilight.allwomenstalk.com/5-reasons-the-book-is-better-than-the-movie/)
+- [5 Reasons You'll like the Twilight Movie](https://twilight.allwomenstalk.com/5-reasons-youll-like-the-twilight-movie/)
 
 ## Site Information
 

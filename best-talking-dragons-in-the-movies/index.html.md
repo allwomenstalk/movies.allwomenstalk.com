@@ -1,12 +1,12 @@
 ---
-title: "7 Best Talking Dragons in the Movies ..."
-description: "Falkor the Luck Dragon; Draco; Smaug; Elliot; Saphira"
+title: "7 Best Talking Dragons in the Movies"
+description: "When you’re a kid, you have an ambivalent attitude towards dragons – especially talking dragons."
 url: "https://movies.allwomenstalk.com/best-talking-dragons-in-the-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Best Talking Dragons in the Movies ...
+# 7 Best Talking Dragons in the Movies
 
 When you’re a kid, you have an ambivalent attitude towards dragons – especially talking dragons. Some dragons are ultra-scary, monstrous symbols of danger and threat. Some dragons are cute cuddly cartoon creatures in bright colors. Dragons are supporting roles or stars of the story. Without further ado, let’s take a look at some of the best talking dragons in the movies.
 
@@ -42,18 +42,18 @@ There are some amazing dragons in the movies – like the one the Potter kids es
 
 ## Related Posts
 
-- [robin hood movies list](https://movies.allwomenstalk.com/movies-about-robin-hood-through-the-decades/)
-- [books based off movies](https://movies.allwomenstalk.com/movies-that-are-based-on-books/)
-- [films set in victorian era](https://movies.allwomenstalk.com/movies-set-in-victorian-times/)
-- [laugh out loud movie](https://movies.allwomenstalk.com/movies-that-will-make-you-laugh-out-loud/)
-- [the dhamma brothers trailer](https://movies.allwomenstalk.com/documentaries-on-netflix-you-will-love/)
-- [timeless on netflix](https://movies.allwomenstalk.com/timeless-films-to-add-to-your-netflix-playlist/)
 - [international movies to watch](https://movies.allwomenstalk.com/reasons-to-watch-foreign-films/)
 - [best dads in movies](https://movies.allwomenstalk.com/greatest-movie-dads-that-you-cant-help-but-love/)
 - [spoofing movies](https://movies.allwomenstalk.com/horrifyingly-hilarious-spoof-movies/)
+- [the dhamma brothers trailer](https://movies.allwomenstalk.com/documentaries-on-netflix-you-will-love/)
+- [robin hood movies list](https://movies.allwomenstalk.com/movies-about-robin-hood-through-the-decades/)
+- [laugh out loud movie](https://movies.allwomenstalk.com/movies-that-will-make-you-laugh-out-loud/)
+- [films set in victorian era](https://movies.allwomenstalk.com/movies-set-in-victorian-times/)
+- [books based off movies](https://movies.allwomenstalk.com/movies-that-are-based-on-books/)
 - [movie with dustin hoffman](https://movies.allwomenstalk.com/dustin-hoffman-movies-that-show-his-greatness/)
-- [7 Popular Animals in the Movies ...](https://movies.allwomenstalk.com/7-popular-animals-in-the-movies/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [timeless on netflix](https://movies.allwomenstalk.com/timeless-films-to-add-to-your-netflix-playlist/)
+- [7 Popular Animals in the Movies](https://movies.allwomenstalk.com/7-popular-animals-in-the-movies/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 
 ## Site Information
 

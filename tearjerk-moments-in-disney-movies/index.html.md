@@ -1,9 +1,9 @@
 ---
 title: "7 Heartbreaking Tearjerk Moments in Disney Movies That Still Make Us Cry"
-description: "When Oliver Roams the Streets of New York; When Eugene is Dying; When Dumbo’s Mother Sings \"Baby Mine\"; When Ray Dies"
+description: "Along with the fun, laughter, and iconic musical numbers, there are unforgettable tearjerk moments in Disney movies that catch us completely off guard."
 url: "https://movies.allwomenstalk.com/tearjerk-moments-in-disney-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-08-03"
 ---
 
 # 7 Heartbreaking Tearjerk Moments in Disney Movies That Still Make Us Cry
@@ -54,18 +54,18 @@ It is extraordinary how Disney storytellers pull us into these animated worlds s
 
 ## Related Posts
 
-- [netflix caught out](https://movies.allwomenstalk.com/tv-shows-on-netflix-to-catch-up-on/)
-- [great movies 2013](https://movies.allwomenstalk.com/must-see-movies-of/)
 - [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
-- [best musical autobiographies](https://lifestyle.allwomenstalk.com/interesting-musical-biographies/)
+- [great movies 2013](https://movies.allwomenstalk.com/must-see-movies-of/)
+- [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
+- [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
 - [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
 - [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
-- [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
-- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
 - [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
-- [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
-- [Top 7 Amazing Pixar Flicks ...](https://movies.allwomenstalk.com/top-amazing-pixar-flicks/)
-- [7 Best Romantic Movie Scenes ...](https://movies.allwomenstalk.com/best-romantic-movie-scenes/)
+- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
+- [netflix caught out](https://movies.allwomenstalk.com/tv-shows-on-netflix-to-catch-up-on/)
+- [best musical autobiographies](https://lifestyle.allwomenstalk.com/interesting-musical-biographies/)
+- [Top 7 Amazing Pixar Flicks](https://movies.allwomenstalk.com/top-amazing-pixar-flicks/)
+- [7 Best Romantic Movie Scenes](https://movies.allwomenstalk.com/best-romantic-movie-scenes/)
 
 ## Site Information
 

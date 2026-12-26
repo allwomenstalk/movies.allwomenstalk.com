@@ -1,12 +1,12 @@
 ---
-title: "9 Groovy 60s Films to Watch ..."
-description: "Barbarella; Head; Blow up; Dr Strangelove; The Producers"
+title: "9 Groovy 60s Films to Watch"
+description: "60s film included some fab movies."
 url: "https://movies.allwomenstalk.com/groovy-60s-films-to-watch/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# 9 Groovy 60s Films to Watch ...
+# 9 Groovy 60s Films to Watch
 
 **60s film included some** fab movies. As well as the serious variety, there were plenty of colourful and psychedelic 60s movies that encapsulated the free spirited decade and the changes that were occurring in society. So if you´ve missed out on 60s film, here are some groovy movies to watch …
 
@@ -77,18 +77,18 @@ There are so many **60s movies to watch,** so here I´ve given you just a select
 
 ## Related Posts
 
-- [love classic movies](https://allwomenstalk.com/10-most-romantic-movies/)
-- [top most expensive movies](https://movies.allwomenstalk.com/the-most-expensive-movies-ever-made/)
-- [top recent romantic movies](https://allwomenstalk.com/top-20-recent-romantic-movies/)
-- [alfred hitchcock movie titles](https://movies.allwomenstalk.com/amazing-alfred-hitchcock-movies/)
-- [best john waters movies](https://movies.allwomenstalk.com/completely-inappropriate-john-waters-movies/)
 - [famous movies set in paris](https://movies.allwomenstalk.com/movies-that-will-make-you-want-to-visit-paris/)
-- [dramatic bollywood movies](https://movies.allwomenstalk.com/top-beautifully-made-bollywood-films/)
-- [inspired by a true story movies](https://movies.allwomenstalk.com/great-movies-inspired-by-true-stories/)
-- [love movie scene](https://allwomenstalk.com/sexy-you-sexiest-movie-love-scenes/)
+- [love classic movies](https://allwomenstalk.com/10-most-romantic-movies/)
+- [best john waters movies](https://movies.allwomenstalk.com/completely-inappropriate-john-waters-movies/)
+- [alfred hitchcock movie titles](https://movies.allwomenstalk.com/amazing-alfred-hitchcock-movies/)
 - [top ten movies for kids](https://movies.allwomenstalk.com/best-movies-for-kids-ever/)
-- [9 Black and White Flicks You Should See ...](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
-- [7 Totally Tubular 80s Flicks ...](https://movies.allwomenstalk.com/totally-tubular-80s-flicks/)
+- [love movie scene](https://allwomenstalk.com/sexy-you-sexiest-movie-love-scenes/)
+- [top recent romantic movies](https://allwomenstalk.com/top-20-recent-romantic-movies/)
+- [inspired by a true story movies](https://movies.allwomenstalk.com/great-movies-inspired-by-true-stories/)
+- [top most expensive movies](https://movies.allwomenstalk.com/the-most-expensive-movies-ever-made/)
+- [dramatic bollywood movies](https://movies.allwomenstalk.com/top-beautifully-made-bollywood-films/)
+- [9 Black and White Flicks You Should See](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
+- [7 Totally Tubular 80s Flicks](https://movies.allwomenstalk.com/totally-tubular-80s-flicks/)
 
 ## Site Information
 

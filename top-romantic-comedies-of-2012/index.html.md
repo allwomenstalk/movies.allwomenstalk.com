@@ -1,12 +1,12 @@
 ---
-title: "Top 8 Romantic Comedies of 2012 ..."
-description: "The Bop Decameron; Ted; Five Year Engagement; How to Be Single; Playing the Field"
+title: "Top 8 Romantic Comedies of 2012"
+description: "If you're a fan of rom-coms, then I bet you're dying to know what the top romantic comedies of 2012 might be!"
 url: "https://movies.allwomenstalk.com/top-romantic-comedies-of-2012/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# Top 8 Romantic Comedies of 2012 ...
+# Top 8 Romantic Comedies of 2012
 
 If you're a fan of rom-coms, then I bet you're dying to know what the top romantic comedies of 2012 might be! Now, right now you might be staring skeptically at your screen, thinking to yourself, “Lyndsie, you are dumb. You cannot predict the future. There is no way for you to know what's coming out next year.” To that I say, quit calling me names! Plus I'm totally psychic! Or at least, these are my predictions of the top 8 romantic comedies of 2012!
 
@@ -48,18 +48,18 @@ Top mage source: [atessanicole.files.wordpress.com](https://atessanicole.files.w
 
 ## Related Posts
 
-- [9 Great Disaster Movies ...](https://movies.allwomenstalk.com/great-disaster-movies/)
-- [7 Movies That Make a Joke of Science ...](https://movies.allwomenstalk.com/7-movies-that-make-a-joke-of-science/)
-- [8 Reasons to Go to the Movies This Year ...](https://7fun.net/8-reasons-to-go-to-the-movies-this-year/)
-- [glbt movies](https://movies.allwomenstalk.com/inspiring-lgbt-films/)
 - [classic chick flicks](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
-- [film word](https://movies.allwomenstalk.com/favourite-four-word-film-reviews/)
+- [8 Reasons to Go to the Movies This Year](https://7fun.net/8-reasons-to-go-to-the-movies-this-year/)
+- [7 Movies That Make a Joke of Science](https://movies.allwomenstalk.com/7-movies-that-make-a-joke-of-science/)
+- [Ten Worst Horror Movies of All Times](https://movies.allwomenstalk.com/ten-worst-horror-movies-of-all-times/)
+- [glbt movies](https://movies.allwomenstalk.com/inspiring-lgbt-films/)
 - [underdog story movies](https://movies.allwomenstalk.com/inspiring-underdog-movies-youll-love/)
-- [Ten Worst Horror Movies of All Times ...](https://movies.allwomenstalk.com/ten-worst-horror-movies-of-all-times/)
-- [9 Comedies to Watch before You Die ...](https://7fun.net/comedies-to-watch-before-you-die/)
 - [nect flicks](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
-- [10 Romantic Movies of 2010 ...](https://bilbr.com/romantic-movies-of/)
-- [8 Most Romantic Love Scenes ...](https://movies.allwomenstalk.com/most-romantic-love-scenes/)
+- [9 Great Disaster Movies](https://movies.allwomenstalk.com/great-disaster-movies/)
+- [film word](https://movies.allwomenstalk.com/favourite-four-word-film-reviews/)
+- [9 Comedies to Watch before You Die](https://7fun.net/comedies-to-watch-before-you-die/)
+- [10 Romantic Movies of 2010](https://bilbr.com/romantic-movies-of/)
+- [8 Most Romantic Love Scenes](https://movies.allwomenstalk.com/most-romantic-love-scenes/)
 
 ## Site Information
 

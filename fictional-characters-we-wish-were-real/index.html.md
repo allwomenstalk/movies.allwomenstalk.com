@@ -1,12 +1,12 @@
 ---
-title: "7 Fictional Characters We Wish Were Real ..."
-description: "Jim Halpert; Danny Castellano; Liz Lemon; Lena, Tibby, Bridget, Carmen, and Company; Leslie Knope"
+title: "7 Fictional Characters We Wish Were Real"
+description: "We all have fictional characters we wish were real. Some, we grew up with, whether we watched them on our TV screens or read about them in books."
 url: "https://movies.allwomenstalk.com/fictional-characters-we-wish-were-real/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Fictional Characters We Wish Were Real ...
+# 7 Fictional Characters We Wish Were Real
 
 We all have fictional characters we wish were real. Some, we grew up with, whether we watched them on our TV screens or read about them in books. Others have recently taken over our lives. Regardless of who they are, we all have fictional characters we wish were real. This is my list, but chances are, a lot of these people make your list as well.
 
@@ -56,18 +56,18 @@ Who’s on your list of characters you wish were real? Do any of mine make your 
 
 ## Related Posts
 
-- [funny problems to have](https://funny.allwomenstalk.com/most-hilarious-first-world-problems/)
-- [jimmy kimmel's sidekick](https://movies.allwomenstalk.com/hilarious-segments-from-jimmy-kimmel-live/)
+- [ps4 games list 2014](https://lifestyle.allwomenstalk.com/ps4-games-we-cant-wait-for-this-year/)
+- [who was a in pll books](https://books.allwomenstalk.com/pretty-little-liars-characters-and-how-they-differ-between-the-show-and-books/)
 - [monica frizzy hair meme](https://movies.allwomenstalk.com/times-weve-all-been-one-of-the-f-r-i-e-n-d-s-characters/)
-- [carnival ride names](https://lifestyle.allwomenstalk.com/classic-carnival-rides-we-cant-get-enough-of/)
+- [jimmy kimmel's sidekick](https://movies.allwomenstalk.com/hilarious-segments-from-jimmy-kimmel-live/)
+- [7 dates with a guy](https://love.allwomenstalk.com/disastrous-dates-weve-all-had/)
 - [what is the most hated day](https://funny.allwomenstalk.com/of-the-worst-days-in-a-month/)
 - [jimmy fallon and benedict cumberbatch](https://funny.allwomenstalk.com/funny-videos-of-benedict-cumberbatch/)
 - [loreal color riche le stylo smoky with a twist](https://lifestyle.allwomenstalk.com/unexpected-stories-behind-famous-logos/)
-- [7 dates with a guy](https://love.allwomenstalk.com/disastrous-dates-weve-all-had/)
-- [who was a in pll books](https://books.allwomenstalk.com/pretty-little-liars-characters-and-how-they-differ-between-the-show-and-books/)
-- [ps4 games list 2014](https://lifestyle.allwomenstalk.com/ps4-games-we-cant-wait-for-this-year/)
-- [8 Film Characters That I'd Love to Be ...](https://allwomenstalk.com/8-film-characters-that-id-love-to-be/)
-- [7 Movie Characters I'd Love to Be ...](https://allwomenstalk.com/7-movie-characters-id-love-to-be/)
+- [carnival ride names](https://lifestyle.allwomenstalk.com/classic-carnival-rides-we-cant-get-enough-of/)
+- [funny problems to have](https://funny.allwomenstalk.com/most-hilarious-first-world-problems/)
+- [8 Film Characters That I'd Love to Be](https://allwomenstalk.com/8-film-characters-that-id-love-to-be/)
+- [7 Movie Characters I'd Love to Be](https://allwomenstalk.com/7-movie-characters-id-love-to-be/)
 
 ## Site Information
 

@@ -1,24 +1,26 @@
 ---
-title: "9 Lesser-Known Romantic Comedies You Need to Watch ..."
-description: "The Giant Mechanical Man; Stuck in Love; Friends with Kids; Crazy, Stupid, Love; Before Sunrise"
+title: "9 Lesser-Known Romantic Comedies You Need to Watch"
+description: "Everyone loves a good romantic comedy, but sometimes it’s difficult to find good lesser known romantic comedies."
 url: "https://movies.allwomenstalk.com/lesser-known-romantic-comedies-you-need-to-watch/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 9 Lesser\-Known Romantic Comedies You Need to Watch ...
+# 9 Lesser\-Known Romantic Comedies You Need to Watch
 
 Everyone loves a good romantic comedy, but sometimes it’s difficult to find good lesser known romantic comedies. Romantic comedies have gotten a bad reputation in the past few years, but there are some incredible lesser known romantic comedies that we seem to forget about. Chances are you haven’t seen most of these movies, so get some popcorn and start watching! You will definitely find one of your new favorite romantic comedies on this list!
 
 ## 1. The Giant Mechanical Man
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 The Giant Mechanical Man is a fairly new movie, yet there wasn’t much buzz when it first came out. It sounds like a weird premise: a street performer makes an unlikely friend out of a girl who’s completely lost, yet it’s one of those rare romantic comedies that aren’t too cheesy. It’s simple, yet both hilarious and beautiful. It’s a must-see whether you love romantic comedies, film in general, or both! It’s one of the quieter lesser known romantic comedies, yet amazing nonetheless.
 
 ## 2. Stuck in Love
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 This movie tends to dabble on the drama end in terms of film, but it also has dark, sarcastic comedic undertones to it. It’s a romantic dramedy, if that’s considered a genre. If it’s not, let’s make it one! You’ll cry, you’ll laugh, and you’ll watch some awesome characters fall in love. Speaking of the characters, these characters are more complex than we’ve seen in any romantic comedy in a while, and they’re backed up by a solid cast with the likes of Greg Kinnear, Jennifer Connelly, Lily Collins, and Logan Lerman, just to name a few. You simply can’t miss this movie!
 
@@ -68,18 +70,18 @@ Have you seen any of these movies? Which is your favorite? What’s your favorit
 
 ## Related Posts
 
-- [drop dead diva netflix](https://movies.allwomenstalk.com/exciting-shows-to-watch-on-netflix/)
 - [films by baz luhrmann](https://movies.allwomenstalk.com/baz-luhrmann-movie-moments-that-are-beautifully-romantic/)
 - [killer birds movie](https://movies.allwomenstalk.com/terrifying-movies-where-the-killers-arent-human/)
-- [seven cringe movie](https://movies.allwomenstalk.com/of-the-worst-movies-of-that-will-make-you-cringe/)
+- [shindlers list movie](https://movies.allwomenstalk.com/greatest-movie-scenes-the-world-will-never-tire-of/)
 - [the best movie musicals](https://movies.allwomenstalk.com/best-movie-musicals-to-boost-your-mood/)
 - [film depardieu](https://movies.allwomenstalk.com/gerard-depardieu-movies-to-make-you-go-oh-la-la/)
-- [the originals fmovies](https://movies.allwomenstalk.com/movie-remakes-that-absolutely-overshadowed-the-originals/)
-- [shindlers list movie](https://movies.allwomenstalk.com/greatest-movie-scenes-the-world-will-never-tire-of/)
-- [musicals based on films](https://movies.allwomenstalk.com/movies-that-turned-into-musicals/)
+- [seven cringe movie](https://movies.allwomenstalk.com/of-the-worst-movies-of-that-will-make-you-cringe/)
 - [marilyn monroe movies about](https://movies.allwomenstalk.com/marilyn-monroe-movies-that-you-must-see/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [8 Classic Romantic Comedies ...](https://movies.allwomenstalk.com/classic-romantic-comedies/)
+- [musicals based on films](https://movies.allwomenstalk.com/movies-that-turned-into-musicals/)
+- [the originals fmovies](https://movies.allwomenstalk.com/movie-remakes-that-absolutely-overshadowed-the-originals/)
+- [drop dead diva netflix](https://movies.allwomenstalk.com/exciting-shows-to-watch-on-netflix/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [8 Classic Romantic Comedies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
 
 ## Site Information
 

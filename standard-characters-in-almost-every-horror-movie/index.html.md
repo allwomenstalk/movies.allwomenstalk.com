@@ -1,12 +1,12 @@
 ---
-title: "7 Standard Characters in Almost Every Horror Movie ..."
-description: "The Villain; The Wise Elder; The Ditzy Friend Who Won’t Make It; The Convincing Red Herring; The Diehard Survivalist"
+title: "7 Standard Characters in Almost Every Horror Movie"
+description: "If you’re a scare aficionado like me, you may have noticed a distinct pattern when it comes to the assortment of characters in a horror movie."
 url: "https://movies.allwomenstalk.com/standard-characters-in-almost-every-horror-movie/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 7 Standard Characters in Almost Every Horror Movie ...
+# 7 Standard Characters in Almost Every Horror Movie
 
 If you’re a scare aficionado like me, you may have noticed a distinct pattern when it comes to the assortment of characters in a horror movie. Your average horror flick involves any combination of guts and gore, masked murderers moving at a snail’s pace and ghosts wreaking havoc within inconveniently located houses in the middle of nowhere. And in my years of consuming slasher films, ghost stories, monsters and more, I’ve noticed a trend. When it comes to the characters in a horror movie, 7 cinematic standards seem to get the starring roles.
 
@@ -42,18 +42,18 @@ Don’t get me wrong. I love horror movies. There’s nothing like those brief m
 
 ## Related Posts
 
-- [tv shows that make you think](https://movies.allwomenstalk.com/brilliant-tv-shows-that-will-make-you-smarter/)
-- [did robin hood exist](https://celebs.allwomenstalk.com/amazingly-influential-figures-who-never-actually-existed/)
-- [sean bean movies where he lives](https://movies.allwomenstalk.com/times-sean-bean-has-died-on-screen/)
-- [good luck rabbit foot](https://lifestyle.allwomenstalk.com/common-good-luck-charms-and-their-origins/)
-- [i wish it was real](https://lifestyle.allwomenstalk.com/fictitious-things-we-wish-existed-in-real-life/)
-- [moving commercials](https://lifestyle.allwomenstalk.com/sad-tv-commercials-guaranteed-to-make-you-cry/)
-- [inventions that were a mistake](https://lifestyle.allwomenstalk.com/amazing-inventions-that-were-mistakes-come-good/)
-- [best vsauce videos](https://lifestyle.allwomenstalk.com/most-fascinating-and-educational-youtube-channels-you-cant-miss/)
 - [weird talents](https://lifestyle.allwomenstalk.com/creative-talents-that-are-underrated-and-underappreciated/)
+- [inventions that were a mistake](https://lifestyle.allwomenstalk.com/amazing-inventions-that-were-mistakes-come-good/)
+- [good luck rabbit foot](https://lifestyle.allwomenstalk.com/common-good-luck-charms-and-their-origins/)
+- [did robin hood exist](https://celebs.allwomenstalk.com/amazingly-influential-figures-who-never-actually-existed/)
+- [i wish it was real](https://lifestyle.allwomenstalk.com/fictitious-things-we-wish-existed-in-real-life/)
+- [best vsauce videos](https://lifestyle.allwomenstalk.com/most-fascinating-and-educational-youtube-channels-you-cant-miss/)
+- [tv shows that make you think](https://movies.allwomenstalk.com/brilliant-tv-shows-that-will-make-you-smarter/)
 - [cope 7tv](https://movies.allwomenstalk.com/tv-show-techniques-that-have-been-overused-and-abused/)
-- [5 Amazing Vampires from Movies ...](https://twilight.allwomenstalk.com/5-amazing-vampires-from-movies/)
-- [5 Scary Monsters from Movies ...](https://twilight.allwomenstalk.com/5-scary-monsters-from-movies/)
+- [moving commercials](https://lifestyle.allwomenstalk.com/sad-tv-commercials-guaranteed-to-make-you-cry/)
+- [sean bean movies where he lives](https://movies.allwomenstalk.com/times-sean-bean-has-died-on-screen/)
+- [5 Amazing Vampires from Movies](https://twilight.allwomenstalk.com/5-amazing-vampires-from-movies/)
+- [5 Scary Monsters from Movies](https://twilight.allwomenstalk.com/5-scary-monsters-from-movies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Kick-Ass Female Characters That Are Truly Inspiring ..."
-description: "Sydney Bristow, Alias; Blair Waldorf, Gossip Girl; Hermione Granger, Harry Potter; Elle Woods, Legally Blonde; Veronica Mars, Veronica Mars"
+title: "9 Kick-Ass Female Characters That Are Truly Inspiring"
+description: "There are a whole ton of kick-ass female characters that are truly inspiring for us ladies to look up to nowadays!"
 url: "https://movies.allwomenstalk.com/kick-ass-female-characters-that-are-truly-inspiring/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Kick\-Ass Female Characters That Are Truly Inspiring ...
+# 9 Kick\-Ass Female Characters That Are Truly Inspiring
 
 There are a whole ton of kick-ass female characters that are truly inspiring for us ladies to look up to nowadays! We’re lucky that we grew up in a time where there was always an amazing woman for us to relate to. Through movies, books, television shows, there were definitely no shortages in the kick-ass female characters department! These women reminded us all that no matter what was happening in our lives, we could push forward, persevere, become leaders, and look absolutely amazing while doing it. Here are 9 kick-ass female characters that are truly inspiring.
 
@@ -68,18 +68,18 @@ There are tons of incredible kick-ass female characters for us to look up to now
 
 ## Related Posts
 
+- [angelinia jolie](https://celebs.allwomenstalk.com/iconic-actresses-we-love-to-watch-on-the-big-screen/)
 - [be the woman you would look up to](https://inspiration.allwomenstalk.com/powerful-women-to-look-up-to/)
 - [the wild swans movie 1994](https://movies.allwomenstalk.com/fairytale-princesses-who-dont-have-disney-movies/)
-- [good gospel music](https://music.allwomenstalk.com/of-the-greatest-female-vocalists-of-all-time/)
-- [7 traits of a high-value woman](https://lifestyle.allwomenstalk.com/common-traits-among-women-from-all-cultures-of-the-world/)
 - [most fashionable women](https://celebs.allwomenstalk.com/most-stylish-women-to-emulate/)
-- [greek.goddess](https://lifestyle.allwomenstalk.com/greek-goddesses-you-will-want-to-get-to-know/)
-- [best female autobiographies](https://books.allwomenstalk.com/awesome-irreverent-memoirs-by-hilarious-women/)
-- [brittany should have won project runway](https://celebs.allwomenstalk.com/smart-supermodels-who-have-proven-that-intelligence-is-sexy/)
 - [when is the vmas 2023](https://music.allwomenstalk.com/fabulous-female-singers-who-have-won-a-grammy/)
-- [angelinia jolie](https://celebs.allwomenstalk.com/iconic-actresses-we-love-to-watch-on-the-big-screen/)
-- [9 Most Iconic Super Heroes ...](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
-- [10 Stunning Leading Ladies ...](https://movies.allwomenstalk.com/stunning-leading-ladies/)
+- [7 traits of a high-value woman](https://lifestyle.allwomenstalk.com/common-traits-among-women-from-all-cultures-of-the-world/)
+- [best female autobiographies](https://books.allwomenstalk.com/awesome-irreverent-memoirs-by-hilarious-women/)
+- [greek.goddess](https://lifestyle.allwomenstalk.com/greek-goddesses-you-will-want-to-get-to-know/)
+- [brittany should have won project runway](https://celebs.allwomenstalk.com/smart-supermodels-who-have-proven-that-intelligence-is-sexy/)
+- [good gospel music](https://music.allwomenstalk.com/of-the-greatest-female-vocalists-of-all-time/)
+- [9 Most Iconic Super Heroes](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
+- [10 Stunning Leading Ladies](https://movies.allwomenstalk.com/stunning-leading-ladies/)
 
 ## Site Information
 

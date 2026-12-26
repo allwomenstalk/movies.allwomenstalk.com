@@ -1,12 +1,12 @@
 ---
-title: "Strong Female Role Models in the Disney Movies ..."
-description: "Nala (the Lion King); Kanga (the Many Adventures of Winnie the Pooh); Wendy (Peter Pan); Mrs. Potts (Beauty & the Beast); Megara (Hercules)"
+title: "Strong Female Role Models in the Disney Movies"
+description: "When we think about Disney’s female role models our mind inevitably turns to the princesses and eponymous heroines."
 url: "https://movies.allwomenstalk.com/strong-female-role-models-in-the-disney-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# Strong Female Role Models in the Disney Movies ...
+# Strong Female Role Models in the Disney Movies
 
 When we think about Disney’s female role models our mind inevitably turns to the princesses and eponymous heroines. But there are so many other really strong female characters that fly under the radar. Here are some of my favorites. I bet they jog a “oh yeah, she’s great” response in you!
 
@@ -86,18 +86,18 @@ Who is your favorite non-princess/lead character female role model in the Disney
 
 ## Related Posts
 
-- [dorkiest things](https://inspiration.allwomenstalk.com/nerdy-things-that-are-now-incredibly-attractive/)
-- [big sister and little sister simpsons](https://movies.allwomenstalk.com/fictional-sisters-you-wish-were-your-sibling/)
-- [little girl movie characters](https://movies.allwomenstalk.com/which-of-these-girl-power-movie-characters-is-you/)
-- [body goals for ladies](https://inspiration.allwomenstalk.com/goals-every-woman-should-set-for-herself/)
-- [is jack sparrow an anti hero](https://movies.allwomenstalk.com/female-anti-heroes-we-just-have-to-love/)
-- [becoming a femme fatale movie](https://movies.allwomenstalk.com/which-of-these-movie-femme-fatales-do-you-want-to-be/)
-- [what makes serena williams great](https://celebs.allwomenstalk.com/why-serena-williams-is-awesome/)
-- [best skywalks in the world](https://travel.allwomenstalk.com/incredible-skywalks-that-will-take-you-to-the-edge/)
-- [role models to write about](https://inspiration.allwomenstalk.com/are-you-an-aspiring-writer-these-women-should-be-your-role-models/)
 - [business lady outfit](https://fashion.allwomenstalk.com/check-out-business-lady-vibes-from-these-gorge-celebrities/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
-- [9 Female Movie Superheroes ...](https://movies.allwomenstalk.com/female-movie-superheroes/)
+- [what makes serena williams great](https://celebs.allwomenstalk.com/why-serena-williams-is-awesome/)
+- [little girl movie characters](https://movies.allwomenstalk.com/which-of-these-girl-power-movie-characters-is-you/)
+- [big sister and little sister simpsons](https://movies.allwomenstalk.com/fictional-sisters-you-wish-were-your-sibling/)
+- [becoming a femme fatale movie](https://movies.allwomenstalk.com/which-of-these-movie-femme-fatales-do-you-want-to-be/)
+- [is jack sparrow an anti hero](https://movies.allwomenstalk.com/female-anti-heroes-we-just-have-to-love/)
+- [best skywalks in the world](https://travel.allwomenstalk.com/incredible-skywalks-that-will-take-you-to-the-edge/)
+- [dorkiest things](https://inspiration.allwomenstalk.com/nerdy-things-that-are-now-incredibly-attractive/)
+- [body goals for ladies](https://inspiration.allwomenstalk.com/goals-every-woman-should-set-for-herself/)
+- [role models to write about](https://inspiration.allwomenstalk.com/are-you-an-aspiring-writer-these-women-should-be-your-role-models/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [9 Female Movie Superheroes](https://movies.allwomenstalk.com/female-movie-superheroes/)
 
 ## Site Information
 

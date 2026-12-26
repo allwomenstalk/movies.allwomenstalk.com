@@ -1,18 +1,19 @@
 ---
-title: "7 Movies about Nannies ..."
-description: "Mary Poppins (1964); Mrs. Doubtfire (1993); Jack and Sarah (1995); Mr. Nanny (1993); One of Our Dinosaurs is Missing (1975)"
+title: "7 Movies about Nannies"
+description: "If there’s one thing you can guarantee with movies about nannies, it’s that they are never realistic."
 url: "https://movies.allwomenstalk.com/movies-about-nannies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Movies about Nannies ...
+# 7 Movies about Nannies
 
 If there’s one thing you can guarantee with movies about nannies, it’s that they are never realistic. In fact, from nannies that fly with umbrellas to cross dressing fathers to former wrestlers being bamboozled by their charges, movies about nannies are about as far removed from reality as you can imagine.
 
 ## 1. Mary Poppins (1964)
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 Get everyone to write their list of favorite movies about nannies and you can almost guarantee this will be the top one. Mary Poppins flies into the life of the Banks family, teaching Michael and Jane valuable lessons in life and transforming their relationship with their stuffy bank manager father. With a score including songs such as "Supercalifragilisticexpialidocious," "Feed the Birds" and "Chim Chim Cher-ee," you won’t need a spoonful of sugar to make this movie go down.
 
@@ -56,18 +57,18 @@ There’s not an exhaustive list of movies about nannies so it should be quite e
 
 ## Related Posts
 
+- [films on disney plus uk](https://movies.allwomenstalk.com/disney-movies-set-in-the-uk/)
+- [witches tv series list](https://movies.allwomenstalk.com/excellent-movies-and-tv-shows-about-witches/)
 - [inspirational teacher movies](https://movies.allwomenstalk.com/inspiring-teachers-from-movies/)
 - [disney movie pictures](https://movies.allwomenstalk.com/great-images-from-some-of-the-best-disney-movies-of-all-time/)
-- [witches tv series list](https://movies.allwomenstalk.com/excellent-movies-and-tv-shows-about-witches/)
-- [benedict cumberbatch hobbies](https://movies.allwomenstalk.com/benedict-cumberbatch-performances-you-have-to-see/)
-- [best romcoms on netflix](https://movies.allwomenstalk.com/romantic-comedies-to-check-out-on-netflix-this-month/)
-- [movies for the soul](https://movies.allwomenstalk.com/best-films-to-awaken-the-human-spirit/)
-- [best romantic high school series](https://movies.allwomenstalk.com/tv-series-about-high-school-that-you-will-love/)
 - [movie unwind](https://movies.allwomenstalk.com/best-movies-to-unwind-to/)
-- [films on disney plus uk](https://movies.allwomenstalk.com/disney-movies-set-in-the-uk/)
+- [best romantic high school series](https://movies.allwomenstalk.com/tv-series-about-high-school-that-you-will-love/)
 - [movie night essentials snacks](https://movies.allwomenstalk.com/movie-night-essentials-that-will-make-you-a-blockbuster-host/)
-- [7 Best Movie Spies ...](https://allwomenstalk.com/7-best-movie-spies/)
-- [7 Onscreen Moms We Love ...](https://allwomenstalk.com/7-onscreen-moms-we-love/)
+- [benedict cumberbatch hobbies](https://movies.allwomenstalk.com/benedict-cumberbatch-performances-you-have-to-see/)
+- [movies for the soul](https://movies.allwomenstalk.com/best-films-to-awaken-the-human-spirit/)
+- [best romcoms on netflix](https://movies.allwomenstalk.com/romantic-comedies-to-check-out-on-netflix-this-month/)
+- [7 Best Movie Spies](https://allwomenstalk.com/7-best-movie-spies/)
+- [7 Onscreen Moms We Love](https://allwomenstalk.com/7-onscreen-moms-we-love/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "You is Kind and Other GOAT Movie Quotes ..."
-description: "The Help...; The Wizard of Oz...; Forrest Gump...; Jerry Maguire...; Dirty Dancing..."
+title: "You is Kind and Other GOAT Movie Quotes"
+description: "There are so many famous movie quotes that it's so hard to make this list!"
 url: "https://movies.allwomenstalk.com/best-movie-quotes-of-all-time/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# You is Kind and Other GOAT Movie Quotes ...
+# You is Kind and Other GOAT Movie Quotes
 
 There are so many famous movie quotes that it's so hard to make this list! From "You is Kind" in the movie The Help to The Notebook and Sex and the City the Movie, you may think some quotes are being left out, but these are the ones I like, some have inspired me and others have just stuck with me. Tell me what you think about these movie quotes and which ones are your favorite...
 
@@ -94,18 +94,18 @@ I'm afraid so. You're entirely bonkers. But I'll tell you a secret. All the best
 
 ## Related Posts
 
-- [sword quotes](https://beauty.allwomenstalk.com/famous-and-fab-quotes-on-beauty/)
 - [death bed quotes](https://lifestyle.allwomenstalk.com/wittiest-deathbed-quotes/)
-- [quotes about healing a broken heart](https://love.allwomenstalk.com/quotes-to-help-heal-a-broken-heart/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/great-quotes-from-jillian-michaels/)
-- [how tall was joan crawford](https://movies.allwomenstalk.com/classic-joan-crawford-quotes/)
-- [sometimes the right path is not easiest one](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
-- [karl lagerfeld quote short men](https://fashion.allwomenstalk.com/infamous-quotes-by-karl-lagerfeld/)
 - [7 year itch funny quotes](https://movies.allwomenstalk.com/inspiring-quotes-from-classic-old-movies/)
+- [sometimes the right path is not easiest one](https://lifestyle.allwomenstalk.com/quotes-to-live-by/)
+- [how tall was joan crawford](https://movies.allwomenstalk.com/classic-joan-crawford-quotes/)
+- [sword quotes](https://beauty.allwomenstalk.com/famous-and-fab-quotes-on-beauty/)
 - [friendships fade quotes](https://movies.allwomenstalk.com/tv-quotes-about-friendship/)
+- [karl lagerfeld quote short men](https://fashion.allwomenstalk.com/infamous-quotes-by-karl-lagerfeld/)
+- [quotes about healing a broken heart](https://love.allwomenstalk.com/quotes-to-help-heal-a-broken-heart/)
 - [cute pick me up quotes](https://lifestyle.allwomenstalk.com/amazing-pick-me-up-quotes/)
-- [7 Romantic Lines from Movies ...](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
-- [10 Famous Movie One Liners ...](https://movies.allwomenstalk.com/10-famous-movie-one-liners/)
+- [7 Romantic Lines from Movies](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
+- [10 Famous Movie One Liners](https://movies.allwomenstalk.com/10-famous-movie-one-liners/)
 
 ## Site Information
 

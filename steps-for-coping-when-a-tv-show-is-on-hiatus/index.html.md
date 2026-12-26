@@ -1,12 +1,12 @@
 ---
-title: "7 Steps for Coping when a TV Show is on Hiatus ..."
-description: "Re-watch; Find Friends Who Love It; Get Creative; Find Other Outlets; Look for New Information"
+title: "7 Steps for Coping when a TV Show is on Hiatus"
+description: "When a TV show is on hiatus, there is no fun to be had for anyone."
 url: "https://movies.allwomenstalk.com/steps-for-coping-when-a-tv-show-is-on-hiatus/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Steps for Coping when a TV Show is on Hiatus ...
+# 7 Steps for Coping when a TV Show is on Hiatus
 
 When a TV show is on hiatus, there is no fun to be had for anyone. There’s a pretty good chance that you just witnessed a cliffhanger so insane that it inspired you to create a countdown on your phone, and you’re wishing it was September, like, yesterday. Never fear, though, follow these simple tips for when a TV show is on hiatus, and the months will fly by!
 
@@ -42,18 +42,18 @@ What show are you desperately waiting for to come back? How are you coping? Let 
 
 ## Related Posts
 
-- [things to do at night instead of watching tv](https://lifestyle.allwomenstalk.com/ways-to-relax-at-night-besides-watching-tv/)
-- [seems like everything is going wrong](https://inspiration.allwomenstalk.com/ways-to-cope-when-it-seems-like-everything-is-going-wrong/)
-- [how to be more relaxed and laid back](https://lifestyle.allwomenstalk.com/tips-to-become-a-more-laid-back-person/)
-- [stress management infographics](https://health.allwomenstalk.com/best-infographics-to-help-you-reduce-your-stress-levels/)
-- [websites like lumosity](https://lifestyle.allwomenstalk.com/websites-that-will-stimulate-your-brain/)
-- [writer's block exercises](https://lifestyle.allwomenstalk.com/effective-exercises-to-overcome-writers-block/)
 - [how to recharge at work](https://money.allwomenstalk.com/amazingly-cheap-ways-to-recharge-after-a-long-day-at-work/)
-- [sad websites](https://health.allwomenstalk.com/websites-to-visit-if-youre-suffering-from-depression/)
+- [seems like everything is going wrong](https://inspiration.allwomenstalk.com/ways-to-cope-when-it-seems-like-everything-is-going-wrong/)
+- [things to do at night instead of watching tv](https://lifestyle.allwomenstalk.com/ways-to-relax-at-night-besides-watching-tv/)
+- [how to be more relaxed and laid back](https://lifestyle.allwomenstalk.com/tips-to-become-a-more-laid-back-person/)
+- [writer's block exercises](https://lifestyle.allwomenstalk.com/effective-exercises-to-overcome-writers-block/)
 - [how to cope with christmas alone](https://health.allwomenstalk.com/ways-to-cope-with-being-alone-at-christmas/)
-- [Here Are the 7 Best Ways to Give Your Brain a Work...](https://health.allwomenstalk.com/here-are-the-best-ways-to-give-your-brain-a-workout/)
-- [7 Ways to Beat Post-Vacation Blues ...](https://travel.allwomenstalk.com/ways-to-beat-post-vacation-blues/)
-- [7 Ways to Handle Holiday Stress ...](https://health.allwomenstalk.com/ways-to-handle-holiday-stress/)
+- [stress management infographics](https://health.allwomenstalk.com/best-infographics-to-help-you-reduce-your-stress-levels/)
+- [sad websites](https://health.allwomenstalk.com/websites-to-visit-if-youre-suffering-from-depression/)
+- [websites like lumosity](https://lifestyle.allwomenstalk.com/websites-that-will-stimulate-your-brain/)
+- [Here Are the 7 Best Ways to Give Your Brain a Workout](https://health.allwomenstalk.com/here-are-the-best-ways-to-give-your-brain-a-workout/)
+- [7 Ways to Beat Post-Vacation Blues](https://travel.allwomenstalk.com/ways-to-beat-post-vacation-blues/)
+- [7 Ways to Handle Holiday Stress](https://health.allwomenstalk.com/ways-to-handle-holiday-stress/)
 
 ## Site Information
 

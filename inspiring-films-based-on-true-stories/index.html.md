@@ -1,12 +1,12 @@
 ---
-title: "7 Inspiring Films Based on True Stories ..."
-description: "October Sky; Schindler's List; Norma Rae; The Blind Side; The Pursuit of Happyness"
+title: "7 Inspiring Films Based on True Stories"
+description: "I love watching inspirational films based on true stories, especially when I'm going through a bad time in my own life."
 url: "https://movies.allwomenstalk.com/inspiring-films-based-on-true-stories/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 7 Inspiring Films Based on True Stories ...
+# 7 Inspiring Films Based on True Stories
 
 I love watching inspirational films based on true stories, especially when I'm going through a bad time in my own life. People often watch movies to feel uplifted and inspired, and films that are based on real people and real events make that easier. You know these people really went through hard times and tragedies, yet they pulled themselves up and out, which sometimes gives you the boost you need as well. As you'll see, a lot of really inspiring films based on true stories have something to do with sports, but not all of them – and even if you're not a sports lover, you'll love these.
 
@@ -42,18 +42,18 @@ The next time you need a little inspiration in your life, I suggest watching one
 
 ## Related Posts
 
-- [great movies 2013](https://movies.allwomenstalk.com/must-see-movies-of/)
-- [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
 - [musicals about racism](https://lifestyle.allwomenstalk.com/thought-provoking-broadway-musicals/)
 - [top comedy movies last 5 years](https://movies.allwomenstalk.com/best-comedies-of-the-last-decade/)
-- [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
-- [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
 - [shows family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
-- [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
+- [7 Tearjerk Moments in Disney Movies](https://movies.allwomenstalk.com/tearjerk-moments-in-disney-movies/)
+- [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
+- [great movies 2013](https://movies.allwomenstalk.com/must-see-movies-of/)
+- [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
 - [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
-- [7 Tearjerk Moments in Disney Movies ...](https://movies.allwomenstalk.com/tearjerk-moments-in-disney-movies/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
-- [7 Awesome Animal-Based Movies ...](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
+- [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
+- [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [7 Awesome Animal-Based Movies](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "The Truth on How Married Life is Nothing like in the Movies ..."
-description: "So, Sex?; Oh Baby!; The Hen-Pecked Hubs; Re-Married; The First-year 15"
+title: "The Truth on How Married Life is Nothing like in the Movies"
+description: "What have movies taught us about married life?"
 url: "https://movies.allwomenstalk.com/the-truth-on-how-married-life-is-nothing-like-in-the-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# The Truth on How Married Life is Nothing like in the Movies ...
+# The Truth on How Married Life is Nothing like in the Movies
 
 What have movies taught us about married life? Well, most movies either stop once the couple's gotten together, and only a few have anything to tell us about what being married is really like. But is it accurate? Usually... nope! Here's how married life is totally different in real life than it is in the movies.
 
@@ -50,18 +50,18 @@ Can you think of any other movie marriage myths you'd like to dispel? Or are the
 
 ## Related Posts
 
-- [I'm Bad at Expressing My Emotions , You Should Kno...](https://love.allwomenstalk.com/im-bad-at-expressing-my-emotions-you-should-know-that-before-dating-me/)
-- [how to keep a relationship forever](https://love.allwomenstalk.com/the-best-steps-to-take-for-a-relationship-youll-value-forever/)
-- [7 Things You Need to do during the Holidays to Fin...](https://love.allwomenstalk.com/things-you-need-to-do-during-the-holidays-to-find-out-if-bae-is-a-keeper/)
+- [The 10 Commandments of Happy Relationships](https://love.allwomenstalk.com/the-commandments-of-happy-relationships/)
+- [Best Relationship Advice Ever for People Who Are Realists in Life](https://love.allwomenstalk.com/best-relationship-advice-ever-for-people-who-are-realists-in-life/)
+- [9 Laws of Attraction for Women Looking for Their Soulmate](https://love.allwomenstalk.com/laws-of-attraction-for-women-looking-for-their-soulmate/)
+- [21st Century Rules of Dating Everyone Knows and Follows](https://love.allwomenstalk.com/21st-century-rules-of-dating-everyone-knows-and-follows/)
 - [vivian boyack](https://love.allwomenstalk.com/couples-who-prove-love-doesnt-age/)
-- [21st Century Rules of Dating Everyone Knows and Fo...](https://love.allwomenstalk.com/21st-century-rules-of-dating-everyone-knows-and-follows/)
+- [how to keep a relationship forever](https://love.allwomenstalk.com/the-best-steps-to-take-for-a-relationship-youll-value-forever/)
+- [I'm Bad at Expressing My Emotions , You Should Know That before Dating Me](https://love.allwomenstalk.com/im-bad-at-expressing-my-emotions-you-should-know-that-before-dating-me/)
+- [9 Thoughts You Shouldn't Have about Your Partner, No Matter What](https://love.allwomenstalk.com/thoughts-you-shouldnt-have-about-your-partner-no-matter-what/)
+- [7 Things You Need to do during the Holidays to Find out if Bae is a Keeper](https://love.allwomenstalk.com/things-you-need-to-do-during-the-holidays-to-find-out-if-bae-is-a-keeper/)
 - [a gentleman's guide to old-fashioned dating](https://love.allwomenstalk.com/old-fashioned-dating-habits-we-should-make-trendy-again-for-sure/)
-- [9 Laws of Attraction for Women Looking for Their S...](https://love.allwomenstalk.com/laws-of-attraction-for-women-looking-for-their-soulmate/)
-- [9 Thoughts You Shouldn't Have about Your Partner, ...](https://love.allwomenstalk.com/thoughts-you-shouldnt-have-about-your-partner-no-matter-what/)
-- [Best Relationship Advice Ever for People Who Are R...](https://love.allwomenstalk.com/best-relationship-advice-ever-for-people-who-are-realists-in-life/)
-- [The 10 Commandments of Happy Relationships ...](https://love.allwomenstalk.com/the-commandments-of-happy-relationships/)
-- [Marriage Does Not Always Equate to Romance...](https://celebs.allwomenstalk.com/marriage-does-not-always-equate-to-romance/)
-- [The Truth behind a Good Marriage ...](https://allwomenstalk.com/the-truth-behind-a-good-marriage/)
+- [Marriage Does Not Always Equate to Romance](https://celebs.allwomenstalk.com/marriage-does-not-always-equate-to-romance/)
+- [The Truth behind a Good Marriage](https://allwomenstalk.com/the-truth-behind-a-good-marriage/)
 
 ## Site Information
 

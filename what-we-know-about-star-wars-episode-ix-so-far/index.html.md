@@ -1,12 +1,12 @@
 ---
-title: "What We Know about Star Wars Episode IX so Far ..."
-description: "Release Date; Rating; Director; Plot; Carrie Fisher"
+title: "What We Know about Star Wars Episode IX so Far"
+description: "Are you excited to hear about Star Wars Episode IX ?"
 url: "https://movies.allwomenstalk.com/what-we-know-about-star-wars-episode-ix-so-far/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# What We Know about Star Wars Episode IX so Far ...
+# What We Know about Star Wars Episode IX so Far
 
 Are you excited to hear about **Star Wars Episode IX**? Ever since the franchise came roaring back to screens in a triumphant return with The Force Awakens, Star Wars has been one of the most talked about topics in movie circles all over the world! It feels like The Last Jedi came out only a few weeks ago, but already, lots of details have started to emerge about the third instalment in the newest trilogy, the long awaited Episode IX. Of course, with such a hot property like Star Wars, there are bound to be more false rumours than true ones at this point, so why don’t you keep it safe and take a look at this list of **what we know so far about Star Wars Episode IX**!
 
@@ -40,18 +40,18 @@ And finally, the one remaining name on everyone’s lips of Kylo Ren, son of Han
 
 ## Related Posts
 
-- [newest harry potter](https://apps.allwomenstalk.com/wizards-unite-the-newest-harry-potter-game-fans-will-be-thrilled-by/)
-- [Short Story : Attack of the Foyer ...](https://books.allwomenstalk.com/short-story-called-attack-of-the-foyer/)
-- [20 Dying Professions ...](https://money.allwomenstalk.com/dying-professions/)
-- [twilight character names](https://twilight.allwomenstalk.com/5-interesting-twilight-characters/)
-- [Revolutionary Love in the Time ⏳ of Revolutionary ...](https://inspiration.allwomenstalk.com/revolutionary-love-in-the-time-of-revolutionary-hate/)
-- [10 Surprising Fun Facts About John Oliver and His ...](https://celebs.allwomenstalk.com/fun-facts-john-oliver-last-week-tonight/)
-- [Let's End Gossip Once and for All ...](https://lifestyle.allwomenstalk.com/how-to-end-gossip-once-and-for-all/)
-- [ginger vampire twilight](https://twilight.allwomenstalk.com/5-cool-werewolves/)
-- [7 Organizations to Help Ukraine Right Now ...](https://allwomenstalk.com/organizations-help-ukraine/)
 - [monsters inside of my head](https://inspiration.allwomenstalk.com/the-monsters-in-your-head/)
-- [9 Most Iconic Super Heroes ...](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
-- [9 Cool Movies Coming out in 2011 ...](https://allwomenstalk.com/cool-movies-coming-out-in/)
+- [Let's End Gossip Once and for All](https://lifestyle.allwomenstalk.com/how-to-end-gossip-once-and-for-all/)
+- [Revolutionary Love in the Time ⏳ of Revolutionary Hate](https://inspiration.allwomenstalk.com/revolutionary-love-in-the-time-of-revolutionary-hate/)
+- [20 Dying Professions](https://money.allwomenstalk.com/dying-professions/)
+- [newest harry potter](https://apps.allwomenstalk.com/wizards-unite-the-newest-harry-potter-game-fans-will-be-thrilled-by/)
+- [7 Organizations to Help Ukraine Right Now](https://allwomenstalk.com/organizations-help-ukraine/)
+- [10 Surprising Fun Facts About John Oliver and His Hit Satirical Show](https://celebs.allwomenstalk.com/fun-facts-john-oliver-last-week-tonight/)
+- [Short Story : Attack of the Foyer](https://books.allwomenstalk.com/short-story-called-attack-of-the-foyer/)
+- [twilight character names](https://twilight.allwomenstalk.com/5-interesting-twilight-characters/)
+- [ginger vampire twilight](https://twilight.allwomenstalk.com/5-cool-werewolves/)
+- [9 Most Iconic Super Heroes](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
+- [9 Cool Movies Coming out in 2011](https://allwomenstalk.com/cool-movies-coming-out-in/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Horrifyingly Hilarious Spoof Movies ..."
-description: "Airplane!; Blazing Saddles; Young Frankenstein; The Naked Gun: from the Files of Police Squad!; Walk Hard: the Dewey Cox Story"
+title: "7 Horrifyingly Hilarious Spoof Movies"
+description: "Hilarious spoof movies really are hilarious, and I'm not talking about Date Movie, Not Another Teen Movie, or even Vampires Suck."
 url: "https://movies.allwomenstalk.com/horrifyingly-hilarious-spoof-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Horrifyingly Hilarious Spoof Movies ...
+# 7 Horrifyingly Hilarious Spoof Movies
 
 Hilarious spoof movies really are hilarious, and I'm not talking about Date Movie, Not Another Teen Movie, or even Vampires Suck. You have to love a spoof, especially when it takes on movie trends and pop culture juggernauts you simply do not understand. I've only chosen seven hilarious spoof movies because recent films are less spoof, more farce. I also regretfully left out Monty Python and the Holy Grail, because it is so epic, so flawless, and so amazing, I just can't bear to call it a spoof. So take a look at these, weigh in with your opinion, and then let us know which spoofs you find so horrifying, you can't help but laugh!
 
@@ -42,18 +42,18 @@ I've been a fan of spoofs for years, although some are admittedly better than ot
 
 ## Related Posts
 
-- [books based off movies](https://movies.allwomenstalk.com/movies-that-are-based-on-books/)
 - [the dhamma brothers trailer](https://movies.allwomenstalk.com/documentaries-on-netflix-you-will-love/)
-- [french revolution movie](https://movies.allwomenstalk.com/thought-provoking-movies-about-revolutionary-france/)
-- [riche le stylo smoky eye shadow always pearly pink](https://movies.allwomenstalk.com/judi-dench-movies-in-which-she-excels/)
 - [robin hood movies list](https://movies.allwomenstalk.com/movies-about-robin-hood-through-the-decades/)
-- [messages in disney movies](https://movies.allwomenstalk.com/disney-movies-that-taught-us-terrible-lessons/)
-- [timeless on netflix](https://movies.allwomenstalk.com/timeless-films-to-add-to-your-netflix-playlist/)
 - [laugh out loud movie](https://movies.allwomenstalk.com/movies-that-will-make-you-laugh-out-loud/)
 - [films set in victorian era](https://movies.allwomenstalk.com/movies-set-in-victorian-times/)
+- [books based off movies](https://movies.allwomenstalk.com/movies-that-are-based-on-books/)
 - [movie with dustin hoffman](https://movies.allwomenstalk.com/dustin-hoffman-movies-that-show-his-greatness/)
-- [5 Scary Movies ...](https://twilight.allwomenstalk.com/5-scary-movies/)
-- [7 Best Monster Movies ...](https://movies.allwomenstalk.com/7-best-monster-movies/)
+- [timeless on netflix](https://movies.allwomenstalk.com/timeless-films-to-add-to-your-netflix-playlist/)
+- [messages in disney movies](https://movies.allwomenstalk.com/disney-movies-that-taught-us-terrible-lessons/)
+- [riche le stylo smoky eye shadow always pearly pink](https://movies.allwomenstalk.com/judi-dench-movies-in-which-she-excels/)
+- [french revolution movie](https://movies.allwomenstalk.com/thought-provoking-movies-about-revolutionary-france/)
+- [5 Scary Movies](https://twilight.allwomenstalk.com/5-scary-movies/)
+- [7 Best Monster Movies](https://movies.allwomenstalk.com/7-best-monster-movies/)
 
 ## Site Information
 

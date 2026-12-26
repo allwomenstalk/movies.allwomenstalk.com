@@ -1,12 +1,12 @@
 ---
-title: "A Definitive Look at How Girl Meets World is Living up to Boy Meets World ..."
-description: "The Storylines; Cory and Topanga; Auggie; Riley and Maya’s Relationship; The Boy Meets World Callbacks"
+title: "A Definitive Look at How Girl Meets World is Living up to Boy Meets World"
+description: "Anyone who knows me knows that I love Boy Meets World, so when Girl Meets World was announced, I was over the moon."
 url: "https://movies.allwomenstalk.com/ways-girl-meets-world-is-living-up-to-boy-meets-world/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# A Definitive Look at How Girl Meets World is Living up to Boy Meets World ...
+# A Definitive Look at How Girl Meets World is Living up to Boy Meets World
 
 Anyone who knows me knows that I love Boy Meets World, so when Girl Meets World was announced, I was over the moon. However, the pilot underwhelmed me, as well as many people. I didn’t give up on it, though, and since the pilot, Girl Meets World has improved exponentially. If you still doubt the show, though, read on to learn just how it’s living up to its predecessor.
 
@@ -42,18 +42,18 @@ How do you think Girl Meets World is living up to Boy Meets World? Let me know i
 
 ## Related Posts
 
+- [andrew davies: rewriting the classics](https://movies.allwomenstalk.com/excellent-adaptations-by-andrew-davies/)
+- [17 cartoons not for children](https://movies.allwomenstalk.com/great-cartoons-that-are-not-for-kids/)
+- [high iq tv series](https://movies.allwomenstalk.com/tv-shows-that-will-make-you-smarter/)
+- [robin williams sad movies](https://movies.allwomenstalk.com/most-memorable-characters-played-by-robin-williams/)
+- [which of celestina's biggest hits speaks to you the most](https://lifestyle.allwomenstalk.com/fresh-harry-potter-news-finally/)
+- [shonda rhimes how to get away](https://movies.allwomenstalk.com/shonda-rhimes-hot-cast-teaches-us-how-to-get-away-with-murder/)
 - [improv everywhere](https://funny.allwomenstalk.com/improv-everywhere-missions-that-caused-scenes/)
 - [national geographic baby peacock](https://lifestyle.allwomenstalk.com/national-geographic-birds-in-the-wild/)
-- [shonda rhimes how to get away](https://movies.allwomenstalk.com/shonda-rhimes-hot-cast-teaches-us-how-to-get-away-with-murder/)
 - [classic magazine covers](https://lifestyle.allwomenstalk.com/unforgettable-magazine-covers-from-days-gone-by/)
-- [robin williams sad movies](https://movies.allwomenstalk.com/most-memorable-characters-played-by-robin-williams/)
-- [17 cartoons not for children](https://movies.allwomenstalk.com/great-cartoons-that-are-not-for-kids/)
-- [which of celestina's biggest hits speaks to you th...](https://lifestyle.allwomenstalk.com/fresh-harry-potter-news-finally/)
-- [andrew davies: rewriting the classics](https://movies.allwomenstalk.com/excellent-adaptations-by-andrew-davies/)
 - [robin williams tributes](https://celebs.allwomenstalk.com/touching-tributes-to-robin-williams/)
-- [high iq tv series](https://movies.allwomenstalk.com/tv-shows-that-will-make-you-smarter/)
 - [Mean Girls Triumphant](https://allwomenstalk.com/mean-girls-triumphant/)
-- [Sporty Spice Holding up Spice Girls Reunion ...](https://allwomenstalk.com/sporty-spice-holding-up-spice-girls-reunion/)
+- [Sporty Spice Holding up Spice Girls Reunion](https://allwomenstalk.com/sporty-spice-holding-up-spice-girls-reunion/)
 
 ## Site Information
 

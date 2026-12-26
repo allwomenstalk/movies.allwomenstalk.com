@@ -1,12 +1,12 @@
 ---
-title: "7 Movies about D-Day - 6th June ..."
-description: "Saving Private Ryan; The Longest Day; D-Day the Sixth of June; Where Eagles Dare; Ike: Countdown to D-Day"
+title: "7 Movies about D-Day - 6th June"
+description: "Now is the right time to bring movies about D-Day to your attention."
 url: "https://movies.allwomenstalk.com/movies-about-d-day-6th-june/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Movies about D\-Day \- 6th June ...
+# 7 Movies about D\-Day \- 6th June
 
 Now is the right time to bring movies about D-Day to your attention. This year, it will be the 70th anniversary of Operation Overload – also known as D-Day, aka the Normandy Landings (although this part of the scheme was specifically known as Operation Neptune). D-Day - June 6th, 1944 – saw 160,000 allied troops initially cross the channel (followed by 3 million more) to begin the serious and major offensive against the Nazi occupying forces that would eventually lead to the end of the Second World War. It is important to remember the sacrifices made by the fighting men and women of WWII on such an anniversary, and the easiest way do this is to plug in some movies about D-Day.
 
@@ -59,18 +59,18 @@ I wanted to include this but have been unable to find a trailer or a DVD link. P
 
 ## Related Posts
 
-- [films set in victorian era](https://movies.allwomenstalk.com/movies-set-in-victorian-times/)
-- [best dads in movies](https://movies.allwomenstalk.com/greatest-movie-dads-that-you-cant-help-but-love/)
+- [movie the dragon](https://movies.allwomenstalk.com/best-talking-dragons-in-the-movies/)
 - [international movies to watch](https://movies.allwomenstalk.com/reasons-to-watch-foreign-films/)
-- [robin hood movies list](https://movies.allwomenstalk.com/movies-about-robin-hood-through-the-decades/)
+- [best dads in movies](https://movies.allwomenstalk.com/greatest-movie-dads-that-you-cant-help-but-love/)
 - [spoofing movies](https://movies.allwomenstalk.com/horrifyingly-hilarious-spoof-movies/)
 - [the dhamma brothers trailer](https://movies.allwomenstalk.com/documentaries-on-netflix-you-will-love/)
+- [robin hood movies list](https://movies.allwomenstalk.com/movies-about-robin-hood-through-the-decades/)
 - [laugh out loud movie](https://movies.allwomenstalk.com/movies-that-will-make-you-laugh-out-loud/)
+- [films set in victorian era](https://movies.allwomenstalk.com/movies-set-in-victorian-times/)
 - [books based off movies](https://movies.allwomenstalk.com/movies-that-are-based-on-books/)
-- [movie the dragon](https://movies.allwomenstalk.com/best-talking-dragons-in-the-movies/)
 - [movie with dustin hoffman](https://movies.allwomenstalk.com/dustin-hoffman-movies-that-show-his-greatness/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Highest Grossing Films in History ...](https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Highest Grossing Films in History](https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/)
 
 ## Site Information
 

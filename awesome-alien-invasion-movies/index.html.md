@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Alien Invasion Movies ..."
-description: "War of the Worlds; Destroy All Monsters; Evolution; I Married a Monster from Outer Space; The Faculty"
+title: "7 Awesome Alien Invasion Movies"
+description: "Alien invasion movies are a perpetually popular genre."
 url: "https://movies.allwomenstalk.com/awesome-alien-invasion-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Awesome Alien Invasion Movies ...
+# 7 Awesome Alien Invasion Movies
 
 Alien invasion movies are a perpetually popular genre. It seems that the question of whether there is life on other planets is yes - and it's out to exterminate us. They either want our resources, or they want us - as food or slaves. Here are some of the best and most amusing alien invasion movies …
 
@@ -42,18 +42,18 @@ Alien invasions may take the form of global destruction, or feature a subtler in
 
 ## Related Posts
 
-- [marathon tv series](https://movies.allwomenstalk.com/awesome-shows-to-marathon-watch/)
-- [film with nicole kidman](https://movies.allwomenstalk.com/great-movies-featuring-nicole-kidman-that-youre-gonna-love/)
-- [2014 summer movies](https://movies.allwomenstalk.com/summer-movies-of-we-cant-wait-to-watch/)
-- [victoria rickman](https://movies.allwomenstalk.com/alan-rickman-movies-that-show-how-great-he-is/)
-- [must see indie movies](https://movies.allwomenstalk.com/must-watch-indie-films-for-the-weekend/)
-- [challenging movies](https://movies.allwomenstalk.com/most-mentally-challenging-tv-shows-and-movies/)
 - [goldie hawn 90's](https://movies.allwomenstalk.com/goldie-hawn-movies-that-are-pure-comedy-gold/)
+- [2014 summer movies](https://movies.allwomenstalk.com/summer-movies-of-we-cant-wait-to-watch/)
+- [film with nicole kidman](https://movies.allwomenstalk.com/great-movies-featuring-nicole-kidman-that-youre-gonna-love/)
+- [must see indie movies](https://movies.allwomenstalk.com/must-watch-indie-films-for-the-weekend/)
 - [7movies](https://movies.allwomenstalk.com/movies-set-in-africa/)
-- [top 10 movie mistakes](https://funny.allwomenstalk.com/funniest-movie-mistakes-you-didnt-pick-up-on/)
 - [classic pirate movies](https://movies.allwomenstalk.com/pirate-movies-to-make-you-say-arrrgh-me-hearties/)
-- [5 Movies on Aliens ...](https://twilight.allwomenstalk.com/5-movies-on-aliens/)
-- [5 Cool Zombie Movies ...](https://twilight.allwomenstalk.com/5-cool-zombie-movies/)
+- [top 10 movie mistakes](https://funny.allwomenstalk.com/funniest-movie-mistakes-you-didnt-pick-up-on/)
+- [marathon tv series](https://movies.allwomenstalk.com/awesome-shows-to-marathon-watch/)
+- [victoria rickman](https://movies.allwomenstalk.com/alan-rickman-movies-that-show-how-great-he-is/)
+- [challenging movies](https://movies.allwomenstalk.com/most-mentally-challenging-tv-shows-and-movies/)
+- [5 Movies on Aliens](https://twilight.allwomenstalk.com/5-movies-on-aliens/)
+- [5 Cool Zombie Movies](https://twilight.allwomenstalk.com/5-cool-zombie-movies/)
 
 ## Site Information
 

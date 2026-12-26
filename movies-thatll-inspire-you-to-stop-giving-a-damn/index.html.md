@@ -1,12 +1,12 @@
 ---
-title: "7 Badass Films for Girls to Learn Not to GAF ..."
-description: "Ferris Bueller's Day off; Yes Man; The Big Lebowski; Fight Club; Easy a"
+title: "7 Badass Films for Girls to Learn Not to GAF"
+description: "Sometimes we can become so obsessed with looking pretty and fitting in that we forget that the point of life is to be happy."
 url: "https://movies.allwomenstalk.com/movies-thatll-inspire-you-to-stop-giving-a-damn/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-09-22"
 ---
 
-# 7 Badass Films for Girls to Learn Not to GAF ...
+# 7 Badass Films for Girls to Learn Not to GAF
 
 Sometimes we can become so obsessed with looking pretty and fitting in that we forget that the point of life is to be happy. Even though it's hard to change the way that we think, there are a few films that can help you feel more carefree. If you're looking to sit down with some popcorn, here are all the best films that'll inspire you to stop giving a damn:
 
@@ -42,18 +42,18 @@ We care way too much about our appearances and the way others view us, even thou
 
 ## Related Posts
 
+- [craving for success](https://inspiration.allwomenstalk.com/dont-let-these-things-stop-you-from-being-successful/)
+- [single girls drawing](https://lifestyle.allwomenstalk.com/things-you-dont-need-a-man-in-order-to-do/)
 - [hgtv female renovators](https://diy.allwomenstalk.com/watch-these-shows-before-renovating-your-home/)
 - [things to accomplish by 30](https://lifestyle.allwomenstalk.com/what-every-woman-should-accomplish-before-turning/)
-- [single girls drawing](https://lifestyle.allwomenstalk.com/things-you-dont-need-a-man-in-order-to-do/)
-- [craving for success](https://inspiration.allwomenstalk.com/dont-let-these-things-stop-you-from-being-successful/)
-- [fighting tips for girls](https://lifestyle.allwomenstalk.com/little-ways-to-feel-more-independent-right-now/)
 - [alka boost multivitamin](https://health.allwomenstalk.com/best-vitamins-and-supplements-for-young-women-and-teens/)
-- [This is Why Women Shouldn't Fall for the Latest 'I...](https://beauty.allwomenstalk.com/why-you-shouldnt-fall-for-the-latest-beauty-miracle/)
-- [im here if you need to talk](https://lifestyle.allwomenstalk.com/friendly-phrases-thatll-make-you-more-likable/)
-- [why do i get so obsessed with guys](https://love.allwomenstalk.com/how-to-calm-down-your-obsession-with-boys/)
 - [kelly rutherford and george clooney](https://celebs.allwomenstalk.com/lifesaving-lifestyle-tips-from-your-favorite-stars/)
-- [10 Best Girl Power Movies ...](https://movies.allwomenstalk.com/best-girl-power-movies/)
-- [7 Wonderful Movies That Will Change Your Life ...](https://movies.allwomenstalk.com/wonderful-movies-that-will-change-your-life/)
+- [This is Why Women Shouldn't Fall for the Latest 'It' Products 🤔](https://beauty.allwomenstalk.com/why-you-shouldnt-fall-for-the-latest-beauty-miracle/)
+- [im here if you need to talk](https://lifestyle.allwomenstalk.com/friendly-phrases-thatll-make-you-more-likable/)
+- [fighting tips for girls](https://lifestyle.allwomenstalk.com/little-ways-to-feel-more-independent-right-now/)
+- [why do i get so obsessed with guys](https://love.allwomenstalk.com/how-to-calm-down-your-obsession-with-boys/)
+- [10 Best Girl Power Movies](https://movies.allwomenstalk.com/best-girl-power-movies/)
+- [7 Wonderful Movies That Will Change Your Life](https://movies.allwomenstalk.com/wonderful-movies-that-will-change-your-life/)
 
 ## Site Information
 

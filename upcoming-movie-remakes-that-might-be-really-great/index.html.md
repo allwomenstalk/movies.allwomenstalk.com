@@ -1,12 +1,12 @@
 ---
-title: "15 Upcoming Movie Remakes That Might Be Really Great ..."
-description: "Carrie; Annie; Robocop; An American Werewolf in London; All Quiet on the Western Front"
+title: "15 Upcoming Movie Remakes That Might Be Really Great"
+description: "There are lots of upcoming movie remakes, some of which are set and some of which are, let's say, strongly anticipated."
 url: "https://movies.allwomenstalk.com/upcoming-movie-remakes-that-might-be-really-great/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 15 Upcoming Movie Remakes That Might Be Really Great ...
+# 15 Upcoming Movie Remakes That Might Be Really Great
 
 There are lots of upcoming movie remakes, some of which are set and some of which are, let's say, strongly anticipated. I'll be honest, I usually loathe remakes, because so many of them are so pointless. It's like the Hollywood powers-that-be just want to update classic movies purely for the joy of filling them with unnecessary special effects. But call me crazy, I think the following upcoming movie remakes actually look like they might be really great.
 
@@ -75,18 +75,18 @@ A lot of upcoming movie remakes do look really fantastic, but there are others â
 
 ## Related Posts
 
-- [musicals about racism](https://lifestyle.allwomenstalk.com/thought-provoking-broadway-musicals/)
-- [top silent movies](https://movies.allwomenstalk.com/unmissable-silent-movies/)
 - [the best sports movies of all time](https://movies.allwomenstalk.com/best-sports-movies-of-all-time/)
+- [top silent movies](https://movies.allwomenstalk.com/unmissable-silent-movies/)
+- [top 10 broadway musicals](https://lifestyle.allwomenstalk.com/of-my-favorite-broadway-musicals/)
 - [top 20 romantic movies](https://movies.allwomenstalk.com/best-romantic-comedies-of-the-decade/)
 - [inspirational true story movies](https://movies.allwomenstalk.com/inspiring-films-based-on-true-stories/)
-- [7 Tearjerk Moments in Disney Movies ...](https://movies.allwomenstalk.com/tearjerk-moments-in-disney-movies/)
-- [shows family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
-- [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
-- [top 10 broadway musicals](https://lifestyle.allwomenstalk.com/of-my-favorite-broadway-musicals/)
+- [musicals about racism](https://lifestyle.allwomenstalk.com/thought-provoking-broadway-musicals/)
 - [top comedy movies last 5 years](https://movies.allwomenstalk.com/best-comedies-of-the-last-decade/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
-- [7 Awesome Hollywood Remakes ...](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [shows family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
+- [7 Tearjerk Moments in Disney Movies](https://movies.allwomenstalk.com/tearjerk-moments-in-disney-movies/)
+- [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [7 Awesome Hollywood Remakes](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
 
 ## Site Information
 

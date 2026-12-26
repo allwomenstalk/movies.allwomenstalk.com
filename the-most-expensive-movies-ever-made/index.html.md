@@ -1,12 +1,12 @@
 ---
-title: "The 10 Most Expensive Movies Ever Made ..."
-description: "Spider-Man 2 and King Kong; Avatar; Pirates of the Caribbean: Dead Man’s Chest; Waterworld; Harry Potter and the Half Blood Prince"
+title: "The 10 Most Expensive Movies Ever Made"
+description: "Expensive movies aren’t really big news."
 url: "https://movies.allwomenstalk.com/the-most-expensive-movies-ever-made/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# The 10 Most Expensive Movies Ever Made ...
+# The 10 Most Expensive Movies Ever Made
 
 Expensive movies aren’t really big news. We all know it takes a whopping budget to produce a blockbuster however, the latest news about Johnny Depp’s film “The Lone Ranger” being held off due to money issues, makes all of us wonder about other high budget movies. “The Lone Ranger” was shelved after consuming a whopping £154 million. I thought it would be interesting to browse through other films which have consumed this much or more. It was not easy work, as complex economical phenomena such as inflation causes twists in the calculation of expenses. Researchers did some hard work to produce this list of the 10 Most Expensive Movies ever made, and here they are, in reverse order.
 
@@ -74,18 +74,18 @@ It seems almost obscene that some of the most expensive movies ever made have bu
 
 ## Related Posts
 
-- [blockbusters 2012](https://movies.allwomenstalk.com/most-anticipated-blockbusters-for-everyones-got-to-see/)
 - [dramatic bollywood movies](https://movies.allwomenstalk.com/top-beautifully-made-bollywood-films/)
-- [movies about the old south](https://movies.allwomenstalk.com/marvelous-movies-about-the-south/)
-- [inspiring films](https://movies.allwomenstalk.com/inspiring-movies-to-watch-when-youre-feeling-down/)
-- [audrey hepburn film list](https://movies.allwomenstalk.com/classic-audrey-hepburn-movies/)
-- [movies to watch with group of friends](https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/)
 - [best european movies ever](https://movies.allwomenstalk.com/new-european-movies-to-definitely-watch/)
+- [inspiring films](https://movies.allwomenstalk.com/inspiring-movies-to-watch-when-youre-feeling-down/)
+- [blockbusters 2012](https://movies.allwomenstalk.com/most-anticipated-blockbusters-for-everyones-got-to-see/)
 - [summer movies 2012](https://movies.allwomenstalk.com/top-summer-movies-to-definitely-go-see/)
+- [movies to watch with group of friends](https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/)
+- [audrey hepburn film list](https://movies.allwomenstalk.com/classic-audrey-hepburn-movies/)
+- [movies about the old south](https://movies.allwomenstalk.com/marvelous-movies-about-the-south/)
 - [richmond va theater](https://travel.allwomenstalk.com/great-american-movie-theaters/)
 - [funny detective movie](https://movies.allwomenstalk.com/smart-and-funny-movie-detectives-we-love/)
-- [Top 10 Lines from the Movies ...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [Top 10 Lines from the Movies](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 
 ## Site Information
 

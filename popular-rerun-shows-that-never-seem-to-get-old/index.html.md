@@ -1,12 +1,12 @@
 ---
-title: "9 Popular Rerun Shows That Never Seem to Get Old ..."
-description: "Full House; I Love Lucy; The Nanny; The Golden Girls; Little House on the Prairie"
+title: "9 Popular Rerun Shows That Never Seem to Get Old"
+description: "I have to tell you, even though I’m not a big television fan like I used to be as a kid, there are still a handful of classic, popular rerun shows that…"
 url: "https://movies.allwomenstalk.com/popular-rerun-shows-that-never-seem-to-get-old/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Popular Rerun Shows That Never Seem to Get Old ...
+# 9 Popular Rerun Shows That Never Seem to Get Old
 
 I have to tell you, even though I’m not a big television fan like I used to be as a kid, there are still a handful of classic, popular rerun shows that I’ll turn to in a skinny minute to watch when I have a few minutes. Some of my favorite childhood television shows were some really older classics, along with some up to date ones from the '90s and even early 2000s. I especially loved Nick at Nite when I was a kid, and loved the shows that came on prime time television in the '90s as well. It seemed television was so much cleaner and classier back then! So, now if I find an old show on TV, or find myself up at night with insomnia, I turn to one of these popular rerun shows. Each one seems to give me a little entertainment, comfort, and a sense of nostalgia with every minute I tune in!
 
@@ -50,18 +50,18 @@ Do you love any of these popular rerun shows? I know some of you are younger or 
 
 ## Related Posts
 
-- [tv shows science](https://movies.allwomenstalk.com/mind-boggling-science-fiction-tv-shows-youll-definitely-enjoy/)
-- [things children are afraid of](https://lifestyle.allwomenstalk.com/things-that-scared-us-all-as-kids/)
-- [period piece actors](https://movies.allwomenstalk.com/absolutely-swoon-worthy-period-drama-men-and-the-actors-that-brought-them-to-life/)
-- [hachiko death scene](https://movies.allwomenstalk.com/heartbreaking-fictional-deaths-i-will-never-get-over/)
-- [minions cartoon characters](https://movies.allwomenstalk.com/cutest-cartoon-characters-we-all-tend-to-like/)
-- [guilty pleasure netflix](https://movies.allwomenstalk.com/guilty-pleasure-reality-shows-we-cant-resist/)
 - [hope for a strong future essay](https://inspiration.allwomenstalk.com/of-my-hopes-for-our-future-world/)
+- [hachiko death scene](https://movies.allwomenstalk.com/heartbreaking-fictional-deaths-i-will-never-get-over/)
+- [period piece actors](https://movies.allwomenstalk.com/absolutely-swoon-worthy-period-drama-men-and-the-actors-that-brought-them-to-life/)
+- [things children are afraid of](https://lifestyle.allwomenstalk.com/things-that-scared-us-all-as-kids/)
+- [guilty pleasure netflix](https://movies.allwomenstalk.com/guilty-pleasure-reality-shows-we-cant-resist/)
 - [once upon a time medusa](https://movies.allwomenstalk.com/awesome-disney-characters-who-should-appear-on-once-upon-a-time/)
 - [how to find college parties](https://lifestyle.allwomenstalk.com/of-the-craziest-college-parties-around-the-country/)
+- [tv shows science](https://movies.allwomenstalk.com/mind-boggling-science-fiction-tv-shows-youll-definitely-enjoy/)
+- [minions cartoon characters](https://movies.allwomenstalk.com/cutest-cartoon-characters-we-all-tend-to-like/)
 - [characters named sue](https://books.allwomenstalk.com/literary-characters-we-all-would-die-to-meet-in-real-life/)
-- [Top 9 Shows from the 90's ...](https://lifestyle.allwomenstalk.com/top-shows-from-the-90s/)
-- [8 Most Hilarious Shows on Television ...](https://7fun.net/8-most-hilarious-shows-on-television/)
+- [Top 9 Shows from the 90's](https://lifestyle.allwomenstalk.com/top-shows-from-the-90s/)
+- [8 Most Hilarious Shows on Television](https://7fun.net/8-most-hilarious-shows-on-television/)
 
 ## Site Information
 

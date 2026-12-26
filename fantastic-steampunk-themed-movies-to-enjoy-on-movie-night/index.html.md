@@ -1,12 +1,12 @@
 ---
-title: "9 Fantastic Steampunk Themed Movies to Enjoy on Movie Night ..."
-description: "Sky Captain and the World of Tomorrow (2004); Van Helsing (2004); The League of Extraordinary Gentlemen (2003); Sherlock Holmes (2009)"
+title: "9 Fantastic Steampunk Themed Movies to Enjoy on Movie Night"
+description: "When it comes to the steampunk aesthetic I am a sucker for anything associated with this science fiction subgenre, including steampunk themed movies."
 url: "https://movies.allwomenstalk.com/fantastic-steampunk-themed-movies-to-enjoy-on-movie-night/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 9 Fantastic Steampunk Themed Movies to Enjoy on Movie Night ...
+# 9 Fantastic Steampunk Themed Movies to Enjoy on Movie Night
 
 When it comes to the steampunk aesthetic I am a sucker for anything associated with this science fiction subgenre, including steampunk themed movies. The term Steampunk was coined in the late 1980s and was popularized with the publication of the book The Difference Engine. Since that time, the phrase has been retroactively applied to many other books and movies that come before its publication, and it continues to be applied to movies and books after its publication. Steampunk has flourished into the most well known of the cyberpunk variants. If you are interested in learning more about this subgenre and seeing the aesthetics in motion, I present you with a list of seven steampunk themed movies. A bit of caution, some descriptions may contain spoilers.
 
@@ -50,18 +50,18 @@ Steampunk is a fun expression of fantastic creativity and imagination. Have you 
 
 ## Related Posts
 
-- [films van amanda seyfried](https://movies.allwomenstalk.com/movies-starring-amanda-seyfried-i-cant-get-enough-of/)
-- [movie writers](https://movies.allwomenstalk.com/fantastic-movies-about-writers-that-will-motivate-you/)
-- [animated fairy tales](https://movies.allwomenstalk.com/non-disney-animated-movies-featuring-fairytale-characters/)
-- [catherine hepburn movies](https://movies.allwomenstalk.com/katharine-hepburn-films-you-must-see/)
-- [why did beautiful creatures flop](https://movies.allwomenstalk.com/movies-that-flopped-much-to-everyones-surprise/)
-- [2000s movies comedy](https://movies.allwomenstalk.com/comedies-from-the-early-2000s-that-you-should-rewatch/)
-- [top steve carell movies](https://movies.allwomenstalk.com/of-steve-carells-funniest-movietv-roles/)
-- [zac efron nicholas sparks movie](https://movies.allwomenstalk.com/best-nicholas-sparks-inspired-movies/)
-- [must see movies 2013](https://movies.allwomenstalk.com/amazing-movies-of-that-youve-got-to-watch/)
 - [all disney movies in order from oldest to newest](https://movies.allwomenstalk.com/rare-disney-movies-youve-never-heard-of/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [must see movies 2013](https://movies.allwomenstalk.com/amazing-movies-of-that-youve-got-to-watch/)
+- [zac efron nicholas sparks movie](https://movies.allwomenstalk.com/best-nicholas-sparks-inspired-movies/)
+- [top steve carell movies](https://movies.allwomenstalk.com/of-steve-carells-funniest-movietv-roles/)
+- [catherine hepburn movies](https://movies.allwomenstalk.com/katharine-hepburn-films-you-must-see/)
+- [animated fairy tales](https://movies.allwomenstalk.com/non-disney-animated-movies-featuring-fairytale-characters/)
+- [movie writers](https://movies.allwomenstalk.com/fantastic-movies-about-writers-that-will-motivate-you/)
+- [films van amanda seyfried](https://movies.allwomenstalk.com/movies-starring-amanda-seyfried-i-cant-get-enough-of/)
+- [2000s movies comedy](https://movies.allwomenstalk.com/comedies-from-the-early-2000s-that-you-should-rewatch/)
+- [why did beautiful creatures flop](https://movies.allwomenstalk.com/movies-that-flopped-much-to-everyones-surprise/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

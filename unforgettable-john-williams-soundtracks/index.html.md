@@ -1,12 +1,12 @@
 ---
-title: "7 Unforgettable John Williams Soundtracks ..."
-description: "Star Wars; Harry Potter; Indiana Jones; E.T; Schindler’s List"
+title: "7 Unforgettable John Williams Soundtracks"
+description: "Composer John Williams has composed the scores of almost 100 movies to date, alongside a number of television soundtracks, classical pieces and Olympic…"
 url: "https://movies.allwomenstalk.com/unforgettable-john-williams-soundtracks/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Unforgettable John Williams Soundtracks ...
+# 7 Unforgettable John Williams Soundtracks
 
 Composer John Williams has composed the scores of almost 100 movies to date, alongside a number of television soundtracks, classical pieces and Olympic themes. It’s no surprise that he holds the Guinness World Record for having had more Oscar nominations than any other living person. The list is incredibly long and it’s hard to single out individuals, but here are 7 unforgettable John Williams soundtracks
 
@@ -36,26 +36,28 @@ Williams’ Jaws soundtrack is so good that you hardly even have to watch the fi
 
 ## 7. Fiddler on the Roof
 
+_
+
 Sadly, few young people today are familiar with this film but they may be more familiar with the music than they realize. Gwen Stefani’s “If I Was a Rich Girl” is an adaptation of the song “If I Were a Rich Man,” which features in Fiddler on the Roof. The film won three Academy Awards and it’s a true classic so check it out!
 
 Here I have chosen some of my favorite and just fantastic pieces. However, the list of unforgettable John Williams’ soundtracks is packed with fabulous music to suit all tastes. Which is your favorite?
 
-Top Photo Credit: _muslib.ru_
+Top Photo Credit: muslib.ru_
 
 ## Related Posts
 
-- [movies that shouldn't be remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
-- [9 Very Brainy Movie Stars ...](https://movies.allwomenstalk.com/very-brainy-movie-stars/)
-- [Top 8 Worst Movies Ever Made ...](https://movies.allwomenstalk.com/top-worst-movies-ever-made/)
-- [what to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
+- [9 Very Brainy Movie Stars](https://movies.allwomenstalk.com/very-brainy-movie-stars/)
+- [Top 8 Worst Movies Ever Made](https://movies.allwomenstalk.com/top-worst-movies-ever-made/)
 - [good war movies](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
-- [treason movies](https://movies.allwomenstalk.com/movies-about-betrayal-2/)
-- [best remakes movies](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [what to watch with friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
 - [chick flicks, best chick flicks](https://movies.allwomenstalk.com/good-chic-flicks-that-i-love/)
+- [best remakes movies](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [movies that shouldn't be remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
 - [best old british films](https://movies.allwomenstalk.com/classic-british-movies/)
+- [treason movies](https://movies.allwomenstalk.com/movies-about-betrayal-2/)
 - [kevin soacey films](https://movies.allwomenstalk.com/great-kevin-spacey-movies/)
-- [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
-- [9 Best and Extremely Charming Movie Soundtracks Th...](https://lifestyle.allwomenstalk.com/best-and-extremely-charming-movie-soundtracks-that-i-love/)
+- [My 7 All-time Favorite Movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [9 Best and Extremely Charming Movie Soundtracks That I Love](https://lifestyle.allwomenstalk.com/best-and-extremely-charming-movie-soundtracks-that-i-love/)
 
 ## Site Information
 

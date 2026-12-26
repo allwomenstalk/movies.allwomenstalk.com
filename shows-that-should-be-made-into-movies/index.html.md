@@ -1,12 +1,12 @@
 ---
-title: "10 Shows That Should Be Made into Movies ..."
-description: "Pretty Little Liars; Mad Men; Game of Thrones; Once upon a Time; How I Met Your Mother"
+title: "10 Shows That Should Be Made into Movies"
+description: "This might be because I am obsessed with all things TV and movies, but there are so many shows that should be made into movies."
 url: "https://movies.allwomenstalk.com/shows-that-should-be-made-into-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 10 Shows That Should Be Made into Movies ...
+# 10 Shows That Should Be Made into Movies
 
 This might be because I am obsessed with all things TV and movies, but there are so many shows that should be made into movies. It doesn't matter if the show is a drama, comedy, or even musical, there are so many shows out there that offer enough entertainment that a movie could easily be made out of them. So here are my top contenders for shows that should be made into movies.
 
@@ -54,18 +54,18 @@ What do you think of these shows that should be made into movies? What shows do 
 
 ## Related Posts
 
-- [8 Most Anticipated Movies of 2013 ...](https://movies.allwomenstalk.com/most-anticipated-movies-of/)
-- [7 Marvelous Movies Based on Top-Notch Plays ...](https://movies.allwomenstalk.com/marvelous-movies-based-on-top-notch-plays/)
-- [10 Must See Animated Movies ...](https://bilbr.com/must-see-animated-movies/)
-- [real paranormal movies](https://paranormal.allwomenstalk.com/paranormal-movies-based-on-true-stories/)
-- [10 Fashionable Movies That Will Inspire Your Wardr...](https://fashion.allwomenstalk.com/fashionable-movies-that-will-inspire-your-wardrobe/)
-- [8 Acclaimed Foreign Films to Watch ...](https://7fun.net/acclaimed-foreign-films-to-watch/)
-- [7 Romantic Comedies to Look Forward to in 2013 ...](https://7fun.net/romantic-comedies-to-look-forward-to-in/)
-- [7 Great Health Documentaries to Watch ...](https://health.allwomenstalk.com/great-health-documentaries-to-watch/)
 - [movies inspired by video games](https://movies.allwomenstalk.com/movies-inspired-by-video-games/)
-- [7 TV Shows That Would Make Great Movies ...](https://movies.allwomenstalk.com/tv-shows-that-would-make-great-movies/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
-- [9 Books That Did Not Make Great Movies ...](https://movies.allwomenstalk.com/9-books-that-did-not-make-great-movies/)
+- [8 Acclaimed Foreign Films to Watch](https://7fun.net/acclaimed-foreign-films-to-watch/)
+- [7 TV Shows That Would Make Great Movies](https://movies.allwomenstalk.com/tv-shows-that-would-make-great-movies/)
+- [real paranormal movies](https://paranormal.allwomenstalk.com/paranormal-movies-based-on-true-stories/)
+- [8 Most Anticipated Movies of 2013](https://movies.allwomenstalk.com/most-anticipated-movies-of/)
+- [7 Romantic Comedies to Look Forward to in 2013](https://7fun.net/romantic-comedies-to-look-forward-to-in/)
+- [10 Must See Animated Movies](https://bilbr.com/must-see-animated-movies/)
+- [7 Great Health Documentaries to Watch](https://health.allwomenstalk.com/great-health-documentaries-to-watch/)
+- [10 Fashionable Movies That Will Inspire Your Wardrobe](https://fashion.allwomenstalk.com/fashionable-movies-that-will-inspire-your-wardrobe/)
+- [7 Marvelous Movies Based on Top-Notch Plays](https://movies.allwomenstalk.com/marvelous-movies-based-on-top-notch-plays/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [9 Books That Did Not Make Great Movies](https://movies.allwomenstalk.com/9-books-that-did-not-make-great-movies/)
 
 ## Site Information
 

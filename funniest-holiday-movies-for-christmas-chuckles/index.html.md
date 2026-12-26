@@ -1,12 +1,12 @@
 ---
-title: "Funniest Holiday Movies to Watch This Year ..."
-description: "Elf; National Lampoon’s Christmas Vacation; Scrooged; The Santa Clause; Jingle All the Way"
+title: "Funniest Holiday Movies to Watch This Year"
+description: "Who doesn’t love a Christmas movie?"
 url: "https://movies.allwomenstalk.com/funniest-holiday-movies-for-christmas-chuckles/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# Funniest Holiday Movies to Watch This Year ...
+# Funniest Holiday Movies to Watch This Year
 
 Who doesn’t love a Christmas movie? You can watch a heart-wrenching story in the bosom of your loved ones and feel togetherness or you can stick on a comedy so the sound of laughter spreads joy all around. Whether for family gatherings or a snuggle with your SO, here are the Christmas movies guaranteed to make you laugh. Ho ho ho!
 
@@ -42,9 +42,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/jingle-all-the-way/
 
 ## 6. Bad Santa
 
+_
 This one starring Billy Bob Thorton isn’t exactly ‘family friendly’, but it will certainly fill you full of festive chuckles!
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 7. Home Alone
 
@@ -120,9 +121,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/just-friends/id3070
 
 ## 19. Nativity!
 
+_
 You might have to be British or appreciate British life and humor to truly enjoy this film which is based around the tradition of the school nativity play.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 20. The Perfect Holiday
 
@@ -164,18 +166,18 @@ Which funny Christmas movies are on your viewing menu this year?
 
 ## Related Posts
 
-- [movie pinned](https://movies.allwomenstalk.com/youll-never-guess-the-most-pinned-movies-on-pinterest/)
-- [35 Movie Sequels to Be Excited about in 2016 ...](https://bilbr.com/movie-sequels-to-be-excited-about-in/)
+- [The 25 2016 Movies That You Should Be Excited to See](https://bilbr.com/the-movies-that-you-should-be-excited-to-see/)
+- [35 Movie Sequels to Be Excited about in 2016](https://bilbr.com/movie-sequels-to-be-excited-about-in/)
 - [loreal paris eyeshadow mega blinged and](https://food.allwomenstalk.com/the-best-wines-to-go-with-your-favorite-netflix-shows/)
 - [valentines movies for singles](https://love.allwomenstalk.com/movies-for-singles-to-watch-on-valentines-day/)
-- [loreal paris color riche le stylo shadow eternal s...](https://movies.allwomenstalk.com/romcoms-that-dont-insult-your-intelligence/)
-- [The 25 2016 Movies That You Should Be Excited to S...](https://bilbr.com/the-movies-that-you-should-be-excited-to-see/)
-- [Movies You and Your BFF Need to Watch This Weekend...](https://7fun.net/movies-to-watch-with-your-bffs-this-weekend/)
+- [movie pinned](https://movies.allwomenstalk.com/youll-never-guess-the-most-pinned-movies-on-pinterest/)
 - [new period pieces on netflix](https://movies.allwomenstalk.com/history-buffs-need-to-see-these-netflix-period-pieces/)
-- [Movies Based on True Stories Hitting Theaters in 2...](https://movies.allwomenstalk.com/movies-based-on-true-stories-hitting-theatres-in/)
-- [Hilarious Explanations of Your Favorite Films ...](https://movies.allwomenstalk.com/hilarious-explanations-of-your-favorite-films/)
-- [Top 8 Crazy Christmas Comedies to See ...](https://7fun.net/top-crazy-christmas-comedies-to-see/)
-- [10 Fun Christmas Movies You Have to Watch This Hol...](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
+- [Hilarious Explanations of Your Favorite Films](https://movies.allwomenstalk.com/hilarious-explanations-of-your-favorite-films/)
+- [Movies Based on True Stories Hitting Theaters in 2017](https://movies.allwomenstalk.com/movies-based-on-true-stories-hitting-theatres-in/)
+- [Movies You and Your BFF Need to Watch This Weekend](https://7fun.net/movies-to-watch-with-your-bffs-this-weekend/)
+- [loreal paris color riche le stylo shadow eternal sunshine](https://movies.allwomenstalk.com/romcoms-that-dont-insult-your-intelligence/)
+- [Top 8 Crazy Christmas Comedies to See](https://7fun.net/top-crazy-christmas-comedies-to-see/)
+- [10 Fun Christmas Movies You Have to Watch This Holiday Season](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
 
 ## Site Information
 

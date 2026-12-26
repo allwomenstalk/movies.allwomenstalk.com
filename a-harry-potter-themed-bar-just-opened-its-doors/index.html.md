@@ -1,12 +1,12 @@
 ---
-title: "A Harry Potter Themed Bar Just Opened Its Doors ..."
-description: "According to Popsugar.com , there's a Harry Potter themed bar in Toronto! It's called The Lockhart, which is a reference to Professor Gilderoy Lockhart, who…"
+title: "A Harry Potter Themed Bar Just Opened Its Doors"
+description: "com , there's a Harry Potter themed bar in Toronto!"
 url: "https://movies.allwomenstalk.com/a-harry-potter-themed-bar-just-opened-its-doors/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# A Harry Potter Themed Bar Just Opened Its Doors ...
+# A Harry Potter Themed Bar Just Opened Its Doors
 
 According to [Popsugar.com](https://www.popsugar.com/smart-living/Lockhart-Harry-Potter-Bar-Toronto-38351866), there's a Harry Potter themed bar in Toronto! It's called The Lockhart, which is a reference to Professor Gilderoy Lockhart, who was a the Defence Against the Dark Arts teacher.
 
@@ -30,18 +30,18 @@ You can't get enough Harry Potter, so you might as well crack open the books aga
 
 ## Related Posts
 
-- [tim burton personality type](https://movies.allwomenstalk.com/of-tim-burtons-greatest-characters/)
-- [the finder cancelled](https://movies.allwomenstalk.com/cancelled-tv-shows-that-should-definitely-come-back/)
-- [best shows to learn history](https://movies.allwomenstalk.com/history-buffs-will-love-these-tv-series/)
-- [funny logos](https://funny.allwomenstalk.com/funniest-logo-design-fails-ever-who-designed-these/)
-- [best black and white romantic movies](https://movies.allwomenstalk.com/epic-black-and-white-romances/)
 - [scariest rollercoaster ride](https://travel.allwomenstalk.com/terrifying-theme-park-rides-most-people-wont-dare-to-go-on/)
 - [l2 waterslide](https://travel.allwomenstalk.com/extreme-experiences-only-adrenaline-junkies-need-apply/)
 - [nancy karrigan](https://fitness.allwomenstalk.com/you-will-not-believe-what-these-athletes-have-done/)
-- [romance disney movies](https://love.allwomenstalk.com/shock-here-are-the-lies-that-disney-told-us-about-romance/)
+- [the finder cancelled](https://movies.allwomenstalk.com/cancelled-tv-shows-that-should-definitely-come-back/)
+- [best shows to learn history](https://movies.allwomenstalk.com/history-buffs-will-love-these-tv-series/)
+- [tim burton personality type](https://movies.allwomenstalk.com/of-tim-burtons-greatest-characters/)
 - [jk rowling twotter](https://apps.allwomenstalk.com/times-j-k-rowling-owned-twitter/)
-- [The Magical Journey across Middle Earth Continues ...](https://celebs.allwomenstalk.com/the-magical-journey-across-middle-earth-continues/)
-- [Tavern on the Green behind the Scenes to Their Sto...](https://allwomenstalk.com/tavern-on-the-green-behind-the-scenes-to-their-story-book-weddings/)
+- [best black and white romantic movies](https://movies.allwomenstalk.com/epic-black-and-white-romances/)
+- [funny logos](https://funny.allwomenstalk.com/funniest-logo-design-fails-ever-who-designed-these/)
+- [romance disney movies](https://love.allwomenstalk.com/shock-here-are-the-lies-that-disney-told-us-about-romance/)
+- [The Magical Journey across Middle Earth Continues](https://celebs.allwomenstalk.com/the-magical-journey-across-middle-earth-continues/)
+- [Tavern on the Green behind the Scenes to Their Story Book Weddings](https://allwomenstalk.com/tavern-on-the-green-behind-the-scenes-to-their-story-book-weddings/)
 
 ## Site Information
 

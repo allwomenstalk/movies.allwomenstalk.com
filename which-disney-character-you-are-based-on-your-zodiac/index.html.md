@@ -1,12 +1,12 @@
 ---
-title: "Which Disney Character You Are Based on Your Zodiac ? ..."
-description: "Aries; Taurus; Gemini; Cancer; Leo"
+title: "Which Disney Character You Are Based on Your Zodiac ?"
+description: "We've all taken the BuzzFeed quiz to see which Disney Princess we are (Belle) and which villain we are (Maleficent), but have you ever wondered which…"
 url: "https://movies.allwomenstalk.com/which-disney-character-you-are-based-on-your-zodiac/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-09-10"
 ---
 
-# Which Disney Character You Are Based on Your Zodiac ? ...
+# Which Disney Character You Are Based on Your Zodiac ?
 
 We've all taken the BuzzFeed quiz to see which Disney Princess we are (Belle) and which villain we are (Maleficent), but have you ever wondered which heroine you are based on your star sign? It makes sense, and your Disney doppelganger might surprise you. Here's a little look into which Disney girl you might be, based on the zodiac.
 
@@ -87,17 +87,17 @@ Can you think of which other Disney heroines who match your star sign?
 ## Related Posts
 
 - [sweetest zodiac signs](https://love.allwomenstalk.com/the-sweetest-thing-your-zodiac-says-you-want-to-hear/)
-- [where do aries like to be kissed](https://love.allwomenstalk.com/the-secrets-to-how-he-kisses-based-on-his-zodiac/)
-- [underestimate what you can do in a year](https://inspiration.allwomenstalk.com/the-things-people-underestimate-about-you-based-on-your-star-sign/)
-- [which zodiac sign has the cutest smile](https://lifestyle.allwomenstalk.com/this-is-cutest-thing-about-you-according-to-your-star-sign/)
-- [what is gemini's superpower](https://lifestyle.allwomenstalk.com/let-the-stars-reveal-your-secret-superpower-based-on-your-zodiac/)
-- [zodiac signs as emotions](https://inspiration.allwomenstalk.com/how-your-zodiac-expresses-emotions/)
-- [aquarius cake ideas](https://food.allwomenstalk.com/choose-the-right-cupcake-based-on-your-star-sign/)
 - [taurus hair colour](https://hair.allwomenstalk.com/the-absolute-perfect-hair-color-for-you-based-on-star-sign/)
+- [which zodiac sign has the cutest smile](https://lifestyle.allwomenstalk.com/this-is-cutest-thing-about-you-according-to-your-star-sign/)
 - [zodiac signs breakfast](https://food.allwomenstalk.com/the-best-breakfast-for-your-zodiac/)
 - [zodiac sign positions](https://love.allwomenstalk.com/which-sexual-position-should-you-try-based-on-your-zodiac-sign/)
-- [Disney Characters Who Would Make the Best Dates .....](https://movies.allwomenstalk.com/disney-characters-who-would-make-the-best-dates/)
-- [Which Sin is Yours Based on Your Zodiac Sign? ...](https://lifestyle.allwomenstalk.com/which-sin-is-yours-based-on-your-zodiac-sign/)
+- [aquarius cake ideas](https://food.allwomenstalk.com/choose-the-right-cupcake-based-on-your-star-sign/)
+- [zodiac signs as emotions](https://inspiration.allwomenstalk.com/how-your-zodiac-expresses-emotions/)
+- [where do aries like to be kissed](https://love.allwomenstalk.com/the-secrets-to-how-he-kisses-based-on-his-zodiac/)
+- [what is gemini's superpower](https://lifestyle.allwomenstalk.com/let-the-stars-reveal-your-secret-superpower-based-on-your-zodiac/)
+- [underestimate what you can do in a year](https://inspiration.allwomenstalk.com/the-things-people-underestimate-about-you-based-on-your-star-sign/)
+- [Disney Characters Who Would Make the Best Dates](https://movies.allwomenstalk.com/disney-characters-who-would-make-the-best-dates/)
+- [Which Sin is Yours Based on Your Zodiac Sign?](https://lifestyle.allwomenstalk.com/which-sin-is-yours-based-on-your-zodiac-sign/)
 
 ## Site Information
 

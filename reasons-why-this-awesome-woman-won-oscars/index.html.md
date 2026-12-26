@@ -1,12 +1,12 @@
 ---
-title: "Reasons Why This Awesome Woman Won 8 Oscars ..."
-description: "She Done Him Wrong (1933); The Lady Eve (1941); Samson and Delilah (1949); All about Eve (1950); Sunset Boulevard (1950)"
+title: "Reasons Why This Awesome Woman Won 8 Oscars"
+description: "Oscar season isn’t that far away and no doubt one of the questions will be whether Meryl Streep will be nominated in 2016."
 url: "https://movies.allwomenstalk.com/reasons-why-this-awesome-woman-won-oscars/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# Reasons Why This Awesome Woman Won 8 Oscars ...
+# Reasons Why This Awesome Woman Won 8 Oscars
 
 Oscar season isn’t that far away and no doubt one of the questions will be whether Meryl Streep will be nominated in 2016. She is the record holder for acting nominations but there is an incredible woman who has actually WON 8 Oscars. I am talking about costume designer Edith Head. Edith spent 44 years working for Paramount studios and was nominated for 35 (yes 35) Oscars for her work. She designed costumes for more than 1,100 films. Here’s some magnificent examples of her work.
 
@@ -128,18 +128,18 @@ If you want to check out the other films Edith Head was Oscar nominated for chec
 
 ## Related Posts
 
-- [Smart Ladies Will Love This Nerdy Version of 50 Sh...](https://books.allwomenstalk.com/smart-ladies-will-love-this-nerdy-version-of-shades/)
-- [misconceptions about women](https://inspiration.allwomenstalk.com/ridiculous-misconceptions-about-independent-women/)
-- [7 Funny Women Who Got Style, Too ...](https://fashion.allwomenstalk.com/funny-women-who-got-style-too/)
-- [paris riche le bottomless](https://lifestyle.allwomenstalk.com/please-meet-allwomenstalks-perfect-reader/)
+- [7 Funny Women Who Got Style, Too](https://fashion.allwomenstalk.com/funny-women-who-got-style-too/)
 - [words of wisdom for women](https://inspiration.allwomenstalk.com/pieces-of-wisdom-from-women-in-the-great-generation/)
-- [Women Who Changed Your Life and You Didn't Even Kn...](https://lifestyle.allwomenstalk.com/these-women-changed-your-life-and-you-may-never-have-heard-of-them/)
-- [books about empowered women](https://books.allwomenstalk.com/feminist-books-thatll-make-you-feel-empowered/)
-- [Inspiring Artwork to Follow Your Dreams for the Gi...](https://lifestyle.allwomenstalk.com/this-inspiring-artwork-will-push-you-to-follow-your-dreams/)
-- [22 Women on Fortune's Top 50 List That Have Us Scr...](https://lifestyle.allwomenstalk.com/career-goals-these-women-are-in-fortunes-top-50/)
 - [can a woman be happy without a man](https://celebs.allwomenstalk.com/women-who-prove-you-can-be-happy-without-a-husband/)
-- [8 of My Favourite Movie Characters ...](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [books about empowered women](https://books.allwomenstalk.com/feminist-books-thatll-make-you-feel-empowered/)
+- [Women Who Changed Your Life and You Didn't Even Know It 🤔](https://lifestyle.allwomenstalk.com/these-women-changed-your-life-and-you-may-never-have-heard-of-them/)
+- [Inspiring Artwork to Follow Your Dreams for the Girls Who Feel They're Too out of Reach](https://lifestyle.allwomenstalk.com/this-inspiring-artwork-will-push-you-to-follow-your-dreams/)
+- [Smart Ladies Will Love This Nerdy Version of 50 Shades](https://books.allwomenstalk.com/smart-ladies-will-love-this-nerdy-version-of-shades/)
+- [22 Women on Fortune's Top 50 List That Have Us Screaming #CareerGoals](https://lifestyle.allwomenstalk.com/career-goals-these-women-are-in-fortunes-top-50/)
+- [misconceptions about women](https://inspiration.allwomenstalk.com/ridiculous-misconceptions-about-independent-women/)
+- [paris riche le bottomless](https://lifestyle.allwomenstalk.com/please-meet-allwomenstalks-perfect-reader/)
+- [8 of My Favourite Movie Characters](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Most Mentally-Challenging TV Shows and Movies ..."
-description: "O Brother, Where Art Thou?; Hero; Game of Thrones; Pulp Fiction; Lost"
+title: "7 Most Mentally-Challenging TV Shows and Movies"
+description: "Unlike some of my friends, I don't seek out mentally-challenging movies and TV shows. At least, not all the time."
 url: "https://movies.allwomenstalk.com/most-mentally-challenging-tv-shows-and-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Most Mentally\-Challenging TV Shows and Movies ...
+# 7 Most Mentally\-Challenging TV Shows and Movies
 
 Unlike some of my friends, I don't seek out mentally-challenging movies and TV shows. At least, not all the time. I've been teased about this, but sometimes I don't have the attention span nor the desire to wade through a complex plot. Where my friends want to be mentally stimulated, I just want to be entertained. With some of the stuff we see on TV these days, it can be hard to find a happy medium. Even so, it can be done. Here are some of the mentally-challenging movies my friends and I have come across that are both interesting and easy to digest. I've included a link to each show/movie's IMDb page for more information.
 
@@ -42,18 +42,18 @@ What are some of your favorite mentally-challenging movies and TV shows? Would y
 
 ## Related Posts
 
-- [terrible movies that are fun to watch](https://funny.allwomenstalk.com/terrible-movies-that-you-have-to-watch/)
-- [spoofing movies](https://movies.allwomenstalk.com/horrifyingly-hilarious-spoof-movies/)
-- [best dads in movies](https://movies.allwomenstalk.com/greatest-movie-dads-that-you-cant-help-but-love/)
-- [robin hood movies list](https://movies.allwomenstalk.com/movies-about-robin-hood-through-the-decades/)
 - [funny teen girl movies](https://funny.allwomenstalk.com/funny-college-movies-all-students-should-watch/)
+- [terrible movies that are fun to watch](https://funny.allwomenstalk.com/terrible-movies-that-you-have-to-watch/)
 - [twilight zone plastic surgery episode](https://movies.allwomenstalk.com/twilight-zone-episodes-for-a-nostalgic-movie-night/)
-- [movie the dragon](https://movies.allwomenstalk.com/best-talking-dragons-in-the-movies/)
-- [the dhamma brothers trailer](https://movies.allwomenstalk.com/documentaries-on-netflix-you-will-love/)
 - [movies about d-day](https://movies.allwomenstalk.com/movies-about-d-day-6th-june/)
+- [movie the dragon](https://movies.allwomenstalk.com/best-talking-dragons-in-the-movies/)
 - [international movies to watch](https://movies.allwomenstalk.com/reasons-to-watch-foreign-films/)
-- [8 Best TV Shows of All Time ...](https://7fun.net/8-best-tv-shows-of-all-time/)
-- [7 Best Shows on TV Right Now ...](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
+- [best dads in movies](https://movies.allwomenstalk.com/greatest-movie-dads-that-you-cant-help-but-love/)
+- [spoofing movies](https://movies.allwomenstalk.com/horrifyingly-hilarious-spoof-movies/)
+- [the dhamma brothers trailer](https://movies.allwomenstalk.com/documentaries-on-netflix-you-will-love/)
+- [robin hood movies list](https://movies.allwomenstalk.com/movies-about-robin-hood-through-the-decades/)
+- [8 Best TV Shows of All Time](https://7fun.net/8-best-tv-shows-of-all-time/)
+- [7 Best Shows on TV Right Now](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
 
 ## Site Information
 

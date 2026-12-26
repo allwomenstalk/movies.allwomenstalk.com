@@ -1,30 +1,33 @@
 ---
-title: "7 Thought-Provoking Movies about Revolutionary France ..."
-description: "Carry on Don’t Lose Your Head; The Scarlet Pimpernel; Scaramouche; Marie Antoinette; Jefferson in Paris"
+title: "7 Thought-Provoking Movies about Revolutionary France"
+description: "The years 1787-1799 have been depicted many times in movies about the French Revolution."
 url: "https://movies.allwomenstalk.com/thought-provoking-movies-about-revolutionary-france/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Thought\-Provoking Movies about Revolutionary France ...
+# 7 Thought\-Provoking Movies about Revolutionary France
 
 The years 1787-1799 have been depicted many times in movies about the French Revolution. It is a fascinating period in history, not just for France but for its neighbors and also for America. Movies about the French Revolution are dramatic, romantic, shocking and thought provoking. This is my pick of the best of them.
 
 ## 1. Carry on Don’t Lose Your Head
 
-On iTunes at _itunes.apple.com_
+_
+On iTunes at itunes.apple.com_
 
 It’s a serious subject but the great institution of British films – Carry On – just had to find humor in it and produced one of the funniest, if not the only funny, movies about Revolutionary France. Carry on Don’t Lose Your Head is my favorite Carry On and is a spoof of that very fine story, The Scarlet Pimpernel. Enjoy the fun as Sir Rodney Ffing aka The Black Fingernail runs rings around revolutionaries Citizen Camembert and Citizen Bidet to rescue the French aristocrats from La Guillotine.
 
 ## 2. The Scarlet Pimpernel
 
-On Amazon at _amazon.co.uk_
+_
+On Amazon at amazon.co.uk_
 
 I have always loved this story. There are a number of adaptations of Baroness Orczy’s novel for film and television but this 1982 production is my favorite. It is a TV movie but I think it is good enough to have enjoyed a cinema release. It delivers a real good dose of heroism, daring do and plenty of romance. Anthony Andrews is a very believable Pimpernel and I totally am convinced by Sir Ian McKellen’s performance as Chauvelin.
 
 ## 3. Scaramouche
 
-On iTunes at _itunes.apple.com_
+_
+On iTunes at itunes.apple.com_
 
 The country may be in a full state of revolution but we all know it’s love that makes the world go round, so there’s always time for romance. Loosely based on a novel by Raphael Sabatini, Scaramouche is one of Hollywood’s seriously swashbuckling movies about the French Revolution. There’s not much of a nod to the Revolution and is more a tale of characters than the time. The showdown sword fighting sequence is believed to be the longest in movie history.
 
@@ -57,17 +60,17 @@ Is this a period of history that interests you? Have you seen any of these movie
 ## Related Posts
 
 - [movies that start at the end](https://movies.allwomenstalk.com/movies-that-start-with-the-ending/)
-- [فيلم بريطاني ملكي](https://movies.allwomenstalk.com/movies-about-british-kings-and-queens/)
-- [agatha christie best films](https://movies.allwomenstalk.com/movies-based-on-the-novels-of-agatha-christie/)
-- [movies that were surprisingly good](https://movies.allwomenstalk.com/movies-that-were-surprisingly-successful/)
 - [movies on science](https://movies.allwomenstalk.com/amazing-movies-about-science/)
-- [movies set in south of france](https://movies.allwomenstalk.com/fantastic-films-to-watch-before-visiting-france/)
 - [movie about fake town](https://movies.allwomenstalk.com/coolest-fictional-cities-in-the-movies/)
 - [similar movies released same time](https://movies.allwomenstalk.com/pairs-of-similar-movies-released-at-the-same-time/)
 - [most famous john wayne movies](https://movies.allwomenstalk.com/john-wayne-movies-everyone-should-see/)
+- [agatha christie best films](https://movies.allwomenstalk.com/movies-based-on-the-novels-of-agatha-christie/)
+- [فيلم بريطاني ملكي](https://movies.allwomenstalk.com/movies-about-british-kings-and-queens/)
+- [movies set in south of france](https://movies.allwomenstalk.com/fantastic-films-to-watch-before-visiting-france/)
+- [movies that were surprisingly good](https://movies.allwomenstalk.com/movies-that-were-surprisingly-successful/)
 - [hot man movie](https://funny.allwomenstalk.com/funny-movies-with-hot-actors/)
-- [8 Fabulous French Films ...](https://movies.allwomenstalk.com/fabulous-french-films/)
-- [7 Scintillating Civil War Movies ...](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
+- [8 Fabulous French Films](https://movies.allwomenstalk.com/fabulous-french-films/)
+- [7 Scintillating Civil War Movies](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
 
 ## Site Information
 

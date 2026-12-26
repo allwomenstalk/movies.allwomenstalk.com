@@ -1,12 +1,12 @@
 ---
-title: "8 Comedies to Watch with Your Boyfriend ..."
-description: "Wedding Crashers; The 40 Year Old Virgin; Animal House; Young Frankenstein; Grosse Point Blank"
+title: "8 Comedies to Watch with Your Boyfriend"
+description: "Every woman will know that awkward moment when she or her boyfriend suggests watching a DVD, and both then go silent as they wonder what on earth to watch."
 url: "https://movies.allwomenstalk.com/comedies-to-watch-with-your-boyfriend/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-02-19"
 ---
 
-# 8 Comedies to Watch with Your Boyfriend ...
+# 8 Comedies to Watch with Your Boyfriend
 
 Every woman will know that awkward moment when she or her boyfriend suggests watching a DVD, and both then go silent as they wonder what on earth to watch. Rare is the guy who will watch, much less enjoy, a ‘chick flick’, and it can be hard to find something to appeal to both parties. Relax – I’ve done the work for you. Here are 8 comedies to watch with your boyfriend.
 
@@ -46,18 +46,18 @@ So why not grab some DVDs, and have a movie night together? This selection of co
 
 ## Related Posts
 
-- [7 Top Zombie Flicks You Shouldn't Miss ...](https://movies.allwomenstalk.com/top-zombie-flicks-you-shouldnt-miss/)
-- [movies inspired by jane austen](https://lifestyle.allwomenstalk.com/of-my-favorite-jane-austen-movies/)
-- [stylo smoky sunshine](https://celebs.allwomenstalk.com/screening-of-twelve/)
+- [7 Top Zombie Flicks You Shouldn't Miss](https://movies.allwomenstalk.com/top-zombie-flicks-you-shouldnt-miss/)
 - [tim burton films](https://movies.allwomenstalk.com/incredible-tim-burton-movies/)
-- [When I Fall in Love with a Film](https://allwomenstalk.com/when-i-fall-in-love-with-a-film/)
-- [10 Fun Christmas Movies You Have to Watch This Hol...](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
-- [Giveaway Contest: Lionsgate Films Blu-Ray Combo Pa...](https://7fun.net/giveaway-contest-lionsgate-films-blu-ray-combo-pack/)
-- [shows from 2011](https://lifestyle.allwomenstalk.com/broadway-shows-of-you-have-to-see/)
-- [8 Awesome Judd Apatow Movies ...](https://bilbr.com/awesome-judd-apatow-movies/)
+- [8 Awesome Judd Apatow Movies](https://bilbr.com/awesome-judd-apatow-movies/)
+- [stylo smoky sunshine](https://celebs.allwomenstalk.com/screening-of-twelve/)
+- [Giveaway Contest: Lionsgate Films Blu-Ray Combo Pack](https://7fun.net/giveaway-contest-lionsgate-films-blu-ray-combo-pack/)
 - [new movies that just come out](https://lifestyle.allwomenstalk.com/awesome-new-movies-i-cant-wait-to-come-out/)
-- [8 Classic Romantic Comedies ...](https://movies.allwomenstalk.com/classic-romantic-comedies/)
-- [8 Comedies to Watch with Your Girlfriends ...](https://movies.allwomenstalk.com/comedies-to-watch-with-your-girlfriends/)
+- [shows from 2011](https://lifestyle.allwomenstalk.com/broadway-shows-of-you-have-to-see/)
+- [movies inspired by jane austen](https://lifestyle.allwomenstalk.com/of-my-favorite-jane-austen-movies/)
+- [10 Fun Christmas Movies You Have to Watch This Holiday Season](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
+- [When I Fall in Love with a Film](https://allwomenstalk.com/when-i-fall-in-love-with-a-film/)
+- [8 Classic Romantic Comedies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
+- [8 Comedies to Watch with Your Girlfriends](https://movies.allwomenstalk.com/comedies-to-watch-with-your-girlfriends/)
 
 ## Site Information
 

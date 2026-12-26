@@ -1,12 +1,12 @@
 ---
-title: "21 Movie Dystopias We Wouldn't Want to Live in ..."
-description: "The Hunger Games; Logan’s Run; Children of Men; Star Trek; The Matrix Trilogy"
+title: "21 Movie Dystopias We Wouldn't Want to Live in"
+description: "Dystopia has become a popular theme for books and movies in the 21st century."
 url: "https://movies.allwomenstalk.com/movie-dystopias-we-wouldnt-want-to-live-in/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# 21 Movie Dystopias We Wouldn't Want to Live in ...
+# 21 Movie Dystopias We Wouldn't Want to Live in
 
 Dystopia has become a popular theme for books and movies in the 21st century. Indeed some of the biggest blockbusters in recent years have been set in dystopian worlds. As fascinated and enthralled we might be the adventures the characters have, I’m sure we’re all glad these worlds are fictional.
 
@@ -119,18 +119,18 @@ Which would be your nightmare dystopian world?
 
 ## Related Posts
 
-- [movies to watch when you're in love](https://movies.allwomenstalk.com/movies-thatll-change-your-negative-view-on-love/)
 - [solo movie night](https://movies.allwomenstalk.com/the-best-movies-for-a-night-home-alone/)
-- [bridget jones diary netflix](https://movies.allwomenstalk.com/add-these-exciting-movies-to-your-netflix-queue/)
 - [films to cheer you up](https://movies.allwomenstalk.com/these-movies-will-cheer-you-up-when-love-has-you-down/)
-- [thanksgiving veggietales movie](https://movies.allwomenstalk.com/thanksgiving-movies-to-watch-before-your-big-feast/)
 - [ferris bueller's day off izle](https://movies.allwomenstalk.com/best-movies-set-in-high-school/)
+- [movies to watch when you're in love](https://movies.allwomenstalk.com/movies-thatll-change-your-negative-view-on-love/)
+- [bridget jones diary netflix](https://movies.allwomenstalk.com/add-these-exciting-movies-to-your-netflix-queue/)
+- [thanksgiving veggietales movie](https://movies.allwomenstalk.com/thanksgiving-movies-to-watch-before-your-big-feast/)
 - [good movies to watch with bae](https://movies.allwomenstalk.com/classics-to-watch-on-netflix-with-your-bae/)
+- [shakespear movies](https://movies.allwomenstalk.com/modern-movie-adaptations-of-shakespeare-plays/)
 - [young love movies to watch](https://movies.allwomenstalk.com/best-romantic-movies-for-teens/)
 - [how to watch horror movies without being scared](https://movies.allwomenstalk.com/how-to-watch-a-scary-movie-without-peeing-your-pants/)
-- [shakespear movies](https://movies.allwomenstalk.com/modern-movie-adaptations-of-shakespeare-plays/)
-- [7 Movie Endings I Would Love to Change ...](https://movies.allwomenstalk.com/7-movie-endings-i-would-love-to-change/)
-- [7 Movies That Shouldn't Be Remade ...](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
+- [7 Movie Endings I Would Love to Change](https://movies.allwomenstalk.com/7-movie-endings-i-would-love-to-change/)
+- [7 Movies That Shouldn't Be Remade](https://movies.allwomenstalk.com/movies-that-shouldnt-be-remade/)
 
 ## Site Information
 

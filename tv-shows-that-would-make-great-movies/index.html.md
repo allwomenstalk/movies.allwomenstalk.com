@@ -1,9 +1,9 @@
 ---
 title: "7 Iconic TV Shows That Absolutely Deserve a Big-Screen Movie"
-description: "There are plenty of TV shows that would make great movies. There have been plenty of shows that have been made from movies. There have also been movies made…"
+description: "There are plenty of TV shows that would make great movies. There have been plenty of shows that have been made from movies."
 url: "https://movies.allwomenstalk.com/tv-shows-that-would-make-great-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-06-16"
 ---
 
 # 7 Iconic TV Shows That Absolutely Deserve a Big\-Screen Movie
@@ -24,7 +24,7 @@ Have you heard, “Veronica Mars” fans?! This hope that we have been holding o
 
 ## 2 The Event
 
-I didn’t watch all of the episodes of this briefly lived show. To be honest, what turned me off was the fact that I knew there would be no conclusion. The show barely made it a season and it was guaranteed to leave me with more questions than answers. It would be awesome to see this show made into a movie to finally answer the questions that fans have been aching to have answered for years since the show's demise. If you enjoy [cult classic TV shows](https://movies.allwomenstalk.com/cult-classic-tv-shows) with high stakes, this is definitely one that deserved a better ending.
+I didn’t watch all of the episodes of this briefly lived show. To be honest, what turned me off was the fact that I knew there would be no conclusion. The show barely made it a season and it was guaranteed to leave me with more questions than answers. It would be awesome to see this show made into a movie to finally answer the questions that fans have been aching to have answered for years since the show's demise. If you enjoy [cult classic TV shows](https://movies.allwomenstalk.com/cult-classic-tv-shows/) with high stakes, this is definitely one that deserved a better ending.
 
 ## 3 Pushing Daisies
 
@@ -42,7 +42,7 @@ I never watched “24,” but I know it was a huge success. When trying to find 
 
 ## 5 Lost
 
-Oh, “Lost.” What am I going to do with you?! I stopped watching this show very early on and yet, it finds a way to creep onto so many of my lists. We all know that “Lost” would have been, and still could make, a great movie. I actually think it may have been a better movie than TV show because in a movie it’s hard to drag a story on too long. Nevertheless, it could still work as a movie somehow. I’m not really sure how, but I bet there are some great writers out there that could figure it out. Perhaps a reboot is in order? Check out our thoughts on the [best TV reboots](https://movies.allwomenstalk.com/best-tv-reboots) to see where "Lost" might fit.
+Oh, “Lost.” What am I going to do with you?! I stopped watching this show very early on and yet, it finds a way to creep onto so many of my lists. We all know that “Lost” would have been, and still could make, a great movie. I actually think it may have been a better movie than TV show because in a movie it’s hard to drag a story on too long. Nevertheless, it could still work as a movie somehow. I’m not really sure how, but I bet there are some great writers out there that could figure it out. Perhaps a reboot is in order? Check out our thoughts on the [best TV reboots](https://movies.allwomenstalk.com/best-tv-reboots/) to see where "Lost" might fit.
 
 ## 6 Alphas
 
@@ -56,18 +56,18 @@ Who knows whether these shows would make good movies or not, all I know is I wan
 
 ## Related Posts
 
-- [7 Great Health Documentaries to Watch ...](https://health.allwomenstalk.com/great-health-documentaries-to-watch/)
-- [10 Must See Animated Movies ...](https://bilbr.com/must-see-animated-movies/)
-- [8 Great Martin Scorsese Movies to Watch ...](https://bilbr.com/great-martin-scorsese-movies-to-watch/)
-- [7 Romantic Comedies to Look Forward to in 2013 ...](https://7fun.net/romantic-comedies-to-look-forward-to-in/)
-- [7 Marvelous Movies Based on Top-Notch Plays ...](https://movies.allwomenstalk.com/marvelous-movies-based-on-top-notch-plays/)
-- [8 Most Anticipated Movies of 2013 ...](https://movies.allwomenstalk.com/most-anticipated-movies-of/)
-- [paris le smoky hollywood](https://love.allwomenstalk.com/things-hollywood-teaches-about-love/)
-- [9 Stellar Comedies That Make You Laugh ...](https://movies.allwomenstalk.com/stellar-comedies-that-make-you-laugh/)
-- [10 Fashionable Movies That Will Inspire Your Wardr...](https://fashion.allwomenstalk.com/fashionable-movies-that-will-inspire-your-wardrobe/)
 - [real paranormal movies](https://paranormal.allwomenstalk.com/paranormal-movies-based-on-true-stories/)
-- [7 Comic Books That Deserve to Be Movies ...](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [8 Most Anticipated Movies of 2013](https://movies.allwomenstalk.com/most-anticipated-movies-of/)
+- [7 Romantic Comedies to Look Forward to in 2013](https://7fun.net/romantic-comedies-to-look-forward-to-in/)
+- [10 Must See Animated Movies](https://bilbr.com/must-see-animated-movies/)
+- [7 Great Health Documentaries to Watch](https://health.allwomenstalk.com/great-health-documentaries-to-watch/)
+- [10 Fashionable Movies That Will Inspire Your Wardrobe](https://fashion.allwomenstalk.com/fashionable-movies-that-will-inspire-your-wardrobe/)
+- [7 Marvelous Movies Based on Top-Notch Plays](https://movies.allwomenstalk.com/marvelous-movies-based-on-top-notch-plays/)
+- [9 Stellar Comedies That Make You Laugh](https://movies.allwomenstalk.com/stellar-comedies-that-make-you-laugh/)
+- [paris le smoky hollywood](https://love.allwomenstalk.com/things-hollywood-teaches-about-love/)
+- [8 Great Martin Scorsese Movies to Watch](https://bilbr.com/great-martin-scorsese-movies-to-watch/)
+- [7 Comic Books That Deserve to Be Movies](https://movies.allwomenstalk.com/7-comic-books-that-deserve-to-be-movies/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Spell-Binding Biopics Music Lovers Can Not Miss ..."
-description: "Walk the Line (2005); Amy (2015); What’s Love Got to do with It (1993); Ray (2004); Coal Miner’s Daughter (1980)"
+title: "8 Spell-Binding Biopics Music Lovers Can Not Miss"
+description: "I love biopics. They are so inspiring and give us a look into the life stories of some incredible people."
 url: "https://movies.allwomenstalk.com/biopics-about-legendary-musicians-you-need-to-see-asap/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 8 Spell\-Binding Biopics Music Lovers Can Not Miss ...
+# 8 Spell\-Binding Biopics Music Lovers Can Not Miss
 
 I love biopics. They are so inspiring and give us a look into the life stories of some incredible people. It doesn’t matter what walk of life the person found fame in, their lives can be a fascinating journey. Biopics of musicians are usually an attention grabber because rarely have they led a boring life. Here are some of my favorites.
 
@@ -42,9 +42,10 @@ Buy at [itunes.apple.com](https://itunes.apple.com/us/movie/coal-miners-daughter
 
 ## 6. I’m Not There (2007)
 
+_
 I’m Not There is a biopic unlike any you will have ever seen before. The film’s inspiration is the life and career of Bob Dylan, but what makes it special is that the legendary film singer is portrayed by six different performers throughout the narrative. These include Christian Bale, Richard Gere, Ben Whishaw, Heath Ledger, and even Cate Blanchett and a young black child actor called Marcus Carl Franklin. It sounds insane but it really, really works!
 
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 7. La Vie En Rose (2007)
 
@@ -54,32 +55,34 @@ Buy at [itunes.apple.com](https://itunes.apple.com/us/movie/la-vie-en-rose/id611
 
 ## 8. Nowhere Boy (2009)
 
+_
 Simply - The story of one of the greatest singer/songwriters to have ever lived. Nowhere Boy chronicles the adolescence of John Lennon, examining his relationships with the two important women in his life: Aunt Mimi, who brought him up, and his absentee mother. Although it touches on the formation of The Beatles, this is very much the story of the early life of one quarter of the legends.
 
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 9. Control (2009)
 
+_
 The name may not be familiar to you but Ian Curtis was one of my favorite artists (well, his band, Joy Division). He was but 23 when he took his own life. Suffering from depression, epilepsy, unable to choose between two women he loved and weighed down by the growing success of Joy Division, he penned the classic “Love Will Tear Us Apart Again” before he sadly departed.
 
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 What are the best biopics you have seen? Whose life do you think should be made into a movie?
 
 ## Related Posts
 
 - [powerful women songs](https://music.allwomenstalk.com/reassuring-songs-thatll-remind-you-youre-a-survivor/)
-- [boosting songs](https://music.allwomenstalk.com/songs-that-will-instantly-boost-your-mood/)
-- [happy fall songs](https://music.allwomenstalk.com/these-songs-will-give-you-all-of-the-autumn-feels/)
-- [slow dance romantic songs](https://music.allwomenstalk.com/dance-to-these-slow-songs-with-your-bf/)
 - [darker music](https://music.allwomenstalk.com/dark-cabaret-music-like-youve-never-heard-before/)
+- [best summer albums](https://music.allwomenstalk.com/these-albums-should-make-up-your-end-of-summer-playlist/)
 - [take me to church demi lovato](https://music.allwomenstalk.com/demis-inspirational-version-of-take-me-to-church/)
 - [songs for college](https://music.allwomenstalk.com/songs-every-college-student-should-appreciate/)
-- [best comedies on broadway](https://movies.allwomenstalk.com/musical-comedies-thatll-make-you-laugh-and-sing/)
-- [best summer albums](https://music.allwomenstalk.com/these-albums-should-make-up-your-end-of-summer-playlist/)
 - [good songs to listen to while doing homework](https://music.allwomenstalk.com/peaceful-music-to-listen-to-while-you-do-homework/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
-- [8 Gripping Legal Movies ...](https://movies.allwomenstalk.com/gripping-legal-movies/)
+- [slow dance romantic songs](https://music.allwomenstalk.com/dance-to-these-slow-songs-with-your-bf/)
+- [best comedies on broadway](https://movies.allwomenstalk.com/musical-comedies-thatll-make-you-laugh-and-sing/)
+- [boosting songs](https://music.allwomenstalk.com/songs-that-will-instantly-boost-your-mood/)
+- [happy fall songs](https://music.allwomenstalk.com/these-songs-will-give-you-all-of-the-autumn-feels/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [8 Gripping Legal Movies](https://movies.allwomenstalk.com/gripping-legal-movies/)
 
 ## Site Information
 

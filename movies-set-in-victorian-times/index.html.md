@@ -1,18 +1,19 @@
 ---
-title: "7 Movies Set in Victorian Times ..."
-description: "An Ideal Husband; Oliver!; Dracula (US: Horror of Dracula); Gangs of New York; Mrs Brown"
+title: "7 Movies Set in Victorian Times"
+description: "There is a truly massive list of movies set in Victorian times."
 url: "https://movies.allwomenstalk.com/movies-set-in-victorian-times/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-03-03"
 ---
 
-# 7 Movies Set in Victorian Times ...
+# 7 Movies Set in Victorian Times
 
 There is a truly massive list of movies set in Victorian times. Lasting from 1837-1901, the Victorian period was an incredible time where the sciences, the arts, philosophy and industry moved forward in great leaps unseen previously. The era provided a fascinating tapestry on/in which writers wove their stories. The best of them get made into movies set in Victorian times and present us with insight into life from so many angles and aspects.
 
 ## 1. An Ideal Husband
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 If anyone was able to capture and exaggerate the absurdities of society of his time, it was Oscar Wilde. He may have been vilified by many for his personal life but his observational comedy was spot on. There have been a number of successful adaptations of his plays as well as a biopic (when he was brilliantly played by Stephen Fry), but I have to pick An Ideal Husband as one of my favorite movies set in Victorian times. Rupert Everett, Jeremy Northam, Cate Blanchett, Julianne Moore and Minnie Driver are the excellent cast in a tale of connivance, attempted blackmail and untruths.
 
@@ -30,7 +31,8 @@ The Victorian era saw the birth of the Gothic novel, so it’s no surprise that 
 
 ## 4. Gangs of New York
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 It took me a long time to see this movie. I have never really been a fan of Martin Scorcese films (nor Quentin Tarantino) until my tastes took a turn in the last few years. I have gone from enjoying chick flicks, fluffy romances and bodice rippers to finding more fascinations in movies that portray the darker side of life. Gangs of New York definitely lives up to its violent billing and the stellar cast of Day-Lewis, DiCaprio, Diaz, Neeson et al, keep the action and drama going at some pace.
 
@@ -56,18 +58,18 @@ There are so many amazing Victorian novels that have been made into movies. I’
 
 ## Related Posts
 
-- [riche le stylo smoky eye shadow always pearly pink](https://movies.allwomenstalk.com/judi-dench-movies-in-which-she-excels/)
-- [messages in disney movies](https://movies.allwomenstalk.com/disney-movies-that-taught-us-terrible-lessons/)
-- [movie about fake town](https://movies.allwomenstalk.com/coolest-fictional-cities-in-the-movies/)
-- [movies on science](https://movies.allwomenstalk.com/amazing-movies-about-science/)
-- [similar movies released same time](https://movies.allwomenstalk.com/pairs-of-similar-movies-released-at-the-same-time/)
 - [books based off movies](https://movies.allwomenstalk.com/movies-that-are-based-on-books/)
-- [movies that start at the end](https://movies.allwomenstalk.com/movies-that-start-with-the-ending/)
-- [french revolution movie](https://movies.allwomenstalk.com/thought-provoking-movies-about-revolutionary-france/)
 - [movie with dustin hoffman](https://movies.allwomenstalk.com/dustin-hoffman-movies-that-show-his-greatness/)
 - [timeless on netflix](https://movies.allwomenstalk.com/timeless-films-to-add-to-your-netflix-playlist/)
-- [8 Classic British Movies ...](https://movies.allwomenstalk.com/classic-british-movies/)
-- [7 Scintillating Civil War Movies ...](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
+- [messages in disney movies](https://movies.allwomenstalk.com/disney-movies-that-taught-us-terrible-lessons/)
+- [riche le stylo smoky eye shadow always pearly pink](https://movies.allwomenstalk.com/judi-dench-movies-in-which-she-excels/)
+- [french revolution movie](https://movies.allwomenstalk.com/thought-provoking-movies-about-revolutionary-france/)
+- [movies that start at the end](https://movies.allwomenstalk.com/movies-that-start-with-the-ending/)
+- [movies on science](https://movies.allwomenstalk.com/amazing-movies-about-science/)
+- [movie about fake town](https://movies.allwomenstalk.com/coolest-fictional-cities-in-the-movies/)
+- [similar movies released same time](https://movies.allwomenstalk.com/pairs-of-similar-movies-released-at-the-same-time/)
+- [8 Classic British Movies](https://movies.allwomenstalk.com/classic-british-movies/)
+- [7 Scintillating Civil War Movies](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Marvelous Movies Based on Top-Notch Plays ..."
-description: "Who's Afraid of Virginia Woolf?; William Shakespeare's Romeo + Juliet; Hamlet; A Streetcar Named Desire; Doubt"
+title: "7 Marvelous Movies Based on Top-Notch Plays"
+description: "I love movies based on plays – most of the time. Some of them really fall flat."
 url: "https://movies.allwomenstalk.com/marvelous-movies-based-on-top-notch-plays/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Marvelous Movies Based on Top\-Notch Plays ...
+# 7 Marvelous Movies Based on Top\-Notch Plays
 
 I love movies based on plays – most of the time. Some of them really fall flat. I mean, there are certain films based on plays are just awful. The good ones, however, are really good. They expand on an already rich plot line and you get more visualization. Often the actors in plays are arguably better because they don't depend on decadent sets and effects, but sometimes the addition of excellent scenery adds to the experience. So keep reading, see if my favorite movies based on plays match yours, and share your own!
 
@@ -36,13 +36,17 @@ I love this play. I even love simply reading the play. Tennessee Williams – wh
 
 ## 5. Doubt
 
-_itunes.apple.com_
+_
+
+itunes.apple.com_
 
 I think this has to do with my love for Meryl Streep and Philip Seymour Hoffman, to say nothing of the gorgeous Viola Davis. I found the play captivating, but the starkness of the film moved me – I can't say more, but definitely in a different way. I think the subject matter deserved a more in-depth look, and it received that on the big screen.
 
 ## 6. Glengarry Glen Ross
 
-_itunes.apple.com_
+_
+
+itunes.apple.com_
 
 I think the success of this movie is based partly on the fact that David Mamet stayed on board with the screenplay as well. The stellar cast, composed of such amazing actors as Al Pacino, Kevin Spacey, Jack Lemmon, and Alec Baldwin, certainly helped. These men are true actors and were all able to carry the mood of the play onto the screen and make it look real, which was of course Mamet's aim in the first place. This is also a case where parts of the movie surpass the original play – I'm talking about that famous Baldwin scene, of course.
 
@@ -56,18 +60,18 @@ The stories are fantastic on the stage or on the screen, but as movies, they're 
 
 ## Related Posts
 
-- [9 Stellar Comedies That Make You Laugh ...](https://movies.allwomenstalk.com/stellar-comedies-that-make-you-laugh/)
+- [9 Stellar Comedies That Make You Laugh](https://movies.allwomenstalk.com/stellar-comedies-that-make-you-laugh/)
 - [paris le smoky hollywood](https://love.allwomenstalk.com/things-hollywood-teaches-about-love/)
-- [8 Great Martin Scorsese Movies to Watch ...](https://bilbr.com/great-martin-scorsese-movies-to-watch/)
-- [8 Mouth-Watering Foodie Films ...](https://movies.allwomenstalk.com/mouth-watering-foodie-films/)
-- [8 Excellent Movie Remakes ...](https://movies.allwomenstalk.com/excellent-movie-remakes/)
+- [8 Great Martin Scorsese Movies to Watch](https://bilbr.com/great-martin-scorsese-movies-to-watch/)
+- [10 Monstrous Movie Moms](https://bilbr.com/monstrous-movie-moms/)
+- [10 Movies That Will Inspire You to Travel](https://bilbr.com/movies-that-will-inspire-you-to-travel/)
+- [8 Excellent Movie Remakes](https://movies.allwomenstalk.com/excellent-movie-remakes/)
+- [8 Mouth-Watering Foodie Films](https://movies.allwomenstalk.com/mouth-watering-foodie-films/)
+- [8 Products from the Movies That Became Reality](https://movies.allwomenstalk.com/products-from-the-movies-that-became-reality/)
+- [10 Great Steven Spielberg Movies Everyone Should Watch](https://bilbr.com/great-steven-spielberg-movies-to-watch/)
 - [classic action movies](https://movies.allwomenstalk.com/classic-action-movies/)
-- [10 Monstrous Movie Moms ...](https://bilbr.com/monstrous-movie-moms/)
-- [10 Movies That Will Inspire You to Travel ...](https://bilbr.com/movies-that-will-inspire-you-to-travel/)
-- [10 Great Steven Spielberg Movies Everyone Should W...](https://bilbr.com/great-steven-spielberg-movies-to-watch/)
-- [8 Products from the Movies That Became Reality ...](https://movies.allwomenstalk.com/products-from-the-movies-that-became-reality/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
-- [7 Awesome Animal-Based Movies ...](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [7 Awesome Animal-Based Movies](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
 
 ## Site Information
 

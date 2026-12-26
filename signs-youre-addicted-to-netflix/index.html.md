@@ -1,12 +1,12 @@
 ---
-title: "8 Signs You're Addicted to Netflix ..."
-description: "Watching Netflix is More Desirable than Spending Time with Your Own …; You Prefer Binge-watching for a Day than Meeting with Actual Friends"
+title: "8 Signs You're Addicted to Netflix"
+description: "When you look in the mirror do you see square eyes looking back at you? Are you overly attracted to advertising in red and white?"
 url: "https://movies.allwomenstalk.com/signs-youre-addicted-to-netflix/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-03-30"
 ---
 
-# 8 Signs You're Addicted to Netflix ...
+# 8 Signs You're Addicted to Netflix
 
 When you look in the mirror do you see square eyes looking back at you? Are you overly attracted to advertising in red and white? Is your favorite literature the TV listings? Do you spend more hours watching Netflix than sleeping? Girl you have a problem. You are a Netflix addict! Not convinced? Read on…
 
@@ -71,17 +71,17 @@ Be truthful now!
 ## Related Posts
 
 - [signs you are a girly girl](https://inspiration.allwomenstalk.com/signs-that-youre-far-from-a-girly-girl/)
-- [is it time for a new phone](https://lifestyle.allwomenstalk.com/telling-signs-its-time-to-get-a-new-phone/)
+- [signs you should not accept job offer](https://money.allwomenstalk.com/signs-you-shouldnt-actually-accept-a-job-offer/)
+- [should i drop a course](https://teen.allwomenstalk.com/signs-you-should-drop-that-class-asap/)
+- [lobster romantic meaning](https://love.allwomenstalk.com/this-is-how-you-know-youve-found-your-lobster/)
+- [crystal clear signs](https://funny.allwomenstalk.com/crystal-clear-signs-that-youre-an-old-millennial/)
 - [signs you're a rebel](https://lifestyle.allwomenstalk.com/clear-cut-signs-youre-a-risk-taking-rebel/)
 - [when its time to move](https://love.allwomenstalk.com/signs-its-time-to-move-out/)
 - [sign for trouble](https://love.allwomenstalk.com/stop-running-at-the-first-sign-of-trouble/)
 - [signs im bisexual](https://love.allwomenstalk.com/signs-you-are-bisexual-for-girls-who-keep-getting-girl-crushes/)
-- [signs you should not accept job offer](https://money.allwomenstalk.com/signs-you-shouldnt-actually-accept-a-job-offer/)
-- [lobster romantic meaning](https://love.allwomenstalk.com/this-is-how-you-know-youve-found-your-lobster/)
-- [should i drop a course](https://teen.allwomenstalk.com/signs-you-should-drop-that-class-asap/)
-- [crystal clear signs](https://funny.allwomenstalk.com/crystal-clear-signs-that-youre-an-old-millennial/)
-- [10 Signs That You Need a Vacation ...](https://travel.allwomenstalk.com/10-signs-that-you-need-a-vacation/)
-- [8 Signs You're Addicted to Facebook ...](https://allwomenstalk.com/8-signs-youre-addicted-to-facebook/)
+- [is it time for a new phone](https://lifestyle.allwomenstalk.com/telling-signs-its-time-to-get-a-new-phone/)
+- [10 Signs That You Need a Vacation](https://travel.allwomenstalk.com/10-signs-that-you-need-a-vacation/)
+- [8 Signs You're Addicted to Facebook](https://allwomenstalk.com/8-signs-youre-addicted-to-facebook/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 TV Shows Made from Movies ..."
-description: "Napoleon Dynamite; The Firm; Ferris Bueller; 10 Things I Hate about You; Clueless"
+title: "7 TV Shows Made from Movies"
+description: "I don’t know that it’s ever a good idea to air TV shows made from movies."
 url: "https://movies.allwomenstalk.com/tv-shows-made-from-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 TV Shows Made from Movies ...
+# 7 TV Shows Made from Movies
 
 I don’t know that it’s ever a good idea to air TV shows made from movies. It doesn’t matter how successful a movie is, it usually doesn’t transfer well to TV. This doesn’t mean that the TV show will always be a flop because there have been a few exceptions to the rule. Here are seven TV shows made from movies, even though most of them weren’t the best idea.
 
@@ -42,18 +42,18 @@ I bet there are a lot of people who didn’t even know that these shows were eve
 
 ## Related Posts
 
-- [8 Most Anticipated Movies of 2013 ...](https://movies.allwomenstalk.com/most-anticipated-movies-of/)
-- [real paranormal movies](https://paranormal.allwomenstalk.com/paranormal-movies-based-on-true-stories/)
-- [7 TV Shows That Would Make Great Movies ...](https://movies.allwomenstalk.com/tv-shows-that-would-make-great-movies/)
-- [7 of My All-Time Favorite Movies ...](https://movies.allwomenstalk.com/of-my-all-time-favorite-movies/)
-- [9 Best Movies about Dancing ...](https://movies.allwomenstalk.com/best-movies-about-dancing/)
-- [8 Acclaimed Foreign Films to Watch ...](https://7fun.net/acclaimed-foreign-films-to-watch/)
-- [7 Romantic Comedies to Look Forward to in 2013 ...](https://7fun.net/romantic-comedies-to-look-forward-to-in/)
-- [10 Must See Animated Movies ...](https://bilbr.com/must-see-animated-movies/)
+- [7 of My All-Time Favorite Movies](https://movies.allwomenstalk.com/of-my-all-time-favorite-movies/)
+- [9 Best Movies about Dancing](https://movies.allwomenstalk.com/best-movies-about-dancing/)
+- [10 Shows That Should Be Made into Movies](https://movies.allwomenstalk.com/shows-that-should-be-made-into-movies/)
 - [movies inspired by video games](https://movies.allwomenstalk.com/movies-inspired-by-video-games/)
-- [10 Shows That Should Be Made into Movies ...](https://movies.allwomenstalk.com/shows-that-should-be-made-into-movies/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
-- [7 Books That Should Be Movies ...](https://movies.allwomenstalk.com/books-that-should-be-movies/)
+- [8 Acclaimed Foreign Films to Watch](https://7fun.net/acclaimed-foreign-films-to-watch/)
+- [7 TV Shows That Would Make Great Movies](https://movies.allwomenstalk.com/tv-shows-that-would-make-great-movies/)
+- [real paranormal movies](https://paranormal.allwomenstalk.com/paranormal-movies-based-on-true-stories/)
+- [8 Most Anticipated Movies of 2013](https://movies.allwomenstalk.com/most-anticipated-movies-of/)
+- [7 Romantic Comedies to Look Forward to in 2013](https://7fun.net/romantic-comedies-to-look-forward-to-in/)
+- [10 Must See Animated Movies](https://bilbr.com/must-see-animated-movies/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [7 Books That Should Be Movies](https://movies.allwomenstalk.com/books-that-should-be-movies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "the Movies That Will Get You into the Holiday Spirit ..."
-description: "Miracle on 34th Street; The Muppet Christmas Carol; It’s a Wonderful Life; Home Alone; Holiday Inn"
+title: "the Movies That Will Get You into the Holiday Spirit"
+description: "The Holidays just aren’t the Holidays without the TV channels being filled with Christmas movies."
 url: "https://movies.allwomenstalk.com/the-movies-that-will-get-you-into-the-holiday-spirit/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# the Movies That Will Get You into the Holiday Spirit ...
+# the Movies That Will Get You into the Holiday Spirit
 
 The Holidays just aren’t the Holidays without the TV channels being filled with Christmas movies. Movies to make you laugh, movies to make you cry and all filled with the sentiments, sights and sounds of the holiday season. Let’s rekindle some Christmas movie memories or add to your menu to make new ones.
 
@@ -36,9 +36,10 @@ Buy at: [itunes.apple.com](http://redirect.viglink.com/?key=a7330d1bba7bc7d258ec
 
 ## 5. Holiday Inn
 
+_
 This classic 40’s film introduced Bing Crosby’s version of White Christmas to us all, and for that alone it deserves to be high up on this list!
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 6. A Christmas Story
 
@@ -138,9 +139,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/gremlins/id60128410
 
 ## 22. Bad Santa
 
+_
 Probably best to put the kids to sleep before you watch this one. Sure, it’s a Christmas movie, but it’s definitely more naughty than the rest!
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 23. Christmas in Connecticut
 
@@ -314,18 +316,18 @@ Which movie makes Christmas for you?
 
 ## Related Posts
 
-- [new period pieces on netflix](https://movies.allwomenstalk.com/history-buffs-need-to-see-these-netflix-period-pieces/)
-- [movie pinned](https://movies.allwomenstalk.com/youll-never-guess-the-most-pinned-movies-on-pinterest/)
-- [Movies You and Your BFF Need to Watch This Weekend...](https://7fun.net/movies-to-watch-with-your-bffs-this-weekend/)
-- [valentines movies for singles](https://love.allwomenstalk.com/movies-for-singles-to-watch-on-valentines-day/)
-- [Movies Based on True Stories Hitting Theaters in 2...](https://movies.allwomenstalk.com/movies-based-on-true-stories-hitting-theatres-in/)
-- [loreal paris eyeshadow mega blinged and](https://food.allwomenstalk.com/the-best-wines-to-go-with-your-favorite-netflix-shows/)
-- [35 Movie Sequels to Be Excited about in 2016 ...](https://bilbr.com/movie-sequels-to-be-excited-about-in/)
-- [Hilarious Explanations of Your Favorite Films ...](https://movies.allwomenstalk.com/hilarious-explanations-of-your-favorite-films/)
-- [The 25 2016 Movies That You Should Be Excited to S...](https://bilbr.com/the-movies-that-you-should-be-excited-to-see/)
 - [best comedy holiday movies](https://movies.allwomenstalk.com/funniest-holiday-movies-for-christmas-chuckles/)
-- [8 Touching Holiday Movies You Can't Miss ...](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
-- [10 Fun Christmas Movies You Have to Watch This Hol...](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
+- [The 25 2016 Movies That You Should Be Excited to See](https://bilbr.com/the-movies-that-you-should-be-excited-to-see/)
+- [35 Movie Sequels to Be Excited about in 2016](https://bilbr.com/movie-sequels-to-be-excited-about-in/)
+- [loreal paris eyeshadow mega blinged and](https://food.allwomenstalk.com/the-best-wines-to-go-with-your-favorite-netflix-shows/)
+- [valentines movies for singles](https://love.allwomenstalk.com/movies-for-singles-to-watch-on-valentines-day/)
+- [movie pinned](https://movies.allwomenstalk.com/youll-never-guess-the-most-pinned-movies-on-pinterest/)
+- [new period pieces on netflix](https://movies.allwomenstalk.com/history-buffs-need-to-see-these-netflix-period-pieces/)
+- [Hilarious Explanations of Your Favorite Films](https://movies.allwomenstalk.com/hilarious-explanations-of-your-favorite-films/)
+- [Movies Based on True Stories Hitting Theaters in 2017](https://movies.allwomenstalk.com/movies-based-on-true-stories-hitting-theatres-in/)
+- [Movies You and Your BFF Need to Watch This Weekend](https://7fun.net/movies-to-watch-with-your-bffs-this-weekend/)
+- [8 Touching Holiday Movies You Can't Miss](https://movies.allwomenstalk.com/touching-holiday-movies-you-cant-miss/)
+- [10 Fun Christmas Movies You Have to Watch This Holiday Season](https://lifestyle.allwomenstalk.com/fun-christmas-movies-you-have-to-watch-this-holiday-season/)
 
 ## Site Information
 

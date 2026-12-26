@@ -1,12 +1,12 @@
 ---
-title: "7 Hottest on-Screen Heroes of All Times ..."
-description: "Batman; Xander Cage; Blade; Spartacus; James Bond"
+title: "7 Hottest on-Screen Heroes of All Times"
+description: "Every hero is brave, tough, selfless, some of them even get to be funny and fire out a few interesting catchy phrases but rare ones make it to the list…"
 url: "https://movies.allwomenstalk.com/7-hottest-on-screen-heroes-of-all-times/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-04-19"
 ---
 
-# 7 Hottest on\-Screen Heroes of All Times ...
+# 7 Hottest on\-Screen Heroes of All Times
 
 Every hero is brave, tough, selfless, some of them even get to be funny and fire out a few interesting catchy phrases but rare ones make it to the list of the hottest on-screen heroes of all times. Especially if I’m the one making it. LOL! Now, being a good hero takes more than just running around with guns blazing and stuff, taking out an entire army barehanded, whipping the girl out of your back pocket, smooching a bit and then riding into the sunset – that’s why you’ll never see Rambo on this list or on any other ones I might decide to make. You will however see 7 very popular names, names I consider worthy of mentioning in the context of hottest on-screen heroes of all times. And here they are:
 
@@ -56,18 +56,18 @@ So, tell me – do you have your list of the hottest on-screen heroes of all tim
 
 ## Related Posts
 
-- [overated actors](https://movies.allwomenstalk.com/7-actors-who-are-overrated/)
-- [hot supermodels](https://celebs.allwomenstalk.com/25-hottest-supermodels/)
-- [why are hollywood actors on strike](https://celebs.allwomenstalk.com/25-most-messed-up-celebrities/)
 - [you are mine actors](https://movies.allwomenstalk.com/7-iconic-movies-roles-that-were-almost-played-by-other-actors/)
-- [are celebrities overpaid](https://celebs.allwomenstalk.com/the-most-overpaid-actors-in-hollywood/)
-- [roast of david hasselhoff](https://celebs.allwomenstalk.com/david-hasselhoff-roast/)
-- [best looking moms](https://celebs.allwomenstalk.com/25-hottest-celebrity-moms/)
-- [humphrey bogart mustache](https://movies.allwomenstalk.com/the-top-leading-men-of-all-time/)
+- [overated actors](https://movies.allwomenstalk.com/7-actors-who-are-overrated/)
 - [list of actors playing james bond](https://movies.allwomenstalk.com/7-best-james-bond-actors/)
 - [british movie star](https://movies.allwomenstalk.com/amazing-british-movie-stars/)
-- [7 Top Action Heros ...](https://movies.allwomenstalk.com/7-top-action-heros/)
-- [9 Most Iconic Super Heroes ...](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
+- [humphrey bogart mustache](https://movies.allwomenstalk.com/the-top-leading-men-of-all-time/)
+- [roast of david hasselhoff](https://celebs.allwomenstalk.com/david-hasselhoff-roast/)
+- [are celebrities overpaid](https://celebs.allwomenstalk.com/the-most-overpaid-actors-in-hollywood/)
+- [best looking moms](https://celebs.allwomenstalk.com/25-hottest-celebrity-moms/)
+- [why are hollywood actors on strike](https://celebs.allwomenstalk.com/25-most-messed-up-celebrities/)
+- [hot supermodels](https://celebs.allwomenstalk.com/25-hottest-supermodels/)
+- [7 Top Action Heros](https://movies.allwomenstalk.com/7-top-action-heros/)
+- [9 Most Iconic Super Heroes](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
 
 ## Site Information
 

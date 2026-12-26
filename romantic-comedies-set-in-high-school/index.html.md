@@ -1,12 +1,12 @@
 ---
-title: "High School Romcoms for Girls Who Feel Nostalgic ..."
-description: "Grease (1978); Clueless (1995); 10 Things I Hate about You (1999); Mean Girls (2004); Pretty in Pink (1986)"
+title: "High School Romcoms for Girls Who Feel Nostalgic"
+description: "). But isn’t there just something a little more special when a romantic comedy is set in high school?"
 url: "https://movies.allwomenstalk.com/romantic-comedies-set-in-high-school/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# High School Romcoms for Girls Who Feel Nostalgic ...
+# High School Romcoms for Girls Who Feel Nostalgic
 
 We love rom coms (is it our hormones or something?). But isn’t there just something a little more special when a romantic comedy is set in high school? Maybe it takes us back to those awkward years when we still thought love was a fairytale, before we became jaded by real life love and its rollercoaster ride. Let’s be reminded of those magical times.
 
@@ -37,8 +37,9 @@ Buy at [itunes.apple.com](https://itunes.apple.com/us/movie/pretty-in-pink/id285
 
 ## 6. Heathers (1988)
 
+_
 There is no doubt that Heathers is a romantic comedy, but what is slightly different is the fact that it is so dark, giving a completely different take on the high school genre. Winona Ryder and Christian Slater as two young students who fall hard for each other, the only problem being that Slater’s character J.D. is a psychopath! Full of laughs but still sinister in places, Heathers is another '80s classic.
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 7. Easy a (2010)
 
@@ -49,18 +50,18 @@ What would you add to the list?
 
 ## Related Posts
 
-- [must watch comedy movies on netflix](https://movies.allwomenstalk.com/of-the-best-comedy-movies-on-netflix/)
 - [movie steampunk](https://movies.allwomenstalk.com/killer-steampunk-movies-anyone-can-love/)
-- [funny girls night movies](https://movies.allwomenstalk.com/funniest-comedies-for-a-girls-night-in/)
-- [wes and willy](https://movies.allwomenstalk.com/wes-anderson-movies-that-are-out-of-this-world/)
 - [sports and romance movies](https://movies.allwomenstalk.com/sports-movies-that-are-full-of-romance/)
-- [ww8.123movies](https://movies.allwomenstalk.com/websites-thatll-help-you-decide-what-to-watch-on-netflix/)
-- [thé imitation game](https://movies.allwomenstalk.com/these-movies-are-the-biggest-tearjerkers-youll-ever-see/)
 - [movies with beach in the title](https://movies.allwomenstalk.com/movies-that-will-make-you-yearn-for-the-beach/)
+- [wes and willy](https://movies.allwomenstalk.com/wes-anderson-movies-that-are-out-of-this-world/)
+- [ww8.123movies](https://movies.allwomenstalk.com/websites-thatll-help-you-decide-what-to-watch-on-netflix/)
 - [7 movie characters](https://movies.allwomenstalk.com/wicked-movie-characters-you-cant-help-but-root-for/)
 - [jaw dropping movie](https://movies.allwomenstalk.com/movies-with-twists-thatll-make-your-jaw-drop/)
-- [Fun Flicks for Your Next Girls' Night in ...](https://movies.allwomenstalk.com/awesome-movies-for-a-girls-night-in/)
-- [Every Woman Needs to Watch These Iconic Chick Flic...](https://movies.allwomenstalk.com/every-woman-needs-to-watch-these-iconic-chick-flicks-from-the-80s/)
+- [thé imitation game](https://movies.allwomenstalk.com/these-movies-are-the-biggest-tearjerkers-youll-ever-see/)
+- [must watch comedy movies on netflix](https://movies.allwomenstalk.com/of-the-best-comedy-movies-on-netflix/)
+- [funny girls night movies](https://movies.allwomenstalk.com/funniest-comedies-for-a-girls-night-in/)
+- [Fun Flicks for Your Next Girls' Night in](https://movies.allwomenstalk.com/awesome-movies-for-a-girls-night-in/)
+- [Every Woman Needs to Watch These Iconic Chick Flicks from the 80s](https://movies.allwomenstalk.com/every-woman-needs-to-watch-these-iconic-chick-flicks-from-the-80s/)
 
 ## Site Information
 

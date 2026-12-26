@@ -3,7 +3,7 @@ title: "35 Best Comedy Movies of All Time"
 description: "The best comedy movies of all time, from Some Like It Hot and Airplane! to Bridesmaids and Barbie, with the year of each film."
 url: "https://movies.allwomenstalk.com/best-comedies-of-the-last-decade/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-02-23"
 ---
 
 # 35 Best Comedy Movies of All Time
@@ -398,18 +398,18 @@ Start with Airplane! or The Princess Bride. Both are easy to love even if you do
 
 ## Related Posts
 
-- [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
-- [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
-- [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
+- [shows family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
+- [7 Tearjerk Moments in Disney Movies](https://movies.allwomenstalk.com/tearjerk-moments-in-disney-movies/)
+- [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
 - [great movies 2013](https://movies.allwomenstalk.com/must-see-movies-of/)
-- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
+- [pochohantas](https://movies.allwomenstalk.com/worst-disney-sequels/)
+- [best young adult tv series](https://movies.allwomenstalk.com/amazing-young-adult-tv-dramas/)
 - [movies like she said](https://movies.allwomenstalk.com/movies-that-teach-us-about-love/)
 - [must watch musicals](https://movies.allwomenstalk.com/must-see-musicals/)
-- [senior romance](https://movies.allwomenstalk.com/romantic-movies-about-older-people-in-love/)
-- [7 Tearjerk Moments in Disney Movies ...](https://movies.allwomenstalk.com/tearjerk-moments-in-disney-movies/)
-- [shows family](https://movies.allwomenstalk.com/shows-to-watch-with-your-family/)
-- [8 Classic Romantic Comedies ...](https://movies.allwomenstalk.com/classic-romantic-comedies/)
-- [Top 8 Romantic Comedies of 2012 ...](https://movies.allwomenstalk.com/top-romantic-comedies-of-2012/)
+- [80s movies you need to watch](https://movies.allwomenstalk.com/80s-movies-everyone-should-see/)
+- [rainy days movie](https://movies.allwomenstalk.com/movies-for-a-rainy-day/)
+- [8 Classic Romantic Comedies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
+- [Top 8 Romantic Comedies of 2012](https://movies.allwomenstalk.com/top-romantic-comedies-of-2012/)
 
 ## Site Information
 

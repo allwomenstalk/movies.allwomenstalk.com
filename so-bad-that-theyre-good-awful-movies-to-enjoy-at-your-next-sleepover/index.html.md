@@ -1,12 +1,12 @@
 ---
-title: "So Bad That They're Good! 7 Awful Movies to Enjoy at Your Next Sleepover ..."
-description: "Showgirls; Chupacabra Vs the Alamo; Face/off; Burlesque; Wild Wild West"
+title: "So Bad That They're Good! 7 Awful Movies to Enjoy at Your Next Sleepover"
+description: "If you don't love a so-bad-it's-good movie, then there must be something wrong with your sense of humor!"
 url: "https://movies.allwomenstalk.com/so-bad-that-theyre-good-awful-movies-to-enjoy-at-your-next-sleepover/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# So Bad That They're Good! 7 Awful Movies to Enjoy at Your Next Sleepover ...
+# So Bad That They're Good! 7 Awful Movies to Enjoy at Your Next Sleepover
 
 If you don't love a so-bad-it's-good movie, then there must be something wrong with your sense of humor! And the best way to watch this kind of movie is with your friends. It's all the more enjoyable to watch them in company, as you all laugh hysterically and comment on the movie. So here are some guilty pleasures to enjoy at your next sleepover …
 
@@ -42,18 +42,18 @@ There's definitely a place for movies that are simply entertaining, rather than 
 
 ## Related Posts
 
-- [virgin girls movie](https://movies.allwomenstalk.com/movies-about-losing-your-virginity-virgins-probably-shouldnt-watch/)
-- [best pixar shorts](https://movies.allwomenstalk.com/the-most-adorable-pixar-shorts-ever-created/)
-- [quincy brown movies and tv shows](https://movies.allwomenstalk.com/the-hottest-movies-and-men-hitting-the-big-screen-this-summer/)
-- [movie with siblings](https://movies.allwomenstalk.com/watch-these-movies-about-sisters-with-your-siblings/)
-- [jim carrey martial arts](https://movies.allwomenstalk.com/kick-ass-martial-arts-movies/)
-- [breakup blues film](https://movies.allwomenstalk.com/best-movies-to-beat-the-breakup-blues/)
-- [acapella movies like pitch perfect](https://movies.allwomenstalk.com/love-pitch-perfect-youll-love-these-movies-too/)
-- [netnaija romance movies](https://movies.allwomenstalk.com/movies-thatll-encourage-a-make-out-session/)
 - [last line of gone with the wind movie](https://movies.allwomenstalk.com/the-end-best-last-lines-in-the-movies/)
+- [jim carrey martial arts](https://movies.allwomenstalk.com/kick-ass-martial-arts-movies/)
+- [quincy brown movies and tv shows](https://movies.allwomenstalk.com/the-hottest-movies-and-men-hitting-the-big-screen-this-summer/)
+- [virgin girls movie](https://movies.allwomenstalk.com/movies-about-losing-your-virginity-virgins-probably-shouldnt-watch/)
+- [breakup blues film](https://movies.allwomenstalk.com/best-movies-to-beat-the-breakup-blues/)
+- [movie with siblings](https://movies.allwomenstalk.com/watch-these-movies-about-sisters-with-your-siblings/)
+- [best pixar shorts](https://movies.allwomenstalk.com/the-most-adorable-pixar-shorts-ever-created/)
+- [acapella movies like pitch perfect](https://movies.allwomenstalk.com/love-pitch-perfect-youll-love-these-movies-too/)
 - [movies about a chef](https://movies.allwomenstalk.com/films-guaranteed-to-make-you-super-hungry/)
-- [7 Best Movies for a Girls' Night in ...](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
-- [Ten Worst Horror Movies of All Times ...](https://movies.allwomenstalk.com/ten-worst-horror-movies-of-all-times/)
+- [netnaija romance movies](https://movies.allwomenstalk.com/movies-thatll-encourage-a-make-out-session/)
+- [7 Best Movies for a Girls' Night in](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
+- [Ten Worst Horror Movies of All Times](https://movies.allwomenstalk.com/ten-worst-horror-movies-of-all-times/)
 
 ## Site Information
 

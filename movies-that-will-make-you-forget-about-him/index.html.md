@@ -1,12 +1,12 @@
 ---
-title: "7 Movies That Will Make You Forget about Him ..."
-description: "Brave; Legally Blonde; The Hunger Games; The Heat; (500) Days of Summer"
+title: "7 Movies That Will Make You Forget about Him"
+description: "When a boy gets you down, all you need to do is watch one of these movies that will make you forget about him. Why dwell on something that makes you cry?"
 url: "https://movies.allwomenstalk.com/movies-that-will-make-you-forget-about-him/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Movies That Will Make You Forget about Him ...
+# 7 Movies That Will Make You Forget about Him
 
 When a boy gets you down, all you need to do is watch one of these movies that will make you forget about him. Why dwell on something that makes you cry? If thinking about him upsets you, push him out of your mind. If you're having trouble distracting yourself, turn on one of these movies that will make you forget about him.
 
@@ -42,18 +42,18 @@ Never let a man ruin your day. If you're ever upset, happiness is just a televis
 
 ## Related Posts
 
-- [sandra bullock and roselyn sanchez](https://movies.allwomenstalk.com/movies-with-sandra-bullock-you-have-to-see/)
-- [best bingeworthy shows on netflix](https://movies.allwomenstalk.com/binge-worthy-series-on-netflix-thatll-get-you-hooked/)
 - [comedy old movies](https://movies.allwomenstalk.com/classic-comedies-to-crack-you-up/)
-- [twisted mind movies](https://movies.allwomenstalk.com/movies-with-twisted-plots-that-will-blow-your-mind/)
-- [is moon embracing the sun worth watching](https://movies.allwomenstalk.com/popular-korean-dramas-youll-have-a-blast-watching/)
 - [teenage girls movie](https://movies.allwomenstalk.com/movies-all-teenage-girls-should-watch/)
-- [best disney channel romance movies](https://movies.allwomenstalk.com/disney-channel-original-movies-you-probably-forgot-about/)
-- [what movie will make you cry](https://movies.allwomenstalk.com/movies-thatll-make-you-cry-every-single-time/)
 - [all women actors](https://movies.allwomenstalk.com/awesome-movies-with-an-all-female-cast/)
+- [best disney channel romance movies](https://movies.allwomenstalk.com/disney-channel-original-movies-you-probably-forgot-about/)
+- [sandra bullock and roselyn sanchez](https://movies.allwomenstalk.com/movies-with-sandra-bullock-you-have-to-see/)
+- [twisted mind movies](https://movies.allwomenstalk.com/movies-with-twisted-plots-that-will-blow-your-mind/)
+- [best bingeworthy shows on netflix](https://movies.allwomenstalk.com/binge-worthy-series-on-netflix-thatll-get-you-hooked/)
+- [what movie will make you cry](https://movies.allwomenstalk.com/movies-thatll-make-you-cry-every-single-time/)
+- [is moon embracing the sun worth watching](https://movies.allwomenstalk.com/popular-korean-dramas-youll-have-a-blast-watching/)
 - [wish i could](https://movies.allwomenstalk.com/exciting-movies-you-wish-could-happen-in-real-life/)
-- [7 Upcoming Romantic Movies You Will Love ...](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
-- [7 New Romantic Movies You Have to Watch ...](https://allwomenstalk.com/7-new-romantic-movies-you-have-to-watch/)
+- [7 Upcoming Romantic Movies You Will Love](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
+- [7 New Romantic Movies You Have to Watch](https://allwomenstalk.com/7-new-romantic-movies-you-have-to-watch/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Thought-Provoking Lessons Learned from \"Sister Wives\" ..."
-description: "Happy Families Are All Alike; R-E-S-P-E-C-T; There's Good and Bad; It's a Personality Thing; Everybody Fights"
+title: "7 Thought-Provoking Lessons Learned from \"Sister Wives\""
+description: "I never thought I'd even be talking about any lessons learned from “Sister Wives,” but here I am all the same."
 url: "https://movies.allwomenstalk.com/thought-provoking-lessons-learned-from-sister-wives/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Thought\-Provoking Lessons Learned from "Sister Wives" ...
+# 7 Thought\-Provoking Lessons Learned from "Sister Wives"
 
 I never thought I'd even be talking about any lessons learned from “Sister Wives,” but here I am all the same. As one of the reality shows on TLC that still arguably teaches something, the show offers a look into the life of the Brown family, who practice polygamy. Let me start off by saying that I know polygamy is not a fundamental part of the Mormon religion, and that “LDS” and “polygamy” are not synonymous – something even the Brown family frequently states. That being said, there are still many lessons learned from “Sister Wives” that taught me a lot about their lifestyle, their choices, and their faith. Because polygamy is such a hot button topic with so many stereotypes, I think it's good to learn something largely positive.
 
@@ -42,18 +42,18 @@ Of course, “Sister Wives” is just a show, and many things are likely changed
 
 ## Related Posts
 
-- [life skills that can help you save money](https://lifestyle.allwomenstalk.com/valuable-skills-that-could-save-your-life-in-an-emergency/)
+- [uncomfortable situation at school](https://teen.allwomenstalk.com/awkward-high-school-situations-that-happened-to-most-of-us/)
 - [reminder to be happy](https://inspiration.allwomenstalk.com/powerful-reminders-of-what-matters-in-your-life/)
 - [twlight school](https://movies.allwomenstalk.com/lessons-from-twilight-we-should-all-learn/)
-- [bygones movie](https://movies.allwomenstalk.com/life-lessons-from-ally-mcbeal-you-simply-cant-ignore/)
-- [glennon doyle ted talk](https://health.allwomenstalk.com/ted-talks-about-mental-health-that-will-change-your-perspective/)
 - [it's okay to cry quotes](https://lifestyle.allwomenstalk.com/times-when-its-ok-to-cry/)
-- [uncomfortable situation at school](https://teen.allwomenstalk.com/awkward-high-school-situations-that-happened-to-most-of-us/)
+- [bygones movie](https://movies.allwomenstalk.com/life-lessons-from-ally-mcbeal-you-simply-cant-ignore/)
 - [things everybody does](https://funny.allwomenstalk.com/funny-things-everyone-does-when-theyre-alone/)
 - [beautiful in all aspects](https://inspiration.allwomenstalk.com/beautiful-aspects-about-you-that-make-you-unique/)
 - [things i take for granted](https://inspiration.allwomenstalk.com/things-to-never-take-for-granted/)
-- [8 Inspiring Things to Learn from Different Religio...](https://allwomenstalk.com/8-inspiring-things-to-learn-from-different-religions/)
-- [9 Life Lessons to Learn from Mad Men ...](https://movies.allwomenstalk.com/life-lessons-to-learn-from-mad-men/)
+- [life skills that can help you save money](https://lifestyle.allwomenstalk.com/valuable-skills-that-could-save-your-life-in-an-emergency/)
+- [glennon doyle ted talk](https://health.allwomenstalk.com/ted-talks-about-mental-health-that-will-change-your-perspective/)
+- [8 Inspiring Things to Learn from Different Religions](https://allwomenstalk.com/8-inspiring-things-to-learn-from-different-religions/)
+- [9 Life Lessons to Learn from Mad Men](https://movies.allwomenstalk.com/life-lessons-to-learn-from-mad-men/)
 
 ## Site Information
 

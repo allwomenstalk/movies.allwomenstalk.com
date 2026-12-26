@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Indie Movies ..."
-description: "Eternal Sunshine of the Spotless Mind; Requiem for a Dream; Juno; The Kids Are All Right; Wristcutters: a Love Story"
+title: "7 Awesome Indie Movies"
+description: "There are so many awesome indie movies out there that people don't even know about."
 url: "https://movies.allwomenstalk.com/7-awesome-indie-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Awesome Indie Movies ...
+# 7 Awesome Indie Movies
 
 There are so many awesome indie movies out there that people don't even know about. Even better, a lot of great movies are indie, and people don't even realize it! I've mentioned some of my favorites – The Royal Tenenbaums, Trainspotting, and so on – in tons of other posts, so this time, I'm going to discuss some different, but just as incredible, indie films. Feel free to chip in with your favorites as well!
 
@@ -63,18 +63,18 @@ You definitely don't need a huge budget to make a great movie. In fact, sometime
 
 ## Related Posts
 
-- [comfort movie to watch](https://movies.allwomenstalk.com/7-greatest-comfort-movies-ever/)
-- [untouchable comedies girlfriend](https://movies.allwomenstalk.com/comedies-to-watch-with-your-girlfriends/)
-- [7 Scintillating Civil War Movies ...](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
-- [movies that men like](https://movies.allwomenstalk.com/8-love-movies-guys-secretly-like/)
-- [relatable movie characters male](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
-- [7 Romantic Lines from Movies ...](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
-- [loreal le stylo smoky always pearly pink](https://movies.allwomenstalk.com/best-sports-movies-ever-made/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
 - [my all time favorite movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
-- [8 Funniest Movie Lines Ever ...](https://movies.allwomenstalk.com/funniest-movie-lines-ever/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Great Places to Watch Movies ...](https://movies.allwomenstalk.com/great-places-to-watch-movies/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [7 Scintillating Civil War Movies](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
+- [untouchable comedies girlfriend](https://movies.allwomenstalk.com/comedies-to-watch-with-your-girlfriends/)
+- [loreal le stylo smoky always pearly pink](https://movies.allwomenstalk.com/best-sports-movies-ever-made/)
+- [movies that men like](https://movies.allwomenstalk.com/8-love-movies-guys-secretly-like/)
+- [7 Romantic Lines from Movies](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
+- [comfort movie to watch](https://movies.allwomenstalk.com/7-greatest-comfort-movies-ever/)
+- [relatable movie characters male](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
+- [8 Funniest Movie Lines Ever](https://movies.allwomenstalk.com/funniest-movie-lines-ever/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Great Places to Watch Movies](https://movies.allwomenstalk.com/great-places-to-watch-movies/)
 
 ## Site Information
 

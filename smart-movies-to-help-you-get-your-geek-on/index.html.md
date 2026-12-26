@@ -1,12 +1,12 @@
 ---
-title: "9 Smart Movies to Help You Get Your Geek on ..."
-description: "Hackers; War Games; Star Wars; Untraceable; Eagle Eye"
+title: "9 Smart Movies to Help You Get Your Geek on"
+description: "It's a fun time when being nerdy is cool, which is why it's a great time to discuss the nine smart movies to help you get your geek on."
 url: "https://movies.allwomenstalk.com/smart-movies-to-help-you-get-your-geek-on/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 9 Smart Movies to Help You Get Your Geek on ...
+# 9 Smart Movies to Help You Get Your Geek on
 
 It's a fun time when being nerdy is cool, which is why it's a great time to discuss the nine smart movies to help you get your geek on. This collection of movies is among my personal favorites, and I hope you share the same love and admiration for them as I do. Let's have an evening of nerdy films and discover some smart movies to help you get your geek on.
 
@@ -59,18 +59,18 @@ If you're a nerdy girl like me, you have your pick of movies that really make yo
 
 ## Related Posts
 
-- [7 Foreign Movies to Add to Your Movie Collection ....](https://movies.allwomenstalk.com/foreign-movies-to-add-to-your-movie-collection/)
-- [7 Summer Blockbusters Worth Checking out This Year...](https://movies.allwomenstalk.com/summer-blockbusters-worth-checking-out-this-year/)
-- [7 Best Cop Buddy Movies and TV Shows ...](https://7fun.net/best-cop-buddy-movies-and-tv-shows/)
+- [7 Best Cop Buddy Movies and TV Shows](https://7fun.net/best-cop-buddy-movies-and-tv-shows/)
 - [movies based on shakespeare plots](https://movies.allwomenstalk.com/surprising-movies-based-on-shakespeares-plays/)
-- [7 Superhero Movies That Didn't do Well at the Box ...](https://movies.allwomenstalk.com/superhero-movies-that-didnt-do-well-at-the-box-office/)
-- [7 Movies That Are Now Ten Years Old - Can You Beli...](https://movies.allwomenstalk.com/movies-that-are-now-ten-years-old-can-you-believe-it/)
-- [7 Amazing K-Dramas You Must Watch ...](https://movies.allwomenstalk.com/amazing-k-dramas-you-must-watch/)
-- [7 Best Teen Dramas for Your Entertainment ...](https://teen.allwomenstalk.com/best-teen-dramas-for-your-entertainment/)
-- [7 Netflix Originals to Watch out for ...](https://movies.allwomenstalk.com/netflix-originals-to-watch-out-for/)
-- [7 Books Made into Movies That You'll Love ...](https://books.allwomenstalk.com/books-made-into-movies-that-youll-love/)
-- [9 Black and White Flicks You Should See ...](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
-- [9 Inspiring Underdog Movies You'll Love ...](https://movies.allwomenstalk.com/inspiring-underdog-movies-youll-love/)
+- [7 Best Teen Dramas for Your Entertainment](https://teen.allwomenstalk.com/best-teen-dramas-for-your-entertainment/)
+- [7 Foreign Movies to Add to Your Movie Collection](https://movies.allwomenstalk.com/foreign-movies-to-add-to-your-movie-collection/)
+- [7 Amazing K-Dramas You Must Watch](https://movies.allwomenstalk.com/amazing-k-dramas-you-must-watch/)
+- [7 Summer Blockbusters Worth Checking out This Year](https://movies.allwomenstalk.com/summer-blockbusters-worth-checking-out-this-year/)
+- [7 Books Made into Movies That You'll Love](https://books.allwomenstalk.com/books-made-into-movies-that-youll-love/)
+- [7 Netflix Originals to Watch out for](https://movies.allwomenstalk.com/netflix-originals-to-watch-out-for/)
+- [7 Movies That Are Now Ten Years Old - Can You Believe It?](https://movies.allwomenstalk.com/movies-that-are-now-ten-years-old-can-you-believe-it/)
+- [7 Superhero Movies That Didn't do Well at the Box Office](https://movies.allwomenstalk.com/superhero-movies-that-didnt-do-well-at-the-box-office/)
+- [9 Black and White Flicks You Should See](https://movies.allwomenstalk.com/black-and-white-flicks-you-should-see/)
+- [9 Inspiring Underdog Movies You'll Love](https://movies.allwomenstalk.com/inspiring-underdog-movies-youll-love/)
 
 ## Site Information
 

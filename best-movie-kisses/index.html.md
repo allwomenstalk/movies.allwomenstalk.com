@@ -1,12 +1,12 @@
 ---
-title: "7 Best Movie Kisses ..."
-description: "Jack and Kate (Titanic); Josie and Sam (Never Been Kissed); Lady and Tramp (Lady and the Tramp); Scarlett and Rhett (Gone with the Wind)"
+title: "7 Best Movie Kisses"
+description: "Actors smooch on the big screen all the time, but only some of those kisses actually end up being the best movie kisses of all time."
 url: "https://movies.allwomenstalk.com/best-movie-kisses/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 7 Best Movie Kisses ...
+# 7 Best Movie Kisses
 
 Actors smooch on the big screen all the time, but only some of those kisses actually end up being the best movie kisses of all time. You know what kisses I’m talking about now! The ones that make your eyes water despite the fact that you’re not too much of a cry baby, take your breath away and even inspire your dreams. Yup, some movie kisses are indeed spectacular and that’s why I’ve decided to make my own list of best movie kisses of all time.
 
@@ -65,18 +65,18 @@ Top Photo Source: [enchantedwindowphotography.com](https://goo.gl/51QvYZ)
 
 ## Related Posts
 
-- [7 Really Stupid Action Movies ...](https://movies.allwomenstalk.com/really-stupid-action-movies/)
+- [7 Really Stupid Action Movies](https://movies.allwomenstalk.com/really-stupid-action-movies/)
 - [great place to watch a movie](https://movies.allwomenstalk.com/great-places-to-watch-movies/)
-- [Top 10 Biggest Box Office Bombs of All Time ...](https://bilbr.com/top-biggest-box-office-bombs-of-all-time/)
 - [good tv shows to watcg](https://movies.allwomenstalk.com/best-british-tv-shows-to-watch/)
-- [Top 10 Biggest Box Office Hits of All Time ...](https://movies.allwomenstalk.com/top-biggest-box-office-hits-of-all-time/)
 - [documentaries like jesus camp](https://movies.allwomenstalk.com/to-impactful-and-insightful-documentaries/)
 - [inspirational family movie](https://movies.allwomenstalk.com/inspiring-family-films/)
-- [10 Ludicrous and Funny Horror Movies ...](https://7fun.net/ludicrous-and-funny-horror-movies/)
+- [10 Ludicrous and Funny Horror Movies](https://7fun.net/ludicrous-and-funny-horror-movies/)
 - [love movies 2012](https://movies.allwomenstalk.com/top-romantic-movies-of-2012/)
 - [best archeology movies](https://movies.allwomenstalk.com/age-defying-archaeological-movies-you-should-really-dig/)
-- [Top 9 Movie Kisses ...](https://7fun.net/my-top-9-movie-kisses/)
-- [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [Top 10 Biggest Box Office Hits of All Time](https://movies.allwomenstalk.com/top-biggest-box-office-hits-of-all-time/)
+- [Top 10 Biggest Box Office Bombs of All Time](https://bilbr.com/top-biggest-box-office-bombs-of-all-time/)
+- [Top 9 Movie Kisses](https://7fun.net/my-top-9-movie-kisses/)
+- [My 7 All-time Favorite Movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
 
 ## Site Information
 

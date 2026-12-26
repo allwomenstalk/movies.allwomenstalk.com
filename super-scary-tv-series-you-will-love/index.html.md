@@ -1,12 +1,12 @@
 ---
-title: "7 Super Scary TV Series You Will Love ..."
-description: "American Horror Story; American Gothic; Carnivale; Tales of the Unexpected; The Outer Limits"
+title: "7 Super Scary TV Series You Will Love"
+description: "Do you love a good scary TV series?"
 url: "https://movies.allwomenstalk.com/super-scary-tv-series-you-will-love/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Super Scary TV Series You Will Love ...
+# 7 Super Scary TV Series You Will Love
 
 Do you love a good scary TV series? Over the decades, television has produced some extraordinarily good scary series, and you don't have to wait for Halloween to watch them. Here are some scary TV series you may not have seen, but are sure to love …
 
@@ -42,18 +42,18 @@ Get yourself some box sets, turn down the lights, and settle down to watch these
 
 ## Related Posts
 
-- [7 Bizarre Phenomena We May Never Be Able to Explai...](https://lifestyle.allwomenstalk.com/bizarre-phenomena-we-may-never-be-able-to-explain/)
-- [7 Awesome 90's Television Shows We Wish Would Come...](https://movies.allwomenstalk.com/90s-television-shows-we-still-cant-get-over/)
 - [who plays the thumb buddies on henry danger](https://movies.allwomenstalk.com/tv-shows-to-binge-watch-while-theyre-on-hiatus/)
-- [Entertaining Tags to Watch  on YouTube ...](https://apps.allwomenstalk.com/most-exciting-tags-to-watch-on-youtube/)
-- [7 Television Relationships Everyone Wants to Emula...](https://movies.allwomenstalk.com/television-relationships-everyone-wants-to-emulate/)
-- [7 Hilarious Lesser-Known Television Shows Worth Gi...](https://movies.allwomenstalk.com/hilarious-lesser-known-television-shows-worth-giving-a-chance/)
-- [If I Stay Divides Audiences Big Time ...](https://movies.allwomenstalk.com/if-i-stay-divides-audiences-big-time/)
-- [7 TV Shows to Unwind to after a Long Day ...](https://7fun.net/tv-shows-to-unwind-to-after-a-long-day/)
-- [7 Great War Poets Whose Work We Should Celebrate T...](https://books.allwomenstalk.com/great-war-poets-whose-work-we-should-celebrate-this-year/)
-- [paris palette maximalist eyeshadow primped and pre...](https://movies.allwomenstalk.com/game-of-thrones-retro-gaming-edition/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
-- [7 Most Popular Television Shows ...](https://allwomenstalk.com/7-most-popular-television-shows/)
+- [7 Bizarre Phenomena We May Never Be Able to Explain](https://lifestyle.allwomenstalk.com/bizarre-phenomena-we-may-never-be-able-to-explain/)
+- [7 TV Shows to Unwind to after a Long Day](https://7fun.net/tv-shows-to-unwind-to-after-a-long-day/)
+- [7 Awesome 90's Television Shows We Wish Would Come Back Now](https://movies.allwomenstalk.com/90s-television-shows-we-still-cant-get-over/)
+- [7 Hilarious Lesser-Known Television Shows Worth Giving a Chance](https://movies.allwomenstalk.com/hilarious-lesser-known-television-shows-worth-giving-a-chance/)
+- [7 Television Relationships Everyone Wants to Emulate](https://movies.allwomenstalk.com/television-relationships-everyone-wants-to-emulate/)
+- [Entertaining Tags to Watch  on YouTube](https://apps.allwomenstalk.com/most-exciting-tags-to-watch-on-youtube/)
+- [If I Stay Divides Audiences Big Time](https://movies.allwomenstalk.com/if-i-stay-divides-audiences-big-time/)
+- [7 Great War Poets Whose Work We Should Celebrate This Year](https://books.allwomenstalk.com/great-war-poets-whose-work-we-should-celebrate-this-year/)
+- [paris palette maximalist eyeshadow primped and previous](https://movies.allwomenstalk.com/game-of-thrones-retro-gaming-edition/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [7 Most Popular Television Shows](https://allwomenstalk.com/7-most-popular-television-shows/)
 
 ## Site Information
 

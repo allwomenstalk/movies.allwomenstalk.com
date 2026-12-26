@@ -1,12 +1,12 @@
 ---
-title: "Movies That All Happen in One Day or Less ..."
-description: "Adventures in Babysitting; The Taking of Pelham One Two Three; Dredd; Rope; A Single Man"
+title: "Movies That All Happen in One Day or Less"
+description: "Movies can cram thousands of years or a few hours into the storyline. You can live a lifetime in a movie or you can just get a snapshot of time."
 url: "https://movies.allwomenstalk.com/movies-that-all-happen-in-one-day-or-less/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-06-25"
 ---
 
-# Movies That All Happen in One Day or Less ...
+# Movies That All Happen in One Day or Less
 
 Movies can cram thousands of years or a few hours into the storyline. You can live a lifetime in a movie or you can just get a snapshot of time. I’ve made a list of movies where all the action takes place in 24 hours or less.
 
@@ -162,8 +162,9 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/date-night/id370805
 
 ## 26. Night of the Living Dead
 
+_
 A zombie apocalypse, a single farmhouse of survivors. Probably still one of the best horror movies out there.
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 27. The out of Towners
 
@@ -175,18 +176,18 @@ What other movies do you know of that take place in 24 hours or less?
 
 ## Related Posts
 
-- [disney movie old](https://movies.allwomenstalk.com/old-disney-movies-you-should-watch-before-you-die/)
-- [cutest couples in movies](https://movies.allwomenstalk.com/the-cutest-movie-couples-to-watch-on-valentines-day/)
-- [most secual movies](https://movies.allwomenstalk.com/the-most-sexually-charged-movies-of-all-time/)
-- [movies to watch on netflix when you feel lonely](https://movies.allwomenstalk.com/watch-these-movies-when-youre-feeling-lonely/)
-- [Watch These 10 Hilarious Sex Scenes from Famous Mo...](https://movies.allwomenstalk.com/watch-these-hilarious-sex-scenes-from-famous-movies/)
-- [best booker prize winning books](https://movies.allwomenstalk.com/movies-based-on-booker-prize-winning-novels/)
-- [horror movies you shouldn't watch alone](https://movies.allwomenstalk.com/dont-watch-these-scary-movies-while-youre-alone/)
 - [pulitzer prize winning](https://movies.allwomenstalk.com/movies-based-on-pulitzer-prize-winners/)
+- [best booker prize winning books](https://movies.allwomenstalk.com/movies-based-on-booker-prize-winning-novels/)
+- [Watch These 10 Hilarious Sex Scenes from Famous Movies](https://movies.allwomenstalk.com/watch-these-hilarious-sex-scenes-from-famous-movies/)
+- [movies to watch on netflix when you feel lonely](https://movies.allwomenstalk.com/watch-these-movies-when-youre-feeling-lonely/)
+- [disney movie old](https://movies.allwomenstalk.com/old-disney-movies-you-should-watch-before-you-die/)
+- [most secual movies](https://movies.allwomenstalk.com/the-most-sexually-charged-movies-of-all-time/)
 - [good movies to watch when sick](https://movies.allwomenstalk.com/the-best-movies-to-watch-on-a-sick-day/)
+- [horror movies you shouldn't watch alone](https://movies.allwomenstalk.com/dont-watch-these-scary-movies-while-youre-alone/)
 - [remakes of tv shows](https://movies.allwomenstalk.com/tv-shows-and-movies-that-definitely-deserve-a-reboot/)
-- [10 Famous Movie One Liners ...](https://movies.allwomenstalk.com/10-famous-movie-one-liners/)
-- [My 7 All-time Favorite Movies ...](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [cutest couples in movies](https://movies.allwomenstalk.com/the-cutest-movie-couples-to-watch-on-valentines-day/)
+- [10 Famous Movie One Liners](https://movies.allwomenstalk.com/10-famous-movie-one-liners/)
+- [My 7 All-time Favorite Movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
 
 ## Site Information
 

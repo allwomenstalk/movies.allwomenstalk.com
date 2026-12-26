@@ -1,12 +1,12 @@
 ---
-title: "7 Movie Stars That Started on TV ..."
-description: "Sarah Jessica Parker; Jessica Alba; Michael Cera; Will Smith; Robin Williams"
+title: "7 Movie Stars That Started on TV"
+description: "There are so many movie stars that started on TV that it’s hard to keep track."
 url: "https://movies.allwomenstalk.com/movie-stars-that-started-on-tv/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Movie Stars That Started on TV ...
+# 7 Movie Stars That Started on TV
 
 There are so many movie stars that started on TV that it’s hard to keep track. Most of the time these celebrities played small roles on television, but other times they were main characters on their shows. It’s interesting to see how different actors who came from the same medium fare in the crossover. Let’s take a look at seven movie stars that started on TV.
 
@@ -42,18 +42,18 @@ I love when I’m watching TV and I see somebody who is famous now, but was just
 
 ## Related Posts
 
-- [8 Shocking Celebrity Scandals from the past Year ....](https://celebs.allwomenstalk.com/shocking-celebrity-scandals-from-the-past-year/)
-- [7 Love Lessons We Can Learn from Celebrities ...](https://7fun.net/love-lessons-we-can-learn-from-celebrities/)
-- [10 Hottest Looking Celebrities on the Red Carpet ....](https://celebs.allwomenstalk.com/hottest-looking-celebrities-on-the-red-carpet/)
-- [riche le stylo always pearly](https://celebs.allwomenstalk.com/celebrities-who-may-have-had-plastic-surgery/)
-- [celebrity fashion icons](https://celebs.allwomenstalk.com/celebrity-style-icons-who-have-earned-their-title/)
-- [worst celebrity breakups](https://celebs.allwomenstalk.com/of-the-worst-celebrity-breakups/)
-- [celebrities get tired of](https://celebs.allwomenstalk.com/celebrities-im-not-quite-tired-of-hearing-about-yet/)
+- [10 Hottest Looking Celebrities on the Red Carpet](https://celebs.allwomenstalk.com/hottest-looking-celebrities-on-the-red-carpet/)
+- [8 Shocking Celebrity Scandals from the past Year](https://celebs.allwomenstalk.com/shocking-celebrity-scandals-from-the-past-year/)
 - [riche le stylo emerald](https://movies.allwomenstalk.com/celebrities-created-by-reality-shows/)
-- [9 Most Successful Youtube Personalities That We Lo...](https://celebs.allwomenstalk.com/most-successful-youtube-personalities-that-we-love/)
-- [7 Celebrity Looks That We Loved This Month ...](https://fashion.allwomenstalk.com/celebrity-looks-that-we-loved-this-month/)
-- [Top 7 Funny Actors on TV ...](https://7fun.net/top-7-funny-actors-on-tv/)
-- [7 Hottest Old Time Movie Stars ...](https://allwomenstalk.com/7-hottest-old-time-movie-stars/)
+- [riche le stylo always pearly](https://celebs.allwomenstalk.com/celebrities-who-may-have-had-plastic-surgery/)
+- [9 Most Successful Youtube Personalities That We Love](https://celebs.allwomenstalk.com/most-successful-youtube-personalities-that-we-love/)
+- [7 Love Lessons We Can Learn from Celebrities](https://7fun.net/love-lessons-we-can-learn-from-celebrities/)
+- [celebrity fashion icons](https://celebs.allwomenstalk.com/celebrity-style-icons-who-have-earned-their-title/)
+- [celebrities get tired of](https://celebs.allwomenstalk.com/celebrities-im-not-quite-tired-of-hearing-about-yet/)
+- [worst celebrity breakups](https://celebs.allwomenstalk.com/of-the-worst-celebrity-breakups/)
+- [7 Celebrity Looks That We Loved This Month](https://fashion.allwomenstalk.com/celebrity-looks-that-we-loved-this-month/)
+- [Top 7 Funny Actors on TV](https://7fun.net/top-7-funny-actors-on-tv/)
+- [7 Hottest Old Time Movie Stars](https://allwomenstalk.com/7-hottest-old-time-movie-stars/)
 
 ## Site Information
 

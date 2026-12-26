@@ -1,12 +1,12 @@
 ---
-title: "8 Scary Movie Doctors ..."
-description: "Dr. Frankenstein; Dr. Christian Szell; Dr. Henry Jekyll; Dr. Hannibal Lecter; Dr. Jed Hill"
+title: "8 Scary Movie Doctors"
+description: "I’m not the greatest fan of horror movies but there are some pretty horrific characters in other genres and a good many of them are from the medical…"
 url: "https://movies.allwomenstalk.com/scary-movie-doctors/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 8 Scary Movie Doctors ...
+# 8 Scary Movie Doctors
 
 I’m not the greatest fan of horror movies but there are some pretty horrific characters in other genres and a good many of them are from the medical profession, Nurse Ratched for one. Maybe it’s something about the medical profession and their interest in the human body that makes them do such evil deeds. Here are 8 Scary movie doctors I’m glad have never been my GP.
 
@@ -42,26 +42,28 @@ Immortalised by Gregory Peck in The Boys from Brazil this most evil of evil real
 
 ## 8. Dr. Lawrence Gordon
 
+_
+
 All the way through the Saw series we’re subjected to horrific scenes of murder and torture but it’s not until Saw VII that we find out that all along Dr. Gordon was instrumental in the gory proceedings. Especially confusing as he is a victim in the first movie.
 
 You can come out from behind the sofa now as I’ve finished my little rundown of scary movie doctors. I’m sure scriptwriters are out there creating still more evil beings to frighten us out of our socks. Who scares you most?
 
-Top Photo Credit: _peppergrasss_
+Top Photo Credit: peppergrasss_
 
 ## Related Posts
 
-- [characters with glasses in harry potter](https://movies.allwomenstalk.com/minor-harry-potter-characters/)
-- [7 of My Favorite on-Screen Villains ...](https://bilbr.com/7-of-my-favorite-on-screen-villains/)
-- [psychological thrillers movies](https://movies.allwomenstalk.com/pulsating-psychological-thrillers/)
 - [batfink theme](https://movies.allwomenstalk.com/my-favourite-cartoons/)
-- [8 Best TV Shows of All Time ...](https://7fun.net/8-best-tv-shows-of-all-time/)
+- [7 of My Favorite on-Screen Villains](https://bilbr.com/7-of-my-favorite-on-screen-villains/)
+- [7 Ghost Stories Supposedly Proven](https://paranormal.allwomenstalk.com/ghost-stories-supposedly-proven/)
+- [psychological thrillers movies](https://movies.allwomenstalk.com/pulsating-psychological-thrillers/)
+- [8 Best TV Shows of All Time](https://7fun.net/8-best-tv-shows-of-all-time/)
 - [iconic superheroes](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
-- [7 Non-English TV Series That Used to Be Popular .....](https://movies.allwomenstalk.com/non-english-tv-series-that-used-to-be-popular/)
-- [7 Ghost Stories Supposedly Proven ...](https://paranormal.allwomenstalk.com/ghost-stories-supposedly-proven/)
-- [7 Hauntings in Salem, MA ...](https://paranormal.allwomenstalk.com/hauntings-in-salem-ma/)
-- [8 Creepy Castles ...](https://travel.allwomenstalk.com/creepy-castles/)
-- [5 Scary Movies ...](https://twilight.allwomenstalk.com/5-scary-movies/)
+- [7 Hauntings in Salem, MA](https://paranormal.allwomenstalk.com/hauntings-in-salem-ma/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [characters with glasses in harry potter](https://movies.allwomenstalk.com/minor-harry-potter-characters/)
+- [7 Non-English TV Series That Used to Be Popular](https://movies.allwomenstalk.com/non-english-tv-series-that-used-to-be-popular/)
+- [8 Creepy Castles](https://travel.allwomenstalk.com/creepy-castles/)
+- [5 Scary Movies](https://twilight.allwomenstalk.com/5-scary-movies/)
 
 ## Site Information
 

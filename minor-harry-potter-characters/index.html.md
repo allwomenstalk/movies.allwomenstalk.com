@@ -1,12 +1,12 @@
 ---
-title: "7 Minor Harry Potter Characters ..."
-description: "Nymphadora Tonks; Gellert Grindelwald; Moaning Myrtle; The Weird Sisters; Rita Skeeter"
+title: "7 Minor Harry Potter Characters"
+description: "Everyone is familiar with the main characters in the Harry Potter books and films, like Harry (of course), Ron, Hermione and Dumbledore."
 url: "https://movies.allwomenstalk.com/minor-harry-potter-characters/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 7 Minor Harry Potter Characters ...
+# 7 Minor Harry Potter Characters
 
 Everyone is familiar with the main characters in the Harry Potter books and films, like Harry (of course), Ron, Hermione and Dumbledore. But there are also hundreds and hundreds of minor characters that help to make the stories truly magical. Some may only appear fleetingly but others play parts in major subplots. Many of them are bizarre or just plain evil, but here are 7 minor Harry Potter characters who are certainly interesting!
 
@@ -44,18 +44,18 @@ Top Photo Credit: [images4.fanpop.com](http://images4.fanpop.com/image/quiz/5560
 
 ## Related Posts
 
-- [hunger games bread scene](https://movies.allwomenstalk.com/hunger-games-highlights/)
-- [celebs with ms](https://celebs.allwomenstalk.com/17th-annual-race-to-erase-ms/)
-- [42 Photos of 21st Annual "a Time for Heroes" ...](https://celebs.allwomenstalk.com/21st-annual-a-time-for-heroes/)
-- [7 Non-English TV Series That Used to Be Popular .....](https://movies.allwomenstalk.com/non-english-tv-series-that-used-to-be-popular/)
-- [8 Pretty Weekenders ...](https://bags.allwomenstalk.com/8-pretty-weekenders/)
-- [7 Reasons the Batman Franchise is Disappointing .....](https://movies.allwomenstalk.com/reasons-the-batman-franchise-is-disappointing/)
+- [7 Non-English TV Series That Used to Be Popular](https://movies.allwomenstalk.com/non-english-tv-series-that-used-to-be-popular/)
+- [7 Reasons the Batman Franchise is Disappointing](https://movies.allwomenstalk.com/reasons-the-batman-franchise-is-disappointing/)
 - [disturbing true crime documentaries youtube](https://movies.allwomenstalk.com/shockingly-true-crime-documentaries/)
-- [stella rose gahan height](https://celebs.allwomenstalk.com/gahan-has-a-laugh/)
-- [Top 10 TV Dramas ...](https://movies.allwomenstalk.com/top-tv-dramas/)
+- [8 Pretty Weekenders](https://bags.allwomenstalk.com/8-pretty-weekenders/)
+- [Top 10 TV Dramas](https://movies.allwomenstalk.com/top-tv-dramas/)
 - [old tv shows worth watching](https://movies.allwomenstalk.com/old-tv-shows-worth-watching-again/)
-- [5 Interesting Twilight Characters ...](https://twilight.allwomenstalk.com/5-interesting-twilight-characters/)
-- [5 Evil Magic Users to Be ...](https://twilight.allwomenstalk.com/5-evil-magic-users-to-be/)
+- [celebs with ms](https://celebs.allwomenstalk.com/17th-annual-race-to-erase-ms/)
+- [hunger games bread scene](https://movies.allwomenstalk.com/hunger-games-highlights/)
+- [stella rose gahan height](https://celebs.allwomenstalk.com/gahan-has-a-laugh/)
+- [42 Photos of 21st Annual "a Time for Heroes"](https://celebs.allwomenstalk.com/21st-annual-a-time-for-heroes/)
+- [5 Interesting Twilight Characters](https://twilight.allwomenstalk.com/5-interesting-twilight-characters/)
+- [5 Evil Magic Users to Be](https://twilight.allwomenstalk.com/5-evil-magic-users-to-be/)
 
 ## Site Information
 

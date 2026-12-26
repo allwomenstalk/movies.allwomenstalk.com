@@ -1,12 +1,12 @@
 ---
-title: "7 Best Science Fiction Villains ..."
-description: "Darth Vader, Star Wars; The Daleks, Doctor Who; Agent Smith, the Matrix; Stay Puft, Ghostbusters; Roy Batty, Blade Runner"
+title: "7 Best Science Fiction Villains"
+description: "Everyone loves great science fiction villains, and the ones that appear on this list are among the best."
 url: "https://movies.allwomenstalk.com/best-science-fiction-villains/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Best Science Fiction Villains ...
+# 7 Best Science Fiction Villains
 
 Everyone loves great science fiction villains, and the ones that appear on this list are among the best. They’re deliciously evil and often a bit sick, satisfying your craving for eerie characters whom you’ll love to hate. There are hundreds of science fiction villains out there, but these ones really take the cake for the best of the best!
 
@@ -56,18 +56,18 @@ There are so many great science fiction villains, it was tremendously hard just 
 
 ## Related Posts
 
-- [i never went to college](https://money.allwomenstalk.com/impressive-entrepreneurs-who-never-went-to-college/)
-- [amazing tv shows](https://movies.allwomenstalk.com/amazing-tv-shows-for-hiatus-season/)
-- [teen witch kiss scene](https://love.allwomenstalk.com/of-the-cutest-kissing-scenes-recently-on-television/)
-- [cute fictional couples](https://movies.allwomenstalk.com/cutest-tv-couples-that-give-us-goosebumps/)
 - [celebrities in cars getting coffee](https://movies.allwomenstalk.com/must-see-interviews-on-comedians-in-cars-getting-coffee/)
+- [cute fictional couples](https://movies.allwomenstalk.com/cutest-tv-couples-that-give-us-goosebumps/)
+- [tv shows with cristina yang](https://movies.allwomenstalk.com/things-we-will-miss-about-cristina-yang-on-greys-anatomy/)
+- [i never went to college](https://money.allwomenstalk.com/impressive-entrepreneurs-who-never-went-to-college/)
+- [teen witch kiss scene](https://love.allwomenstalk.com/of-the-cutest-kissing-scenes-recently-on-television/)
+- [alan partridge farmers](https://movies.allwomenstalk.com/of-alan-partridges-craziest-moments/)
+- [amazing tv shows](https://movies.allwomenstalk.com/amazing-tv-shows-for-hiatus-season/)
 - [rick mayle](https://celebs.allwomenstalk.com/best-performances-of-rik-mayall-as-a-tribute-to-a-comedy-great/)
 - [most watched ted talks](https://inspiration.allwomenstalk.com/most-watched-ted-talks-to-stir-up-your-curiosity/)
-- [alan partridge farmers](https://movies.allwomenstalk.com/of-alan-partridges-craziest-moments/)
-- [tv shows with cristina yang](https://movies.allwomenstalk.com/things-we-will-miss-about-cristina-yang-on-greys-anatomy/)
 - [all that spin offs](https://movies.allwomenstalk.com/spin-off-shows-that-are-pretty-amazing/)
-- [5 Very Top Villains from Twilight ...](https://twilight.allwomenstalk.com/5-villains-from-twilight/)
-- [5 Insane Villains on Video Games ...](https://twilight.allwomenstalk.com/5-insane-villains-on-video-games/)
+- [5 Very Top Villains from Twilight](https://twilight.allwomenstalk.com/5-villains-from-twilight/)
+- [5 Insane Villains on Video Games](https://twilight.allwomenstalk.com/5-insane-villains-on-video-games/)
 
 ## Site Information
 

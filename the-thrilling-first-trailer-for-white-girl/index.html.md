@@ -1,12 +1,12 @@
 ---
-title: "The Thrilling First Trailer for White Girl ..."
-description: "It's Not Romeo and Juliet 🙅🏽; Leah's Hedonism is a Central Theme; Pay Attention to Blue's Life 👨🏽; This is like Privilege Personified"
+title: "The Thrilling First Trailer for White Girl"
+description: "How many of you have seen the preview for the film White Girl? How many of you were even aware that a film like this existed?"
 url: "https://movies.allwomenstalk.com/the-thrilling-first-trailer-for-white-girl/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-31"
 ---
 
-# The Thrilling First Trailer for White Girl ...
+# The Thrilling First Trailer for White Girl
 
 How many of you have seen the preview for the film White Girl? How many of you were even aware that a film like this existed? If the title makes you feel some feelings, I say good. Get all up in those feelings. If you suddenly feel angry and stereotyped, that may make you think. The movie made a ginormous splash at Sundance, and it still has people talking. A lot. Again, I say good. People need to talk. More importantly, people need to listen. Just based on the preview and early reviews, this is the kind of film that can open your eyes and change your perspective if you let it. I hope you let it.
 
@@ -44,18 +44,18 @@ H/T: [refinery29.uk](https://www.refinery29.com/en-gb/2016/07/116521/white-girl-
 
 ## Related Posts
 
-- [on screen kisses](https://movies.allwomenstalk.com/epic-on-screen-kisses-to-hit-you-in-the-feels/)
-- [lowkey fangirling](https://celebs.allwomenstalk.com/the-stages-of-being-a-fangirl-only-hard-core-fans-can-relate-to/)
-- [jack nicholson's birthday](https://celebs.allwomenstalk.com/lets-celebrate-jack-nicholsons-80th-birthday/)
-- [riche stylo eye enchanted](https://lifestyle.allwomenstalk.com/real-life-enchanted-roses-just-like-beauty-and-the-beast/)
-- [why did he ghost me](https://love.allwomenstalk.com/what-happens-when-mr-ghost-is-back/)
-- [calculus videos](https://lifestyle.allwomenstalk.com/videos-in-which-a-hot-guy-completely-covers-your-calculus-i-save-it-now/)
-- [short stories from hogwarts of heroism, hardship a...](https://books.allwomenstalk.com/just-jk-hogwarts-is-back-on-our-radar-and-heres-the-magical/)
-- [watch pranks](https://funny.allwomenstalk.com/watch-these-hilarious-pranks-to-brighten-your-day/)
-- [eating pretzels gif](https://lifestyle.allwomenstalk.com/youll-be-strangely-hypnotized-by-these-mesmerizing-gifs-of-things-being-made/)
 - [finding dory mac and cheese](https://movies.allwomenstalk.com/moments-from-finding-dory-that-will-give-you-the-feels/)
-- [Young Love ...](https://allwomenstalk.com/young-love/)
-- [Must-Watch Flick for the Week: "the House Bunny" ....](https://allwomenstalk.com/must-watch-flick-for-the-week-the-house-bunny/)
+- [eating pretzels gif](https://lifestyle.allwomenstalk.com/youll-be-strangely-hypnotized-by-these-mesmerizing-gifs-of-things-being-made/)
+- [watch pranks](https://funny.allwomenstalk.com/watch-these-hilarious-pranks-to-brighten-your-day/)
+- [short stories from hogwarts of heroism, hardship and dangerous hobbies](https://books.allwomenstalk.com/just-jk-hogwarts-is-back-on-our-radar-and-heres-the-magical/)
+- [calculus videos](https://lifestyle.allwomenstalk.com/videos-in-which-a-hot-guy-completely-covers-your-calculus-i-save-it-now/)
+- [why did he ghost me](https://love.allwomenstalk.com/what-happens-when-mr-ghost-is-back/)
+- [riche stylo eye enchanted](https://lifestyle.allwomenstalk.com/real-life-enchanted-roses-just-like-beauty-and-the-beast/)
+- [jack nicholson's birthday](https://celebs.allwomenstalk.com/lets-celebrate-jack-nicholsons-80th-birthday/)
+- [lowkey fangirling](https://celebs.allwomenstalk.com/the-stages-of-being-a-fangirl-only-hard-core-fans-can-relate-to/)
+- [on screen kisses](https://movies.allwomenstalk.com/epic-on-screen-kisses-to-hit-you-in-the-feels/)
+- [Young Love](https://allwomenstalk.com/young-love/)
+- [Must-Watch Flick for the Week: "the House Bunny"](https://allwomenstalk.com/must-watch-flick-for-the-week-the-house-bunny/)
 
 ## Site Information
 

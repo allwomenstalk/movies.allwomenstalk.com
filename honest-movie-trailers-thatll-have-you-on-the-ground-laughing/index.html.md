@@ -1,12 +1,12 @@
 ---
-title: "Honest Movie Trailers That'll Have You on the Ground Laughing ..."
-description: "Game of Thrones; The Walking Dead; The Expendables; The Hobbit: the Desolation of Smaug; Twilight"
+title: "Honest Movie Trailers That'll Have You on the Ground Laughing"
+description: "Have you seen the Honest Trailers on YouTube? They sum up exactly what well-known movies and TV shows are about."
 url: "https://movies.allwomenstalk.com/honest-movie-trailers-thatll-have-you-on-the-ground-laughing/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Honest Movie Trailers That'll Have You on the Ground Laughing ...
+# Honest Movie Trailers That'll Have You on the Ground Laughing
 
 Have you seen the Honest Trailers on YouTube? They sum up exactly what well-known movies and TV shows are about. Movie trailers tend to be grandiose, because they're selling a movie. But Honest Trailers live up to their name, and tell it how it is - all done in the gravelly voiceover typical of trailers. So watch these Honest Trailers - they'll have you falling about laughing at how accurate they are …
 
@@ -42,18 +42,18 @@ So find out if Honest Trailers have done their version of your favorite movies o
 
 ## Related Posts
 
-- [19 RomComs That'll Make You Fall in Love over & ov...](https://bilbr.com/romcoms-thatll-make-you-fall-in-love-over-over-again/)
-- [These 13 Movies Are Perfect for Your Next Girls' N...](https://movies.allwomenstalk.com/these-movies-are-perfect-for-your-next-girls-night/)
-- [50 best summer movies](https://movies.allwomenstalk.com/the-best-summer-movies/)
-- [Period Films to Watch if You Love Downton Abbey .....](https://movies.allwomenstalk.com/period-films-to-watch-if-you-love-downton-abbey/)
-- [9 Movies That Will Inspire You to Pack up and Trav...](https://movies.allwomenstalk.com/movies-that-will-inspire-you-to-pack-up-and-travel-the-world/)
-- [Get Pumped for the following Movie Releases ...](https://movies.allwomenstalk.com/get-pumped-for-the-following-movie-releases/)
-- [How RomComs Are Soo Much Different from Real Life ...](https://love.allwomenstalk.com/how-romcoms-are-completely-different-than-real-life/)
 - [fashionista film](https://movies.allwomenstalk.com/most-fashionable-movies-every-fashionista-must-watch/)
+- [9 Movies That Will Inspire You to Pack up and Travel the World](https://movies.allwomenstalk.com/movies-that-will-inspire-you-to-pack-up-and-travel-the-world/)
+- [19 RomComs That'll Make You Fall in Love over & over Again](https://bilbr.com/romcoms-thatll-make-you-fall-in-love-over-over-again/)
+- [These 13 Movies Are Perfect for Your Next Girls' Night](https://movies.allwomenstalk.com/these-movies-are-perfect-for-your-next-girls-night/)
+- [7 Must-See Movies You Should Stream on Netflix Tonight](https://7fun.net/must-see-movies-you-should-stream-on-netflix-tonight/)
+- [Period Films to Watch if You Love Downton Abbey](https://movies.allwomenstalk.com/period-films-to-watch-if-you-love-downton-abbey/)
+- [Get Pumped for the following Movie Releases](https://movies.allwomenstalk.com/get-pumped-for-the-following-movie-releases/)
+- [50 best summer movies](https://movies.allwomenstalk.com/the-best-summer-movies/)
 - [moviess wen](https://movies.allwomenstalk.com/how-to-watch-great-movies-when-you-cant-afford-the-ticket/)
-- [7 Must-See Movies You Should Stream on Netflix Ton...](https://7fun.net/must-see-movies-you-should-stream-on-netflix-tonight/)
-- [7 Movie Trailers That Excite Me ...](https://7fun.net/7-movie-trailers-that-excite-me/)
-- [7 Hilarious Comedies to Rent ...](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
+- [How RomComs Are Soo Much Different from Real Life](https://love.allwomenstalk.com/how-romcoms-are-completely-different-than-real-life/)
+- [7 Movie Trailers That Excite Me](https://7fun.net/7-movie-trailers-that-excite-me/)
+- [7 Hilarious Comedies to Rent](https://movies.allwomenstalk.com/hilarious-comedies-to-rent/)
 
 ## Site Information
 

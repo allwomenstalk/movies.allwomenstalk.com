@@ -1,12 +1,12 @@
 ---
-title: "9 Great Leonardo DiCaprio Films That Are Addictive ..."
-description: "Titanic; Romeo & Juliet; The Beach; Catch Me if You Can; Django Unchained"
+title: "9 Great Leonardo DiCaprio Films That Are Addictive"
+description: "My love for Leonardo DiCaprio films has been reignited this year."
 url: "https://movies.allwomenstalk.com/great-leonardo-dicaprio-films-that-are-addictive/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 9 Great Leonardo DiCaprio Films That Are Addictive ...
+# 9 Great Leonardo DiCaprio Films That Are Addictive
 
 My love for Leonardo DiCaprio films has been reignited this year. At the time of writing this, I am yet to see 'Wolf of Wall Street' but I am absolutely dying to. This love has come from The Great Gatsby. Over the course of his career, there has been many Leonardo DiCaprio films that are well worth a watch.
 
@@ -51,17 +51,17 @@ Hopefully I will get to watch The Wolf of Wall Street sometime soon. As I went t
 ## Related Posts
 
 - [epic movie sequel](https://movies.allwomenstalk.com/epic-movie-sequels-to-look-forward-to-in/)
-- [teenage girl shows](https://movies.allwomenstalk.com/tv-shows-for-teenage-girls-to-binge-watch-on-netflix/)
 - [recent movies with maggie smith](https://movies.allwomenstalk.com/maggie-smith-films-that-you-will-love/)
+- [underated disney movies](https://movies.allwomenstalk.com/underrated-disney-movies-to-watch-right-now/)
+- [watch room in rome movie](https://movies.allwomenstalk.com/best-movies-to-watch-before-you-go-to-italy/)
+- [movie with ice cube and queen latifah](https://movies.allwomenstalk.com/sensational-queen-latifah-movies-worth-watching-over-and-over/)
+- [best audrey hepburn film](https://movies.allwomenstalk.com/of-audrey-hepburns-greatest-films/)
+- [controversial movies of all time](https://movies.allwomenstalk.com/movies-that-were-controversial-in-their-time-but-deserve-to-be-admired-today/)
+- [teenage girl shows](https://movies.allwomenstalk.com/tv-shows-for-teenage-girls-to-binge-watch-on-netflix/)
 - [best movies early 2000s](https://movies.allwomenstalk.com/top-movies-of-the-early-2000s/)
 - [danny masterson roseanne](https://movies.allwomenstalk.com/of-my-favorite-tv-and-movie-cast-reunions/)
-- [best audrey hepburn film](https://movies.allwomenstalk.com/of-audrey-hepburns-greatest-films/)
-- [watch room in rome movie](https://movies.allwomenstalk.com/best-movies-to-watch-before-you-go-to-italy/)
-- [underated disney movies](https://movies.allwomenstalk.com/underrated-disney-movies-to-watch-right-now/)
-- [movie with ice cube and queen latifah](https://movies.allwomenstalk.com/sensational-queen-latifah-movies-worth-watching-over-and-over/)
-- [controversial movies of all time](https://movies.allwomenstalk.com/movies-that-were-controversial-in-their-time-but-deserve-to-be-admired-today/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [9 Iconic Roles in the Movies ...](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [9 Iconic Roles in the Movies](https://movies.allwomenstalk.com/iconic-roles-in-the-movies/)
 
 ## Site Information
 

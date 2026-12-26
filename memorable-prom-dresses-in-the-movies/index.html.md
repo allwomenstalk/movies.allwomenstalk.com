@@ -1,12 +1,12 @@
 ---
-title: "7 Memorable Prom Dresses in the Movies ..."
-description: "Andie Walsh – Pretty in Pink; Buffy Somers – Buffy the Vampire Slayer; Carrie White – Carrie; Hermione Granger – Harry Potter and the Goblet of Fire"
+title: "7 Memorable Prom Dresses in the Movies"
+description: "Let’s take a look at some prom dresses in the movies ."
 url: "https://movies.allwomenstalk.com/memorable-prom-dresses-in-the-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Memorable Prom Dresses in the Movies ...
+# 7 Memorable Prom Dresses in the Movies
 
 Let’s take a look at some **prom dresses in the movies**. As a Brit, prom never really meant much to me and it’s only ever been what I’ve seen in the movies that brings it to life (although prom is starting to feature over here in UK schools now too). I can understand the event as a rite of passage but more so, I could always appreciate the fashion. Let’s get our gladrags on and take a whizz through some of the memorable **prom dresses in the movies**.
 
@@ -50,18 +50,18 @@ m dresses may be the limit of where girls can take their own ideas but what woul
 
 ## Related Posts
 
-- [night dress summer](https://fashion.allwomenstalk.com/pretty-night-dresses-for-hot-summer-nights/)
-- [frozen bride](https://wedding.allwomenstalk.com/disneys-frozen-wedding-gown-has-finally-arrived/)
-- [popular homecoming dresses](https://teen.allwomenstalk.com/stunning-homecoming-dresses/)
-- [kimono lolita dress](https://fashion.allwomenstalk.com/adorable-lolita-dresses/)
-- [dress from indecent proposal](https://fashion.allwomenstalk.com/captivating-cut-out-dresses-you-can-pick-up-at-nordstrom/)
-- [dress for wide hips](https://wedding.allwomenstalk.com/wedding-dress-styles-that-are-absolutely-beautiful/)
 - [stunning wedding dresses](https://wedding.allwomenstalk.com/stunning-wedding-gowns-that-will-take-your-breath-away/)
 - [stylish coat dress](https://fashion.allwomenstalk.com/beautiful-coat-dresses-that-will-make-you-feel-like-a-royal/)
+- [night dress summer](https://fashion.allwomenstalk.com/pretty-night-dresses-for-hot-summer-nights/)
+- [dress from indecent proposal](https://fashion.allwomenstalk.com/captivating-cut-out-dresses-you-can-pick-up-at-nordstrom/)
+- [kimono lolita dress](https://fashion.allwomenstalk.com/adorable-lolita-dresses/)
 - [tracy reese dresses nordstrom](https://fashion.allwomenstalk.com/great-wrap-dresses-you-can-find-at-nordstrom/)
+- [dress for wide hips](https://wedding.allwomenstalk.com/wedding-dress-styles-that-are-absolutely-beautiful/)
+- [popular homecoming dresses](https://teen.allwomenstalk.com/stunning-homecoming-dresses/)
+- [frozen bride](https://wedding.allwomenstalk.com/disneys-frozen-wedding-gown-has-finally-arrived/)
 - [best dresses for fall](https://fashion.allwomenstalk.com/of-the-best-dresses-for-fall/)
-- [7 Slip Dresses ...](https://fashion.allwomenstalk.com/slip-dresses/)
-- [7 Jersey Dresses ...](https://fashion.allwomenstalk.com/jersey-dresses/)
+- [7 Slip Dresses](https://fashion.allwomenstalk.com/slip-dresses/)
+- [7 Jersey Dresses](https://fashion.allwomenstalk.com/jersey-dresses/)
 
 ## Site Information
 

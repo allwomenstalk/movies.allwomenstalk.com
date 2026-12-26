@@ -1,12 +1,12 @@
 ---
-title: "Top 10 Halloween Movies for Kids ..."
-description: "The Nightmare before Christmas; Corpse Bride; Casper; The Witches; It’s the Great Pumpkin Charlie Brown"
+title: "Top 10 Halloween Movies for Kids"
+description: "Whether you’re a kid at heart, have a child or children of your own, or you’re babysitting tonight here are the top ten best Halloween movies for kids."
 url: "https://movies.allwomenstalk.com/top-halloween-movies-for-kids/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# Top 10 Halloween Movies for Kids ...
+# Top 10 Halloween Movies for Kids
 
 Whether you’re a kid at heart, have a child or children of your own, or you’re babysitting tonight here are the top ten best Halloween movies for kids.
 
@@ -52,18 +52,18 @@ Saving the best for last, this is a classic worth watching again and again year 
 
 ## Related Posts
 
-- [samhain decorations diy](https://lifestyle.allwomenstalk.com/celebrating-samhain/)
-- [addams family zodiac](https://movies.allwomenstalk.com/the-best-halloween-movie-for-your-zodiac-sign/)
-- [decorations for halloween cakes](https://baking.allwomenstalk.com/halloween-cakes-decorations-ideas/)
-- [Behind the Scenes: My Halloween Party ...](https://allwomenstalk.com/behind-the-scenes-my-halloween-party/)
-- [DIY Halloween Decor Ideas - Spook Up Your Home wit...](https://allwomenstalk.com/diy-halloween-decor-ideas-spook-up-your-home-efavormart/)
 - [right left halloween game](https://lifestyle.allwomenstalk.com/halloween-games-for-kids/)
-- [It's THAT Time, Your Costume Didn't Work outâ€¦](https://allwomenstalk.com/its-that-time-your-costume-didnt-work-out/)
+- [samhain decorations diy](https://lifestyle.allwomenstalk.com/celebrating-samhain/)
 - [the cat in the hat costume](https://diy.allwomenstalk.com/simple-halloween-costumes-you-can-do-yourself/)
-- [Think Pink in October ...](https://allwomenstalk.com/think-pink-in-october/)
+- [addams family zodiac](https://movies.allwomenstalk.com/the-best-halloween-movie-for-your-zodiac-sign/)
+- [DIY Halloween Decor Ideas - Spook Up Your Home with eFavorMart](https://allwomenstalk.com/diy-halloween-decor-ideas-spook-up-your-home-efavormart/)
+- [decorations for halloween cakes](https://baking.allwomenstalk.com/halloween-cakes-decorations-ideas/)
+- [Think Pink in October](https://allwomenstalk.com/think-pink-in-october/)
 - [Bad Celeb Costumes - Don't Attempt at Home!](https://allwomenstalk.com/bad-celeb-costumes-dont-attempt-at-home/)
-- [10 Ludicrous and Funny Horror Movies ...](https://7fun.net/ludicrous-and-funny-horror-movies/)
-- [Top 10 Disney Animated Films ...](https://bilbr.com/top-disney-animated-films/)
+- [Behind the Scenes: My Halloween Party](https://allwomenstalk.com/behind-the-scenes-my-halloween-party/)
+- [It's THAT Time, Your Costume Didn't Work outâ€¦](https://allwomenstalk.com/its-that-time-your-costume-didnt-work-out/)
+- [10 Ludicrous and Funny Horror Movies](https://7fun.net/ludicrous-and-funny-horror-movies/)
+- [Top 10 Disney Animated Films](https://bilbr.com/top-disney-animated-films/)
 
 ## Site Information
 

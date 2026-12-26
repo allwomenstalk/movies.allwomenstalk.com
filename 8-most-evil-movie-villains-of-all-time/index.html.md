@@ -1,12 +1,12 @@
 ---
-title: "8 Most Evil Movie Villains of All Time ..."
-description: "Freddy Krueger; Alex Delarge; The Devil’s Rejects; Voldemort; Nurse Ratched"
+title: "8 Most Evil Movie Villains of All Time"
+description: "Evil is evil, and how could it ever get worse then that. A good movie, like a good book, must have a bad guy, or girl."
 url: "https://movies.allwomenstalk.com/8-most-evil-movie-villains-of-all-time/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 8 Most Evil Movie Villains of All Time ...
+# 8 Most Evil Movie Villains of All Time
 
 Evil is evil, and how could it ever get worse then that. A good movie, like a good book, must have a bad guy, or girl. Sometimes some villains are just that bad. And then there are these guys…
 
@@ -48,18 +48,18 @@ Top Photo Credit: _@my_cine_
 
 ## Related Posts
 
-- [7 Really Stupid Action Movies ...](https://movies.allwomenstalk.com/really-stupid-action-movies/)
-- [10 Ludicrous and Funny Horror Movies ...](https://7fun.net/ludicrous-and-funny-horror-movies/)
-- [good tv shows to watcg](https://movies.allwomenstalk.com/best-british-tv-shows-to-watch/)
-- [love movies 2012](https://movies.allwomenstalk.com/top-romantic-movies-of-2012/)
-- [documentaries like jesus camp](https://movies.allwomenstalk.com/to-impactful-and-insightful-documentaries/)
-- [best movie kisses](https://movies.allwomenstalk.com/best-movie-kisses/)
 - [animal movie income](https://movies.allwomenstalk.com/7-popular-animals-in-the-movies/)
-- [7 Best Monster Movies ...](https://movies.allwomenstalk.com/7-best-monster-movies/)
+- [7 Best Monster Movies](https://movies.allwomenstalk.com/7-best-monster-movies/)
+- [best movie kisses](https://movies.allwomenstalk.com/best-movie-kisses/)
+- [7 Really Stupid Action Movies](https://movies.allwomenstalk.com/really-stupid-action-movies/)
 - [great place to watch a movie](https://movies.allwomenstalk.com/great-places-to-watch-movies/)
+- [good tv shows to watcg](https://movies.allwomenstalk.com/best-british-tv-shows-to-watch/)
+- [documentaries like jesus camp](https://movies.allwomenstalk.com/to-impactful-and-insightful-documentaries/)
 - [inspirational family movie](https://movies.allwomenstalk.com/inspiring-family-films/)
-- [8 Best TV Shows of All Time ...](https://7fun.net/8-best-tv-shows-of-all-time/)
-- [8 of My Favourite Movie Characters ...](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
+- [10 Ludicrous and Funny Horror Movies](https://7fun.net/ludicrous-and-funny-horror-movies/)
+- [love movies 2012](https://movies.allwomenstalk.com/top-romantic-movies-of-2012/)
+- [8 Best TV Shows of All Time](https://7fun.net/8-best-tv-shows-of-all-time/)
+- [8 of My Favourite Movie Characters](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
 
 ## Site Information
 

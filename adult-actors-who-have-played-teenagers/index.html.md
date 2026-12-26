@@ -1,12 +1,12 @@
 ---
-title: "Gabrielle Union and Other Actors Who Were Adults Playing Teens ..."
-description: "Stockard Channing in Grease; Jennifer Grey in Dirty Dancing; Tobey Maguire in Spider-Man; Emilia Clarke in Game of Thrones; Sissy Spacek in Carrie"
+title: "Gabrielle Union and Other Actors Who Were Adults Playing Teens"
+description: "Whatever the plot, whatever the script, an actor has to make us believe they are the character they are playing."
 url: "https://movies.allwomenstalk.com/adult-actors-who-have-played-teenagers/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-10-25"
 ---
 
-# Gabrielle Union and Other Actors Who Were Adults Playing Teens ...
+# Gabrielle Union and Other Actors Who Were Adults Playing Teens
 
 Whatever the plot, whatever the script, an actor has to make us believe they are the character they are playing. We have become so used to CGI and other special effects that seeing an actor “age” before our very eyes is nothing new anymore. There have been some extremely memorable age transformations down the years. However, before technology intervened, actors were reliant on makeup and their own looks and skills. Some on the list might shock you; like **Gabrielle Union** and others might not be so surprising. Here are some great examples of **adult actors who** defied age to **play teenagers**.
 
@@ -68,18 +68,18 @@ What other adults who’ve played teenagers can you think of?
 
 ## Related Posts
 
-- [worlds sexiest sportsmen](https://fitness.allwomenstalk.com/sizzling-sportsmen-of-the-hottest-male-athletes/)
-- [dick van patten net worth](https://celebs.allwomenstalk.com/the-celebs-we-said-a-sad-farewell-to-in/)
-- [ian mcshane charlie and the chocolate factory](https://movies.allwomenstalk.com/brits-that-are-hits-in-us-tv-shows/)
-- [harrison ford tom hanks](https://lifestyle.allwomenstalk.com/celebs-that-would-make-a-better-president-than-kanye/)
-- [heidi gum](https://celebs.allwomenstalk.com/celebrity-bubble-gum-girls/)
-- [ex disney singers](https://music.allwomenstalk.com/former-disney-stars-that-are-dominating-the-radio/)
 - [gardening celebrities](https://gardening.allwomenstalk.com/celebrity-gardens-you-have-to-see-to-believe/)
+- [heidi gum](https://celebs.allwomenstalk.com/celebrity-bubble-gum-girls/)
+- [harrison ford tom hanks](https://lifestyle.allwomenstalk.com/celebs-that-would-make-a-better-president-than-kanye/)
+- [worlds sexiest sportsmen](https://fitness.allwomenstalk.com/sizzling-sportsmen-of-the-hottest-male-athletes/)
 - [biggest names](https://parenting.allwomenstalk.com/the-biggest-baby-names-of/)
+- [ex disney singers](https://music.allwomenstalk.com/former-disney-stars-that-are-dominating-the-radio/)
 - [sam heughan sexiest man alive](https://celebs.allwomenstalk.com/the-sexiest-men-of/)
+- [ian mcshane charlie and the chocolate factory](https://movies.allwomenstalk.com/brits-that-are-hits-in-us-tv-shows/)
+- [dick van patten net worth](https://celebs.allwomenstalk.com/the-celebs-we-said-a-sad-farewell-to-in/)
 - [sexiest celebrities](https://celebs.allwomenstalk.com/sexy-male-celebrities-who-arent-white/)
-- [Upcoming Movies for Hollywood Stars ...](https://allwomenstalk.com/upcoming-movies-for-hollywood-stars/)
-- [Hollywood Baby Secrets ...](https://allwomenstalk.com/hollywood-baby-secrets/)
+- [Upcoming Movies for Hollywood Stars](https://allwomenstalk.com/upcoming-movies-for-hollywood-stars/)
+- [Hollywood Baby Secrets](https://allwomenstalk.com/hollywood-baby-secrets/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "50 Best Movies Set in High School ..."
-description: "The Breakfast Club; Easy a; Bring It on; Heathers; Mean Girls"
+title: "50 Best Movies Set in High School"
+description: "Age is no barrier to watching movies set in high school."
 url: "https://movies.allwomenstalk.com/best-movies-set-in-high-school/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# 50 Best Movies Set in High School ...
+# 50 Best Movies Set in High School
 
 Age is no barrier to watching movies set in high school. We like to rekindle memories, enjoy reminders of what school was like for us, judge how far removed the movies are from our own real-life high school experiences, and when we’re still in our high school years, all of the above as well as fuelling our expectations. And let’s not forget some of the most iconic movies are set in high school. Let’s remind ourselves of some of them.
 
@@ -78,9 +78,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/the-princess-diarie
 
 ## 12. The Faculty
 
+_
 We’ve all wondered if our teachers were aliens, but in this film, they actually were!
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 13. The Spectacular Now
 
@@ -90,9 +91,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/the-spectacular-now
 
 ## 14. She’s All That
 
+_
 Another 90s classic, this time starring one of the decade’s biggest heartthrobs, Freddie Prinze Jr.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 15. Clueless
 
@@ -192,15 +194,17 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/dangerous-minds/id4
 
 ## 31. Scream
 
+_
 An iconic movie that spawned an entirely new genre of horror starring Neve Campbell.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 32. It Follows
 
+_
 A great modern horror about a group of high school students plagued by a curse that is passed through sex.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 33. Friday Night Lights
 
@@ -246,9 +250,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/election/id30073598
 
 ## 40. Donnie Darko
 
+_
 A cult classic about a troubled teenage boy who sees visions of a human sized bunny rabbit.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 41. The Last Picture Show
 
@@ -282,9 +287,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/sister-act-2-back-i
 
 ## 46. Twilight
 
+_
 The modern phenomenon about an awkward high school girl who falls madly in love with a vampire.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 47. The Perks of Being a Wallflower
 
@@ -314,18 +320,18 @@ What’s your favorite high school movie? I love Pretty in Pink because the soun
 
 ## Related Posts
 
-- [shakespear movies](https://movies.allwomenstalk.com/modern-movie-adaptations-of-shakespeare-plays/)
-- [good movies to watch with bae](https://movies.allwomenstalk.com/classics-to-watch-on-netflix-with-your-bae/)
-- [schools movies](https://movies.allwomenstalk.com/best-fictional-schools-in-the-movies/)
-- [best movies about video games](https://movies.allwomenstalk.com/video-games-thatll-make-you-feel-like-youre-watching-a-movie/)
-- [thanksgiving veggietales movie](https://movies.allwomenstalk.com/thanksgiving-movies-to-watch-before-your-big-feast/)
-- [corny movies](https://movies.allwomenstalk.com/corny-lifetime-christmas-movies-that-are-actually-romantic/)
-- [how to watch horror movies without being scared](https://movies.allwomenstalk.com/how-to-watch-a-scary-movie-without-peeing-your-pants/)
-- [bridget jones diary netflix](https://movies.allwomenstalk.com/add-these-exciting-movies-to-your-netflix-queue/)
 - [movies to watch when you're in love](https://movies.allwomenstalk.com/movies-thatll-change-your-negative-view-on-love/)
+- [bridget jones diary netflix](https://movies.allwomenstalk.com/add-these-exciting-movies-to-your-netflix-queue/)
+- [thanksgiving veggietales movie](https://movies.allwomenstalk.com/thanksgiving-movies-to-watch-before-your-big-feast/)
+- [good movies to watch with bae](https://movies.allwomenstalk.com/classics-to-watch-on-netflix-with-your-bae/)
+- [shakespear movies](https://movies.allwomenstalk.com/modern-movie-adaptations-of-shakespeare-plays/)
 - [young love movies to watch](https://movies.allwomenstalk.com/best-romantic-movies-for-teens/)
-- [10 Best Chick Flicks of All Time ...](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
-- [50 Most Hilarious Comedies ...](https://allwomenstalk.com/10-most-hilarious-comedies/)
+- [how to watch horror movies without being scared](https://movies.allwomenstalk.com/how-to-watch-a-scary-movie-without-peeing-your-pants/)
+- [best movies about video games](https://movies.allwomenstalk.com/video-games-thatll-make-you-feel-like-youre-watching-a-movie/)
+- [schools movies](https://movies.allwomenstalk.com/best-fictional-schools-in-the-movies/)
+- [corny movies](https://movies.allwomenstalk.com/corny-lifetime-christmas-movies-that-are-actually-romantic/)
+- [10 Best Chick Flicks of All Time](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
+- [50 Most Hilarious Comedies](https://allwomenstalk.com/10-most-hilarious-comedies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Cinema for Scaredy Cats : 24 Cheesy Halloween Flicks ..."
-description: "Hocus Pocus; Ernest Scared Stupid; The Nightmare before Christmas; The Addams Family; Addams Family Values"
+title: "Cinema for Scaredy Cats : 24 Cheesy Halloween Flicks"
+description: "Halloween is the time for ghosts, goblins, and ghouls – not to mention psycho killers, living nightmares, and psychological thrills, thanks to the…"
 url: "https://movies.allwomenstalk.com/cinema-for-scaredy-cats-cheesy-charming-halloween-flicks/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# Cinema for Scaredy Cats : 24 Cheesy Halloween Flicks ...
+# Cinema for Scaredy Cats : 24 Cheesy Halloween Flicks
 
 Halloween is the time for ghosts, goblins, and ghouls – not to mention psycho killers, living nightmares, and psychological thrills, thanks to the holiday's most popular horror movies. The problem is, not everyone likes scary movies. In fact, some people are terrified of them. My wifey is one of them, so every Halloween, I scout out spooky, silly, and playfully gruesome flicks instead of the stereotypical horror picks. If you're spending Halloween with your own special scaredy cat, snuggle up with something a little less terrifying.
 
@@ -111,17 +111,17 @@ Now you're all set for the safer side of Halloween horror movies. Even couples c
 ## Related Posts
 
 - [movies about dystopias](https://movies.allwomenstalk.com/movie-dystopias-we-wouldnt-want-to-live-in/)
-- [movies to watch when you're in love](https://movies.allwomenstalk.com/movies-thatll-change-your-negative-view-on-love/)
-- [shakespear movies](https://movies.allwomenstalk.com/modern-movie-adaptations-of-shakespeare-plays/)
-- [thanksgiving veggietales movie](https://movies.allwomenstalk.com/thanksgiving-movies-to-watch-before-your-big-feast/)
-- [bridget jones diary netflix](https://movies.allwomenstalk.com/add-these-exciting-movies-to-your-netflix-queue/)
-- [good movies to watch with bae](https://movies.allwomenstalk.com/classics-to-watch-on-netflix-with-your-bae/)
 - [solo movie night](https://movies.allwomenstalk.com/the-best-movies-for-a-night-home-alone/)
-- [young love movies to watch](https://movies.allwomenstalk.com/best-romantic-movies-for-teens/)
 - [films to cheer you up](https://movies.allwomenstalk.com/these-movies-will-cheer-you-up-when-love-has-you-down/)
 - [ferris bueller's day off izle](https://movies.allwomenstalk.com/best-movies-set-in-high-school/)
-- [5 Scary Movies ...](https://twilight.allwomenstalk.com/5-scary-movies/)
-- [5 Weird Horror Movies to Watch ...](https://twilight.allwomenstalk.com/5-weird-horror-movies-to-watch/)
+- [movies to watch when you're in love](https://movies.allwomenstalk.com/movies-thatll-change-your-negative-view-on-love/)
+- [bridget jones diary netflix](https://movies.allwomenstalk.com/add-these-exciting-movies-to-your-netflix-queue/)
+- [thanksgiving veggietales movie](https://movies.allwomenstalk.com/thanksgiving-movies-to-watch-before-your-big-feast/)
+- [good movies to watch with bae](https://movies.allwomenstalk.com/classics-to-watch-on-netflix-with-your-bae/)
+- [shakespear movies](https://movies.allwomenstalk.com/modern-movie-adaptations-of-shakespeare-plays/)
+- [young love movies to watch](https://movies.allwomenstalk.com/best-romantic-movies-for-teens/)
+- [5 Scary Movies](https://twilight.allwomenstalk.com/5-scary-movies/)
+- [5 Weird Horror Movies to Watch](https://twilight.allwomenstalk.com/5-weird-horror-movies-to-watch/)
 
 ## Site Information
 

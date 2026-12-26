@@ -1,12 +1,12 @@
 ---
-title: "10 Movies for a Rainy Day ..."
-description: "Midnight in Paris; Taken; Jungle Book; The Phantom Menace; Grease"
+title: "10 Movies for a Rainy Day"
+description: "The sky is grey, the wind is whistling and there’s no sign of the sun, so grab a warming drink, dress in your favorite sloppy-joe and settle down to…"
 url: "https://movies.allwomenstalk.com/movies-for-a-rainy-day/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 10 Movies for a Rainy Day ...
+# 10 Movies for a Rainy Day
 
 The sky is grey, the wind is whistling and there’s no sign of the sun, so grab a warming drink, dress in your favorite sloppy-joe and settle down to watch the best movies for a rainy day. When the rain is beating down and you can’t get outside, you want great movies to take your mind off the weather; movies to make you feel good, or movies so engrossing that you become immune to anything but what’s happening on screen. Each of us has our own take on which genres make the best movies for a rainy day and here are my picks that span a number of them.
 
@@ -24,7 +24,9 @@ I’ve not seen Taken 2 yet so I’m sticking with the original. For when a hard
 
 ## 3. Jungle Book
 
-_itunes.apple.com_
+_
+
+itunes.apple.com_
 
 No list of movies for a rainy day would be complete without a classic from Disney. I choose Jungle Book. Why? I’m not a fan of modern Disney – for me it has to be pre-1980, but this will remain fabulous whatever its age. It’s one of the few Disney movies without a dark background. The sub plot of Shere Khan trying to get his tiger paws on Mowgli is so subtle that it is lost amongst the brilliant animal characters and brilliant songs. I wanna be like you hoo hoo!
 
@@ -54,7 +56,9 @@ In these days of 3D, CGI and amazing FX, it can be hard to find motivation to wa
 
 ## 8. Pride and Prejudice
 
-_itunes.apple.com_
+_
+
+itunes.apple.com_
 
 I would always have a good old costume drama on any list really and I could put the movie version of Jane Austen’s fantastic story in here but I have to confess, I think it is a rather pallid offering compared to the BBC TV series. If you’ve only got a couple of hours, sure, watch Keira Knightley and Matthew McFadyen but, if the rain is going to be lashing down all day, pick up a copy of the full BBC offering. Jennifer Ehle is a totally believable Elizabeth Bennet and as for Colin Firth as Mr. Darcy – sharp intake of breath – just wait for the lake scene.
 
@@ -74,18 +78,18 @@ I hope my list of movies for a rainy day has inspired you. Maybe there’s one h
 
 ## Related Posts
 
-- [unusual movies](https://movies.allwomenstalk.com/most-unusual-movies-of/)
-- [why are there so many remakes](https://movies.allwomenstalk.com/reasons-why-its-time-to-stop-movie-remakes/)
 - [netflix caught out](https://movies.allwomenstalk.com/tv-shows-on-netflix-to-catch-up-on/)
-- [the mentors movie](https://movies.allwomenstalk.com/top-movie-mentors/)
 - [best musical autobiographies](https://lifestyle.allwomenstalk.com/interesting-musical-biographies/)
-- [romance movies france](https://movies.allwomenstalk.com/french-films-about-love/)
-- [movies related to international relations](https://movies.allwomenstalk.com/movies-about-international-politics/)
-- [move you die movie](https://movies.allwomenstalk.com/powerful-movie-scenes-that-will-move-you/)
 - [walker hayes jawline](https://movies.allwomenstalk.com/top-superhero-movies/)
+- [movies related to international relations](https://movies.allwomenstalk.com/movies-about-international-politics/)
+- [romance movies france](https://movies.allwomenstalk.com/french-films-about-love/)
+- [unusual movies](https://movies.allwomenstalk.com/most-unusual-movies-of/)
+- [the mentors movie](https://movies.allwomenstalk.com/top-movie-mentors/)
+- [why are there so many remakes](https://movies.allwomenstalk.com/reasons-why-its-time-to-stop-movie-remakes/)
 - [disney movies with sequels](https://movies.allwomenstalk.com/dreadful-disney-sequels/)
-- [8 Movies to Watch when You Are Sad ...](https://movies.allwomenstalk.com/8-movies-to-watch-when-you-are-sad/)
-- [7 Great Places to Watch Movies ...](https://movies.allwomenstalk.com/great-places-to-watch-movies/)
+- [move you die movie](https://movies.allwomenstalk.com/powerful-movie-scenes-that-will-move-you/)
+- [8 Movies to Watch when You Are Sad](https://movies.allwomenstalk.com/8-movies-to-watch-when-you-are-sad/)
+- [7 Great Places to Watch Movies](https://movies.allwomenstalk.com/great-places-to-watch-movies/)
 
 ## Site Information
 

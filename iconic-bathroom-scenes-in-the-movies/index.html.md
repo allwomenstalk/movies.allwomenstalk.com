@@ -1,12 +1,12 @@
 ---
-title: "7 Iconic Bathroom Scenes in the Movies ..."
-description: "Psycho; Pretty Woman; Trainspotting; American Beauty; What Lies beneath"
+title: "7 Iconic Bathroom Scenes in the Movies"
+description: "It might be the smallest room in the house but there have been some iconic bathroom scenes in the movies."
 url: "https://movies.allwomenstalk.com/iconic-bathroom-scenes-in-the-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Iconic Bathroom Scenes in the Movies ...
+# 7 Iconic Bathroom Scenes in the Movies
 
 It might be the smallest room in the house but there have been some iconic bathroom scenes in the movies. It might not be something you’ve ever really noticed before, but when you see the ones I’ve picked out, I think you’ll be really surprised at some of the blockbuster movies that have featured iconic bathroom scenes.
 
@@ -24,7 +24,8 @@ On to something a little more upbeat, and how could anybody forget Julia Roberts
 
 ## 3. Trainspotting
 
-On iTunes at _itunes.apple.com_
+_
+On iTunes at itunes.apple.com_
 
 Danny Boyle’s 1996 British cult classic Trainspotting includes one of the strangest and most iconic bathroom scenes of all time. Depicting the bleak heroin culture of Edinburgh in the late eighties, the scene in question involves Ewan McGregor’s character Mark Renton's surreal, metaphorical journey down a toilet bowl to try to retrieve a lost suppository. Glamorous indeed! The scene may sound bizarre but it is certainly one of the most memorable in the entire film.
 
@@ -56,18 +57,18 @@ Did you know so much goes on in movie bathrooms? Do you have any favorite movie 
 
 ## Related Posts
 
-- [movies that motivate you](https://movies.allwomenstalk.com/movies-that-will-boost-your-energy/)
 - [pp2 movie](https://movies.allwomenstalk.com/things-you-need-to-know-about-pitch-perfect-2/)
-- [goofy christmas children & family films](https://movies.allwomenstalk.com/hilarious-holiday-movies-to-watch-with-the-family/)
-- [truck chases car movie](https://movies.allwomenstalk.com/thrilling-car-chases-in-the-movies/)
-- [great performers: 9 kisses](https://celebs.allwomenstalk.com/kiss-me-you-fool-the-years-best-actors-in-intimate-kisses/)
 - [holiday chick](https://movies.allwomenstalk.com/best-holiday-chick-flicks/)
-- [netflix shall we dance](https://movies.allwomenstalk.com/awesome-movies-that-are-coming-to-leaving-netflix-in-january/)
 - [interstellee](https://movies.allwomenstalk.com/movies-that-rocked/)
+- [movies that motivate you](https://movies.allwomenstalk.com/movies-that-will-boost-your-energy/)
+- [goofy christmas children & family films](https://movies.allwomenstalk.com/hilarious-holiday-movies-to-watch-with-the-family/)
 - [the santa clause villains](https://movies.allwomenstalk.com/dastardly-christmas-movie-villains/)
+- [great performers: 9 kisses](https://celebs.allwomenstalk.com/kiss-me-you-fool-the-years-best-actors-in-intimate-kisses/)
 - [binge watch free movies](https://movies.allwomenstalk.com/movies-and-tv-show-to-binge-watch-during-your-christmas-break/)
-- [7 Popular Animals in the Movies ...](https://movies.allwomenstalk.com/7-popular-animals-in-the-movies/)
-- [7 Best Movie Kisses ...](https://movies.allwomenstalk.com/best-movie-kisses/)
+- [truck chases car movie](https://movies.allwomenstalk.com/thrilling-car-chases-in-the-movies/)
+- [netflix shall we dance](https://movies.allwomenstalk.com/awesome-movies-that-are-coming-to-leaving-netflix-in-january/)
+- [7 Popular Animals in the Movies](https://movies.allwomenstalk.com/7-popular-animals-in-the-movies/)
+- [7 Best Movie Kisses](https://movies.allwomenstalk.com/best-movie-kisses/)
 
 ## Site Information
 

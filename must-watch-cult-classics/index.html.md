@@ -1,12 +1,12 @@
 ---
-title: "19 Must Watch Cult Classics ..."
-description: "The Breakfast Club, 1985; Donnie Darko, 2001; Fight Club, 1999; Clueless, 1995; The Rocky Horror Picture Show, 1975"
+title: "19 Must Watch Cult Classics"
+description: "Urban Dictionary perhaps has the best and easiest definition of what cult classics are – something that’s really hip with a select group of people."
 url: "https://movies.allwomenstalk.com/must-watch-cult-classics/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 19 Must Watch Cult Classics ...
+# 19 Must Watch Cult Classics
 
 Urban Dictionary perhaps has the best and easiest definition of what cult classics are – something that’s really hip with a select group of people. Personally, I don’t know what better definition there is out there but we can all agree, that there are some movies that seem to define a certain part of a generation. So here is my list of the must watch cult classics that you have to see at least once in your life!
 
@@ -17,7 +17,8 @@ What better way to start of a list of must watch cult classics than with The Bre
 
 ## 2. Donnie Darko, 2001
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 Jake Gyllenhaal became a household name with Donnie Darko, and it’s not hard to see why. This movie scared the daylights out of me, but it touches on some pretty incredible scenarios. I would personally prefer to not have doomsday visions that involve a creepy bunny, but I’ll tell you one thing – it did get the point across of a troubled teenage brain.
 
 ## 3. Fight Club, 1999
@@ -109,18 +110,18 @@ Every generation has its defining films; it’s what the public chooses to ident
 
 ## Related Posts
 
-- [7 Reasons to Watch 1930's Movies ...](https://movies.allwomenstalk.com/reasons-to-watch-1930s-movies/)
-- [7 Awesome Movies to Watch This Summer ...](https://movies.allwomenstalk.com/awesome-movies-to-watch-this-summer/)
-- [7 Classic Stephen King Movies You Should Watch ...](https://movies.allwomenstalk.com/classic-stephen-king-movies-you-should-watch/)
-- [9 Smart Movies to Help You Get Your Geek on ...](https://movies.allwomenstalk.com/smart-movies-to-help-you-get-your-geek-on/)
-- [7 Best Cop Buddy Movies and TV Shows ...](https://7fun.net/best-cop-buddy-movies-and-tv-shows/)
-- [9 Funny Shows You Need to Watch on Netflix Now ...](https://funny.allwomenstalk.com/funny-shows-you-need-to-watch-on-netflix-now/)
-- [7 Awesome Movies in Theatres to Check out This Mon...](https://movies.allwomenstalk.com/awesome-movies-in-theatres-to-check-out-this-month/)
+- [9 Absolutely Awesome Film Noir Movies](https://movies.allwomenstalk.com/absolutely-awesome-film-noir-movies/)
+- [9 Funny Shows You Need to Watch on Netflix Now](https://funny.allwomenstalk.com/funny-shows-you-need-to-watch-on-netflix-now/)
+- [7 Reasons to Watch 1930's Movies](https://movies.allwomenstalk.com/reasons-to-watch-1930s-movies/)
+- [7 Classic Stephen King Movies You Should Watch](https://movies.allwomenstalk.com/classic-stephen-king-movies-you-should-watch/)
+- [7 Recent Book-to-Movie Adaptations You Don't Want to Miss](https://movies.allwomenstalk.com/recent-book-to-movie-adaptions-you-dont-want-to-miss/)
+- [7 Awesome Movies in Theatres to Check out This Month](https://movies.allwomenstalk.com/awesome-movies-in-theatres-to-check-out-this-month/)
+- [7 Awesome Movies to Watch This Summer](https://movies.allwomenstalk.com/awesome-movies-to-watch-this-summer/)
+- [9 Smart Movies to Help You Get Your Geek on](https://movies.allwomenstalk.com/smart-movies-to-help-you-get-your-geek-on/)
+- [7 Best Cop Buddy Movies and TV Shows](https://7fun.net/best-cop-buddy-movies-and-tv-shows/)
 - [movies based on shakespeare plots](https://movies.allwomenstalk.com/surprising-movies-based-on-shakespeares-plays/)
-- [7 Recent Book-to-Movie Adaptations You Don't Want ...](https://movies.allwomenstalk.com/recent-book-to-movie-adaptions-you-dont-want-to-miss/)
-- [9 Absolutely Awesome Film Noir Movies ...](https://movies.allwomenstalk.com/absolutely-awesome-film-noir-movies/)
-- [5 Weird Horror Movies to Watch ...](https://twilight.allwomenstalk.com/5-weird-horror-movies-to-watch/)
-- [9 Comedies to Watch before You Die ...](https://7fun.net/comedies-to-watch-before-you-die/)
+- [5 Weird Horror Movies to Watch](https://twilight.allwomenstalk.com/5-weird-horror-movies-to-watch/)
+- [9 Comedies to Watch before You Die](https://7fun.net/comedies-to-watch-before-you-die/)
 
 ## Site Information
 

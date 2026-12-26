@@ -1,12 +1,12 @@
 ---
-title: "9 Classic Halloween Movies to Enjoy Every Year ..."
-description: "Hocus Pocus; Casper; Beetlejuice; The Nightmare before Christmas; Corpse Bride"
+title: "9 Classic Halloween Movies to Enjoy Every Year"
+description: "There are so many classic Halloween movies you need to binge-watch this month!"
 url: "https://movies.allwomenstalk.com/classic-halloween-movies-to-watch-this-month/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-10-27"
 ---
 
-# 9 Classic Halloween Movies to Enjoy Every Year ...
+# 9 Classic Halloween Movies to Enjoy Every Year
 
 There are so many classic Halloween movies you need to binge-watch this month! I don't know about you, but this holiday's one of my favorite times of the year! I love having an excuse to watch these classic Halloween movies:
 
@@ -50,18 +50,18 @@ Well, there you have it. There are SO many other Halloween movies that are binge
 
 ## Related Posts
 
-- [jack o lantern inspiration](https://diy.allwomenstalk.com/jack-o-lantern-inspiration-youll-love/)
 - [inside of a cake pop](https://food.allwomenstalk.com/halloween-cake-pops-that-are-too-adorable-to-handle/)
-- [tattoos edgy](https://beauty.allwomenstalk.com/wear-these-temporary-tattoos-for-halloween/)
-- [sweet candy corn](https://food.allwomenstalk.com/candy-corn-recipes-to-make-halloween-a-scream/)
-- [halloween unicorn makeup](https://makeup.allwomenstalk.com/look-either-spooky-or-sweet-with-these-halloween-makeup-ideas/)
-- [stitched mouth face paint](https://makeup.allwomenstalk.com/halloween-makeup-101-how-to-create-a-stitched-mouth/)
-- [crows decor](https://diy.allwomenstalk.com/delightfully-creepy-raven-or-crow-diy-decor-for-halloween/)
-- [husband and wife costume](https://diy.allwomenstalk.com/rock-one-of-these-fantastic-couples-costumes-this-halloween/)
+- [jack o lantern inspiration](https://diy.allwomenstalk.com/jack-o-lantern-inspiration-youll-love/)
 - [tv shows to dress up as group](https://fashion.allwomenstalk.com/halloween-costumes-to-wear-with-your-bffs/)
+- [husband and wife costume](https://diy.allwomenstalk.com/rock-one-of-these-fantastic-couples-costumes-this-halloween/)
+- [crows decor](https://diy.allwomenstalk.com/delightfully-creepy-raven-or-crow-diy-decor-for-halloween/)
+- [stitched mouth face paint](https://makeup.allwomenstalk.com/halloween-makeup-101-how-to-create-a-stitched-mouth/)
+- [tattoos edgy](https://beauty.allwomenstalk.com/wear-these-temporary-tattoos-for-halloween/)
+- [halloween unicorn makeup](https://makeup.allwomenstalk.com/look-either-spooky-or-sweet-with-these-halloween-makeup-ideas/)
+- [sweet candy corn](https://food.allwomenstalk.com/candy-corn-recipes-to-make-halloween-a-scream/)
 - [harley quinn sminkning](https://makeup.allwomenstalk.com/halloween-makeup-tutorials-to-test-out-on-the-31st/)
-- [10 Classic Old Christmas Movies You'll Love ...](https://movies.allwomenstalk.com/classic-old-christmas-movies-youll-love/)
-- [Top 10 Scary Movies of All Time ...](https://7fun.net/top-10-scary-movies-of-all-time/)
+- [10 Classic Old Christmas Movies You'll Love](https://movies.allwomenstalk.com/classic-old-christmas-movies-youll-love/)
+- [Top 10 Scary Movies of All Time](https://7fun.net/top-10-scary-movies-of-all-time/)
 
 ## Site Information
 

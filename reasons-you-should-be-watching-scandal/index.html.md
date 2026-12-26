@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons You Should Be Watching Scandal ..."
-description: "A Strong Female Lead; The Scandal; Political Intrigue; A Human President; Progressive Casting"
+title: "7 Reasons You Should Be Watching Scandal"
+description: "There are lots of really great reasons to watch Scandal. How do I know?"
 url: "https://movies.allwomenstalk.com/reasons-you-should-be-watching-scandal/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2013-01-14"
 ---
 
-# 7 Reasons You Should Be Watching Scandal ...
+# 7 Reasons You Should Be Watching Scandal
 
 There are lots of really great reasons to watch Scandal. How do I know? Because I recently became a Scandal fanatic! Given my love for Grey's Anatomy, I'm still surprised that I didn't automatically jump on the new Shonda train, but I didn't get into it until the start of the second season. Thank goodness for Netflix! I got hooked immediately, to the point where I'm heartbroken that the show's on winter hiatus. That cliffhanger! If you haven't yet experienced the joys of this thrilling show, see if these compelling reasons to watch Scandal don't change your mind!
 
@@ -42,18 +42,18 @@ I could probably come up with a dozen more reasons to watch Scandal, but these w
 
 ## Related Posts
 
-- [site:health.allwomenstalk.com](https://health.allwomenstalk.com/reasons-to-love-zumba/)
-- [not believe in love](https://love.allwomenstalk.com/romantic-reasons-to-still-believe-in-true-love/)
-- [lauren conrad website](https://celebs.allwomenstalk.com/reasons-to-love-lauren-conrad/)
+- [why should i read harry potter](https://lifestyle.allwomenstalk.com/reasons-why-you-should-re-read-harry-potter/)
 - [skin changer in the hobbit actor](https://movies.allwomenstalk.com/reasons-the-hobbit-movie-will-be-awesome/)
+- [lauren conrad website](https://celebs.allwomenstalk.com/reasons-to-love-lauren-conrad/)
+- [not believe in love](https://love.allwomenstalk.com/romantic-reasons-to-still-believe-in-true-love/)
 - [10 reasons why you are amazing](https://health.allwomenstalk.com/reasons-why-you-are-amazing/)
 - [soap movies meaning](https://movies.allwomenstalk.com/reasons-soap-operas-are-so-addicting/)
+- [site:health.allwomenstalk.com](https://health.allwomenstalk.com/reasons-to-love-zumba/)
 - [wish i was](https://lifestyle.allwomenstalk.com/reasons-why-i-wish-i-was-british/)
-- [why should i read harry potter](https://lifestyle.allwomenstalk.com/reasons-why-you-should-re-read-harry-potter/)
-- [do you like to use technology](https://lifestyle.allwomenstalk.com/reasons-to-love-technology/)
 - [how to watch buffy the vampire slayer](https://movies.allwomenstalk.com/reasons-to-watch-buffy-the-vampire-slayer/)
-- [7 Greatly Astonishing Celebrity Scandals ...](https://celebs.allwomenstalk.com/greatly-astonishing-celebrity-scandals/)
-- [7 Brilliant Reasons to Watch Jersey Shore ...](https://lifestyle.allwomenstalk.com/brilliant-reasons-to-watch-jersey-shore/)
+- [do you like to use technology](https://lifestyle.allwomenstalk.com/reasons-to-love-technology/)
+- [7 Greatly Astonishing Celebrity Scandals](https://celebs.allwomenstalk.com/greatly-astonishing-celebrity-scandals/)
+- [7 Brilliant Reasons to Watch Jersey Shore](https://lifestyle.allwomenstalk.com/brilliant-reasons-to-watch-jersey-shore/)
 
 ## Site Information
 

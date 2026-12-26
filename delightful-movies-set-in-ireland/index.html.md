@@ -1,12 +1,12 @@
 ---
-title: "8 Delightful Movies Set in Ireland ..."
-description: "Circle of Friends (1995); Angela’s Ashes (1999); Veronica Guerin (2003); Michael Collins (1996); About Adam (2000)"
+title: "8 Delightful Movies Set in Ireland"
+description: "Movies set in Ireland have no set genre; there are comedies, dramas, romances, and action movies."
 url: "https://movies.allwomenstalk.com/delightful-movies-set-in-ireland/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Delightful Movies Set in Ireland ...
+# 8 Delightful Movies Set in Ireland
 
 **Movies set in Ireland** have no set genre; there are comedies, dramas, romances, and action movies. Regardless of their plot or point, however, they are almost universally beautiful, with the spirit of the country shining through the dialect, the characterizations, the landscape, and the scenery. I recently read the book which inspired one of the Irish movies on this list, which in turn inspired me to write about the topic. My family is heavily Irish on my mother’s side so I’ve always been interested in the country and culture, and I’ve always dreamed of visiting. Until then, I watch all the films in Ireland I can, and I’m looking forward to sharing some of my favorites and hearing some of yours!
 
@@ -44,22 +44,20 @@ Typically known as Waking Ned Devine in the United States, this is a light Irish
 
 There are so many gorgeous **movies set in Ireland, it’s** really hard to create a list. These are just my top favorites, but believe you me, I love recommendations! If your favorite isn’t on this list, then let me know what Irish movies you like best!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/24771963)
-
 ## Related Posts
 
-- [love movie scene](https://allwomenstalk.com/sexy-you-sexiest-movie-love-scenes/)
-- [inspired by a true story movies](https://movies.allwomenstalk.com/great-movies-inspired-by-true-stories/)
 - [angelina jolie movies in order](https://movies.allwomenstalk.com/absolutely-amazing-angelina-jolie-movies/)
-- [famous movies set in paris](https://movies.allwomenstalk.com/movies-that-will-make-you-want-to-visit-paris/)
 - [the best 60s movies](https://movies.allwomenstalk.com/groovy-60s-films-to-watch/)
+- [famous movies set in paris](https://movies.allwomenstalk.com/movies-that-will-make-you-want-to-visit-paris/)
 - [love classic movies](https://allwomenstalk.com/10-most-romantic-movies/)
+- [best john waters movies](https://movies.allwomenstalk.com/completely-inappropriate-john-waters-movies/)
 - [alfred hitchcock movie titles](https://movies.allwomenstalk.com/amazing-alfred-hitchcock-movies/)
 - [top ten movies for kids](https://movies.allwomenstalk.com/best-movies-for-kids-ever/)
-- [best john waters movies](https://movies.allwomenstalk.com/completely-inappropriate-john-waters-movies/)
+- [love movie scene](https://allwomenstalk.com/sexy-you-sexiest-movie-love-scenes/)
 - [top recent romantic movies](https://allwomenstalk.com/top-20-recent-romantic-movies/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
-- [8 Fabulous French Films ...](https://movies.allwomenstalk.com/fabulous-french-films/)
+- [inspired by a true story movies](https://movies.allwomenstalk.com/great-movies-inspired-by-true-stories/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [8 Fabulous French Films](https://movies.allwomenstalk.com/fabulous-french-films/)
 
 ## Site Information
 

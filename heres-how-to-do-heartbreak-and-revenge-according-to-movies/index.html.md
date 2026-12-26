@@ -1,12 +1,12 @@
 ---
-title: "Here's How to do Heartbreak and Revenge According to Movies ..."
-description: "Gladiator; Fatal Attraction; Addicted to Love; The Other Woman; The War of the Roses"
+title: "Here's How to do Heartbreak and Revenge According to Movies"
+description: "The movies deal with revenge after heartbreak in ways that most of us can only dream of."
 url: "https://movies.allwomenstalk.com/heres-how-to-do-heartbreak-and-revenge-according-to-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# Here's How to do Heartbreak and Revenge According to Movies ...
+# Here's How to do Heartbreak and Revenge According to Movies
 
 The movies deal with revenge after heartbreak in ways that most of us can only dream of. Whether it’s heartbreak due to romance or the excruciating pain of losing a loved one, the movies get very creative when portraying the act of revenge.
 
@@ -65,21 +65,24 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/a-perfect-murder/id
 
 ## 10. Kill Bill
 
+_
 The first in a double bill (excuse the pun!) from Quentin Tarantino that tells a dramatic story of revenge by a woman who was left in a coma after an attempted assassination that also killed her unborn baby.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 11. Memento
 
+_
 A thrilling and intelligent movie about a man who is trying to seek revenge for his dead wife, but suffers from amnesia and has to rely on his body tattoos to reveal the truth.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 12. Django Unchained
 
+_
 Another Tarantino movie - he sure loves his revenge! Only Tarantino could make such a crazy, outlandish movie about a freed slave getting revenge on those who wronged him in the past.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 13. The First Wives Club
 
@@ -113,18 +116,18 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/she-devil-1989/id40
 
 ## Related Posts
 
-- [questions to ask yourself before breaking up](https://love.allwomenstalk.com/questions-to-ask-yourself-before-breaking-up-with-him/)
-- [7 Things to do if You Feel Hurt in a Relationship ...](https://love.allwomenstalk.com/things-to-do-if-you-feel-hurt-in-a-relationship/)
-- [The Best Ways to Deal with Painful Unrequited Love...](https://love.allwomenstalk.com/the-best-ways-to-deal-with-painful-unrequited-love/)
-- [17 All Too Real Truths about Breaking up No One Ev...](https://love.allwomenstalk.com/nobody-tells-you-these-truths-about-breakups/)
-- [How to Legitimately Stay Friends with an Ex Foreve...](https://love.allwomenstalk.com/how-to-legitimately-stay-friends-with-an-ex-forever/)
-- [The Best List of People to Text when You're Thinki...](https://love.allwomenstalk.com/if-youre-thinking-of-texting-your-ex-text-these-people-instead/)
-- [7 Ways to Find Closure from a Bad Relationship for...](https://love.allwomenstalk.com/ways-to-find-closure-from-a-bad-relationship-for-girls-struggling-to-move-on/)
+- [7 Things to do if You Feel Hurt in a Relationship](https://love.allwomenstalk.com/things-to-do-if-you-feel-hurt-in-a-relationship/)
+- [How to Legitimately Stay Friends with an Ex Forever](https://love.allwomenstalk.com/how-to-legitimately-stay-friends-with-an-ex-forever/)
 - [never gonna end](https://love.allwomenstalk.com/ways-to-mend-a-broken-heart-for-girls-who-feel-like-its-never-gonna-end/)
-- [how to make your friend feel better after a breaku...](https://love.allwomenstalk.com/how-to-support-your-bestie-after-a-breakup/)
+- [questions to ask yourself before breaking up](https://love.allwomenstalk.com/questions-to-ask-yourself-before-breaking-up-with-him/)
+- [The Best List of People to Text when You're Thinking of Texting Your Ex](https://love.allwomenstalk.com/if-youre-thinking-of-texting-your-ex-text-these-people-instead/)
+- [how to make your friend feel better after a breakup](https://love.allwomenstalk.com/how-to-support-your-bestie-after-a-breakup/)
 - [i don't love him but i can't leave him](https://love.allwomenstalk.com/help-i-dont-love-him-anymore-i-cant-leave-him-what-can-i-do/)
-- [Here's How to Avoid Heartbreak and Be a Heartbreak...](https://love.allwomenstalk.com/heres-how-to-avoid-heartbreak-and-be-a-heartbreaker-instead/)
-- [How Guys Handle Breakups Vs How Girls Handle Break...](https://funny.allwomenstalk.com/how-guys-handle-breakups-vs-how-girls-handle-breakups/)
+- [17 All Too Real Truths about Breaking up No One Ever Talks about](https://love.allwomenstalk.com/nobody-tells-you-these-truths-about-breakups/)
+- [The Best Ways to Deal with Painful Unrequited Love](https://love.allwomenstalk.com/the-best-ways-to-deal-with-painful-unrequited-love/)
+- [7 Ways to Find Closure from a Bad Relationship for Girls Struggling to Move on](https://love.allwomenstalk.com/ways-to-find-closure-from-a-bad-relationship-for-girls-struggling-to-move-on/)
+- [Here's How to Avoid Heartbreak and Be a Heartbreaker Instead](https://love.allwomenstalk.com/heres-how-to-avoid-heartbreak-and-be-a-heartbreaker-instead/)
+- [How Guys Handle Breakups Vs How Girls Handle Breakups](https://funny.allwomenstalk.com/how-guys-handle-breakups-vs-how-girls-handle-breakups/)
 
 ## Site Information
 

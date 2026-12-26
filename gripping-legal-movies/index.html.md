@@ -1,12 +1,12 @@
 ---
-title: "8 Gripping Legal Movies ..."
-description: "To Kill a Mockingbird; The Green Mile; Inherit the Wind; The Pelican Brief; A Few Good Men"
+title: "8 Gripping Legal Movies"
+description: "We all love to snuggle up in bed with a chick-flick every once in a while, but there’s something very engaging about watching thrilling, gripping legal…"
 url: "https://movies.allwomenstalk.com/gripping-legal-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 8 Gripping Legal Movies ...
+# 8 Gripping Legal Movies
 
 We all love to snuggle up in bed with a chick-flick every once in a while, but there’s something very engaging about watching thrilling, gripping legal movies. From the machinations of lawyers and criminals, the goings on in court rooms, fights to prove innocence or getting up close and personal with crime and its perpetrators and victims, the genre is fascinating from many angles. Here are 8 gripping legal movies I think you'll really enjoy.
 
@@ -48,18 +48,18 @@ Top Photo Credit: [st.kinopoisk.ru](http://st.kinopoisk.ru/im/kadr/9/4/4/kinopoi
 
 ## Related Posts
 
-- [colin firth film](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
-- [7 Awesome Animal-Based Movies ...](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
 - [funny the movie](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
-- [what food to buy for a movie night](https://movies.allwomenstalk.com/best-snacks-for-movie-night-with-the-girls/)
-- [stars of the silent screen](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
-- [sexiest movie characters female](https://movies.allwomenstalk.com/sexiest-movie-characters/)
-- [list of inspirational movies](https://movies.allwomenstalk.com/truly-inspirational-movies/)
-- [random list of movies](https://movies.allwomenstalk.com/random-movie-characters-i-adore/)
+- [colin firth film](https://movies.allwomenstalk.com/8-colin-firth-movies-i-cant-get-enough-of/)
 - [best action movies for date night](https://movies.allwomenstalk.com/10-action-movies-i-love-and-why/)
-- [8 Classic Movies Everyone Should See ...](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [stars of the silent screen](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
+- [sexiest movie characters female](https://movies.allwomenstalk.com/sexiest-movie-characters/)
+- [random list of movies](https://movies.allwomenstalk.com/random-movie-characters-i-adore/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [7 Awesome Animal-Based Movies](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
+- [what food to buy for a movie night](https://movies.allwomenstalk.com/best-snacks-for-movie-night-with-the-girls/)
+- [list of inspirational movies](https://movies.allwomenstalk.com/truly-inspirational-movies/)
+- [8 Classic Movies Everyone Should See](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Adorable Pixar Shorts for Girls Who Are Still Kids at Heart ..."
-description: "Luxo Jr; Day & Night; Tin Toy; Geri’s Game; For the Birds"
+title: "Adorable Pixar Shorts for Girls Who Are Still Kids at Heart"
+description: "I love me my animated movies. I must have watched everything ever made by Disney and Pixar."
 url: "https://movies.allwomenstalk.com/the-most-adorable-pixar-shorts-ever-created/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-09-22"
 ---
 
-# Adorable Pixar Shorts for Girls Who Are Still Kids at Heart ...
+# Adorable Pixar Shorts for Girls Who Are Still Kids at Heart
 
 I love me my animated movies. I must have watched everything ever made by Disney and Pixar. And so when I discovered short films by Pixar, I was overjoyed. These Pixar Shorts are super fun, sweet, funny and oh so adorable. Here are my favorites.
 
@@ -54,18 +54,18 @@ Pixar Shorts just go to show that sometimes you don’t need full-length films t
 
 ## Related Posts
 
-- [movies for single girls](https://movies.allwomenstalk.com/movies-thatll-make-you-love-the-single-life/)
-- [what is considered a chick flick](https://movies.allwomenstalk.com/the-problem-with-chick-flicks/)
-- [sports and romance movies](https://movies.allwomenstalk.com/sports-movies-that-are-full-of-romance/)
-- [movie steampunk](https://movies.allwomenstalk.com/killer-steampunk-movies-anyone-can-love/)
-- [high school romance comedy movies](https://movies.allwomenstalk.com/romantic-comedies-set-in-high-school/)
 - [acapella movies like pitch perfect](https://movies.allwomenstalk.com/love-pitch-perfect-youll-love-these-movies-too/)
 - [movies about a chef](https://movies.allwomenstalk.com/films-guaranteed-to-make-you-super-hungry/)
-- [movies with beach in the title](https://movies.allwomenstalk.com/movies-that-will-make-you-yearn-for-the-beach/)
 - [netnaija romance movies](https://movies.allwomenstalk.com/movies-thatll-encourage-a-make-out-session/)
 - [hot men movie](https://movies.allwomenstalk.com/hot-men-with-accents-star-in-these-thrilling-movies/)
-- [The Best Gifts for Girls That Can Touch Their Soul...](https://allwomenstalk.com/best-gifts-for-girls/)
-- [19 Adorable DIY Valentine's Day Ideas for Kids ...](https://diy.allwomenstalk.com/adorable-diy-valentines-day-ideas-for-kids/)
+- [movies for single girls](https://movies.allwomenstalk.com/movies-thatll-make-you-love-the-single-life/)
+- [what is considered a chick flick](https://movies.allwomenstalk.com/the-problem-with-chick-flicks/)
+- [high school romance comedy movies](https://movies.allwomenstalk.com/romantic-comedies-set-in-high-school/)
+- [movie steampunk](https://movies.allwomenstalk.com/killer-steampunk-movies-anyone-can-love/)
+- [sports and romance movies](https://movies.allwomenstalk.com/sports-movies-that-are-full-of-romance/)
+- [movies with beach in the title](https://movies.allwomenstalk.com/movies-that-will-make-you-yearn-for-the-beach/)
+- [The Best Gifts for Girls That Can Touch Their Soul](https://allwomenstalk.com/best-gifts-for-girls/)
+- [19 Adorable DIY Valentine's Day Ideas for Kids](https://diy.allwomenstalk.com/adorable-diy-valentines-day-ideas-for-kids/)
 
 ## Site Information
 

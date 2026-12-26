@@ -1,12 +1,12 @@
 ---
-title: "7 Australian Movies the World Needs to Watch Immediately ..."
-description: "Muriel’s Wedding; Two Hands; Moulin Rouge; Happy Feet; Australia"
+title: "7 Australian Movies the World Needs to Watch Immediately"
+description: "Australian movies are everywhere. It’s just that many of us don’t realize it!"
 url: "https://movies.allwomenstalk.com/australian-movies-the-world-needs-to-watch-immediately/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Australian Movies the World Needs to Watch Immediately ...
+# 7 Australian Movies the World Needs to Watch Immediately
 
 Australian movies are everywhere. It’s just that many of us don’t realize it! There are some Australian movies I will never stop loving, like Muriel’s Wedding. Others I assumed were American or British, when in fact they were just set in those places! The Australian movie scene is buzzing, and some of the world’s most talented directors come from there. In fact, one emerges to take award ceremonies by storm every few years with his wife!
 
@@ -42,18 +42,18 @@ This list really is the tip of the iceberg as far as Australian movies go. There
 
 ## Related Posts
 
-- [9 Absolutely Awesome Film Noir Movies ...](https://movies.allwomenstalk.com/absolutely-awesome-film-noir-movies/)
-- [9 Funny Shows You Need to Watch on Netflix Now ...](https://funny.allwomenstalk.com/funny-shows-you-need-to-watch-on-netflix-now/)
 - [best movies set in india](https://movies.allwomenstalk.com/awesome-movies-set-in-india/)
-- [7 Movies That Will Inspire You to Run ...](https://movies.allwomenstalk.com/movies-that-will-inspire-you-to-run/)
-- [7 Recent Book-to-Movie Adaptations You Don't Want ...](https://movies.allwomenstalk.com/recent-book-to-movie-adaptions-you-dont-want-to-miss/)
+- [7 Movies That Will Inspire You to Run](https://movies.allwomenstalk.com/movies-that-will-inspire-you-to-run/)
 - [best hulu originals](https://movies.allwomenstalk.com/best-hulu-original-shows-for-when-youre-bored/)
-- [7 Classic Stephen King Movies You Should Watch ...](https://movies.allwomenstalk.com/classic-stephen-king-movies-you-should-watch/)
 - [underrated film hd](https://movies.allwomenstalk.com/underrated-movies-to-watch-on-a-rainy-day-this-spring/)
-- [19 Must Watch Cult Classics ...](https://movies.allwomenstalk.com/must-watch-cult-classics/)
-- [7 Reasons to Watch 1930's Movies ...](https://movies.allwomenstalk.com/reasons-to-watch-1930s-movies/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 War Movies That You Can't Miss ...](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
+- [19 Must Watch Cult Classics](https://movies.allwomenstalk.com/must-watch-cult-classics/)
+- [9 Absolutely Awesome Film Noir Movies](https://movies.allwomenstalk.com/absolutely-awesome-film-noir-movies/)
+- [9 Funny Shows You Need to Watch on Netflix Now](https://funny.allwomenstalk.com/funny-shows-you-need-to-watch-on-netflix-now/)
+- [7 Reasons to Watch 1930's Movies](https://movies.allwomenstalk.com/reasons-to-watch-1930s-movies/)
+- [7 Classic Stephen King Movies You Should Watch](https://movies.allwomenstalk.com/classic-stephen-king-movies-you-should-watch/)
+- [7 Recent Book-to-Movie Adaptations You Don't Want to Miss](https://movies.allwomenstalk.com/recent-book-to-movie-adaptions-you-dont-want-to-miss/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 War Movies That You Can't Miss](https://movies.allwomenstalk.com/war-movies-that-you-cant-miss/)
 
 ## Site Information
 

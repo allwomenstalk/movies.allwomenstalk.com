@@ -1,12 +1,12 @@
 ---
-title: "10 Most Pirated Movies ..."
-description: "Avatar (16.58 Million Downloads); Kick-Ass (11.4 Million Downloads); Star Trek (10.96 Million Downloads)"
+title: "10 Most Pirated Movies"
+description: "Over thirty years ago, The Buggles released their hit “Video Killed the Radio Star”."
 url: "https://movies.allwomenstalk.com/most-pirated-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 10 Most Pirated Movies ...
+# 10 Most Pirated Movies
 
 Over thirty years ago, The Buggles released their hit “Video Killed the Radio Star”. It seems that three decades later, cinema is now threatened – this time, by the movie pirates. Millions of dollars have been lost by movie companies over the years due to websites offering free illegal downloads of the movies. Here is a list of the 10 most pirated movies ever:
 
@@ -56,18 +56,18 @@ Top Photo Credit: [Yi Shiang](https://www.flickr.com/photos/yishiang/162301290/)
 
 ## Related Posts
 
-- [stellar movie](https://movies.allwomenstalk.com/stellar-movie-franchises/)
-- [silent films on netflix](https://movies.allwomenstalk.com/8-reasons-i-love-silent-movies/)
-- [subtitled movies](https://movies.allwomenstalk.com/great-foreign-films-with-subtitles/)
-- [9 Irrespressible Movies Hollywood Should Remake .....](https://movies.allwomenstalk.com/irrespressible-movies-hollywood-should-remake/)
-- [totally tubular movie](https://movies.allwomenstalk.com/totally-tubular-80s-flicks/)
-- [top romantic comedies](https://movies.allwomenstalk.com/top-romantic-comedies/)
-- [top grossing films](https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/)
-- [best funny chick flicks](https://movies.allwomenstalk.com/great-chick-flicks-he-will-love-too/)
-- [tom hanks movies 1990s](https://movies.allwomenstalk.com/best-tom-hanks-movies-you-might-have-missed/)
 - [best classic romantic comedy movies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
-- [10 Best Action Movies of 2010 …](https://movies.allwomenstalk.com/best-action-movies-of/)
-- [Top 10 Lines from the Movies ...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
+- [best funny chick flicks](https://movies.allwomenstalk.com/great-chick-flicks-he-will-love-too/)
+- [silent films on netflix](https://movies.allwomenstalk.com/8-reasons-i-love-silent-movies/)
+- [top grossing films](https://movies.allwomenstalk.com/7-highest-grossing-films-in-history/)
+- [top romantic comedies](https://movies.allwomenstalk.com/top-romantic-comedies/)
+- [tom hanks movies 1990s](https://movies.allwomenstalk.com/best-tom-hanks-movies-you-might-have-missed/)
+- [totally tubular movie](https://movies.allwomenstalk.com/totally-tubular-80s-flicks/)
+- [stellar movie](https://movies.allwomenstalk.com/stellar-movie-franchises/)
+- [subtitled movies](https://movies.allwomenstalk.com/great-foreign-films-with-subtitles/)
+- [9 Irrespressible Movies Hollywood Should Remake](https://movies.allwomenstalk.com/irrespressible-movies-hollywood-should-remake/)
+- [10 Best Action Movies of 2010](https://movies.allwomenstalk.com/best-action-movies-of/)
+- [Top 10 Lines from the Movies](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
 
 ## Site Information
 

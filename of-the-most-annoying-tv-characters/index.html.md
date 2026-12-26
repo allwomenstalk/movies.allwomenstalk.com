@@ -1,12 +1,12 @@
 ---
-title: "15 of the Most Annoying TV Characters ..."
-description: "Allison Cameron; Declan Porter; Ben Grogan; Lori Grimes; Alison DiLaurentis"
+title: "15 of the Most Annoying TV Characters"
+description: "There are annoying TV characters everywhere!"
 url: "https://movies.allwomenstalk.com/of-the-most-annoying-tv-characters/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-02-19"
 ---
 
-# 15 of the Most Annoying TV Characters ...
+# 15 of the Most Annoying TV Characters
 
 There are annoying TV characters everywhere! I feel like sometimes they help to further story lines and other times they’re just dead weight that could be cut out of the show. Who knows why writers put in characters that get on everyone’s nerves. Here are nine of the most annoying TV characters according to me.
 
@@ -104,18 +104,18 @@ Almost every show has an annoying character that people would love to be rid of.
 
 ## Related Posts
 
+- [best tv show friendships](https://movies.allwomenstalk.com/of-the-best-tv-friendships/)
+- [fresh pronce of bell air](https://movies.allwomenstalk.com/best-reruns-to-watch-when-you-get-home-from-school/)
 - [top chef: just desserts scandal](https://movies.allwomenstalk.com/fab-competition-tv-shows-that-are-amazing-to-watch/)
 - [shows that went on too long](https://money.allwomenstalk.com/shows-that-lasted-way-too-long/)
-- [most annoying characters](https://celebs.allwomenstalk.com/most-annoying-tv-characters/)
 - [anonymous acts of kindness](https://lifestyle.allwomenstalk.com/random-acts-of-kindness-2/)
-- [best tv show friendships](https://movies.allwomenstalk.com/of-the-best-tv-friendships/)
-- [mysteries of the mayans](https://travel.allwomenstalk.com/mysteries-of-the-mayans-revealed/)
-- [fresh pronce of bell air](https://movies.allwomenstalk.com/best-reruns-to-watch-when-you-get-home-from-school/)
-- [sudden dance in public](https://lifestyle.allwomenstalk.com/spectacular-dancing-flash-mobs/)
-- [felicia day chris hardwick](https://lifestyle.allwomenstalk.com/great-youtube-shows/)
+- [most annoying characters](https://celebs.allwomenstalk.com/most-annoying-tv-characters/)
 - [childhood tv programmes](https://movies.allwomenstalk.com/childhood-tv-shows-they-should-bring-back/)
-- [15 Adorable Celebrity Dogs ...](https://allwomenstalk.com/15-adorable-celebrity-dogs/)
-- [7 Most Popular Television Shows ...](https://allwomenstalk.com/7-most-popular-television-shows/)
+- [sudden dance in public](https://lifestyle.allwomenstalk.com/spectacular-dancing-flash-mobs/)
+- [mysteries of the mayans](https://travel.allwomenstalk.com/mysteries-of-the-mayans-revealed/)
+- [felicia day chris hardwick](https://lifestyle.allwomenstalk.com/great-youtube-shows/)
+- [15 Adorable Celebrity Dogs](https://allwomenstalk.com/15-adorable-celebrity-dogs/)
+- [7 Most Popular Television Shows](https://allwomenstalk.com/7-most-popular-television-shows/)
 
 ## Site Information
 

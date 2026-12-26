@@ -1,12 +1,12 @@
 ---
-title: "9 Cameo Appearances by Authors in Movie Adaptations of Their Books ..."
-description: "Lee Child; John Irving; Stephen King; Kathryn Stockett; S E Hinton"
+title: "9 Cameo Appearances by Authors in Movie Adaptations of Their Books"
+description: "I can totally understand cameo appearances by authors in movies."
 url: "https://movies.allwomenstalk.com/cameo-appearances-by-authors-in-movie-adaptations-of-their-books/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Cameo Appearances by Authors in Movie Adaptations of Their Books ...
+# 9 Cameo Appearances by Authors in Movie Adaptations of Their Books
 
 I can totally understand cameo appearances by authors in movies. There are great books that are turned into movies, so if you authored one, wouldn’t you jump at the chance to appear in it? The great thing about cameo appearances by authors is that it requires no talent for acting. An author’s skill is writing, so they can have no qualms about being criticized for their on-screen moments, but can still bask in the knowledge that they appeared in a movie. Check out this interesting little list of cameo appearances by authors. I bet at the end you’ll have been asking yourself “how come I didn’t notice that?”
 
@@ -68,18 +68,18 @@ How many of these cameo appearances by authors did you spot? What others would y
 
 ## Related Posts
 
-- [will ferrell vw bus](https://movies.allwomenstalk.com/newish-awesome-comedies-you-need-to-watch-now-if-you-havent/)
-- [pixar easter eggs for next movie](https://movies.allwomenstalk.com/great-pixar-movie-easter-eggs-you-probably-havent-noticed/)
-- [9 New Disney Movies I Can't Wait to See ...](https://movies.allwomenstalk.com/new-disney-movies-i-cant-wait-to-see/)
 - [channing tatum movies romantic](https://movies.allwomenstalk.com/best-channing-tatum-movie-roles-that-are-hard-not-to-love/)
-- [great friends movie](https://movies.allwomenstalk.com/great-films-to-watch-with-your-best-friend/)
 - [good horror movie marathons](https://movies.allwomenstalk.com/super-scary-movies-for-a-halloween-movie-marathon/)
-- [action 2014 movies](https://movies.allwomenstalk.com/new-action-movies-for/)
-- [bradley cooper best movies](https://movies.allwomenstalk.com/amazing-films-featuring-bradley-cooper-that-any-fan-will-love/)
-- [movie about roman empire](https://movies.allwomenstalk.com/movies-about-ancient-rome-i-highly-recommend/)
 - [fairy tales adult movie](https://movies.allwomenstalk.com/movie-fairy-tales-for-adults/)
-- [9 Random Movie Characters I Adore ...](https://movies.allwomenstalk.com/random-movie-characters-i-adore/)
-- [9 Very Brainy Movie Stars ...](https://movies.allwomenstalk.com/very-brainy-movie-stars/)
+- [will ferrell vw bus](https://movies.allwomenstalk.com/newish-awesome-comedies-you-need-to-watch-now-if-you-havent/)
+- [bradley cooper best movies](https://movies.allwomenstalk.com/amazing-films-featuring-bradley-cooper-that-any-fan-will-love/)
+- [pixar easter eggs for next movie](https://movies.allwomenstalk.com/great-pixar-movie-easter-eggs-you-probably-havent-noticed/)
+- [9 New Disney Movies I Can't Wait to See](https://movies.allwomenstalk.com/new-disney-movies-i-cant-wait-to-see/)
+- [action 2014 movies](https://movies.allwomenstalk.com/new-action-movies-for/)
+- [movie about roman empire](https://movies.allwomenstalk.com/movies-about-ancient-rome-i-highly-recommend/)
+- [great friends movie](https://movies.allwomenstalk.com/great-films-to-watch-with-your-best-friend/)
+- [9 Random Movie Characters I Adore](https://movies.allwomenstalk.com/random-movie-characters-i-adore/)
+- [9 Very Brainy Movie Stars](https://movies.allwomenstalk.com/very-brainy-movie-stars/)
 
 ## Site Information
 

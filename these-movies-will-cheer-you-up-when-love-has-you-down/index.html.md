@@ -1,12 +1,12 @@
 ---
-title: "These Movies Will Cheer You up when Love Has You down ..."
-description: "When Harry Met Sally; You’ve Got Mail; Under the Tuscan Sun; The Giant Mechanical Man; The Holiday"
+title: "These Movies Will Cheer You up when Love Has You down"
+description: "Love can be the worst sometimes, right ladies? If you ever feel down from love, you’ve probably spent some time to trying to cheer yourself up as well."
 url: "https://movies.allwomenstalk.com/these-movies-will-cheer-you-up-when-love-has-you-down/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# These Movies Will Cheer You up when Love Has You down ...
+# These Movies Will Cheer You up when Love Has You down
 
 Love can be the worst sometimes, right ladies? If you ever feel down from love, you’ve probably spent some time to trying to cheer yourself up as well. Thankfully, there are some movies that will pick you up and make you feel happy, even if your love life has you down. These movies are sure to pick you up when love has made you sad.
 
@@ -42,18 +42,18 @@ What are your favorite movies to watch when you’re in a bad mood? Let me know 
 
 ## Related Posts
 
-- [bridget jones diary netflix](https://movies.allwomenstalk.com/add-these-exciting-movies-to-your-netflix-queue/)
-- [young love movies to watch](https://movies.allwomenstalk.com/best-romantic-movies-for-teens/)
-- [thanksgiving veggietales movie](https://movies.allwomenstalk.com/thanksgiving-movies-to-watch-before-your-big-feast/)
-- [schools movies](https://movies.allwomenstalk.com/best-fictional-schools-in-the-movies/)
 - [ferris bueller's day off izle](https://movies.allwomenstalk.com/best-movies-set-in-high-school/)
-- [shakespear movies](https://movies.allwomenstalk.com/modern-movie-adaptations-of-shakespeare-plays/)
 - [movies to watch when you're in love](https://movies.allwomenstalk.com/movies-thatll-change-your-negative-view-on-love/)
+- [bridget jones diary netflix](https://movies.allwomenstalk.com/add-these-exciting-movies-to-your-netflix-queue/)
+- [thanksgiving veggietales movie](https://movies.allwomenstalk.com/thanksgiving-movies-to-watch-before-your-big-feast/)
 - [good movies to watch with bae](https://movies.allwomenstalk.com/classics-to-watch-on-netflix-with-your-bae/)
-- [best movies about video games](https://movies.allwomenstalk.com/video-games-thatll-make-you-feel-like-youre-watching-a-movie/)
+- [shakespear movies](https://movies.allwomenstalk.com/modern-movie-adaptations-of-shakespeare-plays/)
+- [young love movies to watch](https://movies.allwomenstalk.com/best-romantic-movies-for-teens/)
 - [how to watch horror movies without being scared](https://movies.allwomenstalk.com/how-to-watch-a-scary-movie-without-peeing-your-pants/)
-- [7 Upcoming Romantic Movies You Will Love ...](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
-- [9 Excellent Movies to Watch This Valentine's Day ....](https://bilbr.com/9-cool-movies-to-watch-this-valentines-day/)
+- [best movies about video games](https://movies.allwomenstalk.com/video-games-thatll-make-you-feel-like-youre-watching-a-movie/)
+- [schools movies](https://movies.allwomenstalk.com/best-fictional-schools-in-the-movies/)
+- [7 Upcoming Romantic Movies You Will Love](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
+- [9 Excellent Movies to Watch This Valentine's Day](https://bilbr.com/9-cool-movies-to-watch-this-valentines-day/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Classic Joan Crawford Quotes ..."
-description: "Joan on Love; Joan on Beauty; Joan on Therapy; Joan on Strength; Joan on Sex"
+title: "8 Classic Joan Crawford Quotes"
+description: "I'm currently obsessed with Joan Crawford quotes. Within the past week or so, I've reread and re-watched both Whatever Happened to Baby Jane?"
 url: "https://movies.allwomenstalk.com/classic-joan-crawford-quotes/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 8 Classic Joan Crawford Quotes ...
+# 8 Classic Joan Crawford Quotes
 
 I'm currently obsessed with Joan Crawford quotes. Within the past week or so, I've reread and re-watched both Whatever Happened to Baby Jane? and Mommie Dearest, which led to a bit of a kick. In addition to reading up on tons of neat biographical tidbits, I came across a number of sayings, anecdotes, and quotes from Joan Crawford. Regardless of whether you believe or doubt Christina Crawford, Joan was a firecracker. She was a strong woman – misguided, troubled, and unbalanced, perhaps, but also strong and determined. Take a look at some of these Joan Crawford quotes and see if you can appreciate her wit and snark!
 
@@ -46,18 +46,18 @@ When I read Joan Crawford quotes, I feel like I get a glimpse at all the things 
 
 ## Related Posts
 
-- [insperational poems](https://lifestyle.allwomenstalk.com/inspirational-poems/)
 - [sword quotes](https://beauty.allwomenstalk.com/famous-and-fab-quotes-on-beauty/)
-- [professional advice quotes](https://lifestyle.allwomenstalk.com/inspiring-career-quotes/)
-- [halfway there quote](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
 - [friendships fade quotes](https://movies.allwomenstalk.com/tv-quotes-about-friendship/)
-- [cute pick me up quotes](https://lifestyle.allwomenstalk.com/amazing-pick-me-up-quotes/)
 - [karl lagerfeld quote short men](https://fashion.allwomenstalk.com/infamous-quotes-by-karl-lagerfeld/)
-- [loreal paris le stylo infinite sky](https://lifestyle.allwomenstalk.com/inspirational-life-quotes/)
 - [quotes about healing a broken heart](https://love.allwomenstalk.com/quotes-to-help-heal-a-broken-heart/)
+- [cute pick me up quotes](https://lifestyle.allwomenstalk.com/amazing-pick-me-up-quotes/)
 - [audrey hepburn quote](https://celebs.allwomenstalk.com/of-my-favorite-audrey-hepburn-quotes/)
-- [8 Funniest Movie Lines Ever ...](https://movies.allwomenstalk.com/funniest-movie-lines-ever/)
-- [8 Funniest Movie Dialogues ...](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
+- [insperational poems](https://lifestyle.allwomenstalk.com/inspirational-poems/)
+- [halfway there quote](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
+- [professional advice quotes](https://lifestyle.allwomenstalk.com/inspiring-career-quotes/)
+- [loreal paris le stylo infinite sky](https://lifestyle.allwomenstalk.com/inspirational-life-quotes/)
+- [8 Funniest Movie Lines Ever](https://movies.allwomenstalk.com/funniest-movie-lines-ever/)
+- [8 Funniest Movie Dialogues](https://movies.allwomenstalk.com/funniest-movie-dialogues/)
 
 ## Site Information
 

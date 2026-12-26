@@ -1,12 +1,12 @@
 ---
-title: "Movies on Netflix for Girls Bored of TV ..."
-description: "Strictly Ballroom; Beginners; Beyond the Lights; Tangerine; Seeking a Friend for the End of the World"
+title: "Movies on Netflix for Girls Bored of TV"
+description: "Do you ever get fed up with loud action movies, superhero movies with their special effects or endless fluffy romcoms?"
 url: "https://movies.allwomenstalk.com/movies-on-netflix-for-girls-who-are-bored-with-mainstream/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# Movies on Netflix for Girls Bored of TV ...
+# Movies on Netflix for Girls Bored of TV
 
 Do you ever get fed up with loud action movies, superhero movies with their special effects or endless fluffy romcoms? I’ve always been a fan of arthouse and indie movies but they aren’t really shown in multiplex theaters. Thank heaven for Netflix. There’s always something in the schedule if you don’t want movie mainstream.
 
@@ -80,18 +80,18 @@ A touching independent movie starring Katherine Heigl and Alexis Bledel as an en
 
 ## Related Posts
 
-- [mrs doubtfire sweeping gif](https://movies.allwomenstalk.com/if-youre-feeling-sad-these-movies-will-lift-your-spirits/)
-- [romantic movies on netflix that will make you cry](https://movies.allwomenstalk.com/the-most-tear-jerking-movies-that-will-make-you-cry-on-netflix/)
-- [documentaries like the secret](https://movies.allwomenstalk.com/thought-provoking-documentaries-to-check-out-on-netflix/)
-- [movies about female friendships](https://movies.allwomenstalk.com/these-amazing-films-are-all-about-female-friendships/)
-- [crimes inspired by movies](https://movies.allwomenstalk.com/movies-that-inspired-real-life-crimes/)
-- [most common favorite movie](https://movies.allwomenstalk.com/the-most-common-movie-misquotes/)
-- [movies like wanderlust](https://movies.allwomenstalk.com/the-ultimate-list-of-travel-movies-for-girls-with-wanderlust/)
-- [spicy movues](https://movies.allwomenstalk.com/movies-that-will-get-you-and-your-partner-all-steamed-up/)
 - [classic 90s movies](https://movies.allwomenstalk.com/things-we-can-learn-from-classic-90s-films/)
+- [spicy movues](https://movies.allwomenstalk.com/movies-that-will-get-you-and-your-partner-all-steamed-up/)
+- [most common favorite movie](https://movies.allwomenstalk.com/the-most-common-movie-misquotes/)
+- [mrs doubtfire sweeping gif](https://movies.allwomenstalk.com/if-youre-feeling-sad-these-movies-will-lift-your-spirits/)
+- [movies about female friendships](https://movies.allwomenstalk.com/these-amazing-films-are-all-about-female-friendships/)
 - [the moth diaries مترجم](https://movies.allwomenstalk.com/thriller-lovers-will-get-lost-in-these-movies/)
-- [7 Romantic Movies Guys Dig ...](https://bilbr.com/7-romantic-movies-guys-dig/)
-- [7 Best Movies for a Girls' Night in ...](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
+- [romantic movies on netflix that will make you cry](https://movies.allwomenstalk.com/the-most-tear-jerking-movies-that-will-make-you-cry-on-netflix/)
+- [movies like wanderlust](https://movies.allwomenstalk.com/the-ultimate-list-of-travel-movies-for-girls-with-wanderlust/)
+- [crimes inspired by movies](https://movies.allwomenstalk.com/movies-that-inspired-real-life-crimes/)
+- [documentaries like the secret](https://movies.allwomenstalk.com/thought-provoking-documentaries-to-check-out-on-netflix/)
+- [7 Romantic Movies Guys Dig](https://bilbr.com/7-romantic-movies-guys-dig/)
+- [7 Best Movies for a Girls' Night in](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Blood Curdling Horror Movies for Halloween ..."
-description: "\"Happy Death Day\" (2017); \"the Houses October Built\" (2014); \"City of the Living Dead\" (1980); \"Devil Times Five\" (1974)"
+title: "5 Blood Curdling Horror Movies for Halloween"
+description: "I'm here to share some bloodcurdling horror movies for Halloween. Halloween is the perfect time to scare yourself with a spooky movie."
 url: "https://movies.allwomenstalk.com/bloodcurdling-horror-movies-for-halloween/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 5 Blood Curdling Horror Movies for Halloween ...
+# 5 Blood Curdling Horror Movies for Halloween
 
 I'm here to share some **bloodcurdling horror movies for Halloween.**
 
@@ -43,11 +43,11 @@ I hope you found at least one movie to watch this Halloween. Have fun!
 - [horror muffins](https://food.allwomenstalk.com/halloween-cupcake-ideas/)
 - [top 10 halloween costumes](https://lifestyle.allwomenstalk.com/best-celebrity-halloween-costumes/)
 - [female celebrities costumes](https://lifestyle.allwomenstalk.com/halloween-costume-ideas-to-steal-from-celebrites/)
-- [most popular halloween costume 2017](https://lifestyle.allwomenstalk.com/best-halloween-costumes-for-halloween/)
 - [recipes using leftover halloween candy](https://food.allwomenstalk.com/things-to-do-with-leftover-candy/)
 - [autumn movie night](https://food.allwomenstalk.com/practical-uses-for-leftover-halloween-candy/)
-- [5 Popular Vampires from Movies ...](https://twilight.allwomenstalk.com/5-popular-vampires-from-movies/)
-- [5 Werewolf Movies ...](https://twilight.allwomenstalk.com/5-werewolf-movies/)
+- [most popular halloween costume 2017](https://lifestyle.allwomenstalk.com/best-halloween-costumes-for-halloween/)
+- [5 Popular Vampires from Movies](https://twilight.allwomenstalk.com/5-popular-vampires-from-movies/)
+- [5 Werewolf Movies](https://twilight.allwomenstalk.com/5-werewolf-movies/)
 
 ## Site Information
 

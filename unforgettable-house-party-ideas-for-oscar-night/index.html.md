@@ -1,12 +1,12 @@
 ---
-title: "7 Unforgettable House Party Ideas for Oscar Night ..."
-description: "Exclusive Guest List; Classy Decorations; Champagne; Fancy Food; Glitzy Outfits"
+title: "7 Unforgettable House Party Ideas for Oscar Night"
+description: "It’s that time of year again – Oscars 2015 is around the corner and I for one am super excited."
 url: "https://movies.allwomenstalk.com/unforgettable-house-party-ideas-for-oscar-night/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Unforgettable House Party Ideas for Oscar Night ...
+# 7 Unforgettable House Party Ideas for Oscar Night
 
 It’s that time of year again – Oscars 2015 is around the corner and I for one am super excited. So many people I know are going to be hosting house parties for that night that I’ve come up with a list of 7 ideas for an unforgettable Oscar Night party. If you’re planning on a party of your own to celebrate the most glamorous night in Hollywood, do read on!
 
@@ -44,16 +44,16 @@ The Oscars are the movie industry’s biggest and most sought after awards. Noth
 
 - [quick sketch](https://diy.allwomenstalk.com/drawing-websites-to-visit-when-youre-bored/)
 - [best group game](https://lifestyle.allwomenstalk.com/house-party-games-for-a-wild-night-with-friends/)
-- [things we did as kids](https://inspiration.allwomenstalk.com/you-loved-to-do-these-things-as-a-child-its-time-to-do-them-again/)
-- [what to do on a rainy beach day](https://travel.allwomenstalk.com/this-is-the-ultimate-activity-guide-for-a-rainy-day-at-the-beach/)
-- [uses for cheese](https://food.allwomenstalk.com/marvelous-things-to-do-with-cheese/)
-- [how celebrate your birthday](https://lifestyle.allwomenstalk.com/ways-to-celebrate-your-birthday-2/)
 - [fun indoor activities for couples](https://love.allwomenstalk.com/indoor-couples-activities-for-when-a-rainy-day-wont-go-away/)
-- [dress up days at disneyland](https://teen.allwomenstalk.com/disney-dress-up-days-you-need-to-attend-at-least-once/)
+- [uses for cheese](https://food.allwomenstalk.com/marvelous-things-to-do-with-cheese/)
 - [where to take a girl to hangout](https://lifestyle.allwomenstalk.com/unforgettable-hangout-ideas-thatll-get-the-girls-together/)
 - [fun st patrick's day activities](https://parenting.allwomenstalk.com/fun-st-patricks-day-activities-to-do-with-your-kids/)
-- [7 Best Movies for a Girls' Night in ...](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
-- [7 Best Oscar Acceptance Speeches ...](https://allwomenstalk.com/best-oscar-acceptance-speeches/)
+- [things we did as kids](https://inspiration.allwomenstalk.com/you-loved-to-do-these-things-as-a-child-its-time-to-do-them-again/)
+- [what to do on a rainy beach day](https://travel.allwomenstalk.com/this-is-the-ultimate-activity-guide-for-a-rainy-day-at-the-beach/)
+- [dress up days at disneyland](https://teen.allwomenstalk.com/disney-dress-up-days-you-need-to-attend-at-least-once/)
+- [how celebrate your birthday](https://lifestyle.allwomenstalk.com/ways-to-celebrate-your-birthday-2/)
+- [7 Best Movies for a Girls' Night in](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
+- [7 Best Oscar Acceptance Speeches](https://allwomenstalk.com/best-oscar-acceptance-speeches/)
 
 ## Site Information
 

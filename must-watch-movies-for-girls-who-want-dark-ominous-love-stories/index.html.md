@@ -1,12 +1,12 @@
 ---
-title: "17 Must Watch Movies for Girls Who Want Dark Ominous Love Stories ..."
-description: "The Piano Teacher; Shame; Damage; Body Heat; Lolita"
+title: "17 Must Watch Movies for Girls Who Want Dark Ominous Love Stories"
+description: "You know when a romcom or a fluffy, safe romance just doesn’t cut it? You want action and suspense."
 url: "https://movies.allwomenstalk.com/must-watch-movies-for-girls-who-want-dark-ominous-love-stories/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 17 Must Watch Movies for Girls Who Want Dark Ominous Love Stories ...
+# 17 Must Watch Movies for Girls Who Want Dark Ominous Love Stories
 
 You know when a romcom or a fluffy, safe romance just doesn’t cut it? You want action and suspense. You want thrilling and passionate but you don’t want a shoot-em up fest. Immerse yourself into the enthralling world of obsessive love, intense passion and magnetic attraction for a movie experience that stirs the soul and makes you a little bit frightened about the power of love.
 
@@ -82,18 +82,18 @@ If you watched all of these one after another it would leave you thinking how da
 
 ## Related Posts
 
+- [inspiring romance movies](https://movies.allwomenstalk.com/inspiring-movies-about-love-based-on-true-life-events/)
+- [best thanksgiving.movies](https://movies.allwomenstalk.com/the-best-thanksgiving-movies-for-people-who-need-to-get-in-the-mood/)
 - [movies to make you smile](https://movies.allwomenstalk.com/these-are-the-funniest-movies-to-put-a-smile-on-your-face/)
-- [best motivational movies](https://movies.allwomenstalk.com/inspirational-movies-that-will-show-you-your-dreams-are-within-reach/)
+- [movies for knowledge](https://movies.allwomenstalk.com/movies-to-watch-if-you-want-to-increase-your-intelligence/)
 - [outlet.naiston glorious](https://movies.allwomenstalk.com/movies-thatll-give-you-the-perfect-outlet-for-your-pms-outbursts/)
 - [cheesy christmas romance movies](https://movies.allwomenstalk.com/cheesy-holiday-movies-to-get-you-excited-for-xmas/)
-- [best thanksgiving.movies](https://movies.allwomenstalk.com/the-best-thanksgiving-movies-for-people-who-need-to-get-in-the-mood/)
-- [inspiring romance movies](https://movies.allwomenstalk.com/inspiring-movies-about-love-based-on-true-life-events/)
-- [what movies need a sequel](https://movies.allwomenstalk.com/movies-that-need-a-sequel/)
-- [parent comedy movies](https://movies.allwomenstalk.com/funny-movies-about-parenting/)
+- [best motivational movies](https://movies.allwomenstalk.com/inspirational-movies-that-will-show-you-your-dreams-are-within-reach/)
 - [loreal riche stylo smoky eternal sunshine](https://movies.allwomenstalk.com/iconic-movie-relationships-that-taught-us-all-about-love/)
-- [movies for knowledge](https://movies.allwomenstalk.com/movies-to-watch-if-you-want-to-increase-your-intelligence/)
-- [7 Romantic Movies Guys Dig ...](https://bilbr.com/7-romantic-movies-guys-dig/)
-- [7 Best Movies for a Girls' Night in ...](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
+- [parent comedy movies](https://movies.allwomenstalk.com/funny-movies-about-parenting/)
+- [what movies need a sequel](https://movies.allwomenstalk.com/movies-that-need-a-sequel/)
+- [7 Romantic Movies Guys Dig](https://bilbr.com/7-romantic-movies-guys-dig/)
+- [7 Best Movies for a Girls' Night in](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
 
 ## Site Information
 

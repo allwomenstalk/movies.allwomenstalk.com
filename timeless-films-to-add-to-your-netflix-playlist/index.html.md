@@ -1,12 +1,12 @@
 ---
-title: "7 Timeless Films to Add to Your Netflix Playlist ..."
-description: "Sabrina; The Last Time I Saw Paris; Ghostbusters; His Girl Friday; Lean on Me"
+title: "7 Timeless Films to Add to Your Netflix Playlist"
+description: "Movie lovers will agree that there are certain timeless films that should always be on heavy rotation on any Netflix playlist."
 url: "https://movies.allwomenstalk.com/timeless-films-to-add-to-your-netflix-playlist/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Timeless Films to Add to Your Netflix Playlist ...
+# 7 Timeless Films to Add to Your Netflix Playlist
 
 Movie lovers will agree that there are certain timeless films that should always be on heavy rotation on any Netflix playlist. From romantic comedies to film noire, vintage movies have an indescribable element about them that makes it so incredibly easy to fall for them. Equipped with the talent of classic stars such as Audrey Hepburn and Elizabeth Taylor, it's no surprise that these movies are still considered to be some of the best films ever. Regardless of what your preferences may be, once you watch these phenomenal timeless films, turning your back on your Netflix account will be impossible to do.
 
@@ -42,18 +42,18 @@ As a fan of classic and old time films, there's nothing I enjoy more than spendi
 
 ## Related Posts
 
-- [agatha christie best films](https://movies.allwomenstalk.com/movies-based-on-the-novels-of-agatha-christie/)
-- [most famous john wayne movies](https://movies.allwomenstalk.com/john-wayne-movies-everyone-should-see/)
-- [similar movies released same time](https://movies.allwomenstalk.com/pairs-of-similar-movies-released-at-the-same-time/)
-- [movies that start at the end](https://movies.allwomenstalk.com/movies-that-start-with-the-ending/)
-- [french revolution movie](https://movies.allwomenstalk.com/thought-provoking-movies-about-revolutionary-france/)
-- [فيلم بريطاني ملكي](https://movies.allwomenstalk.com/movies-about-british-kings-and-queens/)
-- [movie about fake town](https://movies.allwomenstalk.com/coolest-fictional-cities-in-the-movies/)
-- [movies on science](https://movies.allwomenstalk.com/amazing-movies-about-science/)
-- [riche le stylo smoky eye shadow always pearly pink](https://movies.allwomenstalk.com/judi-dench-movies-in-which-she-excels/)
 - [messages in disney movies](https://movies.allwomenstalk.com/disney-movies-that-taught-us-terrible-lessons/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [riche le stylo smoky eye shadow always pearly pink](https://movies.allwomenstalk.com/judi-dench-movies-in-which-she-excels/)
+- [french revolution movie](https://movies.allwomenstalk.com/thought-provoking-movies-about-revolutionary-france/)
+- [movies that start at the end](https://movies.allwomenstalk.com/movies-that-start-with-the-ending/)
+- [movies on science](https://movies.allwomenstalk.com/amazing-movies-about-science/)
+- [movie about fake town](https://movies.allwomenstalk.com/coolest-fictional-cities-in-the-movies/)
+- [similar movies released same time](https://movies.allwomenstalk.com/pairs-of-similar-movies-released-at-the-same-time/)
+- [most famous john wayne movies](https://movies.allwomenstalk.com/john-wayne-movies-everyone-should-see/)
+- [agatha christie best films](https://movies.allwomenstalk.com/movies-based-on-the-novels-of-agatha-christie/)
+- [فيلم بريطاني ملكي](https://movies.allwomenstalk.com/movies-about-british-kings-and-queens/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

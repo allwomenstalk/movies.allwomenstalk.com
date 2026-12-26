@@ -1,12 +1,12 @@
 ---
-title: "The Trailer for 'Grumpy Cat's Worst Christmas' Will Make You LOL ..."
-description: "Yup, you read that right... Grumpy Cat has landed herself a Lifetime movie! The holiday special is set to air at the end of the month (11/29) and centers…"
+title: "The Trailer for 'Grumpy Cat's Worst Christmas' Will Make You LOL"
+description: "Yup, you read that right... Grumpy Cat has landed herself a Lifetime movie!"
 url: "https://movies.allwomenstalk.com/the-trailer-for-grumpy-cats-worst-christmas-will-make-you-lol/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-11-10"
 ---
 
-# The Trailer for 'Grumpy Cat's Worst Christmas' Will Make You LOL ...
+# The Trailer for 'Grumpy Cat's Worst Christmas' Will Make You LOL
 
 Yup, you read that right... Grumpy Cat has landed herself a Lifetime movie! The holiday special is set to air at the end of the month (11/29) and centers around a pet-store cat who is constantly overlooked. That is, until a little girl takes her home and realizes that she's in for the surprise of a lifetime!
 
@@ -16,18 +16,18 @@ Will you be tuning in?
 
 ## Related Posts
 
-- [mashup movies](https://music.allwomenstalk.com/watch-the-ultimate-disney-movie-mashup-characters-sing-jingle-bells/)
-- [macys music festival](https://lifestyle.allwomenstalk.com/cool-things-youll-see-at-the-macys-thanksgiving-parade/)
-- [the grey movie trailer](https://movies.allwomenstalk.com/mr-grey-will-see-you-now-the-first-fifty-shades-trailer-is-finally-here/)
-- [st. nicholas day germany](https://lifestyle.allwomenstalk.com/all-hail-saint-nicholas-day/)
-- [ashley qualls net worth](https://teen.allwomenstalk.com/inspiring-teenage-entrepreneurs-who-made-millions/)
-- [do you want to build a methlab](https://funny.allwomenstalk.com/hilarious-frozen-x-breaking-bad-parody-do-you-want-to-build-a-meth-lab/)
 - [funniest sketches of all time](https://funny.allwomenstalk.com/most-hilarious-sketches-on-youtube/)
-- [husband films wife](https://music.allwomenstalk.com/lol-man-secretly-tapes-his-wife-rapping-to-salt-n-peppa/)
+- [ashley qualls net worth](https://teen.allwomenstalk.com/inspiring-teenage-entrepreneurs-who-made-millions/)
 - [quest](https://books.allwomenstalk.com/quest-objects-that-are-subject-of-fantastic-tales/)
+- [the grey movie trailer](https://movies.allwomenstalk.com/mr-grey-will-see-you-now-the-first-fifty-shades-trailer-is-finally-here/)
 - [disneyland rainbow caverns](https://lifestyle.allwomenstalk.com/wonderful-former-disney-rides-we-still-miss/)
-- [Maybe This Christmas...](https://allwomenstalk.com/maybe-this-christmas/)
-- ['the Holiday' Review and Give Away Contest ...](https://allwomenstalk.com/the-holiday-review-and-give-away-contest/)
+- [husband films wife](https://music.allwomenstalk.com/lol-man-secretly-tapes-his-wife-rapping-to-salt-n-peppa/)
+- [macys music festival](https://lifestyle.allwomenstalk.com/cool-things-youll-see-at-the-macys-thanksgiving-parade/)
+- [do you want to build a methlab](https://funny.allwomenstalk.com/hilarious-frozen-x-breaking-bad-parody-do-you-want-to-build-a-meth-lab/)
+- [mashup movies](https://music.allwomenstalk.com/watch-the-ultimate-disney-movie-mashup-characters-sing-jingle-bells/)
+- [st. nicholas day germany](https://lifestyle.allwomenstalk.com/all-hail-saint-nicholas-day/)
+- [Maybe This Christmas](https://allwomenstalk.com/maybe-this-christmas/)
+- ['the Holiday' Review and Give Away Contest](https://allwomenstalk.com/the-holiday-review-and-give-away-contest/)
 
 ## Site Information
 

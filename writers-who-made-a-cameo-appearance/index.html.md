@@ -1,12 +1,12 @@
 ---
-title: "8 Writers Who Made a Cameo Appearance ..."
-description: "Michael Morpurgo; Alfred Hitchcock; Kathryn Stockett; John Irving; Peter Benchley"
+title: "8 Writers Who Made a Cameo Appearance"
+description: "A Cameo role can be a fleeting moment or something more enduring."
 url: "https://movies.allwomenstalk.com/writers-who-made-a-cameo-appearance/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Writers Who Made a Cameo Appearance ...
+# 8 Writers Who Made a Cameo Appearance
 
 A Cameo role can be a fleeting moment or something more enduring. Generally, a cameo role is someone of celebrity status playing a very small part but their appearance adds a certain frisson or gravitas. Many great books have been made into movies so it’s not surprising to find that many writers have wanted the thrill of appearing in cameo roles in their film adaptation. Great stars who often appear in cameo roles in movies well below their usual status are instantly recognizable. When an author pops up, many of us probably have no idea of who they are. Look out for these 8 Writers Who Made a Cameo Appearance:
 
@@ -44,22 +44,20 @@ Another author who like Hitchcock likes to film multiple cameo roles, Stephen Ki
 
 You can never guess when a cameo appearance may pop up. They very often aren’t known until the movie is released. There’s no rhyme nor reason why some movies have cameo roles nor why some writers do them and other’s not. I personally think some writers shouldn’t definitely appear in movies based on their books. JK Rowling for example. Who do you think should have made a cameo appearance?
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/264375440594961631/)
-
 ## Related Posts
 
-- [celebs with rosacea](https://skincare.allwomenstalk.com/hot-celebs-with-skincare-issues/)
-- [edward cullen sixpack](https://celebs.allwomenstalk.com/top-hot-actors-who-should-play-christian-grey/)
-- [celebrities in trouble with the law](https://celebs.allwomenstalk.com/celebrities-who-have-been-in-trouble-with-the-law/)
 - [dilf celebs](https://celebs.allwomenstalk.com/gorgeous-celebrities-both-men-and-women-drool-over/)
+- [edward cullen sixpack](https://celebs.allwomenstalk.com/top-hot-actors-who-should-play-christian-grey/)
 - [best front men](https://celebs.allwomenstalk.com/hottest-band-front-men/)
-- [celebrity girl crush list](https://celebs.allwomenstalk.com/fabulous-celebrities-its-okay-to-have-a-girl-crush-on/)
 - [is natalie portman smart](https://celebs.allwomenstalk.com/super-smart-celebrities/)
+- [celebs with rosacea](https://skincare.allwomenstalk.com/hot-celebs-with-skincare-issues/)
+- [celebrity girl crush list](https://celebs.allwomenstalk.com/fabulous-celebrities-its-okay-to-have-a-girl-crush-on/)
+- [celebrities in trouble with the law](https://celebs.allwomenstalk.com/celebrities-who-have-been-in-trouble-with-the-law/)
 - [sexiest comedian](https://celebs.allwomenstalk.com/hottest-comedians/)
-- [bezos wife](https://celebs.allwomenstalk.com/famous-people-who-are-beautiful-on-the-inside/)
 - [glitter bodysuits](https://celebs.allwomenstalk.com/best-sparkly-bodysuits-on-celebrities/)
-- [8 Photos of Miley Makes an Appearance ...](https://celebs.allwomenstalk.com/miley-makes-an-appearance/)
-- [8 Surprising Music Video Stars ...](https://celebs.allwomenstalk.com/surprising-music-video-stars/)
+- [bezos wife](https://celebs.allwomenstalk.com/famous-people-who-are-beautiful-on-the-inside/)
+- [8 Photos of Miley Makes an Appearance](https://celebs.allwomenstalk.com/miley-makes-an-appearance/)
+- [8 Surprising Music Video Stars](https://celebs.allwomenstalk.com/surprising-music-video-stars/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "The Best 'I Quit' Moments from the Movies ..."
-description: "Jerry Maguire; Working Girl; Bridget Jones’s Diary; Half Baked; The Truman Show"
+title: "The Best 'I Quit' Moments from the Movies"
+description: "When most of quit we generally do it respectfully: handing in a formal letter and working out our notice period."
 url: "https://movies.allwomenstalk.com/the-best-i-quit-moments-from-the-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# The Best 'I Quit' Moments from the Movies ...
+# The Best 'I Quit' Moments from the Movies
 
 When most of quit we generally do it respectfully: handing in a formal letter and working out our notice period. But sometimes, don't you wish you could make a real drama of it, create a scene and do something that will become legendary in the organization in years to come? Take your cue from the best "I quit" scenes in the movies.
 
@@ -42,9 +42,10 @@ Buy at: [itunes.apple.com](https://goo.gl/MgpcJs)
 
 ## 6. Cruel Intentions
 
+_
 Sean Patrick Thomas’ character has a really triumphant ‘SCREW YOU!’ moment in this 90s classic. He’s not so much quitting a job as quitting a period in his life, but it’s still great to watch.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 7. Office Space
 
@@ -108,9 +109,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/lost-in-america/id6
 
 ## 17. Stripes
 
+_
 After quitting his job as a taxi driver, Bill Murray’s character begins a new life as part of the US army!
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 18. Out of Sight
 
@@ -140,18 +142,18 @@ I've never quit in such a dramatic fashion but I know of one job where I really 
 
 ## Related Posts
 
-- [kid romance movies](https://movies.allwomenstalk.com/movies-to-watch-with-your-boyfriend-if-youre-kids-at-heart/)
 - [quarter life crisis movies](https://movies.allwomenstalk.com/your-quarter-life-crisis-as-told-in-the-movies/)
-- [breakup movies to watch](https://movies.allwomenstalk.com/the-best-breakup-movies-of-all-time-for-girls-who-love-a-good-cry/)
-- [movies about shopping](https://movies.allwomenstalk.com/the-best-ever-shopping-scenes-in-the-movies-every-shopaholic-will-love/)
+- [villains that look like heroes](https://movies.allwomenstalk.com/movie-villains-we-loved-more-than-the-heroes/)
 - [grand gesture movie](https://movies.allwomenstalk.com/the-most-romantic-grand-gestures-in-the-movies/)
 - [movies with mothers](https://movies.allwomenstalk.com/watch-these-movies-to-bond-with-mom-on-mothers-day/)
-- [villains that look like heroes](https://movies.allwomenstalk.com/movie-villains-we-loved-more-than-the-heroes/)
+- [breakup movies to watch](https://movies.allwomenstalk.com/the-best-breakup-movies-of-all-time-for-girls-who-love-a-good-cry/)
 - [baddie pick up lines](https://movies.allwomenstalk.com/the-best-pickup-lines-in-the-movies/)
-- [movies ya](https://movies.allwomenstalk.com/amazing-movies-based-on-ya-novels-for-teen-girls/)
 - [best mother movies](https://movies.allwomenstalk.com/movies-you-should-watch-with-your-mama-on-mothers-day/)
-- [5 Must See Scenes from the Movie ...](https://twilight.allwomenstalk.com/5-must-see-scenes-from-the-movie/)
-- [Top 10 Lines from the Movies ...](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
+- [kid romance movies](https://movies.allwomenstalk.com/movies-to-watch-with-your-boyfriend-if-youre-kids-at-heart/)
+- [movies about shopping](https://movies.allwomenstalk.com/the-best-ever-shopping-scenes-in-the-movies-every-shopaholic-will-love/)
+- [movies ya](https://movies.allwomenstalk.com/amazing-movies-based-on-ya-novels-for-teen-girls/)
+- [5 Must See Scenes from the Movie](https://twilight.allwomenstalk.com/5-must-see-scenes-from-the-movie/)
+- [Top 10 Lines from the Movies](https://movies.allwomenstalk.com/top-10-lines-from-the-movies/)
 
 ## Site Information
 

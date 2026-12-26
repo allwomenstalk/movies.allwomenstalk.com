@@ -1,12 +1,12 @@
 ---
-title: "6 Lesser Known Horror Movies Every Horror Addict Will Love ..."
-description: "Annabelle 2; Conjuring 2; Friend Request; Don’t Breathe; Lights out"
+title: "6 Lesser Known Horror Movies Every Horror Addict Will Love"
+description: "Are you addicted to horror movies? Well, so am I!"
 url: "https://movies.allwomenstalk.com/lesser-known-horror-movies-every-horror-addict-will-love/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-07-20"
 ---
 
-# 6 Lesser Known Horror Movies Every Horror Addict Will Love ...
+# 6 Lesser Known Horror Movies Every Horror Addict Will Love
 
 Are you addicted to horror movies? Well, so am I! Since we're on the same page, I want to share some **lesser known horror movies** that you simply have to see. Before I list my favorite movies, here’s a little sneak peek about the benefits of watching horror movies. These scary films improve health by increasing brain activity, strengthening the immune system, burning calories and releasing stress, which are all beneficial for your health. Sounds awesome, right? Check out the following six **lesser known horror movies** that I highly recommend.
 
@@ -38,16 +38,16 @@ Matilda was worried about her boyfriend, who watched a mysterious videotape that
 
 - [watch movies in car](https://movies.allwomenstalk.com/best-car-movies-for-date-night/)
 - [woody allen manhattan](https://movies.allwomenstalk.com/realism-in-woody-allens-movie-manhattan/)
-- [moviestowatch apk](https://movies.allwomenstalk.com/best-movies-to-watch-with-friends-on-halloween/)
-- [break time tv](https://movies.allwomenstalk.com/netflix-shows-to-watch-on-your-lunch-break/)
-- [girl party movies](https://movies.allwomenstalk.com/best-chick-flicks-for-a-slumber-party/)
-- [scary scenes from movies](https://movies.allwomenstalk.com/scary-movie-moments/)
 - [movies for the month of november](https://movies.allwomenstalk.com/movies-to-watch-in-november/)
+- [break time tv](https://movies.allwomenstalk.com/netflix-shows-to-watch-on-your-lunch-break/)
+- [scary scenes from movies](https://movies.allwomenstalk.com/scary-movie-moments/)
 - [romcoms to watch](https://movies.allwomenstalk.com/romcoms-to-watch-during-the-holidays/)
-- [movies about hunting animals](https://movies.allwomenstalk.com/best-animal-movies-to-watch-with-your-kids/)
 - [2007 romantic movies](https://movies.allwomenstalk.com/romantic-movies-for-a-solo-night-in/)
-- [5 More Awesome Vampire Movies ...](https://twilight.allwomenstalk.com/5-more-awesome-vampire-movies/)
-- [5 Scary Movies ...](https://twilight.allwomenstalk.com/5-scary-movies/)
+- [moviestowatch apk](https://movies.allwomenstalk.com/best-movies-to-watch-with-friends-on-halloween/)
+- [girl party movies](https://movies.allwomenstalk.com/best-chick-flicks-for-a-slumber-party/)
+- [movies about hunting animals](https://movies.allwomenstalk.com/best-animal-movies-to-watch-with-your-kids/)
+- [5 More Awesome Vampire Movies](https://twilight.allwomenstalk.com/5-more-awesome-vampire-movies/)
+- [5 Scary Movies](https://twilight.allwomenstalk.com/5-scary-movies/)
 
 ## Site Information
 

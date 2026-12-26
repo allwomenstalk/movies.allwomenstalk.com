@@ -1,12 +1,12 @@
 ---
-title: "7 Excellent Adaptations by Andrew Davies ..."
-description: "Bridget Jones’s Diary; House of Cards; Northanger Abbey; Bleak House; Tipping the Velvet"
+title: "7 Excellent Adaptations by Andrew Davies"
+description: "I’m a massive fan of adaptations by Andrew Davies."
 url: "https://movies.allwomenstalk.com/excellent-adaptations-by-andrew-davies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Excellent Adaptations by Andrew Davies ...
+# 7 Excellent Adaptations by Andrew Davies
 
 I’m a massive fan of adaptations by Andrew Davies. Most of the time, screenwriters don’t get the recognition they deserve, but we should remember these are the guys that put the words in the actors’ mouths and provide the story for the directors to bring to life. Andrew Davies is a masterful writer who has taken some of the most beloved stories of all time and rewritten them for the screen, big and small. You may not be familiar with the name but you will be extremely impressed by adaptations by Andrew Davies.
 
@@ -42,7 +42,8 @@ If there was any doubt that Andrew Davies could write women for women, this woul
 
 ## 6. The Three Musketeers
 
-**On iTunes at:** _itunes.apple.com_
+_
+**On iTunes at:** itunes.apple.com_
 
 I have loved this story since I was old enough to read it, and having seen every TV and movie version I was skeptical that anyone could bring anything new to another outing. In the skillful hands of Andrew Davies, however, I found it more than watchable. It wasn’t well received by the critics and it hasn’t received a good rating on Rotten Tomatoes but I think it is under appreciated. I love the introduction of Steampunk into the classic story and so what if the plot doesn’t really stick so closely to the original? It’s fun!
 
@@ -56,18 +57,18 @@ Andrew Davies has taken the classic works of the likes of Evelyn Waugh, William 
 
 ## Related Posts
 
-- [national geographic baby peacock](https://lifestyle.allwomenstalk.com/national-geographic-birds-in-the-wild/)
-- [robin williams sad movies](https://movies.allwomenstalk.com/most-memorable-characters-played-by-robin-williams/)
+- [17 cartoons not for children](https://movies.allwomenstalk.com/great-cartoons-that-are-not-for-kids/)
 - [high iq tv series](https://movies.allwomenstalk.com/tv-shows-that-will-make-you-smarter/)
-- [robin williams tributes](https://celebs.allwomenstalk.com/touching-tributes-to-robin-williams/)
+- [robin williams sad movies](https://movies.allwomenstalk.com/most-memorable-characters-played-by-robin-williams/)
+- [which of celestina's biggest hits speaks to you the most](https://lifestyle.allwomenstalk.com/fresh-harry-potter-news-finally/)
 - [shonda rhimes how to get away](https://movies.allwomenstalk.com/shonda-rhimes-hot-cast-teaches-us-how-to-get-away-with-murder/)
 - [improv everywhere](https://funny.allwomenstalk.com/improv-everywhere-missions-that-caused-scenes/)
-- [which of celestina's biggest hits speaks to you th...](https://lifestyle.allwomenstalk.com/fresh-harry-potter-news-finally/)
+- [national geographic baby peacock](https://lifestyle.allwomenstalk.com/national-geographic-birds-in-the-wild/)
 - [classic magazine covers](https://lifestyle.allwomenstalk.com/unforgettable-magazine-covers-from-days-gone-by/)
+- [robin williams tributes](https://celebs.allwomenstalk.com/touching-tributes-to-robin-williams/)
 - [tgif programming](https://movies.allwomenstalk.com/tgif-thank-goodness-its-full-house/)
-- [17 cartoons not for children](https://movies.allwomenstalk.com/great-cartoons-that-are-not-for-kids/)
-- [7 Best Book to Movie Adaptations ...](https://allwomenstalk.com/7-best-book-to-movie-adaptations/)
-- [7 Wonderful Shakespeare Movies ...](https://allwomenstalk.com/wonderful-shakespeare-movies/)
+- [7 Best Book to Movie Adaptations](https://allwomenstalk.com/7-best-book-to-movie-adaptations/)
+- [7 Wonderful Shakespeare Movies](https://allwomenstalk.com/wonderful-shakespeare-movies/)
 
 ## Site Information
 

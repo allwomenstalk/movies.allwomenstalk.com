@@ -1,12 +1,12 @@
 ---
-title: "7 French Films about Love ..."
-description: "Love Me if You Dare; Jules and Jim; He Loves Me, He Loves Me Not; Paris, Je T’aime; Apres Vous"
+title: "7 French Films about Love"
+description: "Think of anything French and we're sure the first thought that comes to your mind is love..."
 url: "https://movies.allwomenstalk.com/french-films-about-love/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2013-04-04"
 ---
 
-# 7 French Films about Love ...
+# 7 French Films about Love
 
 Think of anything French and we're sure the first thought that comes to your mind is love... and we couldn't help but fall in love with Lezlie's list of lovely French movies. Thanks Lezlie for making us feel all warm and gooey inside :)
 
@@ -44,18 +44,18 @@ If you love love, you will love these movies. If you are frustrated with love, t
 
 ## Related Posts
 
-- [why are there so many remakes](https://movies.allwomenstalk.com/reasons-why-its-time-to-stop-movie-remakes/)
-- [mean girls musical movie trailor](https://movies.allwomenstalk.com/movies-that-should-be-broadway-musicals/)
-- [funny movies to watch with mom](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
-- [the mentors movie](https://movies.allwomenstalk.com/top-movie-mentors/)
 - [unusual movies](https://movies.allwomenstalk.com/most-unusual-movies-of/)
+- [the mentors movie](https://movies.allwomenstalk.com/top-movie-mentors/)
+- [why are there so many remakes](https://movies.allwomenstalk.com/reasons-why-its-time-to-stop-movie-remakes/)
 - [disney movies with sequels](https://movies.allwomenstalk.com/dreadful-disney-sequels/)
 - [move you die movie](https://movies.allwomenstalk.com/powerful-movie-scenes-that-will-move-you/)
-- [tv shows with hugo weaving](https://movies.allwomenstalk.com/thrilling-hugo-weaving-characters/)
+- [mean girls musical movie trailor](https://movies.allwomenstalk.com/movies-that-should-be-broadway-musicals/)
 - [best movies to motivate you to workout](https://movies.allwomenstalk.com/movies-to-inspire-you-to-get-fit/)
+- [funny movies to watch with mom](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
 - [natalie.portman movies](https://movies.allwomenstalk.com/great-natalie-portman-movies/)
-- [7 Best Movie Kisses ...](https://movies.allwomenstalk.com/best-movie-kisses/)
-- [8 Fabulous French Films ...](https://movies.allwomenstalk.com/fabulous-french-films/)
+- [tv shows with hugo weaving](https://movies.allwomenstalk.com/thrilling-hugo-weaving-characters/)
+- [7 Best Movie Kisses](https://movies.allwomenstalk.com/best-movie-kisses/)
+- [8 Fabulous French Films](https://movies.allwomenstalk.com/fabulous-french-films/)
 
 ## Site Information
 

@@ -1,9 +1,9 @@
 ---
 title: "'Hey Arnold' Characters All Grown up! Who Had the Biggest Transformation?"
-description: "Rhonda; Lila; Gerald; Brainy; Big Patty"
+description: "Nuri Durr, an Atlanta-based, ridiculously talented artist drew up a series of the Hey Arnold cast, all grown up!"
 url: "https://movies.allwomenstalk.com/hey-arnold-characters-all-grown-up-who-had-the-biggest-transformation/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-19"
 ---
 
 # 'Hey Arnold' Characters All Grown up! Who Had the Biggest Transformation?
@@ -106,15 +106,15 @@ You can check out Nuri's website at [actionhankbeard.bigcartel.com](https://acti
 
 ## Related Posts
 
-- [solange photoshoot](https://wedding.allwomenstalk.com/take-a-look-at-solange-knowles-sweet-honeymoon-photos/)
-- [jlo 2014](https://celebs.allwomenstalk.com/killer-jennifer-lopez-looks-from/)
-- [aniston cake](https://movies.allwomenstalk.com/jennifer-aniston-sparks-oscar-buzz-in-new-cake-trailer/)
-- [lance bass](https://celebs.allwomenstalk.com/which-nsync-band-member-performed-at-lance-bass-wedding-ceremony/)
-- [fifty shades of grey release date](https://music.allwomenstalk.com/new-fifty-shades-of-grey-movie-soundtrack-song-released-whos-the-singer/)
-- [helen mirren casual clothes](https://celebs.allwomenstalk.com/gorgeous-at-every-age-a-peek-inside-helen-mirrens-lookbook/)
 - [shake it and it will be better](https://music.allwomenstalk.com/11-year-old-dance-star-proves-she-can-shake-it-off-way-better-than-i-ever-could/)
+- [aniston cake](https://movies.allwomenstalk.com/jennifer-aniston-sparks-oscar-buzz-in-new-cake-trailer/)
+- [solange photoshoot](https://wedding.allwomenstalk.com/take-a-look-at-solange-knowles-sweet-honeymoon-photos/)
+- [fifty shades of grey release date](https://music.allwomenstalk.com/new-fifty-shades-of-grey-movie-soundtrack-song-released-whos-the-singer/)
+- [lance bass](https://celebs.allwomenstalk.com/which-nsync-band-member-performed-at-lance-bass-wedding-ceremony/)
 - [blank space mom parody](https://funny.allwomenstalk.com/taylor-swifts-blank-space-gets-mom-fied-in-hilarious-parody/)
 - [ojly fans](https://fashion.allwomenstalk.com/kim-kardashian-for-vogue-australias-feb-cover/)
+- [jlo 2014](https://celebs.allwomenstalk.com/killer-jennifer-lopez-looks-from/)
+- [helen mirren casual clothes](https://celebs.allwomenstalk.com/gorgeous-at-every-age-a-peek-inside-helen-mirrens-lookbook/)
 - [gigi hadid step dad](https://celebs.allwomenstalk.com/facts-about-model-gigi-hadid-thatll-make-you-wish-you-were-bffs/)
 - [Look-alikes: Angelina and Claire!](https://allwomenstalk.com/look-alikes-angelina-and-claire/)
 - [Salma Hayek: Big Breasts, Big Ass, Big Belly?](https://allwomenstalk.com/salma-hayek-big-breasts-big-ass-big-belly/)

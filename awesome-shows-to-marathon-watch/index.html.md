@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Shows to Marathon Watch ..."
-description: "Veronica Mars; Buffy the Vampire Slayer; Avatar: the Last Airbender; House of Cards; Lost"
+title: "7 Awesome Shows to Marathon Watch"
+description: "If you have Netflix, you know that there are plenty of shows to marathon watch and I am pretty sure we have all done it."
 url: "https://movies.allwomenstalk.com/awesome-shows-to-marathon-watch/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Awesome Shows to Marathon Watch ...
+# 7 Awesome Shows to Marathon Watch
 
 If you have Netflix, you know that there are plenty of shows to marathon watch and I am pretty sure we have all done it. Sure, marathoning through seven seasons of a certain show may not be the best use of our time, but a girl's gotta do what a girl's gotta do. Sometimes, that means turning off our brains and becoming completely obsessed in some random storyline. These are some of my favorite shows to marathon watch and a few that I am looking forward to marathoning next time my brain needs a break.
 
@@ -56,18 +56,18 @@ Castle, Firefly, Once Upon a Time, Community, and It's Always Sunny in Philadelp
 
 ## Related Posts
 
-- [terrible movies that are fun to watch](https://funny.allwomenstalk.com/terrible-movies-that-you-have-to-watch/)
-- [movies about d-day](https://movies.allwomenstalk.com/movies-about-d-day-6th-june/)
 - [victoria rickman](https://movies.allwomenstalk.com/alan-rickman-movies-that-show-how-great-he-is/)
-- [spoofing movies](https://movies.allwomenstalk.com/horrifyingly-hilarious-spoof-movies/)
-- [funny teen girl movies](https://funny.allwomenstalk.com/funny-college-movies-all-students-should-watch/)
-- [best dads in movies](https://movies.allwomenstalk.com/greatest-movie-dads-that-you-cant-help-but-love/)
-- [international movies to watch](https://movies.allwomenstalk.com/reasons-to-watch-foreign-films/)
 - [challenging movies](https://movies.allwomenstalk.com/most-mentally-challenging-tv-shows-and-movies/)
+- [funny teen girl movies](https://funny.allwomenstalk.com/funny-college-movies-all-students-should-watch/)
+- [terrible movies that are fun to watch](https://funny.allwomenstalk.com/terrible-movies-that-you-have-to-watch/)
 - [twilight zone plastic surgery episode](https://movies.allwomenstalk.com/twilight-zone-episodes-for-a-nostalgic-movie-night/)
+- [movies about d-day](https://movies.allwomenstalk.com/movies-about-d-day-6th-june/)
 - [movie the dragon](https://movies.allwomenstalk.com/best-talking-dragons-in-the-movies/)
-- [7 Best Shows on TV Right Now ...](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [international movies to watch](https://movies.allwomenstalk.com/reasons-to-watch-foreign-films/)
+- [best dads in movies](https://movies.allwomenstalk.com/greatest-movie-dads-that-you-cant-help-but-love/)
+- [spoofing movies](https://movies.allwomenstalk.com/horrifyingly-hilarious-spoof-movies/)
+- [7 Best Shows on TV Right Now](https://movies.allwomenstalk.com/7-best-shows-on-tv-right-now/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

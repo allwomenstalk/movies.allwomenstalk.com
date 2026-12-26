@@ -1,9 +1,9 @@
 ---
 title: "7 Bad Guys We Love in Movies and TV (Even Though We Shouldn't)"
-description: "Loki; Moriarty; Mr. Yang; Beetlejuice; The Joker"
+description: "There are so many bad guys we love out there."
 url: "https://movies.allwomenstalk.com/bad-guys-we-love-even-though-we-shouldnt/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-08-03"
 ---
 
 # 7 Bad Guys We Love in Movies and TV \(Even Though We Shouldn't\)
@@ -66,18 +66,18 @@ It's very conflicting when you start to love a bad guy; you know you're not supp
 
 ## Related Posts
 
-- [adam devine blink 182](https://movies.allwomenstalk.com/of-the-best-workaholics-moments/)
-- [most emotional modern family episodes](https://movies.allwomenstalk.com/incredibly-emotional-scenes-from-how-i-met-your-mother/)
-- [300 movie villain images](https://movies.allwomenstalk.com/of-the-most-ridiculous-movie-villains-ever/)
-- [lorelai gilmore nails](https://movies.allwomenstalk.com/of-the-most-touching-moments-on-gilmore-girls/)
-- [sequels to gone with the wind](https://books.allwomenstalk.com/sequels-that-were-not-penned-by-the-authors-of-the-originals/)
+- [when someone you loved becomes a stranger](https://lifestyle.allwomenstalk.com/struggles-of-becoming-strangers-again/)
 - [watch usa network online](https://movies.allwomenstalk.com/usa-network-tv-shows-to-watch/)
+- [sequels to gone with the wind](https://books.allwomenstalk.com/sequels-that-were-not-penned-by-the-authors-of-the-originals/)
+- [lorelai gilmore nails](https://movies.allwomenstalk.com/of-the-most-touching-moments-on-gilmore-girls/)
+- [300 movie villain images](https://movies.allwomenstalk.com/of-the-most-ridiculous-movie-villains-ever/)
+- [most emotional modern family episodes](https://movies.allwomenstalk.com/incredibly-emotional-scenes-from-how-i-met-your-mother/)
+- [adam devine blink 182](https://movies.allwomenstalk.com/of-the-best-workaholics-moments/)
+- [addictive series](https://movies.allwomenstalk.com/addictive-tv-shows-you-simply-must-check-out/)
 - [is extreme cheapskates staged](https://movies.allwomenstalk.com/reality-tv-programs-that-are-my-guilty-pleasures/)
 - [cory topanga first kiss episode](https://movies.allwomenstalk.com/best-boy-meets-world-episodes/)
-- [when someone you loved becomes a stranger](https://lifestyle.allwomenstalk.com/struggles-of-becoming-strangers-again/)
-- [addictive series](https://movies.allwomenstalk.com/addictive-tv-shows-you-simply-must-check-out/)
-- [10 Celebrities We Love to Hate ...](https://allwomenstalk.com/top-8-most-loved-celebrities/)
-- [7 Cool Video Game Characters ...](https://allwomenstalk.com/7-cool-video-game-characters/)
+- [10 Celebrities We Love to Hate](https://allwomenstalk.com/top-8-most-loved-celebrities/)
+- [7 Cool Video Game Characters](https://allwomenstalk.com/7-cool-video-game-characters/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "17 Signs Cristina Yang is Secretly Your Soul Sister ..."
-description: "She Knows What's Really Important; When She Lets Go, She Lets Go; She's Bluntly Honest; Just Way Too Honest; She's Always Thinking, All the Time"
+title: "17 Signs Cristina Yang is Secretly Your Soul Sister"
+description: "Cristina Yang is my soul sister. She is my favorite character in all of TV history and I wish I could grow up to be exactly like her."
 url: "https://movies.allwomenstalk.com/signs-cristina-yang-is-secretly-your-soul-sister/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-31"
 ---
 
-# 17 Signs Cristina Yang is Secretly Your Soul Sister ...
+# 17 Signs Cristina Yang is Secretly Your Soul Sister
 
 Cristina Yang is my soul sister. She is my favorite character in all of TV history and I wish I could grow up to be exactly like her. I don't care if she's a fictional character, either. Sandra Oh made her real. If I could be friends with Sandra Oh, I would probably promptly ruin our friendship by asking if we could have Cristina Yang Hour every single day. If Yang is your soul sister, too, you will feel all the feels by the end of this. Ready, set, DANCE IT OUT!
 
@@ -114,18 +114,18 @@ How are your feels? Who's joining my Yang sisterhood?
 
 ## Related Posts
 
-- [what does it mean when a guy calls you dangerous](https://love.allwomenstalk.com/are-you-a-dangerous-woman-to-date/)
-- [one love 10 signs of an unhealthy relationship](https://love.allwomenstalk.com/signs-of-an-unhealthy-relationship/)
-- [aakriti raina](https://love.allwomenstalk.com/warning-signs-you-arent-digging-your-new-relationship/)
-- [getting on with life](https://lifestyle.allwomenstalk.com/subtle-signs-that-you-finally-have-your-life-together/)
-- [signs you're getting over him](https://love.allwomenstalk.com/signs-that-youre-officially-over-him-for-good/)
-- [What Happens when You Realize Your BF is a Jerk .....](https://love.allwomenstalk.com/what-happens-when-you-realize-your-bf-is-a-jerk/)
 - [we need to talk'' text from boyfriend](https://love.allwomenstalk.com/what-goes-through-your-mind-when-he-says-we-need-to-talk/)
+- [getting on with life](https://lifestyle.allwomenstalk.com/subtle-signs-that-you-finally-have-your-life-together/)
 - [guy says he will call but doesn't](https://love.allwomenstalk.com/why-does-he-always-call-later-than-he-says-he-will/)
+- [one love 10 signs of an unhealthy relationship](https://love.allwomenstalk.com/signs-of-an-unhealthy-relationship/)
+- [What Happens when You Realize Your BF is a Jerk](https://love.allwomenstalk.com/what-happens-when-you-realize-your-bf-is-a-jerk/)
+- [signs you're getting over him](https://love.allwomenstalk.com/signs-that-youre-officially-over-him-for-good/)
 - [feeling like someone is hiding something from you](https://love.allwomenstalk.com/signs-that-your-boyfriend-is-hiding-something-from-you/)
+- [what does it mean when a guy calls you dangerous](https://love.allwomenstalk.com/are-you-a-dangerous-woman-to-date/)
 - [warning signs of a cheater](https://love.allwomenstalk.com/signs-that-hes-secretly-an-emotional-cheater/)
-- [7 Definite Signs That You're Dating "the One" ...](https://love.allwomenstalk.com/signs-youre-dating-the-one/)
-- [7 Things Your Soulmate Will Love about You ...](https://love.allwomenstalk.com/things-your-soulmate-will-love-about-you/)
+- [aakriti raina](https://love.allwomenstalk.com/warning-signs-you-arent-digging-your-new-relationship/)
+- [7 Definite Signs That You're Dating "the One"](https://love.allwomenstalk.com/signs-youre-dating-the-one/)
+- [7 Things Your Soulmate Will Love about You](https://love.allwomenstalk.com/things-your-soulmate-will-love-about-you/)
 
 ## Site Information
 

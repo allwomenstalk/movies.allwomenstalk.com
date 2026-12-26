@@ -1,12 +1,12 @@
 ---
-title: "7 Dreadful Disney Sequels ..."
-description: "Cinderella II: Dreams Come True; Tarzan and Jane; Pocahontas II: Journey to a New World; The Hunchback of Notre Dame II; The Jungle Book 2"
+title: "7 Dreadful Disney Sequels"
+description: "Some of us absolutely adore Disney movies whereas for others having to sit through the sugary sweet, saccharine song-filled extravaganzas of animation is…"
 url: "https://movies.allwomenstalk.com/dreadful-disney-sequels/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Dreadful Disney Sequels ...
+# 7 Dreadful Disney Sequels
 
 Some of us absolutely adore Disney movies whereas for others having to sit through the sugary sweet, saccharine song-filled extravaganzas of animation is torture, but hey, they keep the kids happy. Cars 2 and Pirates of the Caribbean 4 come out in 2011, adding to the rather long list of Disney sequels.
 
@@ -40,26 +40,28 @@ This film should probably be called 1 Dalmatian as it follows Patch, who goes to
 
 ## 7. The Fox and the Hound 2
 
+_
+
 The original Fox and the Hound film is less well-known than many Disney classics but it’s one of the greatest and well worth a watch. The plot of this sequel, however, is very disappointing in comparison, and the film has none of the charm of the original. The new computer animation doesn’t make it any better, either. Some people seem to like it, but there’s something nice about hand-drawn animation.
 
 The plots of these sequels are weak and boring, while none of the villains could be seen as Disney greats. Don’t sit down in front of a Disney sequel and expect it to be as good as the original: it won’t be. The classics should just be left alone, but when there’s money to be made, the sequels will continue. How many dreadful Disney sequels have you seen?
 
-Top Photo Credit: _†hinhin_of_you_
+Top Photo Credit: †hinhin_of_you_
 
 ## Related Posts
 
 - [move you die movie](https://movies.allwomenstalk.com/powerful-movie-scenes-that-will-move-you/)
-- [sad indie films](https://movies.allwomenstalk.com/lovely-indie-tearjerker-flicks-you-need-to-watch/)
-- [the horrid husband movie](https://movies.allwomenstalk.com/terrible-movie-husbands-were-glad-we-didnt-marry/)
 - [mean girls musical movie trailor](https://movies.allwomenstalk.com/movies-that-should-be-broadway-musicals/)
 - [best movies to motivate you to workout](https://movies.allwomenstalk.com/movies-to-inspire-you-to-get-fit/)
-- [best action trilogies](https://movies.allwomenstalk.com/popular-film-trilogies/)
-- [best movie props of all time](https://movies.allwomenstalk.com/great-movie-props-anyone-would-love-to-own/)
-- [natalie.portman movies](https://movies.allwomenstalk.com/great-natalie-portman-movies/)
 - [funny movies to watch with mom](https://movies.allwomenstalk.com/great-movies-to-watch-with-your-mom/)
+- [natalie.portman movies](https://movies.allwomenstalk.com/great-natalie-portman-movies/)
 - [tv shows with hugo weaving](https://movies.allwomenstalk.com/thrilling-hugo-weaving-characters/)
-- [7 Awesome Hollywood Remakes ...](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [best action trilogies](https://movies.allwomenstalk.com/popular-film-trilogies/)
+- [the horrid husband movie](https://movies.allwomenstalk.com/terrible-movie-husbands-were-glad-we-didnt-marry/)
+- [sad indie films](https://movies.allwomenstalk.com/lovely-indie-tearjerker-flicks-you-need-to-watch/)
+- [best movie props of all time](https://movies.allwomenstalk.com/great-movie-props-anyone-would-love-to-own/)
+- [7 Awesome Hollywood Remakes](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
 
 ## Site Information
 

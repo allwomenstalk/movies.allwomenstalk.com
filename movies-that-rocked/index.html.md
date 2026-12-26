@@ -1,12 +1,12 @@
 ---
-title: "7 Movies That Rocked 2014 ..."
-description: "The Grand Budapest Hotel; HER; Guardians of the Galaxy; How to Train Your Dragon 2; Fury"
+title: "7 Movies That Rocked 2014"
+description: "The lineup of 2014 movies that rocked the world ran the gamut of emotions and genres."
 url: "https://movies.allwomenstalk.com/movies-that-rocked/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Movies That Rocked 2014 ...
+# 7 Movies That Rocked 2014
 
 The lineup of 2014 movies that rocked the world ran the gamut of emotions and genres. That’s why it’s a challenge to pick seven 2014 movies that rocked the viewing public this year. So I asked a little help from my friends and ran an informal survey about mine and their favorite movies of this year. Here are our seven picks for this year’s best pictures!
 
@@ -42,18 +42,18 @@ What’s your favorite movie from 2014? Why is it your favorite?
 
 ## Related Posts
 
-- [family tradition movie](https://movies.allwomenstalk.com/holiday-movies-about-family-to-make-a-tradition-every-year/)
 - [movies that motivate you](https://movies.allwomenstalk.com/movies-that-will-boost-your-energy/)
-- [netflix shall we dance](https://movies.allwomenstalk.com/awesome-movies-that-are-coming-to-leaving-netflix-in-january/)
-- [the santa clause villains](https://movies.allwomenstalk.com/dastardly-christmas-movie-villains/)
-- [classic christmas claymation movies](https://movies.allwomenstalk.com/classic-christmas-movies-to-watch-this-season/)
-- [binge watch free movies](https://movies.allwomenstalk.com/movies-and-tv-show-to-binge-watch-during-your-christmas-break/)
 - [goofy christmas children & family films](https://movies.allwomenstalk.com/hilarious-holiday-movies-to-watch-with-the-family/)
-- [truck chases car movie](https://movies.allwomenstalk.com/thrilling-car-chases-in-the-movies/)
-- [films by john hughes](https://movies.allwomenstalk.com/of-the-best-john-hughes-movies/)
+- [the santa clause villains](https://movies.allwomenstalk.com/dastardly-christmas-movie-villains/)
 - [great performers: 9 kisses](https://celebs.allwomenstalk.com/kiss-me-you-fool-the-years-best-actors-in-intimate-kisses/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [binge watch free movies](https://movies.allwomenstalk.com/movies-and-tv-show-to-binge-watch-during-your-christmas-break/)
+- [truck chases car movie](https://movies.allwomenstalk.com/thrilling-car-chases-in-the-movies/)
+- [netflix shall we dance](https://movies.allwomenstalk.com/awesome-movies-that-are-coming-to-leaving-netflix-in-january/)
+- [family tradition movie](https://movies.allwomenstalk.com/holiday-movies-about-family-to-make-a-tradition-every-year/)
+- [classic christmas claymation movies](https://movies.allwomenstalk.com/classic-christmas-movies-to-watch-this-season/)
+- [films by john hughes](https://movies.allwomenstalk.com/of-the-best-john-hughes-movies/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

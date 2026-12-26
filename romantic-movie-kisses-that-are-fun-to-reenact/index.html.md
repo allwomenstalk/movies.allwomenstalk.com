@@ -1,12 +1,12 @@
 ---
-title: "7 Romantic Movie Kisses That Are Fun to Reenact ..."
-description: "Spiderman; Titanic; Lady and the Tramp; The Notebook; Dirty Dancing"
+title: "7 Romantic Movie Kisses That Are Fun to Reenact"
+description: "If you’re jealous of the romantic movie kisses you see on the big screen, why not create your own love story?"
 url: "https://movies.allwomenstalk.com/romantic-movie-kisses-that-are-fun-to-reenact/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Romantic Movie Kisses That Are Fun to Reenact ...
+# 7 Romantic Movie Kisses That Are Fun to Reenact
 
 If you’re jealous of the romantic movie kisses you see on the big screen, why not create your own love story? If you and your boyfriend have the same taste in films, you’ll both enjoy this little game. Pick your favorite movie and try to reenact a scene from it. When you run out of ideas, try to reenact these romantic movie kisses.
 
@@ -66,8 +66,8 @@ Movies can provide plenty of ideas for future kisses between you and your boyfri
 - [communication with love](https://love.allwomenstalk.com/ways-to-communicate-with-your-love/)
 - [definitions of love quotes](https://love.allwomenstalk.com/completely-true-definitions-of-love/)
 - [mother-daughter date ideas for adults](https://parenting.allwomenstalk.com/mother-and-daughter-date-ideas-that-will-bring-you-closer/)
-- [7 Romantic Movies Guys Dig ...](https://bilbr.com/7-romantic-movies-guys-dig/)
-- [Top 9 Movie Kisses ...](https://7fun.net/my-top-9-movie-kisses/)
+- [7 Romantic Movies Guys Dig](https://bilbr.com/7-romantic-movies-guys-dig/)
+- [Top 9 Movie Kisses](https://7fun.net/my-top-9-movie-kisses/)
 
 ## Site Information
 

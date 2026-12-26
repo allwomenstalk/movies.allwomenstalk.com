@@ -1,12 +1,12 @@
 ---
-title: "Wild Movies like American Pie You Should Watch before Leaving for College ..."
-description: "American Pie – Presents Series (2005-2009); Project X (2012); Euro Trip (2004); Superbad (2007); Accepted (2006)"
+title: "Wild Movies like American Pie You Should Watch before Leaving for College"
+description: "American Pie is a teen sex comedy. It follows the story of a group of teenagers who want to lose their virginity before leaving for college."
 url: "https://movies.allwomenstalk.com/movies-like-american-pie/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# Wild Movies like American Pie You Should Watch before Leaving for College ...
+# Wild Movies like American Pie You Should Watch before Leaving for College
 
 American Pie is a teen sex comedy. It follows the story of a group of teenagers who want to lose their virginity before leaving for college. It is a very relatable movie, especially for young adults. There are about four movies in the original American Pie series including the first one that came out in 1999. These series are full of wild, hilarious fun and rated R for strong sexuality, language, and drinking. If you want to watch more movies like American Pie, this list has some amazing options.
 
@@ -56,16 +56,16 @@ These movies like American Pie are hilarious and enjoyable. They remind you to l
 
 - [movies like 10 things](https://movies.allwomenstalk.com/movies-like-ten-things-i-hate-about-you/)
 - [movies like stuck in love reddit](https://movies.allwomenstalk.com/movies-like-love-rosie/)
-- [My Evening at the 'grindhouse' ...](https://allwomenstalk.com/my-evening-at-the-grindhouse/)
-- [Movies Opening Today (March 16, 2007)](https://allwomenstalk.com/movies-opening-today-march/)
-- [Film Review: “300″](https://allwomenstalk.com/film-review-300/)
-- [hollywood movies like friends with benefits](https://movies.allwomenstalk.com/movies-like-friends-with-benefits/)
 - [more movies like the fault in our stars](https://movies.allwomenstalk.com/movies-like-the-fault-in-our-stars/)
-- [Movies Opening Today (March 2, 2007) ...](https://allwomenstalk.com/movies-opening-today-march-2-2007/)
-- [Upcoming Movies for Hollywood Stars ...](https://allwomenstalk.com/upcoming-movies-for-hollywood-stars/)
-- [Movies Opening Today (March 23, 2007) ...](https://allwomenstalk.com/movies-opening-today-march-23-2007/)
-- [10 Classic High School Movies to Watch with Friend...](https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/)
-- [15 Fabulous Chick Flicks to Watch during Sleepover...](https://movies.allwomenstalk.com/fabulous-chick-flicks-to-watch-during-sleepovers/)
+- [hollywood movies like friends with benefits](https://movies.allwomenstalk.com/movies-like-friends-with-benefits/)
+- [Movies Opening Today (March 2, 2007)](https://allwomenstalk.com/movies-opening-today-march-2-2007/)
+- [My Evening at the 'grindhouse'](https://allwomenstalk.com/my-evening-at-the-grindhouse/)
+- [Upcoming Movies for Hollywood Stars](https://allwomenstalk.com/upcoming-movies-for-hollywood-stars/)
+- [Movies Opening Today (March 16, 2007)](https://allwomenstalk.com/movies-opening-today-march/)
+- [Movies Opening Today (March 23, 2007)](https://allwomenstalk.com/movies-opening-today-march-23-2007/)
+- [Film Review: “300″](https://allwomenstalk.com/film-review-300/)
+- [10 Classic High School Movies to Watch with Friends](https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/)
+- [15 Fabulous Chick Flicks to Watch during Sleepovers](https://movies.allwomenstalk.com/fabulous-chick-flicks-to-watch-during-sleepovers/)
 
 ## Site Information
 

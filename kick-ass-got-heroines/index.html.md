@@ -1,12 +1,12 @@
 ---
-title: "3 Kickass GOT Heroines You Need in Your Life ..."
-description: "Sansa Stark; Daenerys Stormborn; Cersei Lannister"
+title: "3 Kickass GOT Heroines You Need in Your Life"
+description: "There are so many kick-ass GOT heroines !"
 url: "https://movies.allwomenstalk.com/kick-ass-got-heroines/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 3 Kickass GOT Heroines You Need in Your Life ...
+# 3 Kickass GOT Heroines You Need in Your Life
 
 There are so many **kick-ass GOT heroines**! Even though Game of Thrones is on hiatus this year, that doesn't mean we can't spend some time admiring the amazing female leads of this show. So, here it is - three **kick-ass GOT heroines** that fans need in their lives.
 
@@ -32,18 +32,18 @@ Game of Thrones is definitely making big waves with its empowering heroines, but
 
 ## Related Posts
 
-- [trading floor 1980s](https://money.allwomenstalk.com/where-are-the-women-on-the-trading-floor/)
-- [baby girl names korean](https://lifestyle.allwomenstalk.com/korean-girl-names/)
+- [2 types of women](https://lifestyle.allwomenstalk.com/types-of-women-according-to-psychology/)
 - [business boss woman](https://money.allwomenstalk.com/inspirational-lady-bosses/)
-- [beautiful edgy girl names](https://lifestyle.allwomenstalk.com/badass-girl-names/)
+- [bridget jones quotes](https://funny.allwomenstalk.com/why-every-woman-really-is-bridget-jones/)
 - [brielle name](https://parenting.allwomenstalk.com/unique-and-meaningful-baby-girl-names/)
 - [mia name meaning](https://lifestyle.allwomenstalk.com/african-girl-names/)
-- [2 types of women](https://lifestyle.allwomenstalk.com/types-of-women-according-to-psychology/)
 - [cute unique anime girl names](https://lifestyle.allwomenstalk.com/anime-girl-names/)
-- [bridget jones quotes](https://funny.allwomenstalk.com/why-every-woman-really-is-bridget-jones/)
+- [baby girl names korean](https://lifestyle.allwomenstalk.com/korean-girl-names/)
+- [beautiful edgy girl names](https://lifestyle.allwomenstalk.com/badass-girl-names/)
 - [women's investment club](https://money.allwomenstalk.com/how-women-led-investment-clubs-are-making-a-difference-in-the-investing-world/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
-- [7 Female Superheroes to Look up to ...](https://movies.allwomenstalk.com/female-superheroes-to-look-up-to/)
+- [trading floor 1980s](https://money.allwomenstalk.com/where-are-the-women-on-the-trading-floor/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [7 Female Superheroes to Look up to](https://movies.allwomenstalk.com/female-superheroes-to-look-up-to/)
 
 ## Site Information
 

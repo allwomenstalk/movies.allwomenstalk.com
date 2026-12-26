@@ -1,12 +1,12 @@
 ---
-title: "7 of the Best Fictional Presidents ..."
-description: "Harrison Ford in Air Force One; Bill Pullman in Independence Day; Chris Rock in Head of State; Luke Wilson in Idiocracy; Jack Nicholson in Mars Attacks"
+title: "7 of the Best Fictional Presidents"
+description: "After dealing with the entire buzz surrounding the 2012 Presidential election, it got me thinking about who the best fictional presidents are, the ones…"
 url: "https://movies.allwomenstalk.com/of-the-best-fictional-presidents/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 of the Best Fictional Presidents ...
+# 7 of the Best Fictional Presidents
 
 After dealing with the entire buzz surrounding the 2012 Presidential election, it got me thinking about who the best fictional presidents are, the ones that make us laugh or inspire us through a movie or TV show. Some of the best movie and TV presidents even seem like they'd make a good POTUS for real! So everyone can have their opinion on the election, but this is my opinion on the top 7 fictional presidents.
 
@@ -40,22 +40,20 @@ What’s a list of best fictional presidents without putting in a female preside
 
 What did you think of my best fictional presidents? Let me know about your favorite fictional presidents, too! I'd also love to know your opinion on what makes a great fictional president.
 
-Top Image Source: [pizza.fr](https://goo.gl/NNXbFF)
-
 ## Related Posts
 
-- [things like the olive theory](https://movies.allwomenstalk.com/great-how-i-met-your-mother-concepts/)
-- [was tvs best partners](https://movies.allwomenstalk.com/of-the-best-partners-on-tv/)
-- [classic 7tv](https://movies.allwomenstalk.com/tv-shows-made-from-comic-books/)
-- [best unexpected kisses](https://movies.allwomenstalk.com/best-tv-show-first-kisses/)
-- [woody harrelson courtney love](https://movies.allwomenstalk.com/stellar-characters-played-by-woody-harrelson/)
-- [rugs to riches stories](https://celebs.allwomenstalk.com/rags-to-riches-stories/)
-- [sad death in movies](https://movies.allwomenstalk.com/sad-tv-deaths-im-still-not-over/)
 - [the 60s tv series](https://movies.allwomenstalk.com/enjoyable-60s-tv-series/)
-- [old.mtv shows](https://movies.allwomenstalk.com/cool-mtv-shows-that-i-love/)
 - [sitcoms set in nyc](https://movies.allwomenstalk.com/ways-life-in-nyc-is-different-from-tv-shows/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
-- [7 of My Favorite on-Screen Villains ...](https://bilbr.com/7-of-my-favorite-on-screen-villains/)
+- [woody harrelson courtney love](https://movies.allwomenstalk.com/stellar-characters-played-by-woody-harrelson/)
+- [sad death in movies](https://movies.allwomenstalk.com/sad-tv-deaths-im-still-not-over/)
+- [things like the olive theory](https://movies.allwomenstalk.com/great-how-i-met-your-mother-concepts/)
+- [old.mtv shows](https://movies.allwomenstalk.com/cool-mtv-shows-that-i-love/)
+- [was tvs best partners](https://movies.allwomenstalk.com/of-the-best-partners-on-tv/)
+- [best unexpected kisses](https://movies.allwomenstalk.com/best-tv-show-first-kisses/)
+- [rugs to riches stories](https://celebs.allwomenstalk.com/rags-to-riches-stories/)
+- [classic 7tv](https://movies.allwomenstalk.com/tv-shows-made-from-comic-books/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [7 of My Favorite on-Screen Villains](https://bilbr.com/7-of-my-favorite-on-screen-villains/)
 
 ## Site Information
 

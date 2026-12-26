@@ -1,12 +1,12 @@
 ---
-title: "7 Greatest Comfort Movies Ever ..."
-description: "Notting Hill; The Devil Wears Prada; Chocolat; Bridget Jones’s Diary; Love Actually"
+title: "7 Greatest Comfort Movies Ever"
+description: "If you’re not a fan of the romantic comedy, I’m afraid you might just hate this post!"
 url: "https://movies.allwomenstalk.com/7-greatest-comfort-movies-ever/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Greatest Comfort Movies Ever ...
+# 7 Greatest Comfort Movies Ever
 
 If you’re not a fan of the romantic comedy, I’m afraid you might just hate this post! I have a fail-safe plan of action to soothe my sad feeling when I’m down, and it involves a lot of cake, my PJ’s, and a ton of my favourite Rom Coms, most of which seem to start Hugh Grant! They’re not arty or challenging Oscar winning films, but trust me, they’ll warm you up like a mug of hot chocolate. Oh, and girls: spoiler alert!
 
@@ -72,18 +72,18 @@ Top Photo Credit: [Marmella](https://www.flickr.com/photos/marmella/4489098152/)
 
 ## Related Posts
 
-- [8 Funniest Movie Lines Ever ...](https://movies.allwomenstalk.com/funniest-movie-lines-ever/)
-- [funny airplane movies](https://movies.allwomenstalk.com/great-airplane-movies/)
 - [relatable movie characters male](https://movies.allwomenstalk.com/inspiring-male-characters-from-movies/)
-- [animal movie income](https://movies.allwomenstalk.com/7-popular-animals-in-the-movies/)
-- [8 New Action Movies ...](https://bilbr.com/new-action-movies/)
-- [Top 9 Movie Kisses ...](https://7fun.net/my-top-9-movie-kisses/)
-- [7 Best Monster Movies ...](https://movies.allwomenstalk.com/7-best-monster-movies/)
-- [7 Horror Flicks That Give Me Permanent Goose Bumps...](https://movies.allwomenstalk.com/7-horror-flicks-that-give-me-permanent-goose-bumps/)
-- [best movie kisses](https://movies.allwomenstalk.com/best-movie-kisses/)
+- [8 Funniest Movie Lines Ever](https://movies.allwomenstalk.com/funniest-movie-lines-ever/)
+- [8 New Action Movies](https://bilbr.com/new-action-movies/)
+- [funny airplane movies](https://movies.allwomenstalk.com/great-airplane-movies/)
+- [7 Horror Flicks That Give Me Permanent Goose Bumps](https://movies.allwomenstalk.com/7-horror-flicks-that-give-me-permanent-goose-bumps/)
+- [Top 9 Movie Kisses](https://7fun.net/my-top-9-movie-kisses/)
 - [evil characters movies](https://movies.allwomenstalk.com/8-most-evil-movie-villains-of-all-time/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [animal movie income](https://movies.allwomenstalk.com/7-popular-animals-in-the-movies/)
+- [7 Best Monster Movies](https://movies.allwomenstalk.com/7-best-monster-movies/)
+- [best movie kisses](https://movies.allwomenstalk.com/best-movie-kisses/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

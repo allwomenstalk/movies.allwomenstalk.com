@@ -1,12 +1,12 @@
 ---
-title: "9 Brilliant Bad-but-Good Movies That Are Perfect for Movie Night ..."
-description: "I Bought a Vampire Motorcycle; Flash Gordon; Deep Rising; Showgirls; Bubba Ho-Tep"
+title: "9 Brilliant Bad-but-Good Movies That Are Perfect for Movie Night"
+description: "What makes bad but good movies? Sometimes it's accidental, sometimes they set out to be sheer entertainment."
 url: "https://movies.allwomenstalk.com/brilliant-bad-but-good-movies-that-are-perfect-for-movie-night/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Brilliant Bad\-but\-Good Movies That Are Perfect for Movie Night ...
+# 9 Brilliant Bad\-but\-Good Movies That Are Perfect for Movie Night
 
 What makes bad but good movies? Sometimes it's accidental, sometimes they set out to be sheer entertainment. Either way, they are great fun to watch. Although they will never be described as good, these movies do serve a purpose. Here are some bad but good movies that are perfect for movie nights with friends …
 
@@ -50,18 +50,18 @@ I love a bad but good movie. There's nothing wrong with a movie that's not what 
 
 ## Related Posts
 
-- [9 Movies That Are Just as Good as the Book ...](https://bilbr.com/movies-that-are-just-as-good-as-the-book/)
+- [7 Movies Based on Historic Events We Should All Watch](https://movies.allwomenstalk.com/movies-based-on-historic-events-we-should-all-watch/)
 - [loreal paris le stylo eye amour](https://movies.allwomenstalk.com/movies-with-the-best-new-years-scenes/)
-- [9 Best Movie Adaptations of Novels That You Will L...](https://bilbr.com/best-movie-adaptations-of-novels-that-you-will-love/)
-- [7 Great Movies That Almost Didn't Make It to the B...](https://movies.allwomenstalk.com/great-movies-that-almost-didnt-make-it-to-the-big-screen/)
-- [7 High Action Movies to Enjoy with Your Guy ...](https://movies.allwomenstalk.com/high-action-movies-to-enjoy-with-your-guy/)
-- [9 TV/Movie Geeks You Can't Help but Love ...](https://7fun.net/tvmovie-geeks-you-cant-help-but-love/)
-- [7 Classic Black-and-White Films You Should Check o...](https://movies.allwomenstalk.com/classic-black-and-white-films-you-should-check-out/)
+- [7 Great Movies That Almost Didn't Make It to the Big Screen](https://movies.allwomenstalk.com/great-movies-that-almost-didnt-make-it-to-the-big-screen/)
 - [amanda seyfried musicals](https://movies.allwomenstalk.com/amazing-musicals-i-wouldnt-mind-watching-over-and-over-again/)
-- [7 Movies Based on Historic Events We Should All Wa...](https://movies.allwomenstalk.com/movies-based-on-historic-events-we-should-all-watch/)
-- [7 Superhero Movies You Must Watch if You Haven't A...](https://movies.allwomenstalk.com/superhero-movies-you-must-watch-if-you-havent-already/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
-- [7 Best Movies for a Girls' Night in ...](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
+- [9 Movies That Are Just as Good as the Book](https://bilbr.com/movies-that-are-just-as-good-as-the-book/)
+- [7 Superhero Movies You Must Watch if You Haven't Already](https://movies.allwomenstalk.com/superhero-movies-you-must-watch-if-you-havent-already/)
+- [7 High Action Movies to Enjoy with Your Guy](https://movies.allwomenstalk.com/high-action-movies-to-enjoy-with-your-guy/)
+- [7 Classic Black-and-White Films You Should Check out](https://movies.allwomenstalk.com/classic-black-and-white-films-you-should-check-out/)
+- [9 Best Movie Adaptations of Novels That You Will Love](https://bilbr.com/best-movie-adaptations-of-novels-that-you-will-love/)
+- [9 TV/Movie Geeks You Can't Help but Love](https://7fun.net/tvmovie-geeks-you-cant-help-but-love/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [7 Best Movies for a Girls' Night in](https://movies.allwomenstalk.com/7-best-movies-for-a-girls-night-in/)
 
 ## Site Information
 

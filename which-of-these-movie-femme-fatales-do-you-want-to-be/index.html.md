@@ -1,12 +1,12 @@
 ---
-title: "Badass Femme Fatale Movie Stars All Strong Women Want to Be ..."
-description: "Catherine Tramell in Basic Instinct; Alex Forrest in Fatal Attraction; Carrie-Anne Moss in Memento & the Matrix Movies"
+title: "Badass Femme Fatale Movie Stars All Strong Women Want to Be"
+description: "I don't want to be a Disney princess; I want to be a femme fatale !"
 url: "https://movies.allwomenstalk.com/which-of-these-movie-femme-fatales-do-you-want-to-be/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2024-02-23"
 ---
 
-# Badass Femme Fatale Movie Stars All Strong Women Want to Be ...
+# Badass Femme Fatale Movie Stars All Strong Women Want to Be
 
 I don't want to be a Disney princess; I want to be a [femme fatale](https://lifestyle.allwomenstalk.com/brilliant-femme-fatales-you-should-know/)! I've got quite a few bad-ass role models to choose from, though some are a little too... mental... for my taste. Still, they're all tough as nails, sexy, and if nothing else, memorable and scene-stealing. Here are a few of my faves, the most notable of the modern femme fatales.
 
@@ -76,18 +76,18 @@ Who would you add to this list?
 
 ## Related Posts
 
-- [taylor swifts squad](https://fashion.allwomenstalk.com/these-women-in-taylor-swifts-squad-may-be-the-ultimate-style-inspo/)
-- [body goals for ladies](https://inspiration.allwomenstalk.com/goals-every-woman-should-set-for-herself/)
-- [mary lou retton plastic surgery](https://fitness.allwomenstalk.com/female-athletes-who-are-forever-our-she-roes/)
 - [is jack sparrow an anti hero](https://movies.allwomenstalk.com/female-anti-heroes-we-just-have-to-love/)
-- [queen bee movies](https://movies.allwomenstalk.com/queen-bees-from-movies-and-tv-you-cant-help-but-love/)
-- [channel for girls](https://lifestyle.allwomenstalk.com/most-informative-and-entertaining-youtube-channels-for-the-curious-mind/)
-- [dorkiest things](https://inspiration.allwomenstalk.com/nerdy-things-that-are-now-incredibly-attractive/)
 - [best skywalks in the world](https://travel.allwomenstalk.com/incredible-skywalks-that-will-take-you-to-the-edge/)
+- [dorkiest things](https://inspiration.allwomenstalk.com/nerdy-things-that-are-now-incredibly-attractive/)
+- [body goals for ladies](https://inspiration.allwomenstalk.com/goals-every-woman-should-set-for-herself/)
 - [role models to write about](https://inspiration.allwomenstalk.com/are-you-an-aspiring-writer-these-women-should-be-your-role-models/)
+- [channel for girls](https://lifestyle.allwomenstalk.com/most-informative-and-entertaining-youtube-channels-for-the-curious-mind/)
+- [mary lou retton plastic surgery](https://fitness.allwomenstalk.com/female-athletes-who-are-forever-our-she-roes/)
 - [best qualities in a woman](https://inspiration.allwomenstalk.com/the-qualities-that-make-a-woman-stand-out/)
-- [Armed and Fabulous ...](https://allwomenstalk.com/armed-and-fabulous/)
-- [20 Most Fit Celebrity Women to Be Inspired by ...](https://celebs.allwomenstalk.com/most-fit-celebrity-women-to-be-inspired-by/)
+- [taylor swifts squad](https://fashion.allwomenstalk.com/these-women-in-taylor-swifts-squad-may-be-the-ultimate-style-inspo/)
+- [queen bee movies](https://movies.allwomenstalk.com/queen-bees-from-movies-and-tv-you-cant-help-but-love/)
+- [Armed and Fabulous](https://allwomenstalk.com/armed-and-fabulous/)
+- [20 Most Fit Celebrity Women to Be Inspired by](https://celebs.allwomenstalk.com/most-fit-celebrity-women-to-be-inspired-by/)
 
 ## Site Information
 

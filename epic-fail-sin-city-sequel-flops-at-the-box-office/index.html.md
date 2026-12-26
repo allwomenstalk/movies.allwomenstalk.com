@@ -1,12 +1,12 @@
 ---
-title: "Epic Fail: Sin City Sequel Flops at the Box Office ..."
-description: "In a rather enormous surprise, Sin City: A Dame to Kill For seriously flopped during its opening weekend. Sin City itself took the world by storm in 2005. The…"
+title: "Epic Fail: Sin City Sequel Flops at the Box Office"
+description: "In a rather enormous surprise, Sin City: A Dame to Kill For seriously flopped during its opening weekend. Sin City itself took the world by storm in 2005."
 url: "https://movies.allwomenstalk.com/epic-fail-sin-city-sequel-flops-at-the-box-office/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# Epic Fail: Sin City Sequel Flops at the Box Office ...
+# Epic Fail: Sin City Sequel Flops at the Box Office
 
 In a rather enormous surprise, Sin City: A Dame to Kill For seriously flopped during its opening weekend. Sin City itself took the world by storm in 2005. The film was a visual stunner, a veritable game-changer in the ever-innovative world of cinema. The stark cinematography, which helped the film hold onto its graphic novel roots, left audiences captivated. Fans were especially impressed by the touches of color, which created depth and told a story all their own. The neo-noir thriller delivered a similarly stellar story, taking cues from installments one, three, and four of Frank Miller's comic. The star-studded cast, which included Jessica Alba, Clive Owen, Bruce Willis, Brittany Murphy, Elijah Wood, Mickey Rourke, and Rosario Dawson, among many others, did what few star-packed movies can do: it delivered.
 
@@ -20,17 +20,17 @@ I haven't seen it yet, but in spite of early reviews, I do plan to. Did you see 
 
 ## Related Posts
 
-- [7 Things You Need to Know about the "Paper Towns" ...](https://movies.allwomenstalk.com/things-you-need-to-know-about-the-paper-towns-movie/)
-- [Fun Flicks for Your Next Girls' Night in ...](https://movies.allwomenstalk.com/awesome-movies-for-a-girls-night-in/)
-- [7 Movies of 2015 That Are Already Stirring up Exci...](https://movies.allwomenstalk.com/movies-of-that-are-already-stirring-up-excitement/)
-- [7 Amazing Movies to Get You Excited for Fall ...](https://movies.allwomenstalk.com/amazing-movies-to-get-you-excited-for-fall/)
-- [7 Romantic Movies to Look Forward to ...](https://movies.allwomenstalk.com/romantic-movies-to-look-forward-to/)
-- [7 Shows to Check out on Amazon Instant Video ...](https://movies.allwomenstalk.com/shows-to-check-out-on-amazon-instant-video/)
-- [7 Exciting Movies to Watch out for in 2015 ...](https://movies.allwomenstalk.com/exciting-movies-to-watch-out-for-in/)
-- [First Trailer for One of Robin Williams' Final Fil...](https://movies.allwomenstalk.com/first-trailer-for-one-of-robin-williams-final-films-revealed/)
-- [8 Horror Flicks Based on True Stories ...](https://movies.allwomenstalk.com/horror-flicks-based-on-true-stories/)
-- [7 Most Awesome John Waters Movies ...](https://movies.allwomenstalk.com/most-awesome-john-waters-movies/)
-- [The Hobbit Shooting in Jeopardy Once Again...](https://celebs.allwomenstalk.com/the-hobbit-shooting-in-jeopardy-once-again/)
+- [7 Shows to Check out on Amazon Instant Video](https://movies.allwomenstalk.com/shows-to-check-out-on-amazon-instant-video/)
+- [7 Movies of 2015 That Are Already Stirring up Excitement](https://movies.allwomenstalk.com/movies-of-that-are-already-stirring-up-excitement/)
+- [Fun Flicks for Your Next Girls' Night in](https://movies.allwomenstalk.com/awesome-movies-for-a-girls-night-in/)
+- [7 Amazing Movies to Get You Excited for Fall](https://movies.allwomenstalk.com/amazing-movies-to-get-you-excited-for-fall/)
+- [7 Exciting Movies to Watch out for in 2015](https://movies.allwomenstalk.com/exciting-movies-to-watch-out-for-in/)
+- [First Trailer for One of Robin Williams' Final Films Revealed](https://movies.allwomenstalk.com/first-trailer-for-one-of-robin-williams-final-films-revealed/)
+- [8 Horror Flicks Based on True Stories](https://movies.allwomenstalk.com/horror-flicks-based-on-true-stories/)
+- [7 Romantic Movies to Look Forward to](https://movies.allwomenstalk.com/romantic-movies-to-look-forward-to/)
+- [7 Things You Need to Know about the "Paper Towns" Movie](https://movies.allwomenstalk.com/things-you-need-to-know-about-the-paper-towns-movie/)
+- [7 Most Awesome John Waters Movies](https://movies.allwomenstalk.com/most-awesome-john-waters-movies/)
+- [The Hobbit Shooting in Jeopardy Once Again](https://celebs.allwomenstalk.com/the-hobbit-shooting-in-jeopardy-once-again/)
 - [Hits & Misses at the Golden Globes](https://allwomenstalk.com/hits-misses-at-the-golden-globes/)
 
 ## Site Information

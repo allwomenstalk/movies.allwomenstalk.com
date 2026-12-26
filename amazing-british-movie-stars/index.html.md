@@ -1,12 +1,12 @@
 ---
-title: "10 Amazing British Movie Stars ..."
-description: "Cary Grant; Charlie Chaplin; Michael Caine; Laurence Olivier; Kate Winslet"
+title: "10 Amazing British Movie Stars"
+description: "British Movie Stars have frequently conquered Hollywood, and many continue to do so."
 url: "https://movies.allwomenstalk.com/amazing-british-movie-stars/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 10 Amazing British Movie Stars ...
+# 10 Amazing British Movie Stars
 
 British Movie Stars have frequently conquered Hollywood, and many continue to do so. Some have become so successful that people even forgot they are British movie stars and not American. Here are some amazing British movie stars, some whose fame lives on although their heyday was decades ago, and others who are currently lighting up the screen.
 
@@ -56,18 +56,18 @@ Top Photo Credit: [weheartit.com](https://weheartit.com/entry/19677897)
 
 ## Related Posts
 
-- [hot supermodels](https://celebs.allwomenstalk.com/25-hottest-supermodels/)
-- [why are hollywood actors on strike](https://celebs.allwomenstalk.com/25-most-messed-up-celebrities/)
-- [7 Recent Celebrity Breakups ...](https://celebs.allwomenstalk.com/recent-celebrity-breakups/)
-- [best looking moms](https://celebs.allwomenstalk.com/25-hottest-celebrity-moms/)
-- [are celebrities overpaid](https://celebs.allwomenstalk.com/the-most-overpaid-actors-in-hollywood/)
-- [roast of david hasselhoff](https://celebs.allwomenstalk.com/david-hasselhoff-roast/)
-- [adopted people](https://celebs.allwomenstalk.com/10-famous-people-who-were-adopted/)
-- [child stars who aged badly](https://celebs.allwomenstalk.com/celebrities-that-look-older-than-their-true-age/)
-- [older actress blonde hair](https://celebs.allwomenstalk.com/25-hottest-blonde-celebrities/)
 - [humphrey bogart mustache](https://movies.allwomenstalk.com/the-top-leading-men-of-all-time/)
-- [8 Most Memorable Silent Movie Stars ...](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
-- [8 Classic British Movies ...](https://movies.allwomenstalk.com/classic-british-movies/)
+- [roast of david hasselhoff](https://celebs.allwomenstalk.com/david-hasselhoff-roast/)
+- [are celebrities overpaid](https://celebs.allwomenstalk.com/the-most-overpaid-actors-in-hollywood/)
+- [best looking moms](https://celebs.allwomenstalk.com/25-hottest-celebrity-moms/)
+- [why are hollywood actors on strike](https://celebs.allwomenstalk.com/25-most-messed-up-celebrities/)
+- [hot supermodels](https://celebs.allwomenstalk.com/25-hottest-supermodels/)
+- [older actress blonde hair](https://celebs.allwomenstalk.com/25-hottest-blonde-celebrities/)
+- [adopted people](https://celebs.allwomenstalk.com/10-famous-people-who-were-adopted/)
+- [7 Recent Celebrity Breakups](https://celebs.allwomenstalk.com/recent-celebrity-breakups/)
+- [child stars who aged badly](https://celebs.allwomenstalk.com/celebrities-that-look-older-than-their-true-age/)
+- [8 Most Memorable Silent Movie Stars](https://movies.allwomenstalk.com/8-most-memorable-silent-movie-stars/)
+- [8 Classic British Movies](https://movies.allwomenstalk.com/classic-british-movies/)
 
 ## Site Information
 

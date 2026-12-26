@@ -1,12 +1,12 @@
 ---
-title: "8 Sexiest Movie Characters ..."
-description: "The Joker, the Dark Night; Young Hannibal Lecter, Hannibal Rising; Leeloo, the Fifth Element; Wolverine, X-Men; Olive, Easy a"
+title: "8 Sexiest Movie Characters"
+description: "So, I'm a weird girl, and in coming up with my list of the sexiest movie characters , I realized just how weird I am."
 url: "https://movies.allwomenstalk.com/sexiest-movie-characters/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 8 Sexiest Movie Characters ...
+# 8 Sexiest Movie Characters
 
 So, I'm a weird girl, and in coming up with my list of the sexiest [movie characters](https://movies.allwomenstalk.com/the-greatest-female-movie-characters/), I realized just how weird I am. Because I'm limited to just a few of them, I know I've missed a lot, so I don't know, I may have to have a part 2 at some point. For the moment, this gives a pretty good cross section of my tastes, I think. Some of these characters are outlandish, some of them are actually just ordinary characters, but all of them, in my humble opinion, are the uber sex.
 
@@ -45,17 +45,17 @@ Top Photo Credit: [Sevi_Lwa](https://www.flickr.com/photos/30975254@N02/48880818
 ## Related Posts
 
 - [random list of movies](https://movies.allwomenstalk.com/random-movie-characters-i-adore/)
-- [7 Romantic Movies Guys Dig ...](https://bilbr.com/7-romantic-movies-guys-dig/)
-- [7 Worst Movies Ever ...](https://movies.allwomenstalk.com/7-worst-movies-ever/)
-- [7 Awesome Animal-Based Movies ...](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
-- [movie sequels better than original](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
+- [7 Worst Movies Ever](https://movies.allwomenstalk.com/7-worst-movies-ever/)
+- [7 Awesome Animal-Based Movies](https://movies.allwomenstalk.com/awesome-animal-based-movies/)
 - [what food to buy for a movie night](https://movies.allwomenstalk.com/best-snacks-for-movie-night-with-the-girls/)
 - [list of inspirational movies](https://movies.allwomenstalk.com/truly-inspirational-movies/)
-- [8 Absolutely Awesome Trailers for New Movies I Can...](https://movies.allwomenstalk.com/absolutely-awesome-trailers-for-new-movies-i-cant-wait-to-see/)
+- [8 Absolutely Awesome Trailers for New Movies I Can't Wait to See](https://movies.allwomenstalk.com/absolutely-awesome-trailers-for-new-movies-i-cant-wait-to-see/)
+- [7 Romantic Movies Guys Dig](https://bilbr.com/7-romantic-movies-guys-dig/)
+- [movie sequels better than original](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
 - [dermot mulroony](https://movies.allwomenstalk.com/7-movie-endings-i-would-love-to-change/)
-- [7 Movie Trailers That Excite Me ...](https://7fun.net/7-movie-trailers-that-excite-me/)
-- [8 of My Favourite Movie Characters ...](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [7 Movie Trailers That Excite Me](https://7fun.net/7-movie-trailers-that-excite-me/)
+- [8 of My Favourite Movie Characters](https://movies.allwomenstalk.com/8-of-my-favourite-movie-characters/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
 
 ## Site Information
 

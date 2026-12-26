@@ -1,12 +1,12 @@
 ---
-title: "Movies like 10 Things I Hate about You That Will Remind You of the Fun High School Days ..."
-description: "Easy a (2010); She’s All That (1999); Mean Girls (2004); Clueless (1995); Drive Me Crazy (1999)"
+title: "Movies like 10 Things I Hate about You That Will Remind You of the Fun High School Days"
+description: "10 things I hate about you is an American romantic-comedy of the late 90s. It is a movie about high school students and their dating life."
 url: "https://movies.allwomenstalk.com/movies-like-ten-things-i-hate-about-you/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-01"
 ---
 
-# Movies like 10 Things I Hate about You That Will Remind You of the Fun High School Days ...
+# Movies like 10 Things I Hate about You That Will Remind You of the Fun High School Days
 
 [10 things I hate about you](https://en.wikipedia.org/wiki/10_Things_I_Hate_About_You) is an American romantic-comedy of the late 90s. It is a movie about high school students and their dating life. The movie has a remarkable cast including, Heath Ledger, Julia Stiles, and Joseph Gordon-Levitt. It is based on a play written by William Shakespeare, ‘The Taming of the Shrew,’ and directed by Gil Junger. The following list is a compilation of movies like “10 Things I Hate About You” that will remind you of your fun high school days and put you in a good mood.
 
@@ -55,17 +55,17 @@ These movies are fun to watch even if you are not in high school. They will put 
 ## Related Posts
 
 - [movies like stuck in love reddit](https://movies.allwomenstalk.com/movies-like-love-rosie/)
-- [Movies Opening Today (March 23, 2007) ...](https://allwomenstalk.com/movies-opening-today-march-23-2007/)
-- [Movies Opening Today (March 16, 2007)](https://allwomenstalk.com/movies-opening-today-march/)
 - [more movies like the fault in our stars](https://movies.allwomenstalk.com/movies-like-the-fault-in-our-stars/)
-- [Upcoming Movies for Hollywood Stars ...](https://allwomenstalk.com/upcoming-movies-for-hollywood-stars/)
-- [Film Review: “300″](https://allwomenstalk.com/film-review-300/)
-- ['Grindhouse' Bombs at Movie House ...](https://allwomenstalk.com/grindhouse-bombs-at-movie-house/)
 - [hollywood movies like friends with benefits](https://movies.allwomenstalk.com/movies-like-friends-with-benefits/)
-- [Movies Opening Today (March 2, 2007) ...](https://allwomenstalk.com/movies-opening-today-march-2-2007/)
-- [My Evening at the 'grindhouse' ...](https://allwomenstalk.com/my-evening-at-the-grindhouse/)
-- [7 Upcoming Romantic Movies You Will Love ...](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
-- [10 Classic High School Movies to Watch with Friend...](https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/)
+- [Movies Opening Today (March 2, 2007)](https://allwomenstalk.com/movies-opening-today-march-2-2007/)
+- [My Evening at the 'grindhouse'](https://allwomenstalk.com/my-evening-at-the-grindhouse/)
+- [Upcoming Movies for Hollywood Stars](https://allwomenstalk.com/upcoming-movies-for-hollywood-stars/)
+- [Movies Opening Today (March 16, 2007)](https://allwomenstalk.com/movies-opening-today-march/)
+- [Movies Opening Today (March 23, 2007)](https://allwomenstalk.com/movies-opening-today-march-23-2007/)
+- [Film Review: “300″](https://allwomenstalk.com/film-review-300/)
+- ['Grindhouse' Bombs at Movie House](https://allwomenstalk.com/grindhouse-bombs-at-movie-house/)
+- [7 Upcoming Romantic Movies You Will Love](https://movies.allwomenstalk.com/upcoming-romantic-movies-you-will-love/)
+- [10 Classic High School Movies to Watch with Friends](https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Irrespressible Movies Hollywood Should Remake ..."
-description: "Once upon a Time in the West; Star Wars Episodes I, II and II; Around the World in 80 Days; The Incredible Hulk; Waterworld"
+title: "9 Irrespressible Movies Hollywood Should Remake"
+description: "Movies Hollywood Should Remake- sounds kind of like an oxymoron."
 url: "https://movies.allwomenstalk.com/irrespressible-movies-hollywood-should-remake/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2020-12-14"
 ---
 
-# 9 Irrespressible Movies Hollywood Should Remake ...
+# 9 Irrespressible Movies Hollywood Should Remake
 
 Movies Hollywood Should Remake- sounds kind of like an oxymoron. But let’s face it, Hollywood is no stranger to remaking movies again and again, whether they’re needed or not. What old but timeless stories does the modern world need to see? What old movies would look fantastic with today’s CGI? What original movies were garbage, and just needed a different director to do them justice? See if you think these are 10 remake worthy films
 
@@ -50,18 +50,18 @@ These **Movies Hollywood Should Remake** don’t need to be done now. Some of th
 
 ## Related Posts
 
-- [8 Reasons to Go to the Movies This Year ...](https://7fun.net/8-reasons-to-go-to-the-movies-this-year/)
-- [classic chick flicks](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
-- [15 Glorious Gangster Movies ...](https://bilbr.com/glorious-gangster-movies/)
-- [movies everyone must watch](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
-- [7 Worst Hollywood Remakes ...](https://movies.allwomenstalk.com/worst-hollywood-remakes/)
 - [liner movie](https://movies.allwomenstalk.com/10-famous-movie-one-liners/)
-- [romantic movie 2012](https://movies.allwomenstalk.com/top-romantic-comedies-of-2012/)
+- [movies everyone must watch](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
 - [romantic movies 2011](https://7fun.net/romantic-movies-of-2011/)
-- [riche le stylo smoky shadow bottomless](https://movies.allwomenstalk.com/flicks-about-the-beach/)
 - [steamy scenes movie](https://movies.allwomenstalk.com/steamiest-sex-scenes-in-hollywood/)
-- [8 Books That Might Make Great Movies ...](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
-- [7 Awesome Hollywood Remakes ...](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [7 Worst Hollywood Remakes](https://movies.allwomenstalk.com/worst-hollywood-remakes/)
+- [15 Glorious Gangster Movies](https://bilbr.com/glorious-gangster-movies/)
+- [riche le stylo smoky shadow bottomless](https://movies.allwomenstalk.com/flicks-about-the-beach/)
+- [romantic movie 2012](https://movies.allwomenstalk.com/top-romantic-comedies-of-2012/)
+- [classic chick flicks](https://movies.allwomenstalk.com/10-best-chick-flicks-of-all-time/)
+- [8 Reasons to Go to the Movies This Year](https://7fun.net/8-reasons-to-go-to-the-movies-this-year/)
+- [8 Books That Might Make Great Movies](https://movies.allwomenstalk.com/8-books-that-might-make-great-movies/)
+- [7 Awesome Hollywood Remakes](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
 
 ## Site Information
 

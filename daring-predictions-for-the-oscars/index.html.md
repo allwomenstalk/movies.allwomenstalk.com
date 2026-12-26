@@ -1,12 +1,12 @@
 ---
-title: "10 Daring Predictions for the 2013 Oscars ..."
-description: "Best Actor: Daniel-Day Lewis, Lincoln; Best Actress: Jennifer Lawrence, Silver Linings Playbook; Best Director: Ang Lee, Life of Pi"
+title: "10 Daring Predictions for the 2013 Oscars"
+description: "Coming up with 2013 Oscar predictions is tricky, because there were so many really fantastic movies last year, some of which came out of nowhere."
 url: "https://movies.allwomenstalk.com/daring-predictions-for-the-oscars/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 10 Daring Predictions for the 2013 Oscars ...
+# 10 Daring Predictions for the 2013 Oscars
 
 Coming up with 2013 Oscar predictions is tricky, because there were so many really fantastic movies last year, some of which came out of nowhere. In doing these predictions, I promise you several things: I've seen all these movies; you won't like or agree with every one of my predictions; and I have wisely not placed money on any of them because I do not like to lose money ever, for anything. That being said, take a look at my 2013 Oscar predictions, make yours, and then let's come back on Monday and see how we did!
 
@@ -54,18 +54,18 @@ What do you think? Like I said, this was a tricky, tricky business! Some of them
 
 ## Related Posts
 
-- [7 Great Celebrity Outfits from Comic Con 2013 ...](https://celebs.allwomenstalk.com/great-celebrity-outfits-from-comic-con/)
-- [10 2013 Oscar Winners ...](https://bilbr.com/oscar-winners/)
-- [7 Best Dressed Celebrities of 2012 ...](https://celebs.allwomenstalk.com/best-dressed-celebrities-of-2012-2/)
-- [7 Best Looking Actresses at the Golden Globes 2014...](https://celebs.allwomenstalk.com/best-looking-actresses-at-the-golden-globes/)
-- [9 Best Dressed Celebs at the SAG Awards ...](https://celebs.allwomenstalk.com/best-dressed-celebs-at-the-sag-awards/)
-- [10 Award Season Red Carpet Trends ...](https://fashion.allwomenstalk.com/award-season-red-carpet-trends/)
+- [10 Award Season Red Carpet Trends](https://fashion.allwomenstalk.com/award-season-red-carpet-trends/)
+- [10 2013 Oscar Winners](https://bilbr.com/oscar-winners/)
+- [7 Best Dressed Celebrities of 2012](https://celebs.allwomenstalk.com/best-dressed-celebrities-of-2012-2/)
+- [8 of the Best Celebrity Makeovers in 2012](https://celebs.allwomenstalk.com/of-the-best-celebrity-makeovers-in/)
 - [celebrities doing the splits](https://celebs.allwomenstalk.com/celebrities-rocking-thigh-high-splits-who-wore-it-best/)
-- [9 More Best Dressed Celebs at the Golden Globes .....](https://celebs.allwomenstalk.com/more-best-dressed-celebs-at-the-golden-globes/)
-- [8 of the Best Celebrity Makeovers in 2012 ...](https://celebs.allwomenstalk.com/of-the-best-celebrity-makeovers-in/)
-- [9 of the Best Dressed at the 2014 Grammys ...](https://fashion.allwomenstalk.com/of-the-best-dressed-at-the-grammys/)
-- [10 Romantic Movies of 2010 ...](https://bilbr.com/romantic-movies-of/)
-- [10 Worst Movies of 2011 ...](https://movies.allwomenstalk.com/worst-movies-of/)
+- [7 Great Celebrity Outfits from Comic Con 2013](https://celebs.allwomenstalk.com/great-celebrity-outfits-from-comic-con/)
+- [9 More Best Dressed Celebs at the Golden Globes](https://celebs.allwomenstalk.com/more-best-dressed-celebs-at-the-golden-globes/)
+- [7 Best Looking Actresses at the Golden Globes 2014](https://celebs.allwomenstalk.com/best-looking-actresses-at-the-golden-globes/)
+- [9 Best Dressed Celebs at the SAG Awards](https://celebs.allwomenstalk.com/best-dressed-celebs-at-the-sag-awards/)
+- [9 of the Best Dressed at the 2014 Grammys](https://fashion.allwomenstalk.com/of-the-best-dressed-at-the-grammys/)
+- [10 Romantic Movies of 2010](https://bilbr.com/romantic-movies-of/)
+- [10 Worst Movies of 2011](https://movies.allwomenstalk.com/worst-movies-of/)
 
 ## Site Information
 

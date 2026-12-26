@@ -1,12 +1,12 @@
 ---
-title: "OMG! Making a Murderer is Coming to Netflix and Here's Why You Need to Watch It ..."
-description: "We Get to Meet Steven Avery's New Defense Lawyer; We Get a Look at Brendan Dassey's Team, Too; Laura Ricciardi and Moira Demos Aren't Finished Yet 🎥"
+title: "OMG! Making a Murderer is Coming to Netflix and Here's Why You Need to Watch It"
+description: "How many of you got obsessed with Making a Murderer last year? 🙋 Well, guess what?"
 url: "https://movies.allwomenstalk.com/omg-making-a-murderer-is-coming-to-netflix-and-heres-why-you-need-to-watch-it/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# OMG! Making a Murderer is Coming to Netflix and Here's Why You Need to Watch It ...
+# OMG! Making a Murderer is Coming to Netflix and Here's Why You Need to Watch It
 
 How many of you got obsessed with Making a Murderer last year? 🙋 Well, guess what? MAKING A MURDER IS OFFICIALLY COMING BACK TO NETFLIX! The twisted tale of Steven Avery, Brendan Dassey, and Teresa Halbach will continue in a second season, although it's hard to imagine just what might come to light. Viewers are, of course, over the moon, especially after all the speculation surrounding the announcement of a second season for the serious earlier this year. Since we finally know that it will, indeed, feature Steven Avery, we're gearing up for our next big binge watch. There are precious few details 🤐 regarding just what the second season will entail (or reveal), but that doesn't quell our excitement. We don't think you'll need any convincing to tune into the new season, but if you do, here are all the reasons you'll ever need.
 
@@ -50,18 +50,18 @@ There's no release date yet, unfortunately, so that's the next piece of news to 
 
 ## Related Posts
 
-- [Short Story : the Rise and Fall ⬆️⬇️ of Martha ...](https://books.allwomenstalk.com/short-story-called-the-rise-and-fall-of-martha/)
-- [7 Insanely Awesome Shows to Fill the Void Left by ...](https://movies.allwomenstalk.com/insanely-awesome-shows-to-fill-the-void-left-by-game-of-thrones/)
-- [⏰ ...](https://inspiration.allwomenstalk.com/amazing-self-care-tips-for-girls-who-need-to-focus-on-them-once-in-awhile/)
-- [Showbiz Story: the Time I Met Vince Gilligan ...](https://celebs.allwomenstalk.com/the-time-i-met-vince-gilligan/)
-- [Hot New TV Shows to Check out This Fall ...](https://movies.allwomenstalk.com/hot-new-tv-shows-to-check-out-this-fall/)
-- [9 "Game of Thrones" Deaths We're Still Not over .....](https://movies.allwomenstalk.com/game-of-thrones-deaths-we-are-still-not-over/)
-- [The Best of the #MannequinChallenge so Far ...](https://funny.allwomenstalk.com/the-best-of-the-mannequinchallenge-so-far/)
-- [Short Story : the German Lady ...](https://books.allwomenstalk.com/short-story-called-the-german-lady/)
-- [This is Why We All Need to Vote for Those Who Are ...](https://lifestyle.allwomenstalk.com/this-is-why-we-all-need-to-vote-for-those-who-are-18-but-hesitant-about-elections/)
-- [Your Dark Side Will Flip over the New Goth Latte T...](https://food.allwomenstalk.com/your-dark-side-will-flip-over-the-new-goth-latte-taking-the-world-by-storm/)
-- [Michael Moore Plays Hero to WikiLeaks Cofounder...](https://celebs.allwomenstalk.com/michael-moore-plays-hero-to-wikileaks-cofounder/)
-- [Kevin Spacey: It's Gossip, Bottom Line...](https://celebs.allwomenstalk.com/kevin-spacey-its-gossip-bottom-line/)
+- [7 Insanely Awesome Shows to Fill the Void Left by Game of Thrones](https://movies.allwomenstalk.com/insanely-awesome-shows-to-fill-the-void-left-by-game-of-thrones/)
+- [⏰](https://inspiration.allwomenstalk.com/amazing-self-care-tips-for-girls-who-need-to-focus-on-them-once-in-awhile/)
+- [This is Why We All Need to Vote for Those Who Are 18, but Hesitant about 2016 Elections](https://lifestyle.allwomenstalk.com/this-is-why-we-all-need-to-vote-for-those-who-are-18-but-hesitant-about-elections/)
+- [Hot New TV Shows to Check out This Fall](https://movies.allwomenstalk.com/hot-new-tv-shows-to-check-out-this-fall/)
+- [The Best of the #MannequinChallenge so Far](https://funny.allwomenstalk.com/the-best-of-the-mannequinchallenge-so-far/)
+- [Your Dark Side Will Flip over the New Goth Latte Taking the World by Storm](https://food.allwomenstalk.com/your-dark-side-will-flip-over-the-new-goth-latte-taking-the-world-by-storm/)
+- [9 "Game of Thrones" Deaths We're Still Not over](https://movies.allwomenstalk.com/game-of-thrones-deaths-we-are-still-not-over/)
+- [Short Story : the Rise and Fall ⬆️⬇️ of Martha](https://books.allwomenstalk.com/short-story-called-the-rise-and-fall-of-martha/)
+- [Short Story : the German Lady](https://books.allwomenstalk.com/short-story-called-the-german-lady/)
+- [Showbiz Story: the Time I Met Vince Gilligan](https://celebs.allwomenstalk.com/the-time-i-met-vince-gilligan/)
+- [Michael Moore Plays Hero to WikiLeaks Cofounder](https://celebs.allwomenstalk.com/michael-moore-plays-hero-to-wikileaks-cofounder/)
+- [Kevin Spacey: It's Gossip, Bottom Line](https://celebs.allwomenstalk.com/kevin-spacey-its-gossip-bottom-line/)
 
 ## Site Information
 

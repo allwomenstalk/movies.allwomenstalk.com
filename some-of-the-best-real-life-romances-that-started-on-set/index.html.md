@@ -1,12 +1,12 @@
 ---
-title: "Some of the Best Real Life Romances That Started on Set ..."
-description: "Step up; Vicky CRISTINA Barcelona; Mr. & Mrs. Smith; The Amazing Spider-Man; Wanderlust"
+title: "Some of the Best Real Life Romances That Started on Set"
+description: "There are so many movies that sparked real life romances."
 url: "https://movies.allwomenstalk.com/some-of-the-best-real-life-romances-that-started-on-set/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# Some of the Best Real Life Romances That Started on Set ...
+# Some of the Best Real Life Romances That Started on Set
 
 There are so many movies that sparked real life romances. Seeing as Hollywood is all about the makeups and breakups, I tried to keep this list centered around the people who got their happy endings. That means there's no Katie and Tom, Johnny Depp and Winona Ryder, etc. Here are some of the movies that sparked some real life romance!
 
@@ -68,18 +68,18 @@ Well, there you have it. Keep in mind that these are only SOME of the happy endi
 
 ## Related Posts
 
-- [celebrities who support gender equality](https://celebs.allwomenstalk.com/heforshe-male-celebs-supporting-gender-equality/)
-- [disney look alikes](https://celebs.allwomenstalk.com/whoa-celebrities-and-their-disney-lookalikes/)
-- [flynn rider irl](https://celebs.allwomenstalk.com/celebs-you-probably-forgot-voiced-disney-characters/)
-- [kaley cuoco bowling movie](https://celebs.allwomenstalk.com/celebrity-throwbacks-dcom-edition/)
-- [how did mike tysons daughter die](https://celebs.allwomenstalk.com/male-celebrities-who-lost-children/)
-- [celebrities on bereal](https://celebs.allwomenstalk.com/celebrities-and-their-honest-opinions-on-motherhood/)
-- [stars of the 1940s](https://celebs.allwomenstalk.com/reasons-to-emulate-1940s-movie-stars/)
-- [cast of twilight dancers](https://movies.allwomenstalk.com/worst-dancers-on-tv-and-in-the-movies/)
 - [taylor and jake gyllenhaal age difference](https://celebs.allwomenstalk.com/for-these-celebs-age-aint-nothing-but-a-number/)
 - [funny ice bucket challenge](https://celebs.allwomenstalk.com/funniest-celebrity-ice-bucket-challenge-videos/)
-- [7 Romantic Lines from Movies ...](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
-- [10 Signs of a Romantic Movie ...](https://movies.allwomenstalk.com/signs-of-a-romantic-movie/)
+- [kaley cuoco bowling movie](https://celebs.allwomenstalk.com/celebrity-throwbacks-dcom-edition/)
+- [stars of the 1940s](https://celebs.allwomenstalk.com/reasons-to-emulate-1940s-movie-stars/)
+- [how did mike tysons daughter die](https://celebs.allwomenstalk.com/male-celebrities-who-lost-children/)
+- [celebrities who support gender equality](https://celebs.allwomenstalk.com/heforshe-male-celebs-supporting-gender-equality/)
+- [cast of twilight dancers](https://movies.allwomenstalk.com/worst-dancers-on-tv-and-in-the-movies/)
+- [disney look alikes](https://celebs.allwomenstalk.com/whoa-celebrities-and-their-disney-lookalikes/)
+- [flynn rider irl](https://celebs.allwomenstalk.com/celebs-you-probably-forgot-voiced-disney-characters/)
+- [celebrities on bereal](https://celebs.allwomenstalk.com/celebrities-and-their-honest-opinions-on-motherhood/)
+- [7 Romantic Lines from Movies](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
+- [10 Signs of a Romantic Movie](https://movies.allwomenstalk.com/signs-of-a-romantic-movie/)
 
 ## Site Information
 

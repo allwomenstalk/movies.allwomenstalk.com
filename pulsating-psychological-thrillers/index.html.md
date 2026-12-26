@@ -1,12 +1,12 @@
 ---
-title: "8 Pulsating Psychological Thrillers ..."
-description: "Black Swan; The Silence of the Lambs; The Prestige; The Sixth Sense; Seven (Se7en)"
+title: "8 Pulsating Psychological Thrillers"
+description: "Pulsating psychological thrillers: exciting, full of twists and turns, storylines thick with sub plot and counter plots, superb scripts, action scenes…"
 url: "https://movies.allwomenstalk.com/pulsating-psychological-thrillers/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# 8 Pulsating Psychological Thrillers ...
+# 8 Pulsating Psychological Thrillers
 
 **Pulsating psychological thrillers:** exciting, full of twists and turns, storylines thick with sub plot and counter plots, superb scripts, action scenes, the odd bit of romance and characters you love or hate, pity or sympathise with. It’s easy for people to say they don’t like romcoms, they're not keen on monster movies or that spoofs leave them cold, but it’s hard to write off thrillers. Surely, after all, there is a thriller for everyone. Here’s my list of 8 pulsating psychological thrillers and I hope there’s something for everybody in these choices.
 
@@ -46,18 +46,18 @@ That is my list complete! Whilst all of the movies that I have featured here are
 
 ## Related Posts
 
-- [8 Best TV Shows of All Time ...](https://7fun.net/8-best-tv-shows-of-all-time/)
-- [characters with glasses in harry potter](https://movies.allwomenstalk.com/minor-harry-potter-characters/)
-- [7 Non-English TV Series That Used to Be Popular .....](https://movies.allwomenstalk.com/non-english-tv-series-that-used-to-be-popular/)
+- [8 Best TV Shows of All Time](https://7fun.net/8-best-tv-shows-of-all-time/)
 - [iconic superheroes](https://movies.allwomenstalk.com/9-most-iconic-super-heroes/)
-- [7 Reasons the Batman Franchise is Disappointing .....](https://movies.allwomenstalk.com/reasons-the-batman-franchise-is-disappointing/)
-- [8 Pretty Weekenders ...](https://bags.allwomenstalk.com/8-pretty-weekenders/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [7 Hauntings in Salem, MA](https://paranormal.allwomenstalk.com/hauntings-in-salem-ma/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [characters with glasses in harry potter](https://movies.allwomenstalk.com/minor-harry-potter-characters/)
+- [7 Non-English TV Series That Used to Be Popular](https://movies.allwomenstalk.com/non-english-tv-series-that-used-to-be-popular/)
+- [7 Reasons the Batman Franchise is Disappointing](https://movies.allwomenstalk.com/reasons-the-batman-franchise-is-disappointing/)
 - [disturbing true crime documentaries youtube](https://movies.allwomenstalk.com/shockingly-true-crime-documentaries/)
-- [7 Hauntings in Salem, MA ...](https://paranormal.allwomenstalk.com/hauntings-in-salem-ma/)
-- [Top 10 TV Dramas ...](https://movies.allwomenstalk.com/top-tv-dramas/)
-- [8 New Action Movies ...](https://bilbr.com/new-action-movies/)
-- [8 Classic Romantic Comedies ...](https://movies.allwomenstalk.com/classic-romantic-comedies/)
+- [8 Pretty Weekenders](https://bags.allwomenstalk.com/8-pretty-weekenders/)
+- [Top 10 TV Dramas](https://movies.allwomenstalk.com/top-tv-dramas/)
+- [8 New Action Movies](https://bilbr.com/new-action-movies/)
+- [8 Classic Romantic Comedies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
 
 ## Site Information
 

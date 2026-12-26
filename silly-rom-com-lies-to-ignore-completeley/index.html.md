@@ -1,12 +1,12 @@
 ---
-title: "7 Silly Rom-Com Lies to Ignore Completeley ..."
-description: "You’ll Have a Huge House…; You Work at a Magazine…; Yoga is Perfect…; Friends Don’t Have Lives…; Everybody Cheats…"
+title: "7 Silly Rom-Com Lies to Ignore Completeley"
+description: "Okay, so you’d have to be living in some kind of bubble to have not already acknowledged at least a few rom-com lies."
 url: "https://movies.allwomenstalk.com/silly-rom-com-lies-to-ignore-completeley/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Silly Rom\-Com Lies to Ignore Completeley ...
+# 7 Silly Rom\-Com Lies to Ignore Completeley
 
 Okay, so you’d have to be living in some kind of bubble to have not already acknowledged at least a few rom-com lies. I’m not talking about the fact that everyone seems to have endless never-busy friends to run to when things go wrong, or that nobody ever gets stuck without enough money to move out, or even that everyone seems to marry a hot architect – I’m talking about the rom-com lies that [teen girls](https://parenting.allwomenstalk.com/8-things-teenager-girls-enjoy-doing/) really believe, where some of our favorite stereotypes come from. Just check these beauties out (and play spot the rom-com!).
 
@@ -42,18 +42,18 @@ These aren’t the only rom-com lies that drive me mad. Round here, if you jumpe
 
 ## Related Posts
 
-- [7 Great Movies Set in High School You Will Enjoy ....](https://movies.allwomenstalk.com/great-movies-set-in-high-school-you-are-going-to-enjoy/)
-- [7 Australian Movies the World Needs to Watch Immed...](https://movies.allwomenstalk.com/australian-movies-the-world-needs-to-watch-immediately/)
-- [best hulu originals](https://movies.allwomenstalk.com/best-hulu-original-shows-for-when-youre-bored/)
-- [7 Eddie Murphy Movies That Always Brighten My Day ...](https://7fun.net/eddie-murphy-movies-that-always-brighten-my-day/)
-- [7 Great Marvel Movies to Add to Your List ...](https://movies.allwomenstalk.com/great-marvel-movies-to-add-to-your-list/)
+- [7 Eddie Murphy Movies That Always Brighten My Day](https://7fun.net/eddie-murphy-movies-that-always-brighten-my-day/)
+- [7 Great Movies Set in High School You Will Enjoy](https://movies.allwomenstalk.com/great-movies-set-in-high-school-you-are-going-to-enjoy/)
+- [7 British Comedies You Need to Start Watching](https://7fun.net/british-comedies-you-need-to-start-watching/)
+- [7 Endlessly Funny Comedies to Watch when You Are Feeling down](https://movies.allwomenstalk.com/endlessly-funny-comedies-to-watch-when-you-are-feeling-down/)
+- [7 Unmissable Documentaries That Will Change Your Perspective about Life](https://movies.allwomenstalk.com/unmissable-documentaries-that-will-change-your-perspective-about-life/)
+- [7 Great Marvel Movies to Add to Your List](https://movies.allwomenstalk.com/great-marvel-movies-to-add-to-your-list/)
+- [7 Australian Movies the World Needs to Watch Immediately](https://movies.allwomenstalk.com/australian-movies-the-world-needs-to-watch-immediately/)
 - [best movies set in india](https://movies.allwomenstalk.com/awesome-movies-set-in-india/)
-- [7 British Comedies You Need to Start Watching ...](https://7fun.net/british-comedies-you-need-to-start-watching/)
-- [7 Movies That Will Inspire You to Run ...](https://movies.allwomenstalk.com/movies-that-will-inspire-you-to-run/)
-- [7 Unmissable Documentaries That Will Change Your P...](https://movies.allwomenstalk.com/unmissable-documentaries-that-will-change-your-perspective-about-life/)
-- [7 Endlessly Funny Comedies to Watch when You Are F...](https://movies.allwomenstalk.com/endlessly-funny-comedies-to-watch-when-you-are-feeling-down/)
-- [7 Really Stupid Action Movies ...](https://movies.allwomenstalk.com/really-stupid-action-movies/)
-- [8 Classic Romantic Comedies ...](https://movies.allwomenstalk.com/classic-romantic-comedies/)
+- [7 Movies That Will Inspire You to Run](https://movies.allwomenstalk.com/movies-that-will-inspire-you-to-run/)
+- [best hulu originals](https://movies.allwomenstalk.com/best-hulu-original-shows-for-when-youre-bored/)
+- [7 Really Stupid Action Movies](https://movies.allwomenstalk.com/really-stupid-action-movies/)
+- [8 Classic Romantic Comedies](https://movies.allwomenstalk.com/classic-romantic-comedies/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Examples of Men Being Attractive in the Movies and Why It Works ..."
-description: "Dean Martin in Mostly Every Film He Has Been in; Viggo Mortensen Playing Aragorn; Johnny Depp Playing Cap'n Jack Sparrow; Brad Pitt Playing Tyler Durden"
+title: "7 Examples of Men Being Attractive in the Movies and Why It Works"
+description: "It’s isn’t just that the stars are so buff (sometimes they aren’t) that women see men being attractive in the movies."
 url: "https://movies.allwomenstalk.com/examples-of-men-being-attractive-in-the-movies-and-why-it-works/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Examples of Men Being Attractive in the Movies and Why It Works ...
+# 7 Examples of Men Being Attractive in the Movies and Why It Works
 
 It’s isn’t just that the stars are so buff (sometimes they aren’t) that women see men being attractive in the movies. There are men on the silver screen who act in a way that would send most women running, and yet they are loved across the world. For example, Tyler Durden is mentally unhinged, and Rhett Butler smiles incessantly. These things would scare away most women, but the actors pull it off because there is something else at play. Want to know who you should be studying? Want to know the secrets? Want to know how you can emulate men being attractive in the movies and make it work for you? Read on!
 
@@ -56,18 +56,18 @@ The attitude of these men is what is so attractive, to the point where their act
 
 ## Related Posts
 
+- [how to be an irresistible man](https://love.allwomenstalk.com/traits-that-make-a-man-irresistible-almost-instantly/)
 - [best lower ab exercises for men](https://love.allwomenstalk.com/mens-body-parts-that-women-love/)
+- [friends with benefits rules for guys](https://love.allwomenstalk.com/guys-who-are-not-friends-with-benefits-material/)
+- [defying expectations as a single woman](https://love.allwomenstalk.com/unfair-expectations-placed-on-single-women/)
+- [double standards in gender](https://love.allwomenstalk.com/typical-double-standards-between-men-and-women/)
+- [weird things men do](https://love.allwomenstalk.com/strange-things-men-do-that-women-dont-understand/)
+- [bettypagefans](https://fashion.allwomenstalk.com/amazing-looks-that-drive-men-wild/)
 - [maneater nelly furtado meaning](https://love.allwomenstalk.com/characteristics-of-a-maneater-that-will-help-you-spot-one-instantly/)
 - [can you have a guy best friend](https://lifestyle.allwomenstalk.com/reasons-why-you-absolutely-must-get-a-male-best-friend/)
-- [double standards in gender](https://love.allwomenstalk.com/typical-double-standards-between-men-and-women/)
-- [defying expectations as a single woman](https://love.allwomenstalk.com/unfair-expectations-placed-on-single-women/)
-- [how to be an irresistible man](https://love.allwomenstalk.com/traits-that-make-a-man-irresistible-almost-instantly/)
-- [bettypagefans](https://fashion.allwomenstalk.com/amazing-looks-that-drive-men-wild/)
 - [7 types of dating](https://love.allwomenstalk.com/dating-deal-breakers-to-ignore-at-all-costs/)
-- [weird things men do](https://love.allwomenstalk.com/strange-things-men-do-that-women-dont-understand/)
-- [friends with benefits rules for guys](https://love.allwomenstalk.com/guys-who-are-not-friends-with-benefits-material/)
-- [7 Sweetly Sexy Hollywood Beta Males ...](https://celebs.allwomenstalk.com/sweetly-sexy-hollywood-beta-males/)
-- [7 Good Qualities in Men ...](https://love.allwomenstalk.com/good-qualities-in-men/)
+- [7 Sweetly Sexy Hollywood Beta Males](https://celebs.allwomenstalk.com/sweetly-sexy-hollywood-beta-males/)
+- [7 Good Qualities in Men](https://love.allwomenstalk.com/good-qualities-in-men/)
 
 ## Site Information
 

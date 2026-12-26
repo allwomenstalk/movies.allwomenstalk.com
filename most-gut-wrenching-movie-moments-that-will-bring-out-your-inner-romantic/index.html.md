@@ -1,12 +1,12 @@
 ---
-title: "7 Most Gut Wrenching Movie Moments That Will Bring out Your Inner Romantic ..."
-description: "Captain Wentworth's Letter, PERSUASION; The Tattoo Scene, the Fountain; Alex Shows up at Gigi's Door, He's Just Not That into You"
+title: "7 Most Gut Wrenching Movie Moments That Will Bring out Your Inner Romantic"
+description: "I am a sap, through and through, so I both love and hate gut wrenching movie moments."
 url: "https://movies.allwomenstalk.com/most-gut-wrenching-movie-moments-that-will-bring-out-your-inner-romantic/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Most Gut Wrenching Movie Moments That Will Bring out Your Inner Romantic ...
+# 7 Most Gut Wrenching Movie Moments That Will Bring out Your Inner Romantic
 
 I am a sap, through and through, so I both love and hate gut wrenching movie moments. Nothing is better/ worse than watching gut wrenching movie moments and having a really good cry. So, without further ado, these are the movie moments that made my heart drop into my stomach, my eyes to water and my idea of what a good man is to get a little more unrealistic! Be warned, there are some spoilers in in the list that follows!
 
@@ -42,7 +42,8 @@ First, I have to say that I would be happy to see Matthew Macfadyen walking towa
 
 ## 6. Dakota and Jonah in the Bowling Alley, Dakota Skye
 
-**On Netflix:** _movies.netflix.com_
+_
+**On Netflix:** movies.netflix.com_
 
 I have never seen a scene in which someone says "I love you," and the other person completely rips out their heart and feeds it to him. Jonah says "I love you" and because Dakota can't tell when he's lying, she doesn't trust that he's telling the truth. The whole scene is wrought with tension and Jonah is just so dejected, it breaks my heart a little.
 
@@ -56,18 +57,18 @@ Well ladies, these are the scenes that make my heart clench and my inner romanti
 
 ## Related Posts
 
-- [the blondes movie](https://movies.allwomenstalk.com/movies-where-blondes-have-more-fun/)
-- [best 90s horror movie](https://movies.allwomenstalk.com/best-horror-films-of-the-90s-that-will-terrify-you/)
 - [bendict cumberbatch](https://movies.allwomenstalk.com/captivating-benedict-cumberbatch-projects-that-are-awe-inducing/)
-- [recent greek mythology movies](https://movies.allwomenstalk.com/movies-about-ancient-greece-and-greek-mythology/)
-- [twilight stephenie meyer cameo](https://movies.allwomenstalk.com/cameo-appearances-by-authors-in-movie-adaptations-of-their-books/)
-- [chick flicks movies list](https://movies.allwomenstalk.com/chick-flicks-i-never-get-tired-of-watching/)
+- [the blondes movie](https://movies.allwomenstalk.com/movies-where-blondes-have-more-fun/)
 - [anime cutest character](https://movies.allwomenstalk.com/of-the-cutest-anime-film-characters-you-cant-help-but-love/)
 - [tv shows with supernatural powers](https://movies.allwomenstalk.com/great-superpower-themed-tv-shows-you-should-watch/)
-- [best egypt mythology movies](https://movies.allwomenstalk.com/movies-about-ancient-egypt-the-empire-and-egyptian-mythology/)
 - [movies that are unintentionally funny](https://movies.allwomenstalk.com/unintentionally-hilarious-movies-that-will-have-you-cracking-up/)
-- [9 of the Most Romantic Movies ...](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [7 Best Movie Kisses ...](https://movies.allwomenstalk.com/best-movie-kisses/)
+- [recent greek mythology movies](https://movies.allwomenstalk.com/movies-about-ancient-greece-and-greek-mythology/)
+- [chick flicks movies list](https://movies.allwomenstalk.com/chick-flicks-i-never-get-tired-of-watching/)
+- [best 90s horror movie](https://movies.allwomenstalk.com/best-horror-films-of-the-90s-that-will-terrify-you/)
+- [best egypt mythology movies](https://movies.allwomenstalk.com/movies-about-ancient-egypt-the-empire-and-egyptian-mythology/)
+- [twilight stephenie meyer cameo](https://movies.allwomenstalk.com/cameo-appearances-by-authors-in-movie-adaptations-of-their-books/)
+- [9 of the Most Romantic Movies](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
+- [7 Best Movie Kisses](https://movies.allwomenstalk.com/best-movie-kisses/)
 
 ## Site Information
 

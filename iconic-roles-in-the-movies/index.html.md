@@ -44,7 +44,7 @@ Magenta just is not highlighted enough in most RHPS clips, which blows my mind, 
 
 ## 9. Baby Jane
 
-I’ve talked about my love for sadistic Baby Jane before, but it bears repeating. Bette Davis knew how to do madness. She knew how to do sadism, as well, which really makes me want to read an a biography or two. It���s hard to love Baby Jane, but somehow, I can’t help it.
+I’ve talked about my love for sadistic Baby Jane before, but it bears repeating. Bette Davis knew how to do madness. She knew how to do sadism, as well, which really makes me want to read an a biography or two. It’s hard to love Baby Jane, but somehow, I can’t help it.
 
 There are many more iconic roles in the movies, but these are the ones who really stood out to me. Even if you haven’t seen the movies featuring these roles, you almost automatically know who the characters are. That’s recognition! Who are your most unforgettable movie characters?
 

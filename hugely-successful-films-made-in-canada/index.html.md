@@ -1,18 +1,19 @@
 ---
-title: "7 Hugely Successful Films Made in Canada ..."
-description: "Twilight (2008); Titanic (1997); Capote (2005); Brokeback Mountain (2005); Mean Girls (2004)"
+title: "7 Hugely Successful Films Made in Canada"
+description: "When I started looking, I was actually quite surprised at just how many big films made in Canada I found."
 url: "https://movies.allwomenstalk.com/hugely-successful-films-made-in-canada/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Hugely Successful Films Made in Canada ...
+# 7 Hugely Successful Films Made in Canada
 
 When I started looking, I was actually quite surprised at just how many big films made in Canada I found. I think you will be surprised by the number of blockbusters that have been shot in the gloriously scenic countryside and cities of Canada. Read on and see if you knew already of these films made in Canada.
 
 ## 1. Twilight (2008)
 
-On iTunes at _itunes.apple.com_
+_
+On iTunes at itunes.apple.com_
 
 One of the most successful recent films made in Canada, the 2008 vampire flick that brought the beauty of Robert Pattinson to most people’s attention was filmed primarily in Vancouver and Lower Mainland British Columbia. The majority of the picturesque exterior scenes included in the original Twilight and its sequels showcase the Canadian landscape, including Minnekhada Regional Park.
 
@@ -57,17 +58,17 @@ How many of these movies made in Canada had you assumed were shot in the US?
 ## Related Posts
 
 - [veggietales kids](https://movies.allwomenstalk.com/great-veggie-tales-movies-for-kids/)
-- [disney movie pictures](https://movies.allwomenstalk.com/great-images-from-some-of-the-best-disney-movies-of-all-time/)
-- [best romantic high school series](https://movies.allwomenstalk.com/tv-series-about-high-school-that-you-will-love/)
 - [jack black rock](https://movies.allwomenstalk.com/reasons-why-school-of-rock-is-the-best-jack-black-film-ever/)
-- [witches tv series list](https://movies.allwomenstalk.com/excellent-movies-and-tv-shows-about-witches/)
 - [film about a nanny](https://movies.allwomenstalk.com/movies-about-nannies/)
 - [films on disney plus uk](https://movies.allwomenstalk.com/disney-movies-set-in-the-uk/)
-- [movie night essentials snacks](https://movies.allwomenstalk.com/movie-night-essentials-that-will-make-you-a-blockbuster-host/)
+- [witches tv series list](https://movies.allwomenstalk.com/excellent-movies-and-tv-shows-about-witches/)
 - [inspirational teacher movies](https://movies.allwomenstalk.com/inspiring-teachers-from-movies/)
+- [disney movie pictures](https://movies.allwomenstalk.com/great-images-from-some-of-the-best-disney-movies-of-all-time/)
 - [movie unwind](https://movies.allwomenstalk.com/best-movies-to-unwind-to/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [best romantic high school series](https://movies.allwomenstalk.com/tv-series-about-high-school-that-you-will-love/)
+- [movie night essentials snacks](https://movies.allwomenstalk.com/movie-night-essentials-that-will-make-you-a-blockbuster-host/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
 
 ## Site Information
 

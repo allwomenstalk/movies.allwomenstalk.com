@@ -1,12 +1,12 @@
 ---
-title: "9 Amazing Biographical Movies about Women ..."
-description: "Carrington; Frida; La Vie En Rose; Anne of the Thousand Days; Monster"
+title: "9 Amazing Biographical Movies about Women"
+description: "There are some really interesting biographical movies about women."
 url: "https://movies.allwomenstalk.com/amazing-biographical-movies-about-women/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 9 Amazing Biographical Movies about Women ...
+# 9 Amazing Biographical Movies about Women
 
 There are some really interesting biographical movies about women. Although the movies may not portray their stories with absolute accuracy, they still give us a flavor of what these fascinating women were like. Watch these amazing biographical movies about women, and they'll compel you to discover more …
 
@@ -51,17 +51,17 @@ History has often concentrated on male figures, so it's always interesting to se
 ## Related Posts
 
 - [joan trumpauer mulholland husband](https://movies.allwomenstalk.com/movies-that-empower-women/)
-- [Lena Dunham Urges Females to Vote with Planned Par...](https://celebs.allwomenstalk.com/lena-dunham-urges-females-to-vote-with-planned-parenthood-campaign/)
-- [7 Empowering Women Who Should Always Be Your #WCW ...](https://inspiration.allwomenstalk.com/empowering-women-who-should-always-be-your-wcw/)
-- [9 Heroic Women from World War I and II ...](https://celebs.allwomenstalk.com/heroic-women-from-world-war-i-and-ii/)
-- [Proof That Girl Power is Real, and Seriously Aweso...](https://inspiration.allwomenstalk.com/proof-that-girl-power-is-real-and-seriously-awesome/)
-- [Girl Power: Taylor Swift's Cutest BFF Photos ...](https://celebs.allwomenstalk.com/girl-power-taylor-swifts-cutest-bff-photos/)
-- [7 Most Outrageous and Unconventional Women of Our ...](https://celebs.allwomenstalk.com/most-outrageous-and-unconventional-women-of-our-time/)
 - [famous female aviation pioneers](https://celebs.allwomenstalk.com/amazing-pioneers-of-female-aviation/)
-- [These Choices WIll Make You a Role Model to Women ...](https://inspiration.allwomenstalk.com/ways-to-be-a-good-role-model/)
-- [7 Female Songwriters Who Are Masters of Their Craf...](https://music.allwomenstalk.com/female-songwriters-who-are-masters-of-their-craft/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
-- [9 Female Movie Superheroes ...](https://movies.allwomenstalk.com/female-movie-superheroes/)
+- [These Choices WIll Make You a Role Model to Women Everywhere](https://inspiration.allwomenstalk.com/ways-to-be-a-good-role-model/)
+- [9 Heroic Women from World War I and II](https://celebs.allwomenstalk.com/heroic-women-from-world-war-i-and-ii/)
+- [Girl Power: Taylor Swift's Cutest BFF Photos](https://celebs.allwomenstalk.com/girl-power-taylor-swifts-cutest-bff-photos/)
+- [Proof That Girl Power is Real, and Seriously Awesome](https://inspiration.allwomenstalk.com/proof-that-girl-power-is-real-and-seriously-awesome/)
+- [7 Female Songwriters Who Are Masters of Their Craft](https://music.allwomenstalk.com/female-songwriters-who-are-masters-of-their-craft/)
+- [Lena Dunham Urges Females to Vote with Planned Parenthood Campaign](https://celebs.allwomenstalk.com/lena-dunham-urges-females-to-vote-with-planned-parenthood-campaign/)
+- [7 Empowering Women Who Should Always Be Your #WCW](https://inspiration.allwomenstalk.com/empowering-women-who-should-always-be-your-wcw/)
+- [7 Most Outrageous and Unconventional Women of Our Time](https://celebs.allwomenstalk.com/most-outrageous-and-unconventional-women-of-our-time/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [9 Female Movie Superheroes](https://movies.allwomenstalk.com/female-movie-superheroes/)
 
 ## Site Information
 

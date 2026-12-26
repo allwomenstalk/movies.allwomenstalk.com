@@ -1,12 +1,12 @@
 ---
-title: "The 7 Best Movie Trilogies Ever ..."
-description: "The Bourne Trilogy; Toy Story; Die Hard; The Man with No Name; Indiana Jones"
+title: "The 7 Best Movie Trilogies Ever"
+description: "There’s nothing more epic than a movie trilogy done right. Then again, there’s nothing more disappointing that a movie trilogy done wrong."
 url: "https://movies.allwomenstalk.com/the-7-best-movie-trilogies-ever/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# The 7 Best Movie Trilogies Ever ...
+# The 7 Best Movie Trilogies Ever
 
 There’s nothing more epic than a movie trilogy done right. Then again, there’s nothing more disappointing that a movie trilogy done wrong. A prime example is The Matrix Trilogy. It had an amazing first movie that blew everyone away. Then the Wachowskis followed that up with two of the hardest to follow, most uninspired excuses for cinema greatness ever committed to DVD. Some trilogies are one continuous story; others are simply sets of movies involving the same characters. Either way, here are seven examples of how to do trilogies right.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [Flamenco Sun](https://www.flickr.com/photos/greenypics/491033
 
 ## Related Posts
 
-- [untouchable comedies girlfriend](https://movies.allwomenstalk.com/comedies-to-watch-with-your-girlfriends/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
-- [my all time favorite movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
 - [romantic movie ever](https://movies.allwomenstalk.com/9-of-the-most-romantic-movies/)
-- [7 Scintillating Civil War Movies ...](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [my all time favorite movies](https://movies.allwomenstalk.com/my-all-time-favorite-movies/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [7 Scintillating Civil War Movies](https://movies.allwomenstalk.com/scintillating-civil-war-movies/)
+- [untouchable comedies girlfriend](https://movies.allwomenstalk.com/comedies-to-watch-with-your-girlfriends/)
 - [loreal le stylo smoky always pearly pink](https://movies.allwomenstalk.com/best-sports-movies-ever-made/)
-- [7 Romantic Lines from Movies ...](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
 - [movies that men like](https://movies.allwomenstalk.com/8-love-movies-guys-secretly-like/)
+- [7 Romantic Lines from Movies](https://movies.allwomenstalk.com/7-romantic-lines-from-movies/)
 - [comfort movie to watch](https://movies.allwomenstalk.com/7-greatest-comfort-movies-ever/)
-- [7 Sequels That Were Better than the Original ...](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
-- [7 Best TV Shows Ever ...](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
+- [7 Sequels That Were Better than the Original](https://movies.allwomenstalk.com/7-sequels-that-were-better-than-the-original/)
+- [7 Best TV Shows Ever](https://movies.allwomenstalk.com/7-best-tv-shows-ever/)
 
 ## Site Information
 

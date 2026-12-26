@@ -1,12 +1,12 @@
 ---
-title: "10 Fierce Female Movie Characters Who Don't Need to Be Rescued ..."
-description: "Hermione Granger; Clarice Starling; Jo March; Minerva McGonagall; Katniss Everdeen"
+title: "10 Fierce Female Movie Characters Who Don't Need to Be Rescued"
+description: "The damsel in distress trope is tired, uninteresting, and detrimental. Do you need to be rescued?"
 url: "https://movies.allwomenstalk.com/fierce-female-movie-characters-who-dont-need-to-be-rescued/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-20"
 ---
 
-# 10 Fierce Female Movie Characters Who Don't Need to Be Rescued ...
+# 10 Fierce Female Movie Characters Who Don't Need to Be Rescued
 
 The damsel in distress trope is tired, uninteresting, and detrimental. Do you need to be rescued? I don't need to be rescued. It's one thing to rely on someone, such as your partner or romantic interest, but this idea that women always need someone to save them is just … ridiculous. We're finally starting to see some evidence of that on the big screen, at least – there are more and more fierce female characters who neither want nor need to be rescued. Funny thing, though – I realized belated that all my favorite characters actually came from books. That's curious.
 
@@ -55,17 +55,17 @@ We need to send out a call to action to screenwriters all over the world, I thin
 ## Related Posts
 
 - [types of womans](https://inspiration.allwomenstalk.com/basic-types-of-women-which-one-are-you/)
-- [inspiring women podcast](https://inspiration.allwomenstalk.com/inspiring-women-run-podcasts-to-listen-to-this-weekend/)
-- [epitome of class](https://fashion.allwomenstalk.com/check-out-this-woman-for-the-epitome-of-class-and-beauty/)
-- [patricia bright and mike](https://parenting.allwomenstalk.com/the-ultimate-hot-mama-of-youtube-right-here/)
-- [youtubeig](https://makeup.allwomenstalk.com/this-youtubeig-queen-is-an-inspiration-to-women-of-colour-everywhere/)
-- [mother nature](https://lifestyle.allwomenstalk.com/heres-a-proof-that-mother-nature-is-stronger-than-any-man/)
-- [hottest ballet dancers](https://lifestyle.allwomenstalk.com/ballet-dancers-who-are-talented-af/)
 - [denise key and peele actress](https://funny.allwomenstalk.com/hilarious-women-who-are-killing-the-comedy-game/)
 - [muslim engagement rings](https://wedding.allwomenstalk.com/beyond-stunning-muslim-brides-we-can-all-be-envious-of/)
+- [epitome of class](https://fashion.allwomenstalk.com/check-out-this-woman-for-the-epitome-of-class-and-beauty/)
+- [hottest ballet dancers](https://lifestyle.allwomenstalk.com/ballet-dancers-who-are-talented-af/)
+- [mother nature](https://lifestyle.allwomenstalk.com/heres-a-proof-that-mother-nature-is-stronger-than-any-man/)
 - [internet chick](https://fashion.allwomenstalk.com/the-hottest-chick-on-the-internet-for-black-girls-to-check-out/)
-- [8 Sexiest Movie Characters ...](https://movies.allwomenstalk.com/sexiest-movie-characters/)
-- [9 Female Movie Superheroes ...](https://movies.allwomenstalk.com/female-movie-superheroes/)
+- [youtubeig](https://makeup.allwomenstalk.com/this-youtubeig-queen-is-an-inspiration-to-women-of-colour-everywhere/)
+- [patricia bright and mike](https://parenting.allwomenstalk.com/the-ultimate-hot-mama-of-youtube-right-here/)
+- [inspiring women podcast](https://inspiration.allwomenstalk.com/inspiring-women-run-podcasts-to-listen-to-this-weekend/)
+- [8 Sexiest Movie Characters](https://movies.allwomenstalk.com/sexiest-movie-characters/)
+- [9 Female Movie Superheroes](https://movies.allwomenstalk.com/female-movie-superheroes/)
 
 ## Site Information
 

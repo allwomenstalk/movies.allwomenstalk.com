@@ -1,12 +1,12 @@
 ---
-title: "7 Thrilling Car Chases in the Movies ..."
-description: "The Matrix Reloaded; Terminator 2: Judgment Day; Die Hard with a Vengeance; Thelma and Louise; Ted"
+title: "7 Thrilling Car Chases in the Movies"
+description: "I find it so sexist – as I’m sure you do - when people say women can’t enjoy car chases in the movies."
 url: "https://movies.allwomenstalk.com/thrilling-car-chases-in-the-movies/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-07-29"
 ---
 
-# 7 Thrilling Car Chases in the Movies ...
+# 7 Thrilling Car Chases in the Movies
 
 I find it so sexist – as I’m sure you do - when people say women can’t enjoy car chases in the movies. We can all appreciate the thrill of speed and skilful driving as much as any man! And when a car chase is an essential sequence in a movie how can we not appreciate it? Here’s a pick of some of the best car chases in the movies.
 
@@ -60,18 +60,18 @@ Which do you think should have got a mention?
 
 ## Related Posts
 
-- [family tradition movie](https://movies.allwomenstalk.com/holiday-movies-about-family-to-make-a-tradition-every-year/)
-- [films by john hughes](https://movies.allwomenstalk.com/of-the-best-john-hughes-movies/)
-- [highlander rotten tomatoes](https://movies.allwomenstalk.com/movies-that-became-a-tv-series/)
-- [books that became musicals](https://music.allwomenstalk.com/musicals-based-on-novels/)
 - [netflix shall we dance](https://movies.allwomenstalk.com/awesome-movies-that-are-coming-to-leaving-netflix-in-january/)
+- [family tradition movie](https://movies.allwomenstalk.com/holiday-movies-about-family-to-make-a-tradition-every-year/)
+- [classic christmas claymation movies](https://movies.allwomenstalk.com/classic-christmas-movies-to-watch-this-season/)
+- [films by john hughes](https://movies.allwomenstalk.com/of-the-best-john-hughes-movies/)
 - [harry potter map easter egg](https://movies.allwomenstalk.com/easter-eggs-you-never-noticed-in-your-favorite-movies/)
+- [books that became musicals](https://music.allwomenstalk.com/musicals-based-on-novels/)
+- [highlander rotten tomatoes](https://movies.allwomenstalk.com/movies-that-became-a-tv-series/)
+- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
 - [most iconic movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-i/)
 - [great movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-ii/)
-- [classic christmas claymation movies](https://movies.allwomenstalk.com/classic-christmas-movies-to-watch-this-season/)
-- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Movie Trailers That Excite Me ...](https://7fun.net/7-movie-trailers-that-excite-me/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Movie Trailers That Excite Me](https://7fun.net/7-movie-trailers-that-excite-me/)
 
 ## Site Information
 

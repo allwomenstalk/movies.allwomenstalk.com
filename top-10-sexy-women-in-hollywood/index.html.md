@@ -28,7 +28,7 @@ Megan Fox stole everybody’s heart with the Transformers series of films. This 
 
 ## 5. Jessica Alba
 
-Though she started out as an innocent teen actress on television, Jessica Alba is considered one of the sexiest women alive – at least that’s the impression several mens’ magazines leave you with. We don’t know for sure if it��s her pout or her twin assets, but she is so loved that even her pregnancy didn’t shake her off those lists.
+Though she started out as an innocent teen actress on television, Jessica Alba is considered one of the sexiest women alive – at least that’s the impression several mens’ magazines leave you with. We don’t know for sure if it’s her pout or her twin assets, but she is so loved that even her pregnancy didn’t shake her off those lists.
 
 ## 6. Keira Knightley
 

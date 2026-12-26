@@ -1,12 +1,12 @@
 ---
-title: "12 Movies like Gone Girl That Will Leave You Speechless ..."
-description: "Girl on the Train (2016); Memento (2000); Basic Instinct (1992); The Girl with the Dragon Tattoo (2011); Shutter Island (2010)"
+title: "12 Movies like Gone Girl That Will Leave You Speechless"
+description: "Gone Girl was a super thrilling movie directed by David Fincher. The story follows a man, Nick Dunne who reports that his wife, Amy is missing."
 url: "https://movies.allwomenstalk.com/movies-like-gone-girl/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-01"
 ---
 
-# 12 Movies like Gone Girl That Will Leave You Speechless ...
+# 12 Movies like Gone Girl That Will Leave You Speechless
 
 _Gone Girl_ was a super thrilling movie directed by David Fincher. The story follows a man, Nick Dunne who reports that his wife, Amy is missing. After investigation, the police finds out that Nick has been lying. Now the question everyone wants the answer to is, ‘Did Nick kill his wife?’ The movie offered brilliant performances, big twists, and a captivating plot. If you want to watch more movies like the Gone Girl that offer the same thrill and mind-boggling twists, look no further. Let’s take a look at some of the best thrilling movies.
 
@@ -62,18 +62,18 @@ These are amazing movies like the Gone Girl with brilliant plots that will give 
 
 ## Related Posts
 
-- [movies like stuck in love reddit](https://movies.allwomenstalk.com/movies-like-love-rosie/)
-- [american pie rated](https://movies.allwomenstalk.com/movies-like-american-pie/)
-- [more movies like the fault in our stars](https://movies.allwomenstalk.com/movies-like-the-fault-in-our-stars/)
-- [movie like perks of being a wallflower](https://movies.allwomenstalk.com/movies-like-the-perks-of-being-a-wallflower/)
-- [movies like what is a woman](https://movies.allwomenstalk.com/movies-like-easy-a/)
 - [movies like the favourite](https://movies.allwomenstalk.com/movies-like-the-proposal/)
-- [similar to 500 days of summer](https://movies.allwomenstalk.com/movies-like-500-days-of-summer/)
-- [seventeen 2011 movie](https://movies.allwomenstalk.com/movies-like-the-edge-of-seventeen/)
-- [movies like 10 things](https://movies.allwomenstalk.com/movies-like-ten-things-i-hate-about-you/)
+- [movie like perks of being a wallflower](https://movies.allwomenstalk.com/movies-like-the-perks-of-being-a-wallflower/)
 - [similar movies to sydney white](https://movies.allwomenstalk.com/movies-like-she-s-the-man/)
-- [8 Truly Inspirational Movies ...](https://movies.allwomenstalk.com/truly-inspirational-movies/)
-- [8 Beautiful Movies You'll Enjoy ...](https://movies.allwomenstalk.com/beautiful-movies-youll-enjoy/)
+- [seventeen 2011 movie](https://movies.allwomenstalk.com/movies-like-the-edge-of-seventeen/)
+- [similar to 500 days of summer](https://movies.allwomenstalk.com/movies-like-500-days-of-summer/)
+- [movies like what is a woman](https://movies.allwomenstalk.com/movies-like-easy-a/)
+- [american pie rated](https://movies.allwomenstalk.com/movies-like-american-pie/)
+- [movies like 10 things](https://movies.allwomenstalk.com/movies-like-ten-things-i-hate-about-you/)
+- [movies like stuck in love reddit](https://movies.allwomenstalk.com/movies-like-love-rosie/)
+- [more movies like the fault in our stars](https://movies.allwomenstalk.com/movies-like-the-fault-in-our-stars/)
+- [8 Truly Inspirational Movies](https://movies.allwomenstalk.com/truly-inspirational-movies/)
+- [8 Beautiful Movies You'll Enjoy](https://movies.allwomenstalk.com/beautiful-movies-youll-enjoy/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Classic High School Movies to Watch with Friends ..."
-description: "The Breakfast Club; Dazed and Confused; Ferris Bueller’s Day off; Can’t Hardly Wait; American Graffiti"
+title: "10 Classic High School Movies to Watch with Friends"
+description: "High school movies are sometimes fun, sometimes irreverent, and sometimes incredibly dramatic."
 url: "https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Classic High School Movies to Watch with Friends ...
+# 10 Classic High School Movies to Watch with Friends
 
 **High school movies** are sometimes fun, sometimes irreverent, and sometimes incredibly dramatic. I like all kinds, but when it comes down to some of the most classic high school films you should watch with your friends, I decided to keep things lighter. If you want something more poignant or simply darker, there are films like Lucas, the esoteric Brick, and who knows how many others? For now, take a look at these awesome movies about high school, and feel free to add your own favorites!
 
@@ -52,22 +52,20 @@ And last but most certainly not least, we have the paragon **of all high school 
 
 No matter how old you are, **high school movies make you feel** young again. Unfortunately I only had room for ten, yet there are so many more which are really great. Like say, there are also tons of darker, more dramatic movies about high school out there as well, films about underdogs, drug addiction, bullying, and many other subjects. What’s your favorite high school centered film, of any genre?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/24761393)
-
 ## Related Posts
 
-- [best chick flick of all time](https://movies.allwomenstalk.com/fabulous-chick-flicks-to-watch-during-sleepovers/)
-- [movie about breakup](https://movies.allwomenstalk.com/best-movies-to-watch-after-a-breakup/)
-- [movies with witchcraft and magic](https://movies.allwomenstalk.com/magical-movies-about-witchcraft/)
-- [richmond va theater](https://travel.allwomenstalk.com/great-american-movie-theaters/)
-- [will ferrell ricky bobby quotes](https://movies.allwomenstalk.com/best-movie-quotes-from-will-ferrell/)
 - [audrey hepburn film list](https://movies.allwomenstalk.com/classic-audrey-hepburn-movies/)
-- [comedy movie british](https://movies.allwomenstalk.com/top-british-crime-comedy-movies/)
 - [movies about the old south](https://movies.allwomenstalk.com/marvelous-movies-about-the-south/)
+- [richmond va theater](https://travel.allwomenstalk.com/great-american-movie-theaters/)
 - [funny detective movie](https://movies.allwomenstalk.com/smart-and-funny-movie-detectives-we-love/)
+- [best chick flick of all time](https://movies.allwomenstalk.com/fabulous-chick-flicks-to-watch-during-sleepovers/)
+- [will ferrell ricky bobby quotes](https://movies.allwomenstalk.com/best-movie-quotes-from-will-ferrell/)
+- [movies with witchcraft and magic](https://movies.allwomenstalk.com/magical-movies-about-witchcraft/)
+- [comedy movie british](https://movies.allwomenstalk.com/top-british-crime-comedy-movies/)
 - [brad pitt gypsy boxer movie](https://movies.allwomenstalk.com/top-8-brad-pitt-movies/)
-- [7 Good Comedies to Watch with Friends ...](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
-- [10 Timeless Black and White Romantic Movies to Wat...](https://movies.allwomenstalk.com/timeless-black-and-white-romantic-movies-to-watch/)
+- [movie about breakup](https://movies.allwomenstalk.com/best-movies-to-watch-after-a-breakup/)
+- [7 Good Comedies to Watch with Friends](https://movies.allwomenstalk.com/good-comedies-to-watch-with-friends/)
+- [10 Timeless Black and White Romantic Movies to Watch](https://movies.allwomenstalk.com/timeless-black-and-white-romantic-movies-to-watch/)
 
 ## Site Information
 

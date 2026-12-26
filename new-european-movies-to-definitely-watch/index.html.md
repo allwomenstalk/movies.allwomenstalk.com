@@ -1,12 +1,12 @@
 ---
-title: "7 New European Movies to Definitely Watch ..."
-description: "Avalon; Suskind; Rust and Bone; Barbara; Doodslag"
+title: "7 New European Movies to Definitely Watch"
+description: "New European movies are either just out or scheduled to be soon, and I am so excited!"
 url: "https://movies.allwomenstalk.com/new-european-movies-to-definitely-watch/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 New European Movies to Definitely Watch ...
+# 7 New European Movies to Definitely Watch
 
 **New European movies are either** just out or scheduled to be soon, and I am so excited! I absolutely adore foreign films, with a particular penchant for European films from France, Italy, Russia, and Spain. There are tons of fantastic movies coming off the continent now, from comedies to dramas to documentaries. Here are some new foreign films coming out of Europe that I’ve really got my eye on; take a look and see if they excite you, too!
 
@@ -40,22 +40,20 @@ This translates into «Farewell, My Queen,» and it is going to be good! It take
 
 These new European movies look fantastic and I can’t wait until they’re all available. I really enjoy foreign movies, whether they’re European films or movies from other places. What are some of your favorite foreign films, old or new? Let me know, I’d love to hear about some more titles!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/22806675)
-
 ## Related Posts
 
-- [summer movies 2012](https://movies.allwomenstalk.com/top-summer-movies-to-definitely-go-see/)
-- [best chick flick of all time](https://movies.allwomenstalk.com/fabulous-chick-flicks-to-watch-during-sleepovers/)
-- [movies about the old south](https://movies.allwomenstalk.com/marvelous-movies-about-the-south/)
-- [blockbusters 2012](https://movies.allwomenstalk.com/most-anticipated-blockbusters-for-everyones-got-to-see/)
-- [audrey hepburn film list](https://movies.allwomenstalk.com/classic-audrey-hepburn-movies/)
-- [funny detective movie](https://movies.allwomenstalk.com/smart-and-funny-movie-detectives-we-love/)
-- [movies to watch with group of friends](https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/)
 - [inspiring films](https://movies.allwomenstalk.com/inspiring-movies-to-watch-when-youre-feeling-down/)
-- [will ferrell ricky bobby quotes](https://movies.allwomenstalk.com/best-movie-quotes-from-will-ferrell/)
+- [blockbusters 2012](https://movies.allwomenstalk.com/most-anticipated-blockbusters-for-everyones-got-to-see/)
+- [summer movies 2012](https://movies.allwomenstalk.com/top-summer-movies-to-definitely-go-see/)
+- [movies to watch with group of friends](https://movies.allwomenstalk.com/classic-high-school-movies-to-watch-with-friends/)
+- [audrey hepburn film list](https://movies.allwomenstalk.com/classic-audrey-hepburn-movies/)
+- [movies about the old south](https://movies.allwomenstalk.com/marvelous-movies-about-the-south/)
 - [richmond va theater](https://travel.allwomenstalk.com/great-american-movie-theaters/)
-- [7 New Movies Worth Checking out ...](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
-- [7 Great Places to Watch Movies ...](https://movies.allwomenstalk.com/great-places-to-watch-movies/)
+- [funny detective movie](https://movies.allwomenstalk.com/smart-and-funny-movie-detectives-we-love/)
+- [best chick flick of all time](https://movies.allwomenstalk.com/fabulous-chick-flicks-to-watch-during-sleepovers/)
+- [will ferrell ricky bobby quotes](https://movies.allwomenstalk.com/best-movie-quotes-from-will-ferrell/)
+- [7 New Movies Worth Checking out](https://movies.allwomenstalk.com/7-new-movies-worth-checking-out/)
+- [7 Great Places to Watch Movies](https://movies.allwomenstalk.com/great-places-to-watch-movies/)
 
 ## Site Information
 

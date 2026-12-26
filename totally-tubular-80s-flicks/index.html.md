@@ -1,12 +1,12 @@
 ---
-title: "7 Totally Tubular 80s Flicks ..."
-description: "Amadeus; The Breakfast Club; E.T; Batman; Ferris Beuller's Day off"
+title: "7 Totally Tubular 80s Flicks"
+description: "So, I grew up in the 1980s – kind of."
 url: "https://movies.allwomenstalk.com/totally-tubular-80s-flicks/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Totally Tubular 80s Flicks ...
+# 7 Totally Tubular 80s Flicks
 
 So, I grew up in the 1980s – kind of. I was born in 198something (haha!), and I was still young when 1990 came along, but in my little rural part of the world, the 1990s didn't arrive culture-wise until … well, they just arrived yesterday, I think. So, all things 80s were still cool until I moved away from my little old town – and that includes the most totally tubular 80s flicks, which I'm going to share with you right now!
 
@@ -55,18 +55,18 @@ Now, those definitely aren't all of the most totally tubular 80s flicks, but the
 
 ## Related Posts
 
-- [riche le stylo smoky shadow bottomless](https://movies.allwomenstalk.com/flicks-about-the-beach/)
-- [15 Glorious Gangster Movies ...](https://bilbr.com/glorious-gangster-movies/)
-- [subtitled movies](https://movies.allwomenstalk.com/great-foreign-films-with-subtitles/)
 - [stellar movie](https://movies.allwomenstalk.com/stellar-movie-franchises/)
-- [romantic movies 2011](https://7fun.net/romantic-movies-of-2011/)
-- [7 Worst Hollywood Remakes ...](https://movies.allwomenstalk.com/worst-hollywood-remakes/)
+- [subtitled movies](https://movies.allwomenstalk.com/great-foreign-films-with-subtitles/)
+- [9 Irrespressible Movies Hollywood Should Remake](https://movies.allwomenstalk.com/irrespressible-movies-hollywood-should-remake/)
 - [liner movie](https://movies.allwomenstalk.com/10-famous-movie-one-liners/)
-- [9 Irrespressible Movies Hollywood Should Remake .....](https://movies.allwomenstalk.com/irrespressible-movies-hollywood-should-remake/)
 - [movies everyone must watch](https://movies.allwomenstalk.com/8-classic-movies-everyone-should-see/)
+- [romantic movies 2011](https://7fun.net/romantic-movies-of-2011/)
 - [steamy scenes movie](https://movies.allwomenstalk.com/steamiest-sex-scenes-in-hollywood/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [7 Worst Hollywood Remakes](https://movies.allwomenstalk.com/worst-hollywood-remakes/)
+- [15 Glorious Gangster Movies](https://bilbr.com/glorious-gangster-movies/)
+- [riche le stylo smoky shadow bottomless](https://movies.allwomenstalk.com/flicks-about-the-beach/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
 
 ## Site Information
 

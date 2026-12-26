@@ -1,12 +1,12 @@
 ---
-title: "7 Memorable TV Catchphrases ..."
-description: "\"D’oh!\"; \"Aaaay!\"; \"Good Grief.\"; \"Lucy, I’m Home!\"; \"How You Doin?!\""
+title: "7 Memorable TV Catchphrases"
+description: "Every now and again memorable TV catchphrases come along and leave a mark on its audience whether we know it or not."
 url: "https://movies.allwomenstalk.com/memorable-tv-catchphrases/"
 category: "movies"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Memorable TV Catchphrases ...
+# 7 Memorable TV Catchphrases
 
 Every now and again memorable TV catchphrases come along and leave a mark on its audience whether we know it or not. Not every show has a catchphrase and not every show has a good catchphrase, but some shows have gems that people don’t forget. I don’t know about you, but I love a good quote and it’s even better when they’re repeated so catchphrases are one of my favorite parts of TV. Let’s take a look at seven memorable TV catchphrases.
 
@@ -42,18 +42,18 @@ There are a lot of catchphrases that I wasn’t able to put on this list. I coul
 
 ## Related Posts
 
-- [7 Hilarious Hoaxes That Will Keep You Guessing ...](https://7fun.net/hilarious-hoaxes-that-will-keep-you-guessing/)
-- [7 Heartbreaking TV Relationships ...](https://movies.allwomenstalk.com/heartbreaking-tv-relationships/)
-- [7 TV Characters I'd Love to Have in My Life ...](https://movies.allwomenstalk.com/tv-characters-id-love-to-have-in-my-life/)
-- [7 Shows I Could Live without ...](https://movies.allwomenstalk.com/shows-i-could-live-without/)
-- [7 Great Competition Shows ...](https://movies.allwomenstalk.com/great-competition-shows/)
-- [7 Creative Cable Shows They Should Bring Back ...](https://movies.allwomenstalk.com/creative-cable-shows-they-should-bring-back/)
+- [7 TV Shows That Everyone Should Be Watching](https://movies.allwomenstalk.com/tv-shows-that-everyone-should-be-watching/)
 - [loreal paris la petite timeless spark](https://lifestyle.allwomenstalk.com/must-see-tv-programmes/)
-- [7 Astonishing Mental Disorders ...](https://health.allwomenstalk.com/astonishing-mental-disorders/)
-- [7 TV Shows That Everyone Should Be Watching ...](https://movies.allwomenstalk.com/tv-shows-that-everyone-should-be-watching/)
-- [Top 8 Shows for Teens ...](https://lifestyle.allwomenstalk.com/top-shows-for-teens/)
-- [10 Famous Movie One Liners ...](https://movies.allwomenstalk.com/10-famous-movie-one-liners/)
-- [7 Old TV Shows Worth Watching Again ...](https://movies.allwomenstalk.com/old-tv-shows-worth-watching-again/)
+- [7 Hilarious Hoaxes That Will Keep You Guessing](https://7fun.net/hilarious-hoaxes-that-will-keep-you-guessing/)
+- [7 Heartbreaking TV Relationships](https://movies.allwomenstalk.com/heartbreaking-tv-relationships/)
+- [7 TV Characters I'd Love to Have in My Life](https://movies.allwomenstalk.com/tv-characters-id-love-to-have-in-my-life/)
+- [7 Great Competition Shows](https://movies.allwomenstalk.com/great-competition-shows/)
+- [Top 8 Shows for Teens](https://lifestyle.allwomenstalk.com/top-shows-for-teens/)
+- [7 Creative Cable Shows They Should Bring Back](https://movies.allwomenstalk.com/creative-cable-shows-they-should-bring-back/)
+- [7 Astonishing Mental Disorders](https://health.allwomenstalk.com/astonishing-mental-disorders/)
+- [7 Shows I Could Live without](https://movies.allwomenstalk.com/shows-i-could-live-without/)
+- [10 Famous Movie One Liners](https://movies.allwomenstalk.com/10-famous-movie-one-liners/)
+- [7 Old TV Shows Worth Watching Again](https://movies.allwomenstalk.com/old-tv-shows-worth-watching-again/)
 
 ## Site Information
 
