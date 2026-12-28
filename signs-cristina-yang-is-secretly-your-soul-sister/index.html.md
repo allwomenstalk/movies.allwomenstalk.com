@@ -3,7 +3,7 @@ title: "17 Signs Cristina Yang is Secretly Your Soul Sister"
 description: "Cristina Yang is my soul sister. She is my favorite character in all of TV history and I wish I could grow up to be exactly like her."
 url: "https://movies.allwomenstalk.com/signs-cristina-yang-is-secretly-your-soul-sister/"
 category: "movies"
-last_updated: "2022-07-31"
+last_updated: "2026-12-28"
 ---
 
 # 17 Signs Cristina Yang is Secretly Your Soul Sister
@@ -48,7 +48,8 @@ You don't, either. Trying to fit a butterfly into a box will just suffocate it. 
 
 ## 7. She's Not as Cold as She Appears
 
-[https://media.giphy.com/media/3HwgCdqGF6n6g/giphy.gif](https://media.giphy.com/media/3HwgCdqGF6n6g/giphy.gif)
+![She's Not as Cold as She Appears](https://media.giphy.com/media/3HwgCdqGF6n6g/giphy.gif)
+
 Just because she's a little antisocial, it doesn't mean she wants to be alone. You know how that feels, right?
 
 ## 8. She Knows How Important It is …
@@ -107,7 +108,8 @@ And if people knew what you were thinking, they'd probably be scared of you, rig
 
 ## 17. But Not as Savage as What She Says out Loud
 
-[https://media.giphy.com/media/IifHdeTEpjY1q/giphy.gif](https://media.giphy.com/media/IifHdeTEpjY1q/giphy.gif)
+![But Not as Savage as What She Says out Loud](https://media.giphy.com/media/IifHdeTEpjY1q/giphy.gif)
+
 Confession: I've always wanted to say that to someone. It's so mean.
 
 How are your feels? Who's joining my Yang sisterhood?
